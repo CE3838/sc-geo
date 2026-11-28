@@ -8,10 +8,11 @@
  "kind": "publication",
  "schema_version": 1,
  "extracted_at": "2026-11-28T23:55:57+00:00",
- "updated_at": "2026-11-28T23:55:57+00:00",
+ "updated_at": "2026-11-28T23:55:59+00:00",
  "reader": "Claude, Claude Code reading session 2026-11-28",
  "packets": [
-  "packet-01"
+  "packet-01",
+  "packet-02"
  ],
  "blocks_done": [
   "1",
@@ -51,11 +52,18 @@
   "37",
   "38",
   "39",
-  "40"
+  "40",
+  "41",
+  "42",
+  "43",
+  "44",
+  "45",
+  "46",
+  "47"
  ],
  "blocks_total": 45,
- "complete": false,
- "notes": "The catalog record is the Caesars Head Quartz Monzonite note (Bulletin 1324-A, pp. A23-A24 = PDF pages 29-30); the packet holds the whole bulletin. The other papers (other authors; Idaho, New Mexico, Michigan, Wyoming, Alaska and other non-South Carolina units) are not this record and hold no South Carolina content; nothing recorded from them. SUBSURFACE: none.",
+ "complete": true,
+ "notes": "The catalog record is the Caesars Head Quartz Monzonite note (Bulletin 1324-A, pp. A23-A24 = PDF pages 29-30); the packet holds the whole bulletin. The other papers (other authors; Idaho, New Mexico, Michigan, Wyoming, Alaska and other non-South Carolina units) are not this record and hold no South Carolina content; nothing recorded from them. SUBSURFACE: none.\nPacket 2 (pp. 41-47): the bulletin's shared selected references. Only the two references cited by the Caesars Head note are recorded; the rest belong to the other papers.",
  "files": [
   {
    "url": "https://pubs.usgs.gov/bul/1324a/report.pdf",
@@ -66,12 +74,12 @@
   }
  ],
  "summary": {
-  "stored": 17,
+  "stored": 19,
   "quote_match": {
-   "exact": 17
+   "exact": 19
   },
   "verification": {
-   "agree": 2
+   "agree": 3
   },
   "inferred": 2
  },
@@ -90,6 +98,26 @@
    "quote_not_found": 0,
    "wrong_page": 0,
    "agree": 2,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 0,
+   "image_not_verified": 0,
+   "review_items": 0
+  },
+  {
+   "at": "2026-11-28T23:55:59+00:00",
+   "packets": [
+    "packet-02"
+   ],
+   "reader": "Claude, Claude Code reading session 2026-11-28",
+   "values": 2,
+   "stored": 2,
+   "exact": 2,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 1,
    "disagree": 0,
    "unclear": 0,
    "image": 0,
@@ -367,7 +395,38 @@
  ],
  "structures": [],
  "groundwater": [],
- "references": [],
+ "references": [
+  {
+   "citation": {
+    "value": "Hadley, J. B., and Nelson, A. E., Geologic map of the Knoxville quadrangle, North Carolina, Tennessee, and South Carolina: U.S. Geol. Survey Misc. Inv. Map I-654 (in press)",
+    "source_id": "ngmdb:92641",
+    "page": 43,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Hadley, J. B., and Nelson, A. E., Geologic map of the Knoxville quadrangle,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Kulp, J. L., and Eckelmann, F. D., 1961, Potassium-argon isotopic ages on micas from the southern Appalachians, in Geochronology of rock systems: New York Acad. Sci. Annals, v. 91, art. 2, p. 408-419",
+    "source_id": "ngmdb:92641",
+    "page": 44,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Kulp, J. L., and Eckelmann, F. D., 1961, Potassium-argon isotopic ages on",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  }
+ ],
  "surfaces": [],
  "contours": [],
  "sections": [],
