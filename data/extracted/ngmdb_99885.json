@@ -8,10 +8,11 @@
  "kind": "map",
  "schema_version": 1,
  "extracted_at": "2026-11-29T23:58:09+00:00",
- "updated_at": "2026-11-29T23:58:09+00:00",
+ "updated_at": "2026-11-29T23:59:46+00:00",
  "reader": "Claude, Claude Code reading session 2026-11-29",
  "packets": [
-  "packet-01"
+  "packet-01",
+  "packet-02"
  ],
  "blocks_done": [
   "1",
@@ -50,11 +51,41 @@
   "36",
   "37",
   "38",
-  "39"
+  "39",
+  "40",
+  "41",
+  "42",
+  "43",
+  "44",
+  "45",
+  "46",
+  "47",
+  "48",
+  "49",
+  "50",
+  "51",
+  "52",
+  "53",
+  "54",
+  "55",
+  "56",
+  "57",
+  "58",
+  "59",
+  "60",
+  "61",
+  "62",
+  "63",
+  "64",
+  "65",
+  "66",
+  "67",
+  "68",
+  "69"
  ],
  "blocks_total": 78,
  "complete": false,
- "notes": "Packet 1 (pp. 1-39): front matter, study area, geology and hydrogeology, data collection (wells, streamflow table 1), model construction. Recorded: Coastal Plain formations and their ages, the Crouch Branch aquifer, McQueen Branch confining unit and McQueen Branch aquifer with dips and aquifer-test transmissivity and hydraulic-conductivity summaries, four monitoring wells drilled for the study, Big Spring, observed base flows from table 1 (simulated base flows and percent-within-criteria columns left out as model output), measured stream flows on p. 38, and contour labels legible on figures 9B and 9C (split labels such as '13 0' and '21 0' skipped). Left out: well-identifier maps (figs. 12A, 12B, 13 give only map index numbers), precipitation and evapotranspiration statistics, land use, model grid, stress periods and calibrated recharge rates (simulated). Cross sections A-A' to F-F' on figure 9A have no legible labels beyond the line letters. SUBSURFACE: figure 9A section shows only unit names and line letters.",
+ "notes": "Packet 1 (pp. 1-39): front matter, study area, geology and hydrogeology, data collection (wells, streamflow table 1), model construction. Recorded: Coastal Plain formations and their ages, the Crouch Branch aquifer, McQueen Branch confining unit and McQueen Branch aquifer with dips and aquifer-test transmissivity and hydraulic-conductivity summaries, four monitoring wells drilled for the study, Big Spring, observed base flows from table 1 (simulated base flows and percent-within-criteria columns left out as model output), measured stream flows on p. 38, and contour labels legible on figures 9B and 9C (split labels such as '13 0' and '21 0' skipped). Left out: well-identifier maps (figs. 12A, 12B, 13 give only map index numbers), precipitation and evapotranspiration statistics, land use, model grid, stress periods and calibrated recharge rates (simulated). Cross sections A-A' to F-F' on figure 9A have no legible labels beyond the line letters. SUBSURFACE: figure 9A section shows only unit names and line letters.\nPacket 2 (pp. 40-69): model calibration, sensitivity, water budgets, uncertainties, summary and the first part of the references. Recorded: four continuous-recording wells described on p. 50 (CTF-56, DAR-96, CTF-189, CTF-211; CTF-221/222 and CTF-197 were recorded from packet 1), observed annual mean base-flow extremes at the Black Creek near McBee and near Hartsville gages, the pinch-out of the McQueen Branch units in the refuge acquisition area, and South Carolina hydrogeology references. Left out as simulated/model output: calibrated hydraulic conductivity, specific storage and anisotropy (table 2, figs. 20-22), calibration statistics (table 3), simulated potentiometric surfaces (figs. 25, 28), hydrographs, sensitivity rankings, water budgets (figs. 36-40) and table 4 simulated base flows. Observed water-level ranges for the calibration wells are summaries without site values. p. 50 places CTF-221/222 'southeast of McBee' while p. 26 says about 2 miles southwest; packet 1 kept the p. 26 location. General modeling and non-South Carolina references skipped. SUBSURFACE: none beyond well depths.",
  "files": [
   {
    "url": "https://pubs.usgs.gov/sir/2014/5050/pdf/sir2014-5050.pdf",
@@ -65,15 +96,15 @@
   }
  ],
  "summary": {
-  "stored": 438,
+  "stored": 506,
   "quote_match": {
-   "exact": 438
+   "exact": 506
   },
   "verification": {
-   "unclear": 1,
-   "agree": 380
+   "agree": 405,
+   "unclear": 1
   },
-  "inferred": 98
+  "inferred": 103
  },
  "ingests": [
   {
@@ -95,6 +126,26 @@
    "image": 0,
    "image_not_verified": 0,
    "review_items": 1
+  },
+  {
+   "at": "2026-11-29T23:59:46+00:00",
+   "packets": [
+    "packet-02"
+   ],
+   "reader": "Claude, Claude Code reading session 2026-11-29",
+   "values": 68,
+   "stored": 68,
+   "exact": 68,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 25,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 0,
+   "image_not_verified": 0,
+   "review_items": 0
   }
  ],
  "units": [
@@ -884,6 +935,279 @@
     "text_method": "pdf_text",
     "verification": null
    }
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "CTF-56",
+    "source_id": "ngmdb:99885",
+    "page": 50,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Well CTF-56 (23 ft deep) is a shallow Crouch Branch",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "Cheraw National Fish Hatchery",
+    "source_id": "ngmdb:99885",
+    "page": 50,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "aquifer well (fig. 11) located in the Cheraw National Fish",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "total_depth": {
+    "value": "23 ft",
+    "source_id": "ngmdb:99885",
+    "page": 50,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Well CTF-56 (23 ft deep) is a shallow Crouch Branch",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "min_ft": 23.0,
+     "max_ft": 23.0,
+     "unit": "ft",
+     "approximate": false
+    }
+   },
+   "intervals": [
+    {
+     "unit": {
+      "value": "Crouch Branch aquifer",
+      "source_id": "ngmdb:99885",
+      "page": 50,
+      "extraction_method": "llm",
+      "confidence": 0.722,
+      "inferred": false,
+      "locator": null,
+      "quote": "Well CTF-56 (23 ft deep) is a shallow Crouch Branch",
+      "quote_match": "exact",
+      "text_method": "pdf_text",
+      "verification": null
+     }
+    }
+   ]
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "DAR-96",
+    "source_id": "ngmdb:99885",
+    "page": 50,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Well DAR-96 (380 ft deep) is an unused production well",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "Society Hill, S.C.",
+    "source_id": "ngmdb:99885",
+    "page": 50,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "screened in the McQueen Branch aquifer in Society Hill, S.C.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "total_depth": {
+    "value": "380 ft",
+    "source_id": "ngmdb:99885",
+    "page": 50,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Well DAR-96 (380 ft deep) is an unused production well",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "min_ft": 380.0,
+     "max_ft": 380.0,
+     "unit": "ft",
+     "approximate": false
+    }
+   },
+   "intervals": [
+    {
+     "unit": {
+      "value": "McQueen Branch aquifer",
+      "source_id": "ngmdb:99885",
+      "page": 50,
+      "extraction_method": "llm",
+      "confidence": 0.722,
+      "inferred": false,
+      "locator": null,
+      "quote": "screened in the McQueen Branch aquifer in Society Hill, S.C.",
+      "quote_match": "exact",
+      "text_method": "pdf_text",
+      "verification": null
+     },
+     "description": {
+      "value": "unused production well",
+      "source_id": "ngmdb:99885",
+      "page": 50,
+      "extraction_method": "llm",
+      "confidence": 0.722,
+      "inferred": false,
+      "locator": null,
+      "quote": "Well DAR-96 (380 ft deep) is an unused production well",
+      "quote_match": "exact",
+      "text_method": "pdf_text",
+      "verification": null
+     }
+    }
+   ]
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "CTF-189",
+    "source_id": "ngmdb:99885",
+    "page": 50,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Well CTF-189 (90 ft deep), located about 3 mi northwest",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "about 3 mi northwest of McBee",
+    "source_id": "ngmdb:99885",
+    "page": 50,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Well CTF-189 (90 ft deep), located about 3 mi northwest",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "total_depth": {
+    "value": "90 ft",
+    "source_id": "ngmdb:99885",
+    "page": 50,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Well CTF-189 (90 ft deep), located about 3 mi northwest",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "min_ft": 90.0,
+     "max_ft": 90.0,
+     "unit": "ft",
+     "approximate": false
+    }
+   },
+   "intervals": [
+    {
+     "unit": {
+      "value": "Crouch Branch aquifer",
+      "source_id": "ngmdb:99885",
+      "page": 50,
+      "extraction_method": "llm",
+      "confidence": 0.722,
+      "inferred": false,
+      "locator": null,
+      "quote": "of McBee (fig. 11), is a shallow Crouch Branch aquifer well",
+      "quote_match": "exact",
+      "text_method": "pdf_text",
+      "verification": null
+     }
+    }
+   ]
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "CTF-211",
+    "source_id": "ngmdb:99885",
+    "page": 50,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Well CTF-211 (185 ft deep) is a Crouch Branch aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "on U.S. Highway 1 about 3 mi northeast of McBee in the CSNWR",
+    "source_id": "ngmdb:99885",
+    "page": 50,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "well located on U.S. Highway 1 about 3 mi northeast of",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "total_depth": {
+    "value": "185 ft",
+    "source_id": "ngmdb:99885",
+    "page": 50,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Well CTF-211 (185 ft deep) is a Crouch Branch aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "min_ft": 185.0,
+     "max_ft": 185.0,
+     "unit": "ft",
+     "approximate": false
+    }
+   },
+   "intervals": [
+    {
+     "unit": {
+      "value": "Crouch Branch aquifer",
+      "source_id": "ngmdb:99885",
+      "page": 50,
+      "extraction_method": "llm",
+      "confidence": 0.722,
+      "inferred": false,
+      "locator": null,
+      "quote": "Well CTF-211 (185 ft deep) is a Crouch Branch aquifer",
+      "quote_match": "exact",
+      "text_method": "pdf_text",
+      "verification": null
+     }
+    }
+   ]
   }
  ],
  "structures": [],
@@ -1080,9 +1404,469 @@
     "text_method": "pdf_text",
     "verification": null
    }
+  },
+  {
+   "aquifer": {
+    "value": "McQueen Branch aquifer",
+    "source_id": "ngmdb:99885",
+    "page": 60,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Branch aquifer pinch out against the Piedmont crystalline",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:99885",
+    "page": 60,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Branch aquifer pinch out against the Piedmont crystalline",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "southeastern part of the Carolina Sandhills National Wildlife Refuge acquisition area",
+    "source_id": "ngmdb:99885",
+    "page": 60,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "bedrock in the southeastern part of the acquisition area. The",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "McQueen Branch confining unit and McQueen Branch aquifer pinch out against the Piedmont crystalline bedrock; most of the acquisition area is underlain by only the Crouch Branch aquifer",
+    "source_id": "ngmdb:99885",
+    "page": 60,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "acquisition area is underlain by only the Crouch Branch",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
   }
  ],
- "references": [],
+ "references": [
+  {
+   "citation": {
+    "value": "Aucott, W.R., 1988, Predevelopment ground-water flow system and hydrologic characteristics of the Coastal Plain aquifers of South Carolina: U.S. Geological Survey Water-Resources Investigations Report 86-4347, 66 p.",
+    "source_id": "ngmdb:99885",
+    "page": 68,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Aucott, W.R., 1988, Predevelopment ground-water flow",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Aucott, W.R., 1996, Hydrology of the Southeastern Coastal Plain aquifer system in South Carolina and parts of Georgia and North Carolina: U.S. Geological Survey Professional Paper 1410-E, 83 p.",
+    "source_id": "ngmdb:99885",
+    "page": 68,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Aucott, W.R., 1996, Hydrology of the Southeastern Coastal",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Aucott, W.R., Davis, M.E., and Speiran, G.K., 1984, Water-level measurements for the Coastal Plain aquifers of South Carolina prior to development: U.S. Geological Survey Open-File Report 84-803, 36 p., 1 sheet.",
+    "source_id": "ngmdb:99885",
+    "page": 68,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Aucott, W.R., Davis, M.E., and Speiran, G.K., 1984, Water-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Aucott, W.R., Davis, M.E., and Speiran, G.K., 1987a, Geohydrologic framework of the Coastal Plain aquifers of South Carolina: U.S. Geological Survey Water-Resources Investigations Report 85-4271, 7 sheets.",
+    "source_id": "ngmdb:99885",
+    "page": 68,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Aucott, W.R., Davis, M.E., and Speiran, G.K., 1987a,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Aucott, W.R., Meadows, R.S., and Patterson, G.G., 1987b, Regional ground-water discharge to large streams in the upper Coastal Plain of South Carolina and parts of North Carolina and Georgia: U.S. Geological Survey Water-Resources Investigations Report 86-4332, 28 p.",
+    "source_id": "ngmdb:99885",
+    "page": 68,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Aucott, W.R., Meadows, R.S., and Patterson, G.G., 1987b,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Aucott, W.R., and Newcome, Roy, Jr., 1986, Selected aquifer test information for the Coastal Plain aquifers of South Carolina: U.S. Geological Survey Water-Resources Investigations Report 86-4159, 30 p.",
+    "source_id": "ngmdb:99885",
+    "page": 68,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Aucott, W.R., and Newcome, Roy, Jr., 1986, Selected aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Aucott, W.R., and Speiran, G.K., 1985a, Ground-water flow in the Coastal Plain aquifers of South Carolina: Ground Water, v. 23, no. 6, p. 736-745.",
+    "source_id": "ngmdb:99885",
+    "page": 68,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Aucott, W.R., and Speiran, G.K., 1985a, Ground-water flow in",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Aucott, W.R., and Speiran, G.K., 1985b, Potentiometric surfaces of November 1982 and declines in the potentiometric surfaces between the period prior to development and November 1982 for the Coastal Plain aquifers of South Carolina: U.S. Geological Survey Water-Resources Investigations Report 84-4215, 7 sheets.",
+    "source_id": "ngmdb:99885",
+    "page": 68,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Aucott, W.R., and Speiran, G.K., 1985b, Potentiometric",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  },
+  {
+   "citation": {
+    "value": "Aucott, W.R., and Speiran, G.K., 1985c, Potentiometric surfaces of the Coastal Plain aquifers of South Carolina prior to development: U.S. Geological Survey Water-Resources Investigations Report 84-4208, 5 sheets.",
+    "source_id": "ngmdb:99885",
+    "page": 68,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Aucott, W.R., and Speiran, G.K., 1985c, Potentiometric sur-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Aucott, W.R., and Speiran, G.K., 1986, Geohydrology and water quality of the Coastal Plain aquifers of South Carolina, in Proceedings of the Symposium on Ground Water and Environmental Hydrology in South Carolina, p. 26-50.",
+    "source_id": "ngmdb:99885",
+    "page": 68,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Aucott, W.R., and Speiran, G.K., 1986, Geohydrology and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Barker, Carroll, 1986, Base-flow measurements at partial-record sites on small streams in South Carolina: U.S. Geological Survey Open-File Report 86-143, 97 p.",
+    "source_id": "ngmdb:99885",
+    "page": 68,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Barker, Carroll, 1986, Base-flow measurements at partial-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Bell, Henry, III, Butler, R.J., Howell, D.E., and Wheeler, W.H., 1974, Geology of the Piedmont and Coastal Plain near Pageland, South Carolina and Wadesboro, North Carolina: Carolina Geological Society, Guidebook for 1974 Annual Meeting, 16 p.",
+    "source_id": "ngmdb:99885",
+    "page": 68,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Bell, Henry, III, Butler, R.J., Howell, D.E., and Wheeler, W.H.,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Berry, E.W., 1914, The Upper Cretaceous and Eocene floras of South Carolina and Georgia: U.S. Geological Survey Professional Paper 84, 200 p.",
+    "source_id": "ngmdb:99885",
+    "page": 68,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Berry, E.W., 1914, The Upper Cretaceous and Eocene floras",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Bloxham, W.M., 1976, Low-flow characteristics of streams in the inner Coastal Plain of South Carolina: South Carolina Water Resources Commission Report 5, 27 p.",
+    "source_id": "ngmdb:99885",
+    "page": 68,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Bloxham, W.M., 1976, Low-flow characteristics of streams in",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Bloxham, W.M., 1979, Low-flow frequency and flow duration of South Carolina streams: South Carolina Water Resources Commission Report 11, 25 p.",
+    "source_id": "ngmdb:99885",
+    "page": 68,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Bloxham, W.M., 1979, Low-flow frequency and flow duration",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Butler, J.R., and Howell, D., 1977, Preliminary geologic map of Chesterfield County: Set of ten 7.5-minute quadrangles, South Carolina Geological Survey, Open-File Report 17, 1 sheet.",
+    "source_id": "ngmdb:99885",
+    "page": 68,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Butler, J.R., and Howell, D., 1977, Preliminary geologic map",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Colquhoun, D.J., Woollen, I.D., Van Nieuwenhuise, D.S., Padgett, G.G., Oldham, R.W., Boylan, D.C., Bishop, J.W., and Howell, P.D., 1983, Surface and subsurface stratigraphy, structure and aquifers of the South Carolina Coastal Plain: University of South Carolina, Department of Geology, 78 p.",
+    "source_id": "ngmdb:99885",
+    "page": 68,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Colquhoun, D.J., Woollen, I.D., Van Nieuwenhuise, D.S.,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  },
+  {
+   "citation": {
+    "value": "Cooke, C.W., 1936, Geology of the Coastal Plain of South Carolina: U.S. Geological Survey Bulletin 867, 196 p.",
+    "source_id": "ngmdb:99885",
+    "page": 68,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Cooke, C.W., 1936, Geology of the Coastal Plain of South",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Falls, W.F., 1994, Lithologic descriptions of two cores and ground-water-quality data from five counties in the northeastern part of the Coastal Plain of South Carolina, 1988 and 1991: U.S. Geological Survey Open-File Report 94-58, 45 p.",
+    "source_id": "ngmdb:99885",
+    "page": 69,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Falls, W.F., 1994, Lithologic descriptions of two cores and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Gellici, J.A., Kiuchi, M., Harwell, S.L., and Badr, A.W., 2004, Hydrologic effects of the June 1998-August 2002 drought in South Carolina: South Carolina Department of Natural Resources Water Resources Report 34, 56 p.",
+    "source_id": "ngmdb:99885",
+    "page": 69,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Gellici, J.A., Kiuchi, M., Harwell, S.L., and Badr, A.W., 2004,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Gellici, J.A., and Lautier, J.C., 2010, Hydrogeologic framework of the Atlantic Coastal Plain, North and South Carolina, in Campbell, B.G., and Coes, A.L., eds., Groundwater availability in the Atlantic Coastal Plain of North and South Carolina: U.S. Geological Survey Professional Paper 1773, 241 p., 7 pls.",
+    "source_id": "ngmdb:99885",
+    "page": 69,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Gellici, J.A., and Lautier, J.C., 2010, Hydrogeologic frame-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Harrelson, L.G., and Fine, J.M., 2006, Selected well data used in determining ground-water availability in the North and South Carolina Atlantic Coastal Plain aquifer systems: U.S. Geological Survey Open-File Report 2006-1298, 81 p.",
+    "source_id": "ngmdb:99885",
+    "page": 69,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Harrelson, L.G., and Fine, J.M., 2006, Selected well data used",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Hockensmith, B.L., 2003, Potentiometric surface of the Middendorf aquifer in South Carolina - November 2001: South Carolina Department of Natural Resources Water Resources Report 28, 1 sheet.",
+    "source_id": "ngmdb:99885",
+    "page": 69,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Hockensmith, B.L., 2003, Potentiometric surface of the Mid-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Hockensmith, B.L., 2008, Potentiometric surface of the Middendorf aquifer in South Carolina - November 2004: South Carolina Department of Natural Resources Water Resources Report 46, 11 p., 1 sheet.",
+    "source_id": "ngmdb:99885",
+    "page": 69,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Hockensmith, B.L., 2008, Potentiometric surface of the Mid-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  },
+  {
+   "citation": {
+    "value": "Hockensmith, B.L., 2012, Potentiometric surface of the Middendorf aquifer in South Carolina - November 2009: South Carolina Department of Natural Resources Water Resources Report 51, 17 p., 1 sheet.",
+    "source_id": "ngmdb:99885",
+    "page": 69,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Hockensmith, B.L., 2012, Potentiometric surface of the Mid-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Mitchell, H.L., 2004, Springs of South Carolina: South Carolina Department of Natural Resources, Hydrology/Geology, Map 6, 1 sheet.",
+    "source_id": "ngmdb:99885",
+    "page": 69,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mitchell, H.L., 2004, Springs of South Carolina: South Caro-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Newcome, Roy, Jr., 1993, Pumping tests of the Coastal Plain aquifers in South Carolina with a discussion of aquifer and well characteristics: South Carolina Water Resources Commission Report 174, 52 p.",
+    "source_id": "ngmdb:99885",
+    "page": 69,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Newcome, Roy, Jr., 1993, Pumping tests of the Coastal Plain",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  }
+ ],
  "surfaces": [],
  "contours": [
   {
@@ -6645,6 +7429,295 @@
     "inferred": false,
     "locator": null,
     "quote": "the site furthest downstream, was 7.3 ft3/s.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  },
+  {
+   "kind": "other",
+   "observation": {
+    "value": "Black Creek near McBee (02130900)",
+    "source_id": "ngmdb:99885",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Black Creek near McBee (02130900) has daily discharge",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "parameter": {
+    "value": "observed annual mean base flow, lowest",
+    "source_id": "ngmdb:99885",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "is no substantial regulation or storage upstream from the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "note": "lowest of the observed annual mean base flows, 1960-2012"
+   },
+   "value": {
+    "value": "4.5",
+    "source_id": "ngmdb:99885",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "gage location. The lowest observed base flow (4.5 Mft3/d)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "normalized": {
+     "number": 4.5,
+     "qualifier": null
+    }
+   },
+   "units": {
+    "value": "Mft3/d",
+    "source_id": "ngmdb:99885",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "gage location. The lowest observed base flow (4.5 Mft3/d)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "date": {
+    "value": "2002",
+    "source_id": "ngmdb:99885",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "at the Black Creek near McBee gage was in 2002 at the end",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  },
+  {
+   "kind": "other",
+   "observation": {
+    "value": "Black Creek near McBee (02130900)",
+    "source_id": "ngmdb:99885",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Black Creek near McBee (02130900) has daily discharge",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "parameter": {
+    "value": "observed annual mean base flow, highest",
+    "source_id": "ngmdb:99885",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "highest annual base flow recorded for the period of record,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "value": {
+    "value": "22.9",
+    "source_id": "ngmdb:99885",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "22.9 Mft3/d, was observed in 1998. Since 1998, the general",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "normalized": {
+     "number": 22.9,
+     "qualifier": null
+    }
+   },
+   "units": {
+    "value": "Mft3/d",
+    "source_id": "ngmdb:99885",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "22.9 Mft3/d, was observed in 1998. Since 1998, the general",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "date": {
+    "value": "1998",
+    "source_id": "ngmdb:99885",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "22.9 Mft3/d, was observed in 1998. Since 1998, the general",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  },
+  {
+   "kind": "other",
+   "observation": {
+    "value": "Black Creek near Hartsville (02130910)",
+    "source_id": "ngmdb:99885",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Black Creek near Hartsville (02130910) has daily",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "parameter": {
+    "value": "observed annual mean base flow, lowest",
+    "source_id": "ngmdb:99885",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "(fig. 6). The lowest observed base flow (6.8 Mft3/d) at the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "value": {
+    "value": "6.8",
+    "source_id": "ngmdb:99885",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "(fig. 6). The lowest observed base flow (6.8 Mft3/d) at the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "normalized": {
+     "number": 6.8,
+     "qualifier": null
+    }
+   },
+   "units": {
+    "value": "Mft3/d",
+    "source_id": "ngmdb:99885",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "(fig. 6). The lowest observed base flow (6.8 Mft3/d) at the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "date": {
+    "value": "2002",
+    "source_id": "ngmdb:99885",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Black Creek near Hartsville gage was in 2002 at the end of",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  },
+  {
+   "kind": "other",
+   "observation": {
+    "value": "Black Creek near Hartsville (02130910)",
+    "source_id": "ngmdb:99885",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Black Creek near Hartsville (02130910) has daily",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "parameter": {
+    "value": "observed annual mean base flow, highest",
+    "source_id": "ngmdb:99885",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "annual base flow for the period of record, 30.9 Mft3/d, was",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "value": {
+    "value": "30.9",
+    "source_id": "ngmdb:99885",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "annual base flow for the period of record, 30.9 Mft3/d, was",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "normalized": {
+     "number": 30.9,
+     "qualifier": null
+    }
+   },
+   "units": {
+    "value": "Mft3/d",
+    "source_id": "ngmdb:99885",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "annual base flow for the period of record, 30.9 Mft3/d, was",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "date": {
+    "value": "1998",
+    "source_id": "ngmdb:99885",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "observed in 1998. Since 1998, the overall trend of stream",
     "quote_match": "exact",
     "text_method": "pdf_text",
     "verification": "agree"
