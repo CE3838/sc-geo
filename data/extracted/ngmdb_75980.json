@@ -8,10 +8,11 @@
  "kind": "map",
  "schema_version": 1,
  "extracted_at": "2026-11-30T03:24:11+00:00",
- "updated_at": "2026-11-30T03:24:11+00:00",
+ "updated_at": "2026-11-30T03:25:24+00:00",
  "reader": "Claude, scheduled Claude Code session 2026-11-30",
  "packets": [
-  "packet-01"
+  "packet-01",
+  "packet-02"
  ],
  "blocks_done": [
   "1",
@@ -39,11 +40,41 @@
   "24",
   "25",
   "26",
-  "27"
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38",
+  "39",
+  "40",
+  "41",
+  "42",
+  "43",
+  "44",
+  "45",
+  "46",
+  "47",
+  "48",
+  "49",
+  "50",
+  "51",
+  "52",
+  "53",
+  "54",
+  "55",
+  "56",
+  "57"
  ],
  "blocks_total": 135,
  "complete": false,
- "notes": "Packet 1 (pp. 1-27): front matter, introduction, hydrogeology, pumpage tables. South Carolina content only; Georgia and Florida hydraulic values and pumpage were not recorded. The correlation chart (fig. 2) is garbled by layout; only its South Carolina footnotes are recorded. Pumpage tables 1-3 (million gallons per day by county and year) have no schema field and were not recorded. Potentiometric maps (fig. 5) and schematic sections (fig. 6) have no legible values tied to places. Text p. 18 gives Bryan County as 'S.C.' (it is a Georgia county); those values were skipped. SUBSURFACE: offshore CSSI wells in fig. 4 are named only by label and site name. Fig. 4 contour labels are scattered on the map face and cannot be tied to lines; its thickness classes appear only in the explanation, so no contour values were recorded.",
+ "notes": "Packet 1 (pp. 1-27): front matter, introduction, hydrogeology, pumpage tables. South Carolina content only; Georgia and Florida hydraulic values and pumpage were not recorded. The correlation chart (fig. 2) is garbled by layout; only its South Carolina footnotes are recorded. Pumpage tables 1-3 (million gallons per day by county and year) have no schema field and were not recorded. Potentiometric maps (fig. 5) and schematic sections (fig. 6) have no legible values tied to places. Text p. 18 gives Bryan County as 'S.C.' (it is a Georgia county); those values were skipped. SUBSURFACE: offshore CSSI wells in fig. 4 are named only by label and site name. Fig. 4 contour labels are scattered on the map face and cannot be tied to lines; its thickness classes appear only in the explanation, so no contour values were recorded.\nPacket 2 (pp. 28-57): salinity distribution, intrusion mechanisms, SUTRA model construction and head calibration. Model properties (fig. 16 permeability zones, table 4, porosity zones fig. 17), simulated heads, residuals, flow budget and simulated chloride (fig. 28) were not recorded (model values). Estimated chloride values printed beside unlabeled observation wells on fig. 28 cannot be tied to well names and were not recorded (they come from appendix B, table B1). Water-level change map (fig. 9) and fig. 10 graph values are not legible as numbers. Georgia-only statements were skipped. SUBSURFACE: section A-A' (fig. 12) depth labels and chloride contour labels cannot be tied to positions in the text layer.",
  "files": [
   {
    "url": "https://pubs.usgs.gov/sir/2006/5058/pdf/sir06-5058.pdf",
@@ -54,14 +85,14 @@
   }
  ],
  "summary": {
-  "stored": 67,
+  "stored": 134,
   "quote_match": {
-   "exact": 67
+   "exact": 134
   },
   "verification": {
-   "agree": 19
+   "agree": 40
   },
-  "inferred": 15
+  "inferred": 23
  },
  "ingests": [
   {
@@ -78,6 +109,26 @@
    "quote_not_found": 0,
    "wrong_page": 0,
    "agree": 19,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 0,
+   "image_not_verified": 0,
+   "review_items": 0
+  },
+  {
+   "at": "2026-11-30T03:25:24+00:00",
+   "packets": [
+    "packet-02"
+   ],
+   "reader": "Claude, scheduled Claude Code session 2026-11-30",
+   "values": 67,
+   "stored": 67,
+   "exact": 67,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 21,
    "disagree": 0,
    "unclear": 0,
    "image": 0,
@@ -350,6 +401,273 @@
     "text_method": "pdf_text",
     "verification": null,
     "note": "site name read beside the label on the fig. 4 map face"
+   }
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "BFT-0502",
+    "source_id": "ngmdb:75980",
+    "page": 29,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "BFT-0502 in the Upper Floridan aquifer (fig. 10). Recently",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "southern Beaufort County (Hilton Head Island area, fig. 10 inset)",
+    "source_id": "ngmdb:75980",
+    "page": 29,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "BFT-0502 in the Upper Floridan aquifer (fig. 10). Recently",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "BFT-145",
+    "source_id": "ngmdb:75980",
+    "page": 51,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "val of about ±10 ft. Observations at wells BFT-145 and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "northwest of Port Royal Island, in close proximity to pumping wells",
+    "source_id": "ngmdb:75980",
+    "page": 51,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "northwest of Port Royal Island, also were assigned weights of",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "BFT-420",
+    "source_id": "ngmdb:75980",
+    "page": 51,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "BFT-420, which are in close proximity to pumping wells",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "northwest of Port Royal Island, in close proximity to pumping wells",
+    "source_id": "ngmdb:75980",
+    "page": 51,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "northwest of Port Royal Island, also were assigned weights of",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "BFT-1814",
+    "source_id": "ngmdb:75980",
+    "page": 51,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "At well BFT-1814 on Hilton Head Island, reported water",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "Hilton Head Island",
+    "source_id": "ngmdb:75980",
+    "page": 51,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "At well BFT-1814 on Hilton Head Island, reported water",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "BFT-1806",
+    "source_id": "ngmdb:75980",
+    "page": 51,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "of Port Royal Island (BFT-1806, BFT-1893, and BFT-1998)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "north of Port Royal Island",
+    "source_id": "ngmdb:75980",
+    "page": 51,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "of Port Royal Island (BFT-1806, BFT-1893, and BFT-1998)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "BFT-1893",
+    "source_id": "ngmdb:75980",
+    "page": 51,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "of Port Royal Island (BFT-1806, BFT-1893, and BFT-1998)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "location": {
+    "value": "north of Port Royal Island",
+    "source_id": "ngmdb:75980",
+    "page": 51,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "of Port Royal Island (BFT-1806, BFT-1893, and BFT-1998)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "BFT-1998",
+    "source_id": "ngmdb:75980",
+    "page": 51,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "of Port Royal Island (BFT-1806, BFT-1893, and BFT-1998)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "north of Port Royal Island",
+    "source_id": "ngmdb:75980",
+    "page": 51,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "of Port Royal Island (BFT-1806, BFT-1893, and BFT-1998)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "BFT-429",
+    "source_id": "ngmdb:75980",
+    "page": 51,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "ever, indicate that in all but four wells (BFT-429, BFT-502,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "BFT-502",
+    "source_id": "ngmdb:75980",
+    "page": 51,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "ever, indicate that in all but four wells (BFT-429, BFT-502,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "BFT‑2312",
+    "source_id": "ngmdb:75980",
+    "page": 51,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "BFT‑2312, and BFT-2313) salinities exceeding 10 percent",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "BFT-2313",
+    "source_id": "ngmdb:75980",
+    "page": 51,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "BFT‑2312, and BFT-2313) salinities exceeding 10 percent",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
    }
   }
  ],
@@ -871,6 +1189,466 @@
     "text_method": "pdf_text",
     "verification": null
    }
+  },
+  {
+   "aquifer": {
+    "value": "Upper Floridan aquifer",
+    "source_id": "ngmdb:75980",
+    "page": 29,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "In the Upper Floridan aquifer, the highest salinities are",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:75980",
+    "page": 29,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "In the Upper Floridan aquifer, the highest salinities are",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "Parris Island and Port Royal Sound, S.C.",
+    "source_id": "ngmdb:75980",
+    "page": 29,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "in the area around Parris Island and Port Royal Sound, S.C.,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "highest salinities in the area around Parris Island and Port Royal Sound, where the aquifer is shallow and the overlying confining unit is thin; shortly after wells were installed on Parris Island ground-water salinity increased such that some wells were unusable",
+    "source_id": "ngmdb:75980",
+    "page": 29,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "where the aquifer is shallow and the overlying confining",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Upper Floridan aquifer",
+    "source_id": "ngmdb:75980",
+    "page": 29,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Colleton River where chloride concentration in the Upper",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:75980",
+    "page": 29,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "Colleton River where chloride concentration in the Upper",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "location": {
+    "value": "northern end of Hilton Head Island, Pinckney Island, and near the Colleton River, southern Beaufort County",
+    "source_id": "ngmdb:75980",
+    "page": 29,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "end of Hilton Head Island, at Pinckney Island, and near the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "specific conductance monitoring since 1997 shows elevated chloride; a marked increase in estimated chloride is observed at the base of the Upper Floridan aquifer and into the underlying confining unit at some sites; samples analyzed for chlorofluorocarbons indicate ages of 15 – 40 years for intruded saltwater",
+    "source_id": "ngmdb:75980",
+    "page": 29,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "chlorofluorocarbons, indicate ages of 15 – 40 years for intruded",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Upper Floridan aquifer",
+    "source_id": "ngmdb:75980",
+    "page": 29,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "lying the northern end of Hilton Head Island and Parris Island",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:75980",
+    "page": 29,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "lying the northern end of Hilton Head Island and Parris Island",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "northern and southern ends of Hilton Head Island; Parris Island",
+    "source_id": "ngmdb:75980",
+    "page": 29,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "lying the northern end of Hilton Head Island and Parris Island",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "Back and others (1970), using geochemical mixing analyses and C-14 dating, suggested the aquifer under the northern end of Hilton Head Island and Parris Island contains recently recharged ground water, whereas the part under the southern end of Hilton Head Island, where chloride is not elevated, contains older, incompletely flushed ground water",
+    "source_id": "ngmdb:75980",
+    "page": 29,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "contains recently recharged ground water, whereas the part of",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
+    "value": "upper confining unit and Upper Floridan aquifer",
+    "source_id": "ngmdb:75980",
+    "page": 29,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "is notably thinner, and chloride concentrations are elevated in",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "confining unit",
+    "source_id": "ngmdb:75980",
+    "page": 29,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "aquifer. At one offshore site, the 8-mile site, the confining unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "8-mile site, offshore of Hilton Head Island",
+    "source_id": "ngmdb:75980",
+    "page": 29,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "aquifer. At one offshore site, the 8-mile site, the confining unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "confining unit notably thinner; chloride elevated in the confining unit and top of the Upper Floridan aquifer; saline water in the aquifer here is not modern seawater, implying downward movement of relict saltwater from the surficial aquifer through the thin confining unit",
+    "source_id": "ngmdb:75980",
+    "page": 29,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "site is not modern seawater, which implies a downward move-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
+    "value": "confining unit underlying the Upper Floridan aquifer",
+    "source_id": "ngmdb:75980",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Floridan aquifer and the underlying confining unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "confining unit",
+    "source_id": "ngmdb:75980",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Floridan aquifer and the underlying confining unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "Hilton Head Island and Port Royal Sound area",
+    "source_id": "ngmdb:75980",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "and Port Royal Sound area, geophysical logs and water",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "geophysical logs and water samples from the deepest part of the Upper Floridan aquifer and the underlying confining unit indicate that the confining unit is saline",
+    "source_id": "ngmdb:75980",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "indicate that the confining unit is saline (Burt and others,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Upper Floridan aquifer confining unit",
+    "source_id": "ngmdb:75980",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "indicate that there are breaches in the Upper Floridan",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "confining unit",
+    "source_id": "ngmdb:75980",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "indicate that there are breaches in the Upper Floridan",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "offshore of Hilton Head Island, in Calibogue Sound, at the Colleton River, and in the Beaufort and Broad Rivers",
+    "source_id": "ngmdb:75980",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "aquifer confining unit offshore of Hilton Head Island, in",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "description": {
+    "value": "interpreted seismic data indicate breaches in the confining unit; seawater and brackish water overlie the aquifer at these locations",
+    "source_id": "ngmdb:75980",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "water overlie the aquifer at these locations. The regional",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Lower Floridan aquifer",
+    "source_id": "ngmdb:75980",
+    "page": 30,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Floridan aquifer generally has higher salinity than water in the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:75980",
+    "page": 30,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Floridan aquifer generally has higher salinity than water in the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "central and southern Hilton Head Island",
+    "source_id": "ngmdb:75980",
+    "page": 30,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "in central and southern Hilton Head Island (Back and others,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "water in the Lower Floridan aquifer generally has higher salinity than water in the Upper Floridan aquifer",
+    "source_id": "ngmdb:75980",
+    "page": 30,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Floridan aquifer generally has higher salinity than water in the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Upper Floridan aquifer",
+    "source_id": "ngmdb:75980",
+    "page": 51,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Observed heads at 12 locations in the Upper Floridan",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:75980",
+    "page": 51,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Observed heads at 12 locations in the Upper Floridan",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "local topographic highs on Port Royal Island and on Ladies Island",
+    "source_id": "ngmdb:75980",
+    "page": 51,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Royal Island and one on Ladies Island, are relatively close",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "head": {
+    "value": "observed heads relatively close to land-surface altitude (September 1998)",
+    "source_id": "ngmdb:75980",
+    "page": 51,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "to land-surface altitude and indicate potentiometric mounds",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "date": {
+    "value": "September 1998",
+    "source_id": "ngmdb:75980",
+    "page": 51,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "Observed heads at 12 locations in the Upper Floridan",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "note": "calibration data are September 1998 water levels",
+    "normalized": "1998-09"
+   },
+   "description": {
+    "value": "observed heads at 12 locations beneath two local topographic highs indicate potentiometric mounds; salinity exceeding 10 percent seawater, where present, is confined to an interval less than 38 ft thick at the bottom of the sampled interval in all but four wells; maximum chloride measured about 65 percent seawater",
+    "source_id": "ngmdb:75980",
+    "page": 51,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "measured was about 65 percent seawater. In a 200-ft-thick",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
   }
  ],
  "references": [],
@@ -1091,7 +1869,229 @@
    }
   }
  ],
- "sections": [],
+ "sections": [
+  {
+   "name": {
+    "value": "A–A’",
+    "source_id": "ngmdb:75980",
+    "page": 31,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Figure 12. Hydrogeologic section A–A’ and chloride distribution from the Tybee reference site at the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "figure": {
+    "value": "Figure 12",
+    "source_id": "ngmdb:75980",
+    "page": 31,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Figure 12. Hydrogeologic section A–A’ and chloride distribution from the Tybee reference site at the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "start": {
+    "location": {
+     "value": "Tybee reference site at the northern end of Tybee Island, Georgia",
+     "source_id": "ngmdb:75980",
+     "page": 31,
+     "extraction_method": "llm",
+     "confidence": 0.85,
+     "inferred": false,
+     "locator": null,
+     "quote": "Figure 12. Hydrogeologic section A–A’ and chloride distribution from the Tybee reference site at the",
+     "quote_match": "exact",
+     "text_method": "pdf_text",
+     "verification": "agree"
+    }
+   },
+   "end": {
+    "location": {
+     "value": "15-mile site on the Beaufort Arch seaward of Hilton Head Island, South Carolina",
+     "source_id": "ngmdb:75980",
+     "page": 31,
+     "extraction_method": "llm",
+     "confidence": 0.85,
+     "inferred": false,
+     "locator": null,
+     "quote": "northern end of Tybee Island, Georgia, to the 15-mile site on the Beaufort Arch seaward of Hilton Head Island,",
+     "quote_match": "exact",
+     "text_method": "pdf_text",
+     "verification": "agree"
+    }
+   },
+   "vertical_exaggeration": {
+    "value": "VERTICAL SCALE GREATLY EXAGGERATED",
+    "source_id": "ngmdb:75980",
+    "page": 31,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "VERTICAL SCALE GREATLY EXAGGERATED",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "datum": {
+    "value": "NAVD 88",
+    "source_id": "ngmdb:75980",
+    "page": 31,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "NAVD 88",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "normalized": "NAVD88"
+   },
+   "length": {
+    "value": "not stated",
+    "source_id": "ngmdb:75980",
+    "page": 31,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "0   1   2   3   4   5 MILES",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "observations": [
+    {
+     "value": "7-mile site",
+     "source_id": "ngmdb:75980",
+     "page": 31,
+     "extraction_method": "llm",
+     "confidence": 0.85,
+     "inferred": false,
+     "locator": null,
+     "quote": "7-mile site",
+     "quote_match": "exact",
+     "text_method": "pdf_text",
+     "verification": "agree"
+    },
+    {
+     "value": "8-mile site",
+     "source_id": "ngmdb:75980",
+     "page": 31,
+     "extraction_method": "llm",
+     "confidence": 0.85,
+     "inferred": false,
+     "locator": null,
+     "quote": "8-mile site",
+     "quote_match": "exact",
+     "text_method": "pdf_text",
+     "verification": "agree"
+    },
+    {
+     "value": "10-mile site",
+     "source_id": "ngmdb:75980",
+     "page": 31,
+     "extraction_method": "llm",
+     "confidence": 0.85,
+     "inferred": false,
+     "locator": null,
+     "quote": "10-mile site",
+     "quote_match": "exact",
+     "text_method": "pdf_text",
+     "verification": "agree"
+    },
+    {
+     "value": "15-mile site",
+     "source_id": "ngmdb:75980",
+     "page": 31,
+     "extraction_method": "llm",
+     "confidence": 0.85,
+     "inferred": false,
+     "locator": null,
+     "quote": "15-mile site",
+     "quote_match": "exact",
+     "text_method": "pdf_text",
+     "verification": "agree"
+    }
+   ],
+   "units_along": [
+    {
+     "unit": {
+      "value": "Surficial aquifer system",
+      "source_id": "ngmdb:75980",
+      "page": 31,
+      "extraction_method": "llm",
+      "confidence": 0.85,
+      "inferred": false,
+      "locator": null,
+      "quote": "Surficial aquifer system",
+      "quote_match": "exact",
+      "text_method": "pdf_text",
+      "verification": "agree"
+     }
+    },
+    {
+     "unit": {
+      "value": "Confining unit",
+      "source_id": "ngmdb:75980",
+      "page": 31,
+      "extraction_method": "llm",
+      "confidence": 0.85,
+      "inferred": false,
+      "locator": null,
+      "quote": "Confining unit",
+      "quote_match": "exact",
+      "text_method": "pdf_text",
+      "verification": "agree",
+      "normalized": {
+       "canonical": "confining",
+       "in_geolex": false,
+       "inferred": true
+      }
+     }
+    },
+    {
+     "unit": {
+      "value": "Channel-fill sediment",
+      "source_id": "ngmdb:75980",
+      "page": 31,
+      "extraction_method": "llm",
+      "confidence": 0.85,
+      "inferred": false,
+      "locator": null,
+      "quote": "Channel-fill",
+      "quote_match": "exact",
+      "text_method": "pdf_text",
+      "verification": "agree",
+      "note": "label continues on the next line: sediment"
+     }
+    },
+    {
+     "unit": {
+      "value": "Upper Floridan aquifer",
+      "source_id": "ngmdb:75980",
+      "page": 31,
+      "extraction_method": "llm",
+      "confidence": 0.68,
+      "inferred": true,
+      "locator": null,
+      "quote": "Floridan",
+      "quote_match": "exact",
+      "text_method": "pdf_text",
+      "verification": "agree",
+      "note": "label split over lines 'Upper / Floridan / aquifer'"
+     }
+    }
+   ]
+  }
+ ],
  "water_tests": [],
  "rock_tests": []
 }
