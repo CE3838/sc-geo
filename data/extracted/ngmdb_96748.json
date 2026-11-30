@@ -8,11 +8,12 @@
  "kind": "map",
  "schema_version": 1,
  "extracted_at": "2026-11-30T03:30:14+00:00",
- "updated_at": "2026-11-30T03:31:11+00:00",
+ "updated_at": "2026-11-30T11:59:36+00:00",
  "reader": "Claude, scheduled Claude Code session 2026-11-30",
  "packets": [
   "packet-01",
-  "packet-02"
+  "packet-02",
+  "packet-03"
  ],
  "blocks_done": [
   "1",
@@ -69,11 +70,36 @@
   "55",
   "56",
   "57",
-  "58"
+  "58",
+  "59",
+  "60",
+  "61",
+  "62",
+  "63",
+  "64",
+  "65",
+  "66",
+  "67",
+  "68",
+  "69",
+  "70",
+  "71",
+  "72",
+  "73",
+  "74",
+  "75",
+  "77",
+  "78",
+  "79",
+  "80",
+  "81",
+  "82",
+  "83",
+  "84"
  ],
  "blocks_total": 267,
  "complete": false,
- "notes": "Packet 1 (pp. 1-32): cover, front matter, executive summary, contents and figure lists, start of chapter A. South Carolina content only; North Carolina, Virginia and Georgia content not recorded. Simulated water budgets in the executive summary (Sumter and Aiken areas) are model values and were not recorded. Fig. A2 hydrograph axis labels are not tied to readable values. SUBSURFACE: none in this packet beyond the framework summary.\nPacket 2 (pp. 33-58): chapter A introduction, methods, hydrogeology summary, development history, simulated water budgets (figs. A5-A14) and climate-variability simulations (figs. A15-A20). All simulated budgets and predicted water levels are model values and were not recorded. North Carolina content not recorded. Hydrograph axis labels in figs. A16-A20 are not tied to readable observed values. SUBSURFACE: none.",
+ "notes": "Packet 1 (pp. 1-32): cover, front matter, executive summary, contents and figure lists, start of chapter A. South Carolina content only; North Carolina, Virginia and Georgia content not recorded. Simulated water budgets in the executive summary (Sumter and Aiken areas) are model values and were not recorded. Fig. A2 hydrograph axis labels are not tied to readable values. SUBSURFACE: none in this packet beyond the framework summary.\nPacket 2 (pp. 33-58): chapter A introduction, methods, hydrogeology summary, development history, simulated water budgets (figs. A5-A14) and climate-variability simulations (figs. A15-A20). All simulated budgets and predicted water levels are model values and were not recorded. North Carolina content not recorded. Hydrograph axis labels in figs. A16-A20 are not tied to readable observed values. SUBSURFACE: none.\nPacket 3 (pp. 59-84): end of chapter A (simulated/observed hydrographs figs. A21-A22, Table A1 climate-variability statistics, monitoring-network kriging analysis figs. A23-A29 and Table A2, summary, references) and start of chapter B (hydrogeologic framework introduction, Table B1, methods). Table A1 (simulated water levels) and hydrographs are model values and were not recorded; Table A2 prediction standard errors are kriging statistics of the monitoring network, not measurements, and were not recorded. Well numbers in Table A1 cannot be tied to rows reliably in the text layer. North Carolina, Virginia and Georgia content not recorded. References: only those relevant to South Carolina geology/hydrology recorded; general, NC-only and climate references skipped. SUBSURFACE: none.",
  "files": [
   {
    "url": "https://pubs.usgs.gov/pp/1773/pdf/pp1773.pdf",
@@ -84,14 +110,14 @@
   }
  ],
  "summary": {
-  "stored": 62,
+  "stored": 190,
   "quote_match": {
-   "exact": 62
+   "exact": 190
   },
   "verification": {
-   "agree": 7
+   "agree": 61
   },
-  "inferred": 15
+  "inferred": 54
  },
  "ingests": [
   {
@@ -128,6 +154,26 @@
    "quote_not_found": 0,
    "wrong_page": 0,
    "agree": 5,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 0,
+   "image_not_verified": 0,
+   "review_items": 0
+  },
+  {
+   "at": "2026-11-30T11:59:36+00:00",
+   "packets": [
+    "packet-03"
+   ],
+   "reader": "Claude, scheduled Claude Code session 2026-11-30",
+   "values": 128,
+   "stored": 128,
+   "exact": 128,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 54,
    "disagree": 0,
    "unclear": 0,
    "image": 0,
@@ -346,6 +392,273 @@
     "inferred": true,
     "locator": null,
     "quote": "Fear/Charleston aquifer (layer 13)—FLO-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "JAS-426",
+    "source_id": "ngmdb:96748",
+    "page": 80,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "2,900‑ft test hole (JAS-426) in Jasper County (Self-Trail and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "Jasper County",
+    "source_id": "ngmdb:96748",
+    "page": 80,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "2,900‑ft test hole (JAS-426) in Jasper County (Self-Trail and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "total_depth": {
+    "value": "2,900 ft",
+    "source_id": "ngmdb:96748",
+    "page": 80,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "2,900‑ft test hole (JAS-426) in Jasper County (Self-Trail and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "test hole; sidewall cores collected",
+    "normalized": {
+     "min_ft": 2900.0,
+     "max_ft": 2900.0,
+     "unit": "ft",
+     "approximate": false
+    }
+   }
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "3,833-ft test hole in Beaufort County",
+    "source_id": "ngmdb:96748",
+    "page": 80,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Bybell, 1997) and from a 3,833-ft test hole in Beaufort County",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "no identifier printed; label made from the text"
+   },
+   "location": {
+    "value": "Beaufort County",
+    "source_id": "ngmdb:96748",
+    "page": 80,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Bybell, 1997) and from a 3,833-ft test hole in Beaufort County",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "total_depth": {
+    "value": "3,833 ft",
+    "source_id": "ngmdb:96748",
+    "page": 80,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Bybell, 1997) and from a 3,833-ft test hole in Beaufort County",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "min_ft": 3833.0,
+     "max_ft": 3833.0,
+     "unit": "ft",
+     "approximate": false
+    }
+   }
+  },
+  {
+   "kind": "core",
+   "label": {
+    "value": "1,000-ft corehole in Charleston County",
+    "source_id": "ngmdb:96748",
+    "page": 80,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "A 1,000-ft corehole",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "no identifier printed; label made from the text; drilled for a stratigraphic study (Bybell and others, 1998)"
+   },
+   "location": {
+    "value": "Charleston County",
+    "source_id": "ngmdb:96748",
+    "page": 80,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "was drilled in Charleston County for a stratigraphic study",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "total_depth": {
+    "value": "1,000 ft",
+    "source_id": "ngmdb:96748",
+    "page": 80,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "A 1,000-ft corehole",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "min_ft": 1000.0,
+     "max_ft": 1000.0,
+     "unit": "ft",
+     "approximate": false
+    }
+   }
+  },
+  {
+   "kind": "core",
+   "label": {
+    "value": "DOR-0052",
+    "source_id": "ngmdb:96748",
+    "page": 80,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "of the USGS-Clubhouse Crossroads #1 (DOR-0052) core",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "note": "USGS-Clubhouse Crossroads #1 core; re-sampled and stratigraphically revised"
+   },
+   "location": {
+    "value": "Dorchester County",
+    "source_id": "ngmdb:96748",
+    "page": 80,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "in Dorchester County (Gohn, 1992), the revised Cretaceous",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "core",
+   "label": {
+    "value": "DOR-211",
+    "source_id": "ngmdb:96748",
+    "page": 80,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "stratigraphy of the USGS-St. George No. 1 (DOR-211) core",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "USGS-St. George No. 1 core; re-sampled and stratigraphically revised"
+   },
+   "location": {
+    "value": "Dorchester County",
+    "source_id": "ngmdb:96748",
+    "page": 80,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "in Dorchester County (Self-Trail and Gohn, 1996), the revised",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "core",
+   "label": {
+    "value": "DOR-208",
+    "source_id": "ngmdb:96748",
+    "page": 80,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Tertiary stratigraphy of the USGS-Pregnall No. 1 (DOR-208)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "USGS-Pregnall No. 1 core; re-sampled and stratigraphically revised"
+   },
+   "location": {
+    "value": "Dorchester County",
+    "source_id": "ngmdb:96748",
+    "page": 80,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "core in Dorchester County (Edwards and others, 1997), and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "core",
+   "label": {
+    "value": "MN-0078",
+    "source_id": "ngmdb:96748",
+    "page": 80,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "(MN-0078) core in Marion County (D.C. Prowell, U.S. Geo-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "USGS-Brittons Neck core; re-sampled and stratigraphically revised"
+   },
+   "location": {
+    "value": "Marion County",
+    "source_id": "ngmdb:96748",
+    "page": 80,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "(MN-0078) core in Marion County (D.C. Prowell, U.S. Geo-",
     "quote_match": "exact",
     "text_method": "pdf_text",
     "verification": null
@@ -997,9 +1310,1611 @@
     "text_method": "pdf_text",
     "verification": null
    }
+  },
+  {
+   "aquifer": {
+    "value": "Surficial aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Surficial aquifer   Surficial aquifer   1   Surficial aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "South Carolina column of Table B1"
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Surficial aquifer   Surficial aquifer   1   Surficial aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "South Carolina",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Table B1. Model layers and Atlantic Coastal Plain hydrogeologic units for southern Virginia, North Carolina, South Carolina, and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "South Carolina hydrogeologic unit corresponding to groundwater flow model layer 1 (Table B1)",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "Surficial aquifer   Surficial aquifer   1   Surficial aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Upper Floridan confining unit",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "2   Upper Floridan   Upper Floridan",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "name split over two table lines; joined"
+   },
+   "role": {
+    "value": "confining unit",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2   Upper Floridan   Upper Floridan",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "South Carolina",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Table B1. Model layers and Atlantic Coastal Plain hydrogeologic units for southern Virginia, North Carolina, South Carolina, and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "South Carolina hydrogeologic unit corresponding to groundwater flow model layer 2 (Table B1)",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "2   Upper Floridan   Upper Floridan",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Upper Floridan aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "3   Upper Floridan aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "South Carolina column of Table B1"
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "3   Upper Floridan aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "South Carolina",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "Table B1. Model layers and Atlantic Coastal Plain hydrogeologic units for southern Virginia, North Carolina, South Carolina, and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "description": {
+    "value": "South Carolina hydrogeologic unit corresponding to groundwater flow model layer 3 (Table B1)",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "3   Upper Floridan aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Middle Floridan confining unit",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "4   Middle Floridan   aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "name split over two table lines; joined"
+   },
+   "role": {
+    "value": "confining unit",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "4   Middle Floridan   aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "South Carolina",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Table B1. Model layers and Atlantic Coastal Plain hydrogeologic units for southern Virginia, North Carolina, South Carolina, and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "South Carolina hydrogeologic unit corresponding to groundwater flow model layer 4 (Table B1)",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "4   Middle Floridan   aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Middle Floridan aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "5   Middle Floridan aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "South Carolina column of Table B1"
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "5   Middle Floridan aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "South Carolina",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Table B1. Model layers and Atlantic Coastal Plain hydrogeologic units for southern Virginia, North Carolina, South Carolina, and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "South Carolina hydrogeologic unit corresponding to groundwater flow model layer 5 (Table B1)",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "5   Middle Floridan aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Gordon confining unit",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "6   Gordon confining unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "South Carolina column of Table B1"
+   },
+   "role": {
+    "value": "confining unit",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "6   Gordon confining unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "South Carolina",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Table B1. Model layers and Atlantic Coastal Plain hydrogeologic units for southern Virginia, North Carolina, South Carolina, and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "South Carolina hydrogeologic unit corresponding to groundwater flow model layer 6 (Table B1)",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "6   Gordon confining unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Gordon aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "7   Gordon aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "South Carolina column of Table B1"
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "7   Gordon aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "South Carolina",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Table B1. Model layers and Atlantic Coastal Plain hydrogeologic units for southern Virginia, North Carolina, South Carolina, and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "South Carolina hydrogeologic unit corresponding to groundwater flow model layer 7 (Table B1)",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "7   Gordon aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Crouch Branch confining unit",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "8   Crouch Branch",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "name split over two table lines; joined"
+   },
+   "role": {
+    "value": "confining unit",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "8   Crouch Branch",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "South Carolina",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Table B1. Model layers and Atlantic Coastal Plain hydrogeologic units for southern Virginia, North Carolina, South Carolina, and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "South Carolina hydrogeologic unit corresponding to groundwater flow model layer 8 (Table B1)",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "8   Crouch Branch",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Crouch Branch aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "9   Crouch Branch aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "South Carolina column of Table B1"
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "9   Crouch Branch aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "South Carolina",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Table B1. Model layers and Atlantic Coastal Plain hydrogeologic units for southern Virginia, North Carolina, South Carolina, and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "South Carolina hydrogeologic unit corresponding to groundwater flow model layer 9 (Table B1)",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "9   Crouch Branch aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "aquifer": {
+    "value": "McQueen Branch confining unit",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "10   McQueen Branch",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "name split over two table lines; joined"
+   },
+   "role": {
+    "value": "confining unit",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "10   McQueen Branch",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "South Carolina",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Table B1. Model layers and Atlantic Coastal Plain hydrogeologic units for southern Virginia, North Carolina, South Carolina, and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "South Carolina hydrogeologic unit corresponding to groundwater flow model layer 10 (Table B1)",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "10   McQueen Branch",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "aquifer": {
+    "value": "McQueen Branch aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "11   McQueen Branch aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "South Carolina column of Table B1"
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "11   McQueen Branch aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "South Carolina",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Table B1. Model layers and Atlantic Coastal Plain hydrogeologic units for southern Virginia, North Carolina, South Carolina, and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "South Carolina hydrogeologic unit corresponding to groundwater flow model layer 11 (Table B1)",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "11   McQueen Branch aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Charleston confining unit",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "12   Charleston confining unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "South Carolina column of Table B1"
+   },
+   "role": {
+    "value": "confining unit",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "12   Charleston confining unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "South Carolina",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Table B1. Model layers and Atlantic Coastal Plain hydrogeologic units for southern Virginia, North Carolina, South Carolina, and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "South Carolina hydrogeologic unit corresponding to groundwater flow model layer 12 (Table B1)",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "12   Charleston confining unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Charleston aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "13   Charleston aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "South Carolina column of Table B1"
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "13   Charleston aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "South Carolina",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "Table B1. Model layers and Atlantic Coastal Plain hydrogeologic units for southern Virginia, North Carolina, South Carolina, and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "description": {
+    "value": "South Carolina hydrogeologic unit corresponding to groundwater flow model layer 13 (Table B1)",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "13   Charleston aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Gramling confining unit",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "14   Gramling confining unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "South Carolina column of Table B1"
+   },
+   "role": {
+    "value": "confining unit",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "14   Gramling confining unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "South Carolina",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Table B1. Model layers and Atlantic Coastal Plain hydrogeologic units for southern Virginia, North Carolina, South Carolina, and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "South Carolina hydrogeologic unit corresponding to groundwater flow model layer 14 (Table B1)",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "14   Gramling confining unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Gramling aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "15   Gramling aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "South Carolina column of Table B1"
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "15   Gramling aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "South Carolina",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Table B1. Model layers and Atlantic Coastal Plain hydrogeologic units for southern Virginia, North Carolina, South Carolina, and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "South Carolina hydrogeologic unit corresponding to groundwater flow model layer 15 (Table B1)",
+    "source_id": "ngmdb:96748",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "15   Gramling aquifer",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Southeastern Coastal Plain hydrogeologic province",
+    "source_id": "ngmdb:96748",
+    "page": 81,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "eastern Coastal Plain hydrogeologic province and the Piedmont",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "hydrogeologic province",
+    "source_id": "ngmdb:96748",
+    "page": 81,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "hydrogeologic provinces, which define major regional rock or",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "South Carolina",
+    "source_id": "ngmdb:96748",
+    "page": 81,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "The two hydrogeologic provinces in SC are the South-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "one of the two hydrogeologic provinces in SC (level 1 of the classification hierarchy); a major regional sediment package that behaves as a single unified hydrologic unit",
+    "source_id": "ngmdb:96748",
+    "page": 81,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "sediment packages that behave as a single unified hydrologic",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Piedmont hydrogeologic province",
+    "source_id": "ngmdb:96748",
+    "page": 81,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "hydrogeologic province (Aadland and others, 1995). Ranked",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "hydrogeologic province",
+    "source_id": "ngmdb:96748",
+    "page": 81,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "hydrogeologic provinces, which define major regional rock or",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "South Carolina",
+    "source_id": "ngmdb:96748",
+    "page": 81,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "The two hydrogeologic provinces in SC are the South-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Crouch Branch confining unit",
+    "source_id": "ngmdb:96748",
+    "page": 84,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Crouch Branch confining unit consists mainly of strata of early",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "confining unit",
+    "source_id": "ngmdb:96748",
+    "page": 84,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Crouch Branch confining unit consists mainly of strata of early",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "location": {
+    "value": "west-central SC",
+    "source_id": "ngmdb:96748",
+    "page": 84,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "opment of the west-central SC framework were age-dated,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "consists mainly of strata of early Paleocene age; clay beds of early Paleocene age in other cores were mapped as a continuation of the Crouch Branch confining unit",
+    "source_id": "ngmdb:96748",
+    "page": 84,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Paleocene age. Clay beds of early Paleocene age in other cores",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Upper Floridan aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 71,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "of Hilton Head Island, SC, in the Upper Floridan aquifer.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 71,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "of Hilton Head Island, SC, in the Upper Floridan aquifer.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "northeastern end of Hilton Head Island, SC",
+    "source_id": "ngmdb:96748",
+    "page": 71,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "of Hilton Head Island, SC, in the Upper Floridan aquifer.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "lateral saltwater encroachment is occurring",
+    "source_id": "ngmdb:96748",
+    "page": 71,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "at least one place within the study area—the northeastern end",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Cretaceous aquifers",
+    "source_id": "ngmdb:96748",
+    "page": 70,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "has withdrawn municipal drinking water from the Cretaceous",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 70,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "has withdrawn municipal drinking water from the Cretaceous",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "location": {
+    "value": "Sumter, South Carolina, area",
+    "source_id": "ngmdb:96748",
+    "page": 70,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "In the Sumter, South Carolina, area, a large wellfield",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "a large wellfield has withdrawn municipal drinking water from the Cretaceous aquifers underlying the town for more than 50 years; the aquifers have relatively good groundwater transmission properties",
+    "source_id": "ngmdb:96748",
+    "page": 70,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Sumter area have relatively good groundwater transmission",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Cretaceous aquifers",
+    "source_id": "ngmdb:96748",
+    "page": 70,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "potable water needs from the Cretaceous aquifers underlying",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 70,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "potable water needs from the Cretaceous aquifers underlying",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "Aiken, South Carolina, area",
+    "source_id": "ngmdb:96748",
+    "page": 70,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "The Aiken, South Carolina, area, has received most of its",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "withdrawals have produced a greater overall downward flow gradient compared to predevelopment conditions and have decreased streamflow to a small extent",
+    "source_id": "ngmdb:96748",
+    "page": 70,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "downward flow gradient in the system compared to prede-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
   }
  ],
- "references": [],
+ "references": [
+  {
+   "citation": {
+    "value": "Agerton, K., Park, A.D., Gawne, C.E., and Wachob, A., 2007, Water resources data for South Carolina, 2000–2005: SCDNR Water Resources Report 41, 91 p.",
+    "source_id": "ngmdb:96748",
+    "page": 72,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Agerton, K., Park, A.D., Gawne, C.E., and Wachob, A., 2007,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Aucott, W.R., 1988, Predevelopment ground-water flow system and hydrologic characteristics of the Coastal Plain aquifers of South Carolina: USGS WRIR 86–4347, 66 p.",
+    "source_id": "ngmdb:96748",
+    "page": 72,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Aucott, W.R., 1988, Predevelopment ground-water flow",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Aucott, W.R., 1996, Hydrology of the southeastern Coastal Plain aquifer system in South Carolina and parts of Georgia and North Carolina: USGS Professional Paper 1410–E, 83 p.",
+    "source_id": "ngmdb:96748",
+    "page": 72,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Aucott, W.R., 1996, Hydrology of the southeastern Coastal",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Aucott, W.R., and Newcome, R., Jr., 1986, Selected aquifer-test information of the Coastal Plain aquifers of South Carolina: USGS WRIR 86–4332, 28 p.",
+    "source_id": "ngmdb:96748",
+    "page": 72,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Aucott, W.R., and Newcome, R., Jr., 1986, Selected aquifer-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  },
+  {
+   "citation": {
+    "value": "Badr, A.W., Wachob, A., and Gellici, J.A., 2004, South Carolina Water Plan (2d ed.): SCDNR, Land, Water and Conservation Division, 132 p.",
+    "source_id": "ngmdb:96748",
+    "page": 72,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Badr, A.W., Wachob, A., and Gellici, J.A., 2004, South",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Campbell, B.G., and van Heeswijk, Marijke, 1996, Ground-water hydrology, historical water use, and simulated ground-water flow in Cretaceous-age Coastal Plain aquifers near Charleston and Florence, South Carolina: USGS WRIR 96–4050, 100 p.",
+    "source_id": "ngmdb:96748",
+    "page": 72,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Campbell, B.G., and van Heeswijk, Marijke, 1996, Ground-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  },
+  {
+   "citation": {
+    "value": "Childress, J.M., and Bristol, P.L., 2005, South Carolina water use report 2004 summary: SC Department of Health and Environmental Control, Technical Document Number 004–05, 39 p.",
+    "source_id": "ngmdb:96748",
+    "page": 72,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Childress, J.M., and Bristol, P.L., 2005, South Carolina water",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Colquhoun, D.J., Woolen, I.D., Van Niewenhuise, D.S., Padgett, G.G., Oldham, R.W., Boylan, D.C., Bishop, J.W., and Powell, P.D., 1983, Surface and subsurface stratigraphy, structure and aquifers of the South Carolina Coastal Plain: University of South Carolina, Department of Geology, 78 p.",
+    "source_id": "ngmdb:96748",
+    "page": 72,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Colquhoun, D.J., Woolen, I.D., Van Niewenhuise, D.S.,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Cooke, C.W., 1936, Geology of the Coastal Plain of South Carolina: USGS Bulletin 867, 196 p.",
+    "source_id": "ngmdb:96748",
+    "page": 72,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Cooke, C.W., 1936, Geology of the Coastal Plain of South",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Darton, N.H., 1896, Artesian well prospects in the Atlantic Coastal Plain region: USGS Bulletin 138, 232 p.",
+    "source_id": "ngmdb:96748",
+    "page": 72,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Darton, N.H., 1896, Artesian well prospects in the Atlantic",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "DePaul, V.T., Rice, D.E., Zapecza, O.S., 2008, Water-level changes in aquifers of the Atlantic Coastal Plain, predevelopment to 2000: USGS SIR 2007–5247, 88 p.",
+    "source_id": "ngmdb:96748",
+    "page": 72,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "DePaul, V.T., Rice, D.E., Zapecza, O.S., 2008, Water-level",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Gellici, J.A., Kiuchi, M., Harwell S.L., and Badr, A.W., 2004, Hydrologic effects of the June 1998–August 2002 drought in South Carolina: SCDNR Water Resources Report 34, 49 p.",
+    "source_id": "ngmdb:96748",
+    "page": 72,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Gellici, J.A., Kiuchi, M., Harwell S.L., and Badr, A.W., 2004,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Gibson, J.E., 1938, Charleston’s municipal water supply: Unpublished manuscript, 29 p.",
+    "source_id": "ngmdb:96748",
+    "page": 72,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Gibson, J.E., 1938, Charleston’s municipal water supply:",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Gohn, G.S., 1988, Late Mesozoic and early Cenozoic geology of the Atlantic Coastal Plain—North Carolina to Florida, in Sheridan and Grow, The Atlantic Continental Margin: GSA DNAG v. I-2.",
+    "source_id": "ngmdb:96748",
+    "page": 73,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Gohn, G.S., 1988, Late Mesozoic and early Cenozoic geology",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Harrelson, L.G., and Fine, J.M., 2006, Selected well data used in determining ground-water availability in the North and South Carolina Atlantic Coastal Plain aquifer systems: USGS OFR 06–1298, 81 p.",
+    "source_id": "ngmdb:96748",
+    "page": 73,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Harrelson, L.G., and Fine, J.M., 2006, Selected well data used",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Hockensmith, B.L., 2008a, Potentiometric surface of the Middendorf aquifer in South Carolina, November 2004: SCDNR Report 46, 16 p.",
+    "source_id": "ngmdb:96748",
+    "page": 73,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Hockensmith, B.L., 2008a, Potentiometric surface of the Mid-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  },
+  {
+   "citation": {
+    "value": "Hockensmith, B.L., 2008b, Potentiometric surface of the Black Creek aquifer in South Carolina, November 2004: SCDNR Report 47, 15 p.",
+    "source_id": "ngmdb:96748",
+    "page": 73,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Hockensmith, B.L., 2008b, Potentiometric surface of the Black",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Hockensmith, B.L., 2009, Potentiometric surface of the Floridan aquifer and Tertiary Sand aquifer in South Carolina, November 2004: SCDNR Report 48, 25 p.",
+    "source_id": "ngmdb:96748",
+    "page": 73,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Hockensmith, B.L., 2009, Potentiometric surface of the Flori-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Lee, R.W., 1993, Geochemistry of ground water in the Southeastern Coastal Plain aquifer system in Mississippi, Alabama, Georgia, and South Carolina: USGS Professional Paper 1410–D, 72 p.",
+    "source_id": "ngmdb:96748",
+    "page": 73,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Lee, R.W., 1993, Geochemistry of ground water in the South-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Lynch, P.N., Shepard, C.U., Jr., and Geddings, F.M., 1882, Report of the scientific committee on artesian wells, 1823–1879, with analyses of artesian, cistern and well waters in and near the City of Charleston, South Carolina: Municipal Report of the City of Charleston, 1881, 61 p.",
+    "source_id": "ngmdb:96748",
+    "page": 73,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Lynch, P.N., Shepard, C.U., Jr., and Geddings, F.M., 1882,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Miller, J.A., 1986, Hydrogeologic framework of the Floridan aquifer system in Florida and in parts of Georgia, South Carolina, and Alabama: USGS Professional Paper 1403–B, 91 p.",
+    "source_id": "ngmdb:96748",
+    "page": 73,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Miller, J.A., 1986, Hydrogeologic framework of the Floridan",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Miller, J.A., 1990, Ground water atlas of the United States: Segment 6, Alabama, Florida, Georgia, and South Carolina: USGS Hydrologic Atlas 730–G, 28 p.",
+    "source_id": "ngmdb:96748",
+    "page": 73,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Miller, J.A., 1990, Ground water atlas of the United States:",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Newcome, R., Jr., 1993, Pumping tests of the Coastal plain aquifers in South Carolina with a discussion of well and aquifer characteristics: SC Water Resources Commission Report 174, 52 p.",
+    "source_id": "ngmdb:96748",
+    "page": 73,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Newcome, R., Jr., 1993, Pumping tests of the Coastal plain",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Newcome, R., Jr., 2000, Results of pumping tests of the Coastal Plain of South Carolina: SCDNR Open File Report 10, 26 p.",
+    "source_id": "ngmdb:96748",
+    "page": 73,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Newcome, R., Jr., 2000, Results of pumping tests of the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Provost, A.M., Payne, D.F., and Voss, C.I., 2006, Simulation of saltwater movement in the Upper Floridan aquifer in the Savannah, Georgia–Hilton Head Island, South Carolina, area, predevelopment–2004, and projected movement for 2000 pumping conditions: USGS SIR 2006–5058, 124 p.",
+    "source_id": "ngmdb:96748",
+    "page": 74,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Provost, A.M., Payne, D.F., and Voss, C.I., 2006, Simulation",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Warren, M.A., 1944, South Carolina, in Meinzer and Wenzel, Water levels and artesian pressure in observation wells in the United States, 1942, Part 2, Southeastern States: USGS Water-Supply Paper 945, 165 p.",
+    "source_id": "ngmdb:96748",
+    "page": 75,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Warren, M.A., 1944, South Carolina, in Meinzer, O.E., and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Waters, K.E., 2003, Ground-water levels in South Carolina—A compilation of historical water-level data: SCDNR Water Resources Report 26, 300 p.",
+    "source_id": "ngmdb:96748",
+    "page": 75,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Waters, K.E., 2003, Ground-water levels in South Carolina—",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Weems, R.E., Self-Trail, J.M., and Edwards, L.E., 2004, Supergroup stratigraphy of the Atlantic and Gulf Coastal Plains (Middle? Jurassic through Holocene, eastern North America): Southeastern Geology, v. 42, no. 4, p. 191–216.",
+    "source_id": "ngmdb:96748",
+    "page": 75,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Weems, R.E., Self-Trail, J.M., and Edwards, L.E., 2004,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  }
+ ],
  "surfaces": [],
  "contours": [],
  "sections": [],
