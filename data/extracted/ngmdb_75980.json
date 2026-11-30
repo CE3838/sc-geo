@@ -8,11 +8,12 @@
  "kind": "map",
  "schema_version": 1,
  "extracted_at": "2026-11-30T03:24:11+00:00",
- "updated_at": "2026-11-30T03:25:24+00:00",
+ "updated_at": "2026-11-30T03:26:35+00:00",
  "reader": "Claude, scheduled Claude Code session 2026-11-30",
  "packets": [
   "packet-01",
-  "packet-02"
+  "packet-02",
+  "packet-03"
  ],
  "blocks_done": [
   "1",
@@ -70,11 +71,38 @@
   "54",
   "55",
   "56",
-  "57"
+  "57",
+  "58",
+  "59",
+  "60",
+  "61",
+  "62",
+  "63",
+  "64",
+  "65",
+  "66",
+  "67",
+  "68",
+  "69",
+  "70",
+  "71",
+  "72",
+  "73",
+  "74",
+  "75",
+  "76",
+  "77",
+  "78",
+  "79",
+  "80",
+  "81",
+  "82",
+  "83",
+  "84"
  ],
  "blocks_total": 135,
  "complete": false,
- "notes": "Packet 1 (pp. 1-27): front matter, introduction, hydrogeology, pumpage tables. South Carolina content only; Georgia and Florida hydraulic values and pumpage were not recorded. The correlation chart (fig. 2) is garbled by layout; only its South Carolina footnotes are recorded. Pumpage tables 1-3 (million gallons per day by county and year) have no schema field and were not recorded. Potentiometric maps (fig. 5) and schematic sections (fig. 6) have no legible values tied to places. Text p. 18 gives Bryan County as 'S.C.' (it is a Georgia county); those values were skipped. SUBSURFACE: offshore CSSI wells in fig. 4 are named only by label and site name. Fig. 4 contour labels are scattered on the map face and cannot be tied to lines; its thickness classes appear only in the explanation, so no contour values were recorded.\nPacket 2 (pp. 28-57): salinity distribution, intrusion mechanisms, SUTRA model construction and head calibration. Model properties (fig. 16 permeability zones, table 4, porosity zones fig. 17), simulated heads, residuals, flow budget and simulated chloride (fig. 28) were not recorded (model values). Estimated chloride values printed beside unlabeled observation wells on fig. 28 cannot be tied to well names and were not recorded (they come from appendix B, table B1). Water-level change map (fig. 9) and fig. 10 graph values are not legible as numbers. Georgia-only statements were skipped. SUBSURFACE: section A-A' (fig. 12) depth labels and chloride contour labels cannot be tied to positions in the text layer.",
+ "notes": "Packet 1 (pp. 1-27): front matter, introduction, hydrogeology, pumpage tables. South Carolina content only; Georgia and Florida hydraulic values and pumpage were not recorded. The correlation chart (fig. 2) is garbled by layout; only its South Carolina footnotes are recorded. Pumpage tables 1-3 (million gallons per day by county and year) have no schema field and were not recorded. Potentiometric maps (fig. 5) and schematic sections (fig. 6) have no legible values tied to places. Text p. 18 gives Bryan County as 'S.C.' (it is a Georgia county); those values were skipped. SUBSURFACE: offshore CSSI wells in fig. 4 are named only by label and site name. Fig. 4 contour labels are scattered on the map face and cannot be tied to lines; its thickness classes appear only in the explanation, so no contour values were recorded.\nPacket 2 (pp. 28-57): salinity distribution, intrusion mechanisms, SUTRA model construction and head calibration. Model properties (fig. 16 permeability zones, table 4, porosity zones fig. 17), simulated heads, residuals, flow budget and simulated chloride (fig. 28) were not recorded (model values). Estimated chloride values printed beside unlabeled observation wells on fig. 28 cannot be tied to well names and were not recorded (they come from appendix B, table B1). Water-level change map (fig. 9) and fig. 10 graph values are not legible as numbers. Georgia-only statements were skipped. SUBSURFACE: section A-A' (fig. 12) depth labels and chloride contour labels cannot be tied to positions in the text layer.\nPacket 3 (pp. 58-84): chloride calibration, sensitivity runs, variations, future simulations, limitations, summary, first part of references. All simulated chloride, residuals (table 6), permeability factors and rates of isochlor advance are model values and were not recorded. Table 7 open-water bottom salinity is recorded as water tests (salinity in ppt; the percent-seawater columns are calculated by the authors and were not recorded). References: South Carolina-relevant entries recorded; general modeling and Georgia/Florida-only references skipped. SUBSURFACE: none.",
  "files": [
   {
    "url": "https://pubs.usgs.gov/sir/2006/5058/pdf/sir06-5058.pdf",
@@ -85,14 +113,14 @@
   }
  ],
  "summary": {
-  "stored": 134,
+  "stored": 301,
   "quote_match": {
-   "exact": 134
+   "exact": 301
   },
   "verification": {
-   "agree": 40
+   "agree": 187
   },
-  "inferred": 23
+  "inferred": 24
  },
  "ingests": [
   {
@@ -129,6 +157,26 @@
    "quote_not_found": 0,
    "wrong_page": 0,
    "agree": 21,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 0,
+   "image_not_verified": 0,
+   "review_items": 0
+  },
+  {
+   "at": "2026-11-30T03:26:35+00:00",
+   "packets": [
+    "packet-03"
+   ],
+   "reader": "Claude, scheduled Claude Code session 2026-11-30",
+   "values": 167,
+   "stored": 167,
+   "exact": 167,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 147,
    "disagree": 0,
    "unclear": 0,
    "image": 0,
@@ -668,6 +716,35 @@
     "quote_match": "exact",
     "text_method": "pdf_text",
     "verification": null
+   }
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "BFT‑1810",
+    "source_id": "ngmdb:75980",
+    "page": 79,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "BFT‑1810 on Hilton Head Island, water levels fluctuate up to",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "Hilton Head Island",
+    "source_id": "ngmdb:75980",
+    "page": 79,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "BFT‑1810 on Hilton Head Island, water levels fluctuate up to",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
    }
   }
  ],
@@ -1649,9 +1726,319 @@
     "text_method": "pdf_text",
     "verification": null
    }
+  },
+  {
+   "aquifer": {
+    "value": "Upper Floridan aquifer",
+    "source_id": "ngmdb:75980",
+    "page": 79,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "BFT‑1810 on Hilton Head Island, water levels fluctuate up to",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:75980",
+    "page": 79,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "in the Upper Floridan aquifer. Water levels can be subject to",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "well BFT‑1810, Hilton Head Island",
+    "source_id": "ngmdb:75980",
+    "page": 79,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "BFT‑1810 on Hilton Head Island, water levels fluctuate up to",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "water levels fluctuate up to 5 ft annually and up to 2 –3 ft within a single month based on a 20-year continuous record",
+    "source_id": "ngmdb:75980",
+    "page": 79,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "5 ft annually and up to 2 –3 ft within a single month based on a",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
   }
  ],
- "references": [],
+ "references": [
+  {
+   "citation": {
+    "value": "Bush, P.W., 1988, Simulation of saltwater movement in the Floridan aquifer system, Hilton Head Island, South Carolina: U.S. Geological Survey Water-Supply Paper 2331, 19 p.",
+    "source_id": "ngmdb:75980",
+    "page": 83,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Bush, P.W., 1988, Simulation of saltwater movement in the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Bush, P.W., and Johnston, R.H., 1988, Ground-water hydraulics, regional flow, and ground-water development of the Floridan aquifer system in Florida, and in parts of Georgia, South Carolina, and Alabama: U.S. Geological Survey Professional Paper 1403-C, 80 p.",
+    "source_id": "ngmdb:75980",
+    "page": 83,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Bush, P.W., and Johnston, R.H., 1988, Ground-water hydrau-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Childress, J.M., and Ransom, Camille, III, 2005, Hydrogeologic data summary for the Upper Floridan aquifer, southern Beaufort County, South Carolina: South Carolina Department of Health and Environmental Control Bureau of Water Technical Report 015-05, 10 p.",
+    "source_id": "ngmdb:75980",
+    "page": 83,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Childress, J.M., and Ransom, Camille, III, 2005, Hydrogeo-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Back, William, Hanshaw, B.B., and Rubin, Meyer, 1970, Carbon-14 ages related to occurrence of salt water, in Proceedings of the American Society of Civil Engineers: Journal of the Hydraulics Division, v. 96, p. 2325 – 2336.",
+    "source_id": "ngmdb:75980",
+    "page": 83,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Back, William, Hanshaw, B.B., and Rubin, Meyer, 1970,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Burt, R.A., Belval, D.L., Crouch, Michael, and Hughes, W.B., 1987, Geohydrologic data from Port Royal Sound, Beaufort County, South Carolina: U.S. Geological Survey Open-File Report 86-497, 67 p.",
+    "source_id": "ngmdb:75980",
+    "page": 83,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Burt, R.A., Belval, D.L., Crouch, Michael, and Hughes, W.B.,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Clarke, J.S., and Krause, R.E., 2000, Design, revision, and application of ground-water flow models for simulation of selected water-management scenarios in the coastal area of Georgia and adjacent parts of South Carolina and Florida: U.S. Geological Survey Water-Resources Investigations Report 00-4084, 93 p.",
+    "source_id": "ngmdb:75980",
+    "page": 83,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Clarke, J.S., and Krause, R.E., 2000, Design, revision, and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  },
+  {
+   "citation": {
+    "value": "Clarke, J.S., Leeth, D.C., Taylor-Harris, DáVette, Painter, J.A., and Labowski, J.L., 2004, Summary of hydraulic properties of the Floridan aquifer system in coastal Georgia and adjacent parts of South Carolina and Florida: U.S. Geological Survey Scientific Investigations Report 2004-5264, 52 p.",
+    "source_id": "ngmdb:75980",
+    "page": 83,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Clarke, J.S., Leeth, D.C., Taylor-Harris, DáVette, Painter, J.A.,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Clarke, J.S., and West, C.T., 1998, Simulation of ground-water flow and stream-aquifer relations in the vicinity of the Savannah River Site, Georgia and South Carolina, predevelopment through 1992: U.S. Geological Survey Water-Resources Investigations Report 98-4062, 134 p.",
+    "source_id": "ngmdb:75980",
+    "page": 83,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Clarke, J.S., and West, C.T., 1998, Simulation of ground-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Counts, H.B., and Donsky, Ellis, 1963, Salt-water encroachment, geology, and ground-water resources of the Savannah area, Georgia and South Carolina: U.S. Geological Survey Water-Supply Paper 1611, 100 p.",
+    "source_id": "ngmdb:75980",
+    "page": 84,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Counts, H.B., and Donsky, Ellis, 1963, Salt-water encroach-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Dale, M.W., 1995, Evaluation of the shallow aquifer, Hilton Head Island, South Carolina: South Carolina Department of Natural Resources Water Resources Division Open-File Report 2, 84 p.",
+    "source_id": "ngmdb:75980",
+    "page": 84,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Dale, M.W., 1995, Evaluation of the shallow aquifer, Hilton",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Falls, W.F., Ransom, Camille, III, Landmeyer, J.E., Reuber, E.J., and Edwards, L.E., 2005b, Hydrogeology, water quality, and saltwater intrusion of the Upper Floridan aquifer in the offshore area near Hilton Head Island, South Carolina, and Tybee Island, Georgia, 1999 – 2002: U.S. Geological Survey Scientific Investigations Report 2005-5134, 48 p.",
+    "source_id": "ngmdb:75980",
+    "page": 84,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Falls, W.F., Ransom, Camille, III, Landmeyer, J.E., Reuber,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Foyle, A.M., Henry, V.J., and Alexander, C.R., 2001, The Miocene aquitard and the Floridan aquifer of the Georgia/South Carolina coast: Geophysical mapping of potential seawater intrusion sites: Georgia Geologic Survey Bulletin 132, 61 p.",
+    "source_id": "ngmdb:75980",
+    "page": 84,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Foyle, A.M., Henry, V.J., and Alexander, C.R., 2001, The Mio-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Gawne, C.E., and Park, A.D., 1992, Water-supply potential of the middle Floridan aquifer in southern Beaufort County, South Carolina (report to the Town of Hilton Head Island Water Commission): South Carolina Water Resources Commission, Beaufort, South Carolina, 34 p.",
+    "source_id": "ngmdb:75980",
+    "page": 84,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Gawne, C.E., and Park, A.D., 1992, Water-supply potential of",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Hayes, L.R., 1979, The ground-water resources of Beaufort, Colleton, Hampton, and Jasper Counties, South Carolina: South Carolina Water Resources Commission Report Number 9, 91 p.",
+    "source_id": "ngmdb:75980",
+    "page": 84,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Hayes, L.R., 1979, The ground-water resources of Beaufort,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Hughes, W.B., Crouch, M.S., and Park, A.D., 1989, Hydrogeology and saltwater contamination of the Floridan aquifer in Beaufort and Jasper Counties, South Carolina: South Carolina Water Resources Commission Report Number 158, 52 p.",
+    "source_id": "ngmdb:75980",
+    "page": 84,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Hughes, W.B., Crouch, M.S., and Park, A.D., 1989, Hydro",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  },
+  {
+   "citation": {
+    "value": "Johnston, R.H., Healy, H.G., and Hayes, L.R., 1981, Potentiometric surface of the Tertiary limestone aquifer system, southeastern United States, May 1980: U.S. Geological Survey Open-File Report 81-486, 1 sheet.",
+    "source_id": "ngmdb:75980",
+    "page": 84,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Johnston, R.H., Healy, H.G., and Hayes, L.R., 1981, Poten-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Johnston, R.H., Krause, R.E., Meyer, F.W., Ryder, P.D., Tibbals, C.H., and Hunn, J.D., 1980, Estimated potentiometric surface for the Tertiary limestone aquifer system, southeastern United States, prior to development: U.S. Geological Survey Open-File Report 80-406, 1 sheet.",
+    "source_id": "ngmdb:75980",
+    "page": 84,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Johnston, R.H., Krause, R.E., Meyer, F.W., Ryder, P.D., Tib-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  }
+ ],
  "surfaces": [
   {
    "surface": {
@@ -2092,6 +2479,2500 @@
    ]
   }
  ],
- "water_tests": [],
+ "water_tests": [
+  {
+   "kind": "other",
+   "observation": {
+    "value": "RO99305",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "1999 RO99305 29.5 – 30.6 30.2 83 – 86 85 32.30514 80.75850",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "latitude 32.30514, longitude 80.75850 (degrees)",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "1999 RO99305 29.5 – 30.6 30.2 83 – 86 85 32.30514 80.75850",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "derived_coordinates": {
+     "value": {
+      "lat": 32.30514,
+      "lon": -80.7585
+     },
+     "source_id": "ngmdb:75980",
+     "page": 65,
+     "extraction_method": "inference",
+     "confidence": 0.68,
+     "inferred": true,
+     "locator": null,
+     "format": "decimal",
+     "datum": null,
+     "approximate": true,
+     "assumptions": [
+      "western longitude assumed (no sign or W printed)",
+      "horizontal datum not stated"
+     ],
+     "conversion": "model.coords: decimal degrees to decimal degrees"
+    }
+   },
+   "date": {
+    "value": "summer 1999",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "1999 RO99305 29.5 – 30.6 30.2 83 – 86 85 32.30514 80.75850",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "year column; table title says summer months"
+   },
+   "source_table": {
+    "value": "Table 7",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "method": {
+    "value": "25-hour continuous bottom salinity in open water",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "parameter": {
+    "value": "Range of salinity measured",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Range of salinity",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "value": {
+    "value": "29.5 – 30.6",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "1999 RO99305 29.5 – 30.6 30.2 83 – 86 85 32.30514 80.75850",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "normalized": {
+     "min": 29.5,
+     "max": 30.6,
+     "qualifier": null
+    }
+   },
+   "units": {
+    "value": "ppt",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "(ppt)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "kind": "other",
+   "observation": {
+    "value": "RO99305",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "1999 RO99305 29.5 – 30.6 30.2 83 – 86 85 32.30514 80.75850",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "latitude 32.30514, longitude 80.75850 (degrees)",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "1999 RO99305 29.5 – 30.6 30.2 83 – 86 85 32.30514 80.75850",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "derived_coordinates": {
+     "value": {
+      "lat": 32.30514,
+      "lon": -80.7585
+     },
+     "source_id": "ngmdb:75980",
+     "page": 65,
+     "extraction_method": "inference",
+     "confidence": 0.68,
+     "inferred": true,
+     "locator": null,
+     "format": "decimal",
+     "datum": null,
+     "approximate": true,
+     "assumptions": [
+      "western longitude assumed (no sign or W printed)",
+      "horizontal datum not stated"
+     ],
+     "conversion": "model.coords: decimal degrees to decimal degrees"
+    }
+   },
+   "date": {
+    "value": "summer 1999",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "1999 RO99305 29.5 – 30.6 30.2 83 – 86 85 32.30514 80.75850",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "year column; table title says summer months"
+   },
+   "source_table": {
+    "value": "Table 7",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "method": {
+    "value": "25-hour continuous bottom salinity in open water",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "parameter": {
+    "value": "Mean salinity",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mean",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "value": {
+    "value": 30.2,
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "1999 RO99305 29.5 – 30.6 30.2 83 – 86 85 32.30514 80.75850",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "normalized": {
+     "number": 30.2,
+     "qualifier": null
+    }
+   },
+   "units": {
+    "value": "ppt",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "(ppt)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "kind": "other",
+   "observation": {
+    "value": "RO99325",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO99325 28.1 – 30.2 29.2 79 – 85 82 32.31847 80.80146",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "latitude 32.31847, longitude 80.80146 (degrees)",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO99325 28.1 – 30.2 29.2 79 – 85 82 32.31847 80.80146",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "derived_coordinates": {
+     "value": {
+      "lat": 32.31847,
+      "lon": -80.80146
+     },
+     "source_id": "ngmdb:75980",
+     "page": 65,
+     "extraction_method": "inference",
+     "confidence": 0.68,
+     "inferred": true,
+     "locator": null,
+     "format": "decimal",
+     "datum": null,
+     "approximate": true,
+     "assumptions": [
+      "western longitude assumed (no sign or W printed)",
+      "horizontal datum not stated"
+     ],
+     "conversion": "model.coords: decimal degrees to decimal degrees"
+    }
+   },
+   "date": {
+    "value": "summer 1999",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO99325 28.1 – 30.2 29.2 79 – 85 82 32.31847 80.80146",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "year column; table title says summer months"
+   },
+   "source_table": {
+    "value": "Table 7",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "method": {
+    "value": "25-hour continuous bottom salinity in open water",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "parameter": {
+    "value": "Range of salinity measured",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Range of salinity",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "value": {
+    "value": "28.1 – 30.2",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO99325 28.1 – 30.2 29.2 79 – 85 82 32.31847 80.80146",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "normalized": {
+     "min": 28.1,
+     "max": 30.2,
+     "qualifier": null
+    }
+   },
+   "units": {
+    "value": "ppt",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "(ppt)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "kind": "other",
+   "observation": {
+    "value": "RO99325",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO99325 28.1 – 30.2 29.2 79 – 85 82 32.31847 80.80146",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "latitude 32.31847, longitude 80.80146 (degrees)",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO99325 28.1 – 30.2 29.2 79 – 85 82 32.31847 80.80146",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "derived_coordinates": {
+     "value": {
+      "lat": 32.31847,
+      "lon": -80.80146
+     },
+     "source_id": "ngmdb:75980",
+     "page": 65,
+     "extraction_method": "inference",
+     "confidence": 0.68,
+     "inferred": true,
+     "locator": null,
+     "format": "decimal",
+     "datum": null,
+     "approximate": true,
+     "assumptions": [
+      "western longitude assumed (no sign or W printed)",
+      "horizontal datum not stated"
+     ],
+     "conversion": "model.coords: decimal degrees to decimal degrees"
+    }
+   },
+   "date": {
+    "value": "summer 1999",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO99325 28.1 – 30.2 29.2 79 – 85 82 32.31847 80.80146",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "year column; table title says summer months"
+   },
+   "source_table": {
+    "value": "Table 7",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "method": {
+    "value": "25-hour continuous bottom salinity in open water",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "parameter": {
+    "value": "Mean salinity",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mean",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "value": {
+    "value": 29.2,
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO99325 28.1 – 30.2 29.2 79 – 85 82 32.31847 80.80146",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "normalized": {
+     "number": 29.2,
+     "qualifier": null
+    }
+   },
+   "units": {
+    "value": "ppt",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "(ppt)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "kind": "other",
+   "observation": {
+    "value": "RO00024",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2000 RO00024 33.7 – 34.1 33.9 94 – 96 95 32.30055 80.80145",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "latitude 32.30055, longitude 80.80145 (degrees)",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2000 RO00024 33.7 – 34.1 33.9 94 – 96 95 32.30055 80.80145",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "derived_coordinates": {
+     "value": {
+      "lat": 32.30055,
+      "lon": -80.80145
+     },
+     "source_id": "ngmdb:75980",
+     "page": 65,
+     "extraction_method": "inference",
+     "confidence": 0.68,
+     "inferred": true,
+     "locator": null,
+     "format": "decimal",
+     "datum": null,
+     "approximate": true,
+     "assumptions": [
+      "western longitude assumed (no sign or W printed)",
+      "horizontal datum not stated"
+     ],
+     "conversion": "model.coords: decimal degrees to decimal degrees"
+    }
+   },
+   "date": {
+    "value": "summer 2000",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2000 RO00024 33.7 – 34.1 33.9 94 – 96 95 32.30055 80.80145",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "year column; table title says summer months"
+   },
+   "source_table": {
+    "value": "Table 7",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "method": {
+    "value": "25-hour continuous bottom salinity in open water",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "parameter": {
+    "value": "Range of salinity measured",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Range of salinity",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "value": {
+    "value": "33.7 – 34.1",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2000 RO00024 33.7 – 34.1 33.9 94 – 96 95 32.30055 80.80145",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "normalized": {
+     "min": 33.7,
+     "max": 34.1,
+     "qualifier": null
+    }
+   },
+   "units": {
+    "value": "ppt",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "(ppt)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "kind": "other",
+   "observation": {
+    "value": "RO00024",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2000 RO00024 33.7 – 34.1 33.9 94 – 96 95 32.30055 80.80145",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "latitude 32.30055, longitude 80.80145 (degrees)",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2000 RO00024 33.7 – 34.1 33.9 94 – 96 95 32.30055 80.80145",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "derived_coordinates": {
+     "value": {
+      "lat": 32.30055,
+      "lon": -80.80145
+     },
+     "source_id": "ngmdb:75980",
+     "page": 65,
+     "extraction_method": "inference",
+     "confidence": 0.68,
+     "inferred": true,
+     "locator": null,
+     "format": "decimal",
+     "datum": null,
+     "approximate": true,
+     "assumptions": [
+      "western longitude assumed (no sign or W printed)",
+      "horizontal datum not stated"
+     ],
+     "conversion": "model.coords: decimal degrees to decimal degrees"
+    }
+   },
+   "date": {
+    "value": "summer 2000",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2000 RO00024 33.7 – 34.1 33.9 94 – 96 95 32.30055 80.80145",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "year column; table title says summer months"
+   },
+   "source_table": {
+    "value": "Table 7",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "method": {
+    "value": "25-hour continuous bottom salinity in open water",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "parameter": {
+    "value": "Mean salinity",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mean",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "value": {
+    "value": 33.9,
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2000 RO00024 33.7 – 34.1 33.9 94 – 96 95 32.30055 80.80145",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "normalized": {
+     "number": 33.9,
+     "qualifier": null
+    }
+   },
+   "units": {
+    "value": "ppt",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "(ppt)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "kind": "other",
+   "observation": {
+    "value": "RO00037",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO00037 34.4 – 35.0 34.6 96 – 98 97 32.29158 80.72581",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "latitude 32.29158, longitude 80.72581 (degrees)",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO00037 34.4 – 35.0 34.6 96 – 98 97 32.29158 80.72581",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "derived_coordinates": {
+     "value": {
+      "lat": 32.29158,
+      "lon": -80.72581
+     },
+     "source_id": "ngmdb:75980",
+     "page": 65,
+     "extraction_method": "inference",
+     "confidence": 0.68,
+     "inferred": true,
+     "locator": null,
+     "format": "decimal",
+     "datum": null,
+     "approximate": true,
+     "assumptions": [
+      "western longitude assumed (no sign or W printed)",
+      "horizontal datum not stated"
+     ],
+     "conversion": "model.coords: decimal degrees to decimal degrees"
+    }
+   },
+   "date": {
+    "value": "summer 2000",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO00037 34.4 – 35.0 34.6 96 – 98 97 32.29158 80.72581",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "year column; table title says summer months"
+   },
+   "source_table": {
+    "value": "Table 7",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "method": {
+    "value": "25-hour continuous bottom salinity in open water",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "parameter": {
+    "value": "Range of salinity measured",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Range of salinity",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "value": {
+    "value": "34.4 – 35.0",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO00037 34.4 – 35.0 34.6 96 – 98 97 32.29158 80.72581",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "normalized": {
+     "min": 34.4,
+     "max": 35.0,
+     "qualifier": null
+    }
+   },
+   "units": {
+    "value": "ppt",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "(ppt)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "kind": "other",
+   "observation": {
+    "value": "RO00037",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO00037 34.4 – 35.0 34.6 96 – 98 97 32.29158 80.72581",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "latitude 32.29158, longitude 80.72581 (degrees)",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO00037 34.4 – 35.0 34.6 96 – 98 97 32.29158 80.72581",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "derived_coordinates": {
+     "value": {
+      "lat": 32.29158,
+      "lon": -80.72581
+     },
+     "source_id": "ngmdb:75980",
+     "page": 65,
+     "extraction_method": "inference",
+     "confidence": 0.68,
+     "inferred": true,
+     "locator": null,
+     "format": "decimal",
+     "datum": null,
+     "approximate": true,
+     "assumptions": [
+      "western longitude assumed (no sign or W printed)",
+      "horizontal datum not stated"
+     ],
+     "conversion": "model.coords: decimal degrees to decimal degrees"
+    }
+   },
+   "date": {
+    "value": "summer 2000",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO00037 34.4 – 35.0 34.6 96 – 98 97 32.29158 80.72581",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "year column; table title says summer months"
+   },
+   "source_table": {
+    "value": "Table 7",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "method": {
+    "value": "25-hour continuous bottom salinity in open water",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "parameter": {
+    "value": "Mean salinity",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mean",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "value": {
+    "value": 34.6,
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO00037 34.4 – 35.0 34.6 96 – 98 97 32.29158 80.72581",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "normalized": {
+     "number": 34.6,
+     "qualifier": null
+    }
+   },
+   "units": {
+    "value": "ppt",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "(ppt)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "kind": "other",
+   "observation": {
+    "value": "RO01117",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2001 RO01117 31.7 – 32.7 32.2 89 – 92 90 32.24375 80.77832",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "latitude 32.24375, longitude 80.77832 (degrees)",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2001 RO01117 31.7 – 32.7 32.2 89 – 92 90 32.24375 80.77832",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "derived_coordinates": {
+     "value": {
+      "lat": 32.24375,
+      "lon": -80.77832
+     },
+     "source_id": "ngmdb:75980",
+     "page": 65,
+     "extraction_method": "inference",
+     "confidence": 0.68,
+     "inferred": true,
+     "locator": null,
+     "format": "decimal",
+     "datum": null,
+     "approximate": true,
+     "assumptions": [
+      "western longitude assumed (no sign or W printed)",
+      "horizontal datum not stated"
+     ],
+     "conversion": "model.coords: decimal degrees to decimal degrees"
+    }
+   },
+   "date": {
+    "value": "summer 2001",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2001 RO01117 31.7 – 32.7 32.2 89 – 92 90 32.24375 80.77832",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "year column; table title says summer months"
+   },
+   "source_table": {
+    "value": "Table 7",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "method": {
+    "value": "25-hour continuous bottom salinity in open water",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "parameter": {
+    "value": "Range of salinity measured",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Range of salinity",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "value": {
+    "value": "31.7 – 32.7",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2001 RO01117 31.7 – 32.7 32.2 89 – 92 90 32.24375 80.77832",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "normalized": {
+     "min": 31.7,
+     "max": 32.7,
+     "qualifier": null
+    }
+   },
+   "units": {
+    "value": "ppt",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "(ppt)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "kind": "other",
+   "observation": {
+    "value": "RO01117",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2001 RO01117 31.7 – 32.7 32.2 89 – 92 90 32.24375 80.77832",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "latitude 32.24375, longitude 80.77832 (degrees)",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2001 RO01117 31.7 – 32.7 32.2 89 – 92 90 32.24375 80.77832",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "derived_coordinates": {
+     "value": {
+      "lat": 32.24375,
+      "lon": -80.77832
+     },
+     "source_id": "ngmdb:75980",
+     "page": 65,
+     "extraction_method": "inference",
+     "confidence": 0.68,
+     "inferred": true,
+     "locator": null,
+     "format": "decimal",
+     "datum": null,
+     "approximate": true,
+     "assumptions": [
+      "western longitude assumed (no sign or W printed)",
+      "horizontal datum not stated"
+     ],
+     "conversion": "model.coords: decimal degrees to decimal degrees"
+    }
+   },
+   "date": {
+    "value": "summer 2001",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2001 RO01117 31.7 – 32.7 32.2 89 – 92 90 32.24375 80.77832",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "year column; table title says summer months"
+   },
+   "source_table": {
+    "value": "Table 7",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "method": {
+    "value": "25-hour continuous bottom salinity in open water",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "parameter": {
+    "value": "Mean salinity",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mean",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "value": {
+    "value": 32.2,
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2001 RO01117 31.7 – 32.7 32.2 89 – 92 90 32.24375 80.77832",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "normalized": {
+     "number": 32.2,
+     "qualifier": null
+    }
+   },
+   "units": {
+    "value": "ppt",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "(ppt)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "kind": "other",
+   "observation": {
+    "value": "RO026002",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2002 RO026002 33.7 – 34.9 34.3 94 – 98 96 32.20525 80.80085",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "latitude 32.20525, longitude 80.80085 (degrees)",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2002 RO026002 33.7 – 34.9 34.3 94 – 98 96 32.20525 80.80085",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "derived_coordinates": {
+     "value": {
+      "lat": 32.20525,
+      "lon": -80.80085
+     },
+     "source_id": "ngmdb:75980",
+     "page": 65,
+     "extraction_method": "inference",
+     "confidence": 0.68,
+     "inferred": true,
+     "locator": null,
+     "format": "decimal",
+     "datum": null,
+     "approximate": true,
+     "assumptions": [
+      "western longitude assumed (no sign or W printed)",
+      "horizontal datum not stated"
+     ],
+     "conversion": "model.coords: decimal degrees to decimal degrees"
+    }
+   },
+   "date": {
+    "value": "summer 2002",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2002 RO026002 33.7 – 34.9 34.3 94 – 98 96 32.20525 80.80085",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "year column; table title says summer months"
+   },
+   "source_table": {
+    "value": "Table 7",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "method": {
+    "value": "25-hour continuous bottom salinity in open water",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "parameter": {
+    "value": "Range of salinity measured",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Range of salinity",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "value": {
+    "value": "33.7 – 34.9",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2002 RO026002 33.7 – 34.9 34.3 94 – 98 96 32.20525 80.80085",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "normalized": {
+     "min": 33.7,
+     "max": 34.9,
+     "qualifier": null
+    }
+   },
+   "units": {
+    "value": "ppt",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "(ppt)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "kind": "other",
+   "observation": {
+    "value": "RO026002",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2002 RO026002 33.7 – 34.9 34.3 94 – 98 96 32.20525 80.80085",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "latitude 32.20525, longitude 80.80085 (degrees)",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2002 RO026002 33.7 – 34.9 34.3 94 – 98 96 32.20525 80.80085",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "derived_coordinates": {
+     "value": {
+      "lat": 32.20525,
+      "lon": -80.80085
+     },
+     "source_id": "ngmdb:75980",
+     "page": 65,
+     "extraction_method": "inference",
+     "confidence": 0.68,
+     "inferred": true,
+     "locator": null,
+     "format": "decimal",
+     "datum": null,
+     "approximate": true,
+     "assumptions": [
+      "western longitude assumed (no sign or W printed)",
+      "horizontal datum not stated"
+     ],
+     "conversion": "model.coords: decimal degrees to decimal degrees"
+    }
+   },
+   "date": {
+    "value": "summer 2002",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2002 RO026002 33.7 – 34.9 34.3 94 – 98 96 32.20525 80.80085",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "year column; table title says summer months"
+   },
+   "source_table": {
+    "value": "Table 7",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "method": {
+    "value": "25-hour continuous bottom salinity in open water",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "parameter": {
+    "value": "Mean salinity",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mean",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "value": {
+    "value": 34.3,
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "2002 RO026002 33.7 – 34.9 34.3 94 – 98 96 32.20525 80.80085",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "normalized": {
+     "number": 34.3,
+     "qualifier": null
+    }
+   },
+   "units": {
+    "value": "ppt",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "(ppt)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "kind": "other",
+   "observation": {
+    "value": "RO026018",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026018 34.9 – 35.3 35.1 98 – 99 98 32.28675 80.71152",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "latitude 32.28675, longitude 80.71152 (degrees)",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026018 34.9 – 35.3 35.1 98 – 99 98 32.28675 80.71152",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "derived_coordinates": {
+     "value": {
+      "lat": 32.28675,
+      "lon": -80.71152
+     },
+     "source_id": "ngmdb:75980",
+     "page": 65,
+     "extraction_method": "inference",
+     "confidence": 0.68,
+     "inferred": true,
+     "locator": null,
+     "format": "decimal",
+     "datum": null,
+     "approximate": true,
+     "assumptions": [
+      "western longitude assumed (no sign or W printed)",
+      "horizontal datum not stated"
+     ],
+     "conversion": "model.coords: decimal degrees to decimal degrees"
+    }
+   },
+   "date": {
+    "value": "summer 2002",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026018 34.9 – 35.3 35.1 98 – 99 98 32.28675 80.71152",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "year column; table title says summer months"
+   },
+   "source_table": {
+    "value": "Table 7",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "method": {
+    "value": "25-hour continuous bottom salinity in open water",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "parameter": {
+    "value": "Range of salinity measured",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Range of salinity",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "value": {
+    "value": "34.9 – 35.3",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026018 34.9 – 35.3 35.1 98 – 99 98 32.28675 80.71152",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "normalized": {
+     "min": 34.9,
+     "max": 35.3,
+     "qualifier": null
+    }
+   },
+   "units": {
+    "value": "ppt",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "(ppt)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "kind": "other",
+   "observation": {
+    "value": "RO026018",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026018 34.9 – 35.3 35.1 98 – 99 98 32.28675 80.71152",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "latitude 32.28675, longitude 80.71152 (degrees)",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026018 34.9 – 35.3 35.1 98 – 99 98 32.28675 80.71152",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "derived_coordinates": {
+     "value": {
+      "lat": 32.28675,
+      "lon": -80.71152
+     },
+     "source_id": "ngmdb:75980",
+     "page": 65,
+     "extraction_method": "inference",
+     "confidence": 0.68,
+     "inferred": true,
+     "locator": null,
+     "format": "decimal",
+     "datum": null,
+     "approximate": true,
+     "assumptions": [
+      "western longitude assumed (no sign or W printed)",
+      "horizontal datum not stated"
+     ],
+     "conversion": "model.coords: decimal degrees to decimal degrees"
+    }
+   },
+   "date": {
+    "value": "summer 2002",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026018 34.9 – 35.3 35.1 98 – 99 98 32.28675 80.71152",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "year column; table title says summer months"
+   },
+   "source_table": {
+    "value": "Table 7",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "method": {
+    "value": "25-hour continuous bottom salinity in open water",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "parameter": {
+    "value": "Mean salinity",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mean",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "value": {
+    "value": 35.1,
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026018 34.9 – 35.3 35.1 98 – 99 98 32.28675 80.71152",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "normalized": {
+     "number": 35.1,
+     "qualifier": null
+    }
+   },
+   "units": {
+    "value": "ppt",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "(ppt)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "kind": "other",
+   "observation": {
+    "value": "RO026020",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026020 25.1 – 34.0 30.9 72 – 95 87 32.22310 80.78366",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "latitude 32.22310, longitude 80.78366 (degrees)",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026020 25.1 – 34.0 30.9 72 – 95 87 32.22310 80.78366",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "derived_coordinates": {
+     "value": {
+      "lat": 32.2231,
+      "lon": -80.78366
+     },
+     "source_id": "ngmdb:75980",
+     "page": 65,
+     "extraction_method": "inference",
+     "confidence": 0.68,
+     "inferred": true,
+     "locator": null,
+     "format": "decimal",
+     "datum": null,
+     "approximate": true,
+     "assumptions": [
+      "western longitude assumed (no sign or W printed)",
+      "horizontal datum not stated"
+     ],
+     "conversion": "model.coords: decimal degrees to decimal degrees"
+    }
+   },
+   "date": {
+    "value": "summer 2002",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026020 25.1 – 34.0 30.9 72 – 95 87 32.22310 80.78366",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "year column; table title says summer months"
+   },
+   "source_table": {
+    "value": "Table 7",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "method": {
+    "value": "25-hour continuous bottom salinity in open water",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "parameter": {
+    "value": "Range of salinity measured",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Range of salinity",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "value": {
+    "value": "25.1 – 34.0",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026020 25.1 – 34.0 30.9 72 – 95 87 32.22310 80.78366",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "normalized": {
+     "min": 25.1,
+     "max": 34.0,
+     "qualifier": null
+    }
+   },
+   "units": {
+    "value": "ppt",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "(ppt)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "kind": "other",
+   "observation": {
+    "value": "RO026020",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026020 25.1 – 34.0 30.9 72 – 95 87 32.22310 80.78366",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "latitude 32.22310, longitude 80.78366 (degrees)",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026020 25.1 – 34.0 30.9 72 – 95 87 32.22310 80.78366",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "derived_coordinates": {
+     "value": {
+      "lat": 32.2231,
+      "lon": -80.78366
+     },
+     "source_id": "ngmdb:75980",
+     "page": 65,
+     "extraction_method": "inference",
+     "confidence": 0.68,
+     "inferred": true,
+     "locator": null,
+     "format": "decimal",
+     "datum": null,
+     "approximate": true,
+     "assumptions": [
+      "western longitude assumed (no sign or W printed)",
+      "horizontal datum not stated"
+     ],
+     "conversion": "model.coords: decimal degrees to decimal degrees"
+    }
+   },
+   "date": {
+    "value": "summer 2002",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026020 25.1 – 34.0 30.9 72 – 95 87 32.22310 80.78366",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "year column; table title says summer months"
+   },
+   "source_table": {
+    "value": "Table 7",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "method": {
+    "value": "25-hour continuous bottom salinity in open water",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "parameter": {
+    "value": "Mean salinity",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mean",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "value": {
+    "value": 30.9,
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026020 25.1 – 34.0 30.9 72 – 95 87 32.22310 80.78366",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "normalized": {
+     "number": 30.9,
+     "qualifier": null
+    }
+   },
+   "units": {
+    "value": "ppt",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "(ppt)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "kind": "other",
+   "observation": {
+    "value": "RO026023",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026023 34.8 – 35.4 35.2 97 – 99 99 32.30939 80.80363",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "latitude 32.30939, longitude 80.80363 (degrees)",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026023 34.8 – 35.4 35.2 97 – 99 99 32.30939 80.80363",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "derived_coordinates": {
+     "value": {
+      "lat": 32.30939,
+      "lon": -80.80363
+     },
+     "source_id": "ngmdb:75980",
+     "page": 65,
+     "extraction_method": "inference",
+     "confidence": 0.68,
+     "inferred": true,
+     "locator": null,
+     "format": "decimal",
+     "datum": null,
+     "approximate": true,
+     "assumptions": [
+      "western longitude assumed (no sign or W printed)",
+      "horizontal datum not stated"
+     ],
+     "conversion": "model.coords: decimal degrees to decimal degrees"
+    }
+   },
+   "date": {
+    "value": "summer 2002",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026023 34.8 – 35.4 35.2 97 – 99 99 32.30939 80.80363",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "year column; table title says summer months"
+   },
+   "source_table": {
+    "value": "Table 7",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "method": {
+    "value": "25-hour continuous bottom salinity in open water",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "parameter": {
+    "value": "Range of salinity measured",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Range of salinity",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "value": {
+    "value": "34.8 – 35.4",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026023 34.8 – 35.4 35.2 97 – 99 99 32.30939 80.80363",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "normalized": {
+     "min": 34.8,
+     "max": 35.4,
+     "qualifier": null
+    }
+   },
+   "units": {
+    "value": "ppt",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "(ppt)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "kind": "other",
+   "observation": {
+    "value": "RO026023",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026023 34.8 – 35.4 35.2 97 – 99 99 32.30939 80.80363",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "location": {
+    "value": "latitude 32.30939, longitude 80.80363 (degrees)",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026023 34.8 – 35.4 35.2 97 – 99 99 32.30939 80.80363",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "derived_coordinates": {
+     "value": {
+      "lat": 32.30939,
+      "lon": -80.80363
+     },
+     "source_id": "ngmdb:75980",
+     "page": 65,
+     "extraction_method": "inference",
+     "confidence": 0.68,
+     "inferred": true,
+     "locator": null,
+     "format": "decimal",
+     "datum": null,
+     "approximate": true,
+     "assumptions": [
+      "western longitude assumed (no sign or W printed)",
+      "horizontal datum not stated"
+     ],
+     "conversion": "model.coords: decimal degrees to decimal degrees"
+    }
+   },
+   "date": {
+    "value": "summer 2002",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026023 34.8 – 35.4 35.2 97 – 99 99 32.30939 80.80363",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "year column; table title says summer months"
+   },
+   "source_table": {
+    "value": "Table 7",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "method": {
+    "value": "25-hour continuous bottom salinity in open water",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Table 7. Measurements of 25-hour continuous bottom salinity in open water, recorded at selected stations during the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "parameter": {
+    "value": "Mean salinity",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mean",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   },
+   "value": {
+    "value": 35.2,
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "RO026023 34.8 – 35.4 35.2 97 – 99 99 32.30939 80.80363",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "normalized": {
+     "number": 35.2,
+     "qualifier": null
+    }
+   },
+   "units": {
+    "value": "ppt",
+    "source_id": "ngmdb:75980",
+    "page": 65,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "(ppt)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  }
+ ],
  "rock_tests": []
 }
