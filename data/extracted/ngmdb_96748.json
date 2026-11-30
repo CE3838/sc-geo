@@ -8,10 +8,11 @@
  "kind": "map",
  "schema_version": 1,
  "extracted_at": "2026-11-30T03:30:14+00:00",
- "updated_at": "2026-11-30T03:30:14+00:00",
+ "updated_at": "2026-11-30T03:31:11+00:00",
  "reader": "Claude, scheduled Claude Code session 2026-11-30",
  "packets": [
-  "packet-01"
+  "packet-01",
+  "packet-02"
  ],
  "blocks_done": [
   "1",
@@ -42,11 +43,37 @@
   "29",
   "30",
   "31",
-  "32"
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38",
+  "39",
+  "40",
+  "41",
+  "42",
+  "43",
+  "44",
+  "45",
+  "46",
+  "47",
+  "48",
+  "49",
+  "50",
+  "51",
+  "52",
+  "53",
+  "54",
+  "55",
+  "56",
+  "57",
+  "58"
  ],
  "blocks_total": 267,
  "complete": false,
- "notes": "Packet 1 (pp. 1-32): cover, front matter, executive summary, contents and figure lists, start of chapter A. South Carolina content only; North Carolina, Virginia and Georgia content not recorded. Simulated water budgets in the executive summary (Sumter and Aiken areas) are model values and were not recorded. Fig. A2 hydrograph axis labels are not tied to readable values. SUBSURFACE: none in this packet beyond the framework summary.",
+ "notes": "Packet 1 (pp. 1-32): cover, front matter, executive summary, contents and figure lists, start of chapter A. South Carolina content only; North Carolina, Virginia and Georgia content not recorded. Simulated water budgets in the executive summary (Sumter and Aiken areas) are model values and were not recorded. Fig. A2 hydrograph axis labels are not tied to readable values. SUBSURFACE: none in this packet beyond the framework summary.\nPacket 2 (pp. 33-58): chapter A introduction, methods, hydrogeology summary, development history, simulated water budgets (figs. A5-A14) and climate-variability simulations (figs. A15-A20). All simulated budgets and predicted water levels are model values and were not recorded. North Carolina content not recorded. Hydrograph axis labels in figs. A16-A20 are not tied to readable observed values. SUBSURFACE: none.",
  "files": [
   {
    "url": "https://pubs.usgs.gov/pp/1773/pdf/pp1773.pdf",
@@ -57,14 +84,14 @@
   }
  ],
  "summary": {
-  "stored": 12,
+  "stored": 62,
   "quote_match": {
-   "exact": 12
+   "exact": 62
   },
   "verification": {
-   "agree": 2
+   "agree": 7
   },
-  "inferred": 2
+  "inferred": 15
  },
  "ingests": [
   {
@@ -81,6 +108,26 @@
    "quote_not_found": 0,
    "wrong_page": 0,
    "agree": 2,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 0,
+   "image_not_verified": 0,
+   "review_items": 0
+  },
+  {
+   "at": "2026-11-30T03:31:11+00:00",
+   "packets": [
+    "packet-02"
+   ],
+   "reader": "Claude, scheduled Claude Code session 2026-11-30",
+   "values": 50,
+   "stored": 50,
+   "exact": 50,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 5,
    "disagree": 0,
    "unclear": 0,
    "image": 0,
@@ -122,6 +169,186 @@
     "text_method": "pdf_text",
     "verification": null,
     "note": "monitoring well with hydrograph in fig. A2, Gordon aquifer"
+   }
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "HAM-83",
+    "source_id": "ngmdb:96748",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "in the Upper Floridan aquifer (layer 3) in South Carolina—",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "South Carolina observation well in the Upper Floridan aquifer"
+   },
+   "location": {
+    "value": "South Carolina",
+    "source_id": "ngmdb:96748",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "in the Upper Floridan aquifer (layer 3) in South Carolina—",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "BFT-429",
+    "source_id": "ngmdb:96748",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "HAM-83 and BFT-429 (figs. A16 and A17). The simulated and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "South Carolina observation well in the Upper Floridan aquifer"
+   },
+   "location": {
+    "value": "South Carolina",
+    "source_id": "ngmdb:96748",
+    "page": 52,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "HAM-83 and BFT-429 (figs. A16 and A17). The simulated and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "COL-92",
+    "source_id": "ngmdb:96748",
+    "page": 53,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "(layer 5)—COL-92 and ON-227, in South and North Carolina,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "note": "South Carolina observation well in the Middle Floridan aquifer"
+   },
+   "location": {
+    "value": "South Carolina",
+    "source_id": "ngmdb:96748",
+    "page": 53,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "(layer 5)—COL-92 and ON-227, in South and North Carolina,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "CHN-101",
+    "source_id": "ngmdb:96748",
+    "page": 53,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Beaufort/Gordon aquifers (layer 7)—CHN-101 and ON-265, in",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "South Carolina observation well in the Gordon aquifer"
+   },
+   "location": {
+    "value": "South Carolina",
+    "source_id": "ngmdb:96748",
+    "page": 53,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Beaufort/Gordon aquifers (layer 7)—CHN-101 and ON-265, in",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "AL-7",
+    "source_id": "ngmdb:96748",
+    "page": 53,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Peedee/Crouch Branch aquifer (layer 9)—AL-7 and S 22J9,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "South Carolina observation well in the Crouch Branch aquifer"
+   },
+   "location": {
+    "value": "South Carolina",
+    "source_id": "ngmdb:96748",
+    "page": 53,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Peedee/Crouch Branch aquifer (layer 9)—AL-7 and S 22J9,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "FLO-128",
+    "source_id": "ngmdb:96748",
+    "page": 53,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Fear/Charleston aquifer (layer 13)—FLO-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "South Carolina observation well in the Charleston aquifer; label split over two lines 'FLO-' / '128'"
+   },
+   "location": {
+    "value": "South Carolina",
+    "source_id": "ngmdb:96748",
+    "page": 53,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Fear/Charleston aquifer (layer 13)—FLO-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
    }
   }
  ],
@@ -256,6 +483,516 @@
     "inferred": false,
     "locator": null,
     "quote": "average of 8.7 feet (ft) in SC, and record-low groundwater",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Black Creek aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "camaw CUA, to monitor 200-ft drawdowns from predevelop-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "ment levels in the Black Creek aquifer (fig. A3). In 1981, the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "Waccamaw Capacity Use Area, S.C.",
+    "source_id": "ngmdb:96748",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "In 1979, the first CUA in SC was established as the Wac-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "date": {
+    "value": "1979",
+    "source_id": "ngmdb:96748",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "In 1979, the first CUA in SC was established as the Wac-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "first SC Capacity Use Area, established in 1979 to monitor 200-ft drawdowns from predevelopment levels in the Black Creek aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "camaw CUA, to monitor 200-ft drawdowns from predevelop-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Upper Floridan aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "ter encroachment in the Upper Floridan aquifer. More recently,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "ter encroachment in the Upper Floridan aquifer. More recently,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "Low Country Capacity Use Area, S.C.",
+    "source_id": "ngmdb:96748",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Low Country area was designated as a CUA because of saltwa-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "date": {
+    "value": "1981",
+    "source_id": "ngmdb:96748",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "ment levels in the Black Creek aquifer (fig. A3). In 1981, the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "description": {
+    "value": "designated a CUA in 1981 because of saltwater encroachment in the Upper Floridan aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "ter encroachment in the Upper Floridan aquifer. More recently,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
+    "value": "sand aquifer of Late Cretaceous age",
+    "source_id": "ngmdb:96748",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "225-ft drawdowns in one of the sand aquifers of Late Creta-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "225-ft drawdowns in one of the sand aquifers of Late Creta-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "Trident Capacity Use Area, S.C.",
+    "source_id": "ngmdb:96748",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "in 2002, the Trident area was designated as a CUA because of",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "date": {
+    "value": "2002",
+    "source_id": "ngmdb:96748",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "in 2002, the Trident area was designated as a CUA because of",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "designated a CUA in 2002 because of 225-ft drawdowns in one of the sand aquifers of Late Cretaceous age underlying the area",
+    "source_id": "ngmdb:96748",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "225-ft drawdowns in one of the sand aquifers of Late Creta-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Cretaceous sand aquifers",
+    "source_id": "ngmdb:96748",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "groundwater levels in several of the Cretaceous sand aquifers.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "groundwater levels in several of the Cretaceous sand aquifers.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "five-county Peedee area, S.C.",
+    "source_id": "ngmdb:96748",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "of SC was designated as a CUA in 2003 because of declining",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "date": {
+    "value": "2003",
+    "source_id": "ngmdb:96748",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "of SC was designated as a CUA in 2003 because of declining",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "description": {
+    "value": "designated a CUA in 2003 because of declining groundwater levels in several of the Cretaceous sand aquifers",
+    "source_id": "ngmdb:96748",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "groundwater levels in several of the Cretaceous sand aquifers.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Cretaceous aquifers",
+    "source_id": "ngmdb:96748",
+    "page": 37,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "In the Cretaceous aquifers, a deep cone of depression",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 37,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "In the Cretaceous aquifers, a deep cone of depression",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "Andrews area, southern Georgetown County; Sumter; Charleston and Florence, S.C.",
+    "source_id": "ngmdb:96748",
+    "page": 37,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "is centered on the Andrews area in the southern Georgetown",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "date": {
+    "value": "2004",
+    "source_id": "ngmdb:96748",
+    "page": 37,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "In 2004, in the study area, the potentiometric surfaces of",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "description": {
+    "value": "2004 synoptic potentiometric maps: a deep cone of depression in the Cretaceous aquifers centered on the Andrews area with a smaller depression near Sumter; other cones of depression centered on Charleston and Florence; less severe declines in the Tertiary aquifers in the Charleston area; much of the updip area of the Tertiary aquifers close to predevelopment conditions",
+    "source_id": "ngmdb:96748",
+    "page": 37,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "County area in eastern SC (fig. B1) along with a smaller scale",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Crouch Branch and McQueen Branch aquifers",
+    "source_id": "ngmdb:96748",
+    "page": 47,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "19 wells open to the Crouch Branch and McQueen Branch",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 47,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "19 wells open to the Crouch Branch and McQueen Branch",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "Sumter, Sumter County, S.C.",
+    "source_id": "ngmdb:96748",
+    "page": 47,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "and is located in Sumter County in the central part of the SC",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "date": {
+    "value": "2004",
+    "source_id": "ngmdb:96748",
+    "page": 47,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "2004 for Sumter County was about 18 Mgal/d (Childress and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "the city depends solely on groundwater from 19 wells open to the Crouch Branch and McQueen Branch aquifers; reported groundwater use in 2004 for Sumter County was about 18 Mgal/d; no major groundwater level declines are known in the area",
+    "source_id": "ngmdb:96748",
+    "page": 47,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "aquifers for potable water. Reported groundwater use in",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Crouch Branch and McQueen Branch aquifers",
+    "source_id": "ngmdb:96748",
+    "page": 47,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "groundwater from the Crouch Branch and McQueen Branch",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 47,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "groundwater from the Crouch Branch and McQueen Branch",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "Aiken, Aiken County, S.C.",
+    "source_id": "ngmdb:96748",
+    "page": 47,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "County in western SC (fig. A4). The city of Aiken uses mostly",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "the city of Aiken uses mostly groundwater from the Crouch Branch and McQueen Branch aquifers; no major groundwater level declines are known in the area",
+    "source_id": "ngmdb:96748",
+    "page": 47,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "is not located in a capacity-use regulated area, and no major",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Atlantic Coastal Plain aquifers (South Carolina)",
+    "source_id": "ngmdb:96748",
+    "page": 36,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "The long-term annual precipitation rate for the Coastal",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:96748",
+    "page": 36,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "The long-term annual precipitation rate for the Coastal",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "Coastal Plain of SC",
+    "source_id": "ngmdb:96748",
+    "page": 36,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Plain of SC is about 48 inches per year (in/yr; Badr and others,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "long-term annual precipitation about 48 in/yr, of which about 34 in. is lost to evapotranspiration and 13 in. to streamflow in SC; about 1 in. is estimated to recharge the deeper aquifers; recharge to deeper aquifers occurs predominantly where confined aquifers crop out near the Fall Line; predevelopment flow in the deeper confined aquifers in SC was parallel to the coast toward the northeast",
+    "source_id": "ngmdb:96748",
+    "page": 36,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "to evapotranspiration (in SC, 34 in., and in NC, 33 in.) and",
     "quote_match": "exact",
     "text_method": "pdf_text",
     "verification": null
