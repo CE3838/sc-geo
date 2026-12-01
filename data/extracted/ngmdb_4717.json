@@ -8,8 +8,8 @@
  "kind": "map",
  "schema_version": 1,
  "extracted_at": "2026-11-24T23:59:07+00:00",
- "updated_at": "2026-11-24T23:59:13+00:00",
- "reader": "Claude, Claude Code session 2026-11-24",
+ "updated_at": "2026-12-01T12:09:41+00:00",
+ "reader": "Claude, Claude Code re-read session 2026-12-01 (page images)",
  "packets": [
   "packet-01",
   "packet-02",
@@ -71,7 +71,7 @@
  ],
  "blocks_total": 52,
  "complete": true,
- "notes": "USGS PP 1088 (Brown and others, 1979), packet 1: plates 1-11 (OCR) and front matter (pages 12-17). Plate 1 stratigraphic cross sections A-A' to H-H' and the plate map faces are OCR noise and are not digitized; recorded here are the map types: structure on pre-Unit H(?) basement and unit thickness maps (plate 2), and structural-top and thickness maps of Units F to A (plates 5-10). Units G(?) and H(?) maps (plates 3-4) are left out because the text states these units are absent in South Carolina; plate 11 isochlor maps not itemized. Contour values not read. SUBSURFACE: sections and contour values not digitized.\nPP 1088 packet 2 (pages 18-36): informal chronostratigraphic Units A-H(?) and basement. Units G(?) and H(?) are absent in South Carolina according to the text and are not recorded. Georgia-specific values (Savannah basin, Apalachicola embayment, Central Georgia uplift, waste-storage areas in table 2, Georgia isochlors) left out. Sand-shale geometry text not itemized. SUBSURFACE: none beyond the key-well tables in packet 3.\nPP 1088 packet 3 (pages 38-53): key-well network tables (table 6) for the South Carolina wells only (Aiken, Barnwell, Charleston, Dorchester, Georgetown, Horry Counties); Georgia and North Carolina wells left out. Unit tops are printed as depth below mean sea level (+ = above) and stored as such; unit thicknesses, remarks (top of Triassic(?) or crystalline rock) and the garbled SC-GEO-T-30 row are not recorded; 'abs.' (absent) and dashes are not values. Tables 7-8 (wells with waste-storage potential, chloride data) concern Georgia and are not itemized. SUBSURFACE: unit tops at key wells.",
+ "notes": "USGS PP 1088 (Brown and others, 1979), packet 1: plates 1-11 (OCR) and front matter (pages 12-17). Plate 1 stratigraphic cross sections A-A' to H-H' and the plate map faces are OCR noise and are not digitized; recorded here are the map types: structure on pre-Unit H(?) basement and unit thickness maps (plate 2), and structural-top and thickness maps of Units F to A (plates 5-10). Units G(?) and H(?) maps (plates 3-4) are left out because the text states these units are absent in South Carolina; plate 11 isochlor maps not itemized. Contour values not read. SUBSURFACE: sections and contour values not digitized.\nPP 1088 packet 2 (pages 18-36): informal chronostratigraphic Units A-H(?) and basement. Units G(?) and H(?) are absent in South Carolina according to the text and are not recorded. Georgia-specific values (Savannah basin, Apalachicola embayment, Central Georgia uplift, waste-storage areas in table 2, Georgia isochlors) left out. Sand-shale geometry text not itemized. SUBSURFACE: none beyond the key-well tables in packet 3.\nPP 1088 packet 3 (pages 38-53): key-well network tables (table 6) for the South Carolina wells only (Aiken, Barnwell, Charleston, Dorchester, Georgetown, Horry Counties); Georgia and North Carolina wells left out. Unit tops are printed as depth below mean sea level (+ = above) and stored as such; unit thicknesses, remarks (top of Triassic(?) or crystalline rock) and the garbled SC-GEO-T-30 row are not recorded; 'abs.' (absent) and dashes are not values. Tables 7-8 (wells with waste-storage potential, chloride data) concern Georgia and are not itemized. SUBSURFACE: unit tops at key wells.\nRe-read of plates 1-11 with page images. The contour-map entries already stored were re-recorded from the text layer. Contour labels that fall in South Carolina were read from the images of the structure maps: plate 2A (top of pre-Unit H(?) basement: -500, -1000, -1500) and plate 9A (top of Unit B: -500, Williamsburg-Georgetown area). On plates 5A, 7A, 8A and 10A the labelled contours sit in Georgia or on the state line (a \"0\" near Barnwell on plate 7A and a \"-1500\" between Effingham and Jasper on plate 9A are left out because it is not clear which side of the state line they are on); plate 6A has no contours in South Carolina; the plate 2B and 2C labels are in Georgia. Not yet digitized: the plate 1 stratigraphic cross sections A-A' to H-H' (South Carolina wells and unit tops), the labels of the thickness maps on plates 5B-10B, and the plate 11 maps.",
  "files": [
   {
    "url": "https://pubs.usgs.gov/pp/1088/plate-01.pdf",
@@ -159,12 +159,13 @@
   }
  ],
  "summary": {
-  "stored": 368,
+  "stored": 372,
   "quote_match": {
-   "exact": 368
+   "exact": 368,
+   "image": 4
   },
   "verification": {
-   "agree": 313
+   "agree": 317
   },
   "inferred": 15
  },
@@ -228,6 +229,1080 @@
    "image": 0,
    "image_not_verified": 0,
    "review_items": 0
+  },
+  {
+   "at": "2026-12-01T12:09:40+00:00",
+   "packets": [
+    "reread-01"
+   ],
+   "reader": "Claude, Claude Code re-read session 2026-12-01 (page images)",
+   "values": 14,
+   "stored": 14,
+   "exact": 11,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 14,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 3,
+   "image_not_verified": 0,
+   "review_items": 0,
+   "reread": {
+    "packets": [
+     "reread-01"
+    ],
+    "pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reason": "plate_contour_values_and_plate_1_cross_s",
+    "queue_ids": [
+     "ngmdb:4717:plate_contour_values_and_plate_1_cross_s:p1-11"
+    ]
+   }
+  },
+  {
+   "at": "2026-12-01T12:09:40+00:00",
+   "packets": [
+    "reread-02"
+   ],
+   "reader": "Claude, Claude Code re-read session 2026-12-01 (page images)",
+   "values": 41,
+   "stored": 41,
+   "exact": 40,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 41,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 1,
+   "image_not_verified": 0,
+   "review_items": 0,
+   "reread": {
+    "packets": [
+     "reread-02"
+    ],
+    "pages": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "reason": "plate_contour_values_and_plate_1_cross_s",
+    "queue_ids": [
+     "ngmdb:4717:plate_contour_values_and_plate_1_cross_s:p1-11"
+    ]
+   }
+  },
+  {
+   "at": "2026-12-01T12:09:41+00:00",
+   "packets": [
+    "reread-03"
+   ],
+   "reader": "Claude, Claude Code re-read session 2026-12-01 (page images)",
+   "values": 8,
+   "stored": 8,
+   "exact": 8,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 8,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 0,
+   "image_not_verified": 0,
+   "review_items": 0,
+   "reread": {
+    "packets": [
+     "reread-03"
+    ],
+    "pages": [
+     10,
+     11
+    ],
+    "reason": "plate_contour_values_and_plate_1_cross_s",
+    "queue_ids": [
+     "ngmdb:4717:plate_contour_values_and_plate_1_cross_s:p1-11"
+    ]
+   }
+  }
+ ],
+ "history": [
+  {
+   "at": "2026-12-01T12:09:40+00:00",
+   "reason": "plate_contour_values_and_plate_1_cross_s",
+   "packets": [
+    "reread-01"
+   ],
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "replaced": [
+    {
+     "section": "contours",
+     "record": {
+      "kind": "structure",
+      "surface": {
+       "value": "top of pre-Unit H(?) basement",
+       "source_id": "ngmdb:4717",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "Line of equal altitude on top of basement, Datum",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "unit": {
+       "value": "pre-Unit H(?) basement",
+       "source_id": "ngmdb:4717",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "Line of equal altitude on top of basement, Datum",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "normalized": {
+        "canonical": "pre",
+        "in_geolex": false,
+        "inferred": true
+       }
+      },
+      "interval": {
+       "value": "100 ft",
+       "source_id": "ngmdb:4717",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "is mean sea level. Contour interval is 100 feet",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "normalized": {
+        "min_ft": 100.0,
+        "max_ft": 100.0,
+        "unit": "ft",
+        "approximate": false
+       }
+      },
+      "datum": {
+       "value": "mean sea level",
+       "source_id": "ngmdb:4717",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "is mean sea level. Contour interval is 100 feet",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "normalized": "MSL"
+      },
+      "figure": {
+       "value": "plate 2A",
+       "source_id": "ngmdb:4717",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.252,
+       "inferred": true,
+       "locator": null,
+       "quote": "GEOLOGIC MAP OF THE ATLANTIC COASTAL PLAIN",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "note": "plate 2, panel A"
+      }
+     }
+    },
+    {
+     "section": "contours",
+     "record": {
+      "kind": "isopach",
+      "surface": {
+       "value": "thickness of Units F through H(?)",
+       "source_id": "ngmdb:4717",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "B. THICKNESS, UNITS F THROUGH H(?)",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "unit": {
+       "value": "Units F through H(?)",
+       "source_id": "ngmdb:4717",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "B. THICKNESS, UNITS F THROUGH H(?)",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "figure": {
+       "value": "plate 2B",
+       "source_id": "ngmdb:4717",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "B. THICKNESS, UNITS F THROUGH H(?)",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      }
+     }
+    },
+    {
+     "section": "contours",
+     "record": {
+      "kind": "isopach",
+      "surface": {
+       "value": "thickness of Units A through E",
+       "source_id": "ngmdb:4717",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "C. THICKNESS, UNITS A THROUGH E",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "unit": {
+       "value": "Units A through E",
+       "source_id": "ngmdb:4717",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "C. THICKNESS, UNITS A THROUGH E",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "figure": {
+       "value": "plate 2C",
+       "source_id": "ngmdb:4717",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "C. THICKNESS, UNITS A THROUGH E",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-12-01T12:09:40+00:00",
+   "reason": "plate_contour_values_and_plate_1_cross_s",
+   "packets": [
+    "reread-02"
+   ],
+   "pages": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "replaced": [
+    {
+     "section": "contours",
+     "record": {
+      "kind": "structure",
+      "surface": {
+       "value": "top of Unit F",
+       "source_id": "ngmdb:4717",
+       "page": 5,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "GEOHYDROLOGIC MAPS, UNIT F OF CRETACEOUS AGE",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "unit": {
+       "value": "Unit F",
+       "source_id": "ngmdb:4717",
+       "page": 5,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "GEOHYDROLOGIC MAPS, UNIT F OF CRETACEOUS AGE",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "interval": {
+       "value": "100 ft",
+       "source_id": "ngmdb:4717",
+       "page": 5,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "mean sea level. Contour interval is 100 feet",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "normalized": {
+        "min_ft": 100.0,
+        "max_ft": 100.0,
+        "unit": "ft",
+        "approximate": false
+       }
+      },
+      "datum": {
+       "value": "mean sea level",
+       "source_id": "ngmdb:4717",
+       "page": 5,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "mean sea level. Contour interval is 100 feet",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "normalized": "MSL"
+      },
+      "figure": {
+       "value": "plate 5A",
+       "source_id": "ngmdb:4717",
+       "page": 5,
+       "extraction_method": "llm",
+       "confidence": 0.252,
+       "inferred": true,
+       "locator": null,
+       "quote": "GEOHYDROLOGIC MAPS, UNIT F OF CRETACEOUS AGE",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "note": "plate 5, panel A"
+      }
+     }
+    },
+    {
+     "section": "contours",
+     "record": {
+      "kind": "isopach",
+      "surface": {
+       "value": "thickness of Unit F in area of non-usable ground water",
+       "source_id": "ngmdb:4717",
+       "page": 5,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "Line of equal thickness of unit.",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "unit": {
+       "value": "Unit F",
+       "source_id": "ngmdb:4717",
+       "page": 5,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "GEOHYDROLOGIC MAPS, UNIT F OF CRETACEOUS AGE",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "figure": {
+       "value": "plate 5B",
+       "source_id": "ngmdb:4717",
+       "page": 5,
+       "extraction_method": "llm",
+       "confidence": 0.252,
+       "inferred": true,
+       "locator": null,
+       "quote": "GEOHYDROLOGIC MAPS, UNIT F OF CRETACEOUS AGE",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "note": "plate 5, panel B"
+      }
+     }
+    },
+    {
+     "section": "contours",
+     "record": {
+      "kind": "structure",
+      "surface": {
+       "value": "top of Unit E",
+       "source_id": "ngmdb:4717",
+       "page": 6,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "GEOHYDROLOGIC MAPS, UNIT E OF CRETACEOUS AGE",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "unit": {
+       "value": "Unit E",
+       "source_id": "ngmdb:4717",
+       "page": 6,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "GEOHYDROLOGIC MAPS, UNIT E OF CRETACEOUS AGE",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "interval": {
+       "value": "100 ft",
+       "source_id": "ngmdb:4717",
+       "page": 6,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "mean sea level. Contour interval is 100 feet",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "normalized": {
+        "min_ft": 100.0,
+        "max_ft": 100.0,
+        "unit": "ft",
+        "approximate": false
+       }
+      },
+      "datum": {
+       "value": "mean sea level",
+       "source_id": "ngmdb:4717",
+       "page": 6,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "mean sea level. Contour interval is 100 feet",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "normalized": "MSL"
+      },
+      "figure": {
+       "value": "plate 6A",
+       "source_id": "ngmdb:4717",
+       "page": 6,
+       "extraction_method": "llm",
+       "confidence": 0.252,
+       "inferred": true,
+       "locator": null,
+       "quote": "GEOHYDROLOGIC MAPS, UNIT E OF CRETACEOUS AGE",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "note": "plate 6, panel A"
+      }
+     }
+    },
+    {
+     "section": "contours",
+     "record": {
+      "kind": "isopach",
+      "surface": {
+       "value": "thickness of Unit E in area of non-usable ground water",
+       "source_id": "ngmdb:4717",
+       "page": 6,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "Line of equal thickness of unit.",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "unit": {
+       "value": "Unit E",
+       "source_id": "ngmdb:4717",
+       "page": 6,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "GEOHYDROLOGIC MAPS, UNIT E OF CRETACEOUS AGE",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "figure": {
+       "value": "plate 6B",
+       "source_id": "ngmdb:4717",
+       "page": 6,
+       "extraction_method": "llm",
+       "confidence": 0.252,
+       "inferred": true,
+       "locator": null,
+       "quote": "GEOHYDROLOGIC MAPS, UNIT E OF CRETACEOUS AGE",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "note": "plate 6, panel B"
+      }
+     }
+    },
+    {
+     "section": "contours",
+     "record": {
+      "kind": "structure",
+      "surface": {
+       "value": "top of Unit D",
+       "source_id": "ngmdb:4717",
+       "page": 7,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "GEOHYDROLOGIC MAPS, UNIT D OF CRETACEOUS AGE",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "unit": {
+       "value": "Unit D",
+       "source_id": "ngmdb:4717",
+       "page": 7,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "GEOHYDROLOGIC MAPS, UNIT D OF CRETACEOUS AGE",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "interval": {
+       "value": "100 ft",
+       "source_id": "ngmdb:4717",
+       "page": 7,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "mean sea level. Contour interval is 100 feet",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "normalized": {
+        "min_ft": 100.0,
+        "max_ft": 100.0,
+        "unit": "ft",
+        "approximate": false
+       }
+      },
+      "datum": {
+       "value": "mean sea level",
+       "source_id": "ngmdb:4717",
+       "page": 7,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "mean sea level. Contour interval is 100 feet",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "normalized": "MSL"
+      },
+      "figure": {
+       "value": "plate 7A",
+       "source_id": "ngmdb:4717",
+       "page": 7,
+       "extraction_method": "llm",
+       "confidence": 0.252,
+       "inferred": true,
+       "locator": null,
+       "quote": "GEOHYDROLOGIC MAPS, UNIT D OF CRETACEOUS AGE",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "note": "plate 7, panel A"
+      }
+     }
+    },
+    {
+     "section": "contours",
+     "record": {
+      "kind": "isopach",
+      "surface": {
+       "value": "thickness of Unit D in area of non-usable ground water",
+       "source_id": "ngmdb:4717",
+       "page": 7,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "Line of equal thickness of unit.",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "unit": {
+       "value": "Unit D",
+       "source_id": "ngmdb:4717",
+       "page": 7,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "GEOHYDROLOGIC MAPS, UNIT D OF CRETACEOUS AGE",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "figure": {
+       "value": "plate 7B",
+       "source_id": "ngmdb:4717",
+       "page": 7,
+       "extraction_method": "llm",
+       "confidence": 0.252,
+       "inferred": true,
+       "locator": null,
+       "quote": "GEOHYDROLOGIC MAPS, UNIT D OF CRETACEOUS AGE",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "note": "plate 7, panel B"
+      }
+     }
+    },
+    {
+     "section": "contours",
+     "record": {
+      "kind": "structure",
+      "surface": {
+       "value": "top of Unit C",
+       "source_id": "ngmdb:4717",
+       "page": 8,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "A. STRUCTURAL TOP OF UNIT C",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "unit": {
+       "value": "Unit C",
+       "source_id": "ngmdb:4717",
+       "page": 8,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "A. STRUCTURAL TOP OF UNIT C",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "interval": {
+       "value": "100 ft",
+       "source_id": "ngmdb:4717",
+       "page": 8,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "mean sea level. Contour interval is 100 feet",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "normalized": {
+        "min_ft": 100.0,
+        "max_ft": 100.0,
+        "unit": "ft",
+        "approximate": false
+       }
+      },
+      "datum": {
+       "value": "mean sea level",
+       "source_id": "ngmdb:4717",
+       "page": 8,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "mean sea level. Contour interval is 100 feet",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "normalized": "MSL"
+      },
+      "figure": {
+       "value": "plate 8A",
+       "source_id": "ngmdb:4717",
+       "page": 8,
+       "extraction_method": "llm",
+       "confidence": 0.252,
+       "inferred": true,
+       "locator": null,
+       "quote": "A. STRUCTURAL TOP OF UNIT C",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "note": "plate 8, panel A"
+      }
+     }
+    },
+    {
+     "section": "contours",
+     "record": {
+      "kind": "isopach",
+      "surface": {
+       "value": "thickness of Unit C in area of non-usable ground water",
+       "source_id": "ngmdb:4717",
+       "page": 8,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "Line of equal thickness of unit.",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "unit": {
+       "value": "Unit C",
+       "source_id": "ngmdb:4717",
+       "page": 8,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "A. STRUCTURAL TOP OF UNIT C",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "figure": {
+       "value": "plate 8B",
+       "source_id": "ngmdb:4717",
+       "page": 8,
+       "extraction_method": "llm",
+       "confidence": 0.252,
+       "inferred": true,
+       "locator": null,
+       "quote": "A. STRUCTURAL TOP OF UNIT C",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "note": "plate 8, panel B"
+      }
+     }
+    },
+    {
+     "section": "contours",
+     "record": {
+      "kind": "structure",
+      "surface": {
+       "value": "top of Unit B",
+       "source_id": "ngmdb:4717",
+       "page": 9,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "A. STRUCTURAL TOP OF UNIT B",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "unit": {
+       "value": "Unit B",
+       "source_id": "ngmdb:4717",
+       "page": 9,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "A. STRUCTURAL TOP OF UNIT B",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "interval": {
+       "value": "100 ft",
+       "source_id": "ngmdb:4717",
+       "page": 9,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "mean sea level. Contour interval is 100 feet",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "normalized": {
+        "min_ft": 100.0,
+        "max_ft": 100.0,
+        "unit": "ft",
+        "approximate": false
+       }
+      },
+      "datum": {
+       "value": "mean sea level",
+       "source_id": "ngmdb:4717",
+       "page": 9,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "mean sea level. Contour interval is 100 feet",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "normalized": "MSL"
+      },
+      "figure": {
+       "value": "plate 9A",
+       "source_id": "ngmdb:4717",
+       "page": 9,
+       "extraction_method": "llm",
+       "confidence": 0.252,
+       "inferred": true,
+       "locator": null,
+       "quote": "A. STRUCTURAL TOP OF UNIT B",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "note": "plate 9, panel A"
+      }
+     }
+    },
+    {
+     "section": "contours",
+     "record": {
+      "kind": "isopach",
+      "surface": {
+       "value": "thickness of Unit B in area of non-usable ground water",
+       "source_id": "ngmdb:4717",
+       "page": 9,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "Line of equal thickness of unit.",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "unit": {
+       "value": "Unit B",
+       "source_id": "ngmdb:4717",
+       "page": 9,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "A. STRUCTURAL TOP OF UNIT B",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "figure": {
+       "value": "plate 9B",
+       "source_id": "ngmdb:4717",
+       "page": 9,
+       "extraction_method": "llm",
+       "confidence": 0.252,
+       "inferred": true,
+       "locator": null,
+       "quote": "A. STRUCTURAL TOP OF UNIT B",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "note": "plate 9, panel B"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-12-01T12:09:41+00:00",
+   "reason": "plate_contour_values_and_plate_1_cross_s",
+   "packets": [
+    "reread-03"
+   ],
+   "pages": [
+    10,
+    11
+   ],
+   "replaced": [
+    {
+     "section": "contours",
+     "record": {
+      "kind": "structure",
+      "surface": {
+       "value": "top of Unit A",
+       "source_id": "ngmdb:4717",
+       "page": 10,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "A. STRUCTURAL TOP OF UNIT A",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "unit": {
+       "value": "Unit A",
+       "source_id": "ngmdb:4717",
+       "page": 10,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "A. STRUCTURAL TOP OF UNIT A",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "interval": {
+       "value": "100 ft",
+       "source_id": "ngmdb:4717",
+       "page": 10,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "mean sea level. Contour interval is 100 feet",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "normalized": {
+        "min_ft": 100.0,
+        "max_ft": 100.0,
+        "unit": "ft",
+        "approximate": false
+       }
+      },
+      "datum": {
+       "value": "mean sea level",
+       "source_id": "ngmdb:4717",
+       "page": 10,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "mean sea level. Contour interval is 100 feet",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "normalized": "MSL"
+      },
+      "figure": {
+       "value": "plate 10A",
+       "source_id": "ngmdb:4717",
+       "page": 10,
+       "extraction_method": "llm",
+       "confidence": 0.252,
+       "inferred": true,
+       "locator": null,
+       "quote": "A. STRUCTURAL TOP OF UNIT A",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "note": "plate 10, panel A"
+      }
+     }
+    },
+    {
+     "section": "contours",
+     "record": {
+      "kind": "isopach",
+      "surface": {
+       "value": "thickness of Unit A in area of non-usable ground water",
+       "source_id": "ngmdb:4717",
+       "page": 10,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "Line of equal thickness of unit.",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "unit": {
+       "value": "Unit A",
+       "source_id": "ngmdb:4717",
+       "page": 10,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "A. STRUCTURAL TOP OF UNIT A",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "figure": {
+       "value": "plate 10B",
+       "source_id": "ngmdb:4717",
+       "page": 10,
+       "extraction_method": "llm",
+       "confidence": 0.252,
+       "inferred": true,
+       "locator": null,
+       "quote": "A. STRUCTURAL TOP OF UNIT A",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "note": "plate 10, panel B"
+      }
+     }
+    }
+   ]
   }
  ],
  "units": [
@@ -5075,7 +6150,126 @@
     "text_method": "ocr",
     "verification": "agree",
     "note": "plate 2, panel A"
-   }
+   },
+   "values": [
+    {
+     "value": "-500",
+     "source_id": "ngmdb:4717",
+     "page": 2,
+     "extraction_method": "llm-image",
+     "confidence": 0.6,
+     "inferred": false,
+     "locator": "https://pubs.usgs.gov/pp/1088/plate-02.pdf#page=1&viewrect=1297.73,403.2,28.22,13.82",
+     "quote": "-500",
+     "quote_match": "image",
+     "text_method": "image",
+     "verification": "agree",
+     "image": {
+      "tile": "p2-250dpi-6x5-r1c4",
+      "box": [
+       566,
+       1400,
+       664,
+       1448
+      ],
+      "dpi": 250,
+      "page_px_box": [
+       4506,
+       1400,
+       4604,
+       1448
+      ],
+      "pt_box": [
+       1297.73,
+       403.2,
+       1325.95,
+       417.02
+      ],
+      "pdf_sha256": "6558a33e08c2dc9dec519ded948f97387754f58ec8cdad89f66e5694d657f12c"
+     },
+     "units": "ft",
+     "note": "contour label in South Carolina; minus sign as printed (altitude below the datum)",
+     "normalized": -500.0
+    },
+    {
+     "value": "-1000",
+     "source_id": "ngmdb:4717",
+     "page": 2,
+     "extraction_method": "llm-image",
+     "confidence": 0.6,
+     "inferred": false,
+     "locator": "https://pubs.usgs.gov/pp/1088/plate-02.pdf#page=1&viewrect=1305.22,432,27.64,13.82",
+     "quote": "-1000",
+     "quote_match": "image",
+     "text_method": "image",
+     "verification": "agree",
+     "image": {
+      "tile": "p2-250dpi-6x5-r2c4",
+      "box": [
+       592,
+       124,
+       688,
+       172
+      ],
+      "dpi": 250,
+      "page_px_box": [
+       4532,
+       1500,
+       4628,
+       1548
+      ],
+      "pt_box": [
+       1305.22,
+       432.0,
+       1332.86,
+       445.82
+      ],
+      "pdf_sha256": "6558a33e08c2dc9dec519ded948f97387754f58ec8cdad89f66e5694d657f12c"
+     },
+     "units": "ft",
+     "note": "contour label in South Carolina; minus sign as printed (altitude below the datum)",
+     "normalized": -1000.0
+    },
+    {
+     "value": "-1500",
+     "source_id": "ngmdb:4717",
+     "page": 2,
+     "extraction_method": "llm-image",
+     "confidence": 0.6,
+     "inferred": false,
+     "locator": "https://pubs.usgs.gov/pp/1088/plate-02.pdf#page=1&viewrect=1301.76,460.8,28.22,14.98",
+     "quote": "-1500",
+     "quote_match": "image",
+     "text_method": "image",
+     "verification": "agree",
+     "image": {
+      "tile": "p2-250dpi-6x5-r2c4",
+      "box": [
+       580,
+       224,
+       678,
+       276
+      ],
+      "dpi": 250,
+      "page_px_box": [
+       4520,
+       1600,
+       4618,
+       1652
+      ],
+      "pt_box": [
+       1301.76,
+       460.8,
+       1329.98,
+       475.78
+      ],
+      "pdf_sha256": "6558a33e08c2dc9dec519ded948f97387754f58ec8cdad89f66e5694d657f12c"
+     },
+     "units": "ft",
+     "note": "contour label in South Carolina; minus sign as printed (altitude below the datum)",
+     "normalized": -1500.0
+    }
+   ]
   },
   {
    "kind": "isopach",
@@ -5711,7 +6905,48 @@
     "text_method": "ocr",
     "verification": "agree",
     "note": "plate 9, panel A"
-   }
+   },
+   "values": [
+    {
+     "value": "-500",
+     "source_id": "ngmdb:4717",
+     "page": 9,
+     "extraction_method": "llm-image",
+     "confidence": 0.6,
+     "inferred": false,
+     "locator": "https://pubs.usgs.gov/pp/1088/plate-09.pdf#page=1&viewrect=1505.09,380.74,48.38,17.85",
+     "quote": "-500",
+     "quote_match": "image",
+     "text_method": "image",
+     "verification": "agree",
+     "image": {
+      "tile": "p9-250dpi-6x5-r1c4",
+      "box": [
+       1224,
+       1322,
+       1392,
+       1384
+      ],
+      "dpi": 250,
+      "page_px_box": [
+       5226,
+       1322,
+       5394,
+       1384
+      ],
+      "pt_box": [
+       1505.09,
+       380.74,
+       1553.47,
+       398.59
+      ],
+      "pdf_sha256": "52a4e823359c15b7b29884110747655125319141768633406a59434774a5393e"
+     },
+     "units": "ft",
+     "note": "contour label in South Carolina; minus sign as printed (altitude below the datum)",
+     "normalized": -500.0
+    }
+   ]
   },
   {
    "kind": "isopach",
