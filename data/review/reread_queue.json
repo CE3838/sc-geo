@@ -1,6 +1,6 @@
 {
  "about": "Documents already read whose chosen pages need a re-read (python -m extract.reread; see extract/SESSION.md).",
- "count": 43,
+ "count": 45,
  "pending": 9,
  "by_reason": {
   "subsurface_fields": 7,
@@ -9,12 +9,14 @@
   "first_read_skimmed_formation_headings_on": 1,
   "image_pages": 6,
   "structure_sections_and_plate_map_faces_n": 1,
-  "section_boundaries_contour_values_and_ga": 1,
-  "plate_contour_values_and_plate_1_cross_s": 1,
+  "section_boundaries_and_contour_labels": 1,
+  "plate_1_sections_and_thickness_labels": 1,
   "stratigraphic_column_cell_alignment_not_": 1,
   "logs": 2,
   "map_face": 4,
   "water_tests": 13,
+  "section_boundaries_contour_values_and_ga": 1,
+  "plate_contour_values_and_plate_1_cross_s": 1,
   "hole_label_32_129_vs_43_129_for_the_same": 1,
   "hole_label_43_129_vs_32_129_for_the_same": 1,
   "rock_tests": 1,
@@ -479,7 +481,7 @@
    "status": "pending"
   },
   {
-   "id": "ngmdb:36413:section_boundaries_contour_values_and_ga:p2-3,5-8",
+   "id": "ngmdb:36413:section_boundaries_and_contour_labels:p2-3,5-8",
    "source_id": "ngmdb:36413",
    "pages": [
     2,
@@ -489,22 +491,19 @@
     7,
     8
    ],
-   "reason": "section_boundaries_contour_values_and_ga",
-   "detail": "pages 2, 5-8: geohydrologic sections A-A' to H-H' (aquifer and confining-unit boundaries at each well, well rows garbled in OCR such as DOR-211, AK-266, AL-22, BFT-454, BFT-457, WIL-33, SU-146, FLO-149, MRN-68, BAM-27, BAM-28, CLA-25, BRK-26); page 3: structure-contour values of the four aquifer surfaces; re-record existing well values on these pages",
+   "reason": "section_boundaries_and_contour_labels",
+   "detail": "pages 2, 5-8: geohydrologic cross sections A-A', A'-A\", B-B', B'-B\", C-C', C'-C\", E-E', F-F', G-G', H-H' (not D-D', North Carolina only): aquifer and confining-unit boundaries at each South Carolina well, read off the section scales; page 3: structure-contour labels of the four aquifer surface maps in South Carolina. Well-data tables were re-read on 2026-12-01 (re-record them unchanged).",
    "origin": "manual",
    "ocr": false,
-   "added_at": "2026-11-23T23:57:36+00:00",
+   "added_at": "2026-12-01T11:56:00+00:00",
    "images": true,
    "status": "pending"
   },
   {
-   "id": "ngmdb:4717:plate_contour_values_and_plate_1_cross_s:p1-11",
+   "id": "ngmdb:4717:plate_1_sections_and_thickness_labels:p1,5-11",
    "source_id": "ngmdb:4717",
    "pages": [
     1,
-    2,
-    3,
-    4,
     5,
     6,
     7,
@@ -513,11 +512,11 @@
     10,
     11
    ],
-   "reason": "plate_contour_values_and_plate_1_cross_s",
-   "detail": "page 1: stratigraphic cross sections A-A' to H-H' (South Carolina wells, unit tops and contacts); pages 2, 5-10: structure-contour and thickness contour values in South Carolina; re-record existing contour-map entries on these pages",
+   "reason": "plate_1_sections_and_thickness_labels",
+   "detail": "page 1: stratigraphic cross sections A-A' to H-H' (South Carolina wells, unit tops and contacts read off the section scales); pages 5-10: thickness (map B) contour labels in South Carolina; page 11 maps. Contour-map entries and the South Carolina structure-contour labels of plates 2A and 9A were read on 2026-12-01 (re-record them unchanged).",
    "origin": "manual",
    "ocr": false,
-   "added_at": "2026-11-25T11:56:47+00:00",
+   "added_at": "2026-12-01T12:09:58+00:00",
    "images": true,
    "status": "pending"
   },
@@ -708,6 +707,26 @@
    "done_at": "2026-10-25T23:45:30+00:00"
   },
   {
+   "id": "ngmdb:36413:section_boundaries_contour_values_and_ga:p2-3,5-8",
+   "source_id": "ngmdb:36413",
+   "pages": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    8
+   ],
+   "reason": "section_boundaries_contour_values_and_ga",
+   "detail": "pages 2, 5-8: geohydrologic sections A-A' to H-H' (aquifer and confining-unit boundaries at each well, well rows garbled in OCR such as DOR-211, AK-266, AL-22, BFT-454, BFT-457, WIL-33, SU-146, FLO-149, MRN-68, BAM-27, BAM-28, CLA-25, BRK-26); page 3: structure-contour values of the four aquifer surfaces; re-record existing well values on these pages",
+   "origin": "manual",
+   "ocr": false,
+   "added_at": "2026-11-23T23:57:36+00:00",
+   "images": true,
+   "status": "done",
+   "done_at": "2026-12-01T00:40:50+00:00"
+  },
+  {
    "id": "ngmdb:46513:water_tests:p11-18",
    "source_id": "ngmdb:46513",
    "pages": [
@@ -749,6 +768,31 @@
    "images": false,
    "status": "done",
    "done_at": "2026-10-26T11:01:56+00:00"
+  },
+  {
+   "id": "ngmdb:4717:plate_contour_values_and_plate_1_cross_s:p1-11",
+   "source_id": "ngmdb:4717",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "reason": "plate_contour_values_and_plate_1_cross_s",
+   "detail": "page 1: stratigraphic cross sections A-A' to H-H' (South Carolina wells, unit tops and contacts); pages 2, 5-10: structure-contour and thickness contour values in South Carolina; re-record existing contour-map entries on these pages",
+   "origin": "manual",
+   "ocr": false,
+   "added_at": "2026-11-25T11:56:47+00:00",
+   "images": true,
+   "status": "done",
+   "done_at": "2026-12-01T12:09:41+00:00"
   },
   {
    "id": "ngmdb:48337:water_tests:p15-18",
