@@ -8,10 +8,11 @@
  "kind": "map",
  "schema_version": 1,
  "extracted_at": "2026-12-01T11:57:30+00:00",
- "updated_at": "2026-12-01T11:57:30+00:00",
+ "updated_at": "2026-12-01T12:00:41+00:00",
  "reader": "Claude, scheduled Claude Code session 2026-12-01",
  "packets": [
-  "packet-01"
+  "packet-01",
+  "packet-02"
  ],
  "blocks_done": [
   "1",
@@ -25,11 +26,13 @@
   "9",
   "10",
   "11",
-  "12"
+  "12",
+  "17",
+  "18"
  ],
  "blocks_total": 14,
- "complete": false,
- "notes": "Pamphlet text (pp. 1-12) of I-2175 (1998), the published version of the Greenville 1x2-degree map; the 1989 open-file version is ngmdb:18948 (already read, units only). This packet records what the 1998 text prints: named faults and shear zones, fold phases, joints, and the named South Carolina units and plutons discussed in the text, plus South Carolina references. The quadrangle spans GA, NC and SC; Blue Ridge thrust sheets and units described only for Georgia/North Carolina (Great Smoky, Helen, Young Harris, Richard Russell, Tallulah Falls sheets; Dahlonega and Hayesville faults) are not recorded. Thrust sheets are tectonic units, not stratigraphic units, and are named only in descriptions. Radiometric ages quoted from other studies for regional metamorphism and mineral resources are not recorded. Descriptions of map units are on the plates (packet 2). SUBSURFACE: none.",
+ "complete": true,
+ "notes": "Pamphlet text (pp. 1-12) of I-2175 (1998), the published version of the Greenville 1x2-degree map; the 1989 open-file version is ngmdb:18948 (already read, units only). This packet records what the 1998 text prints: named faults and shear zones, fold phases, joints, and the named South Carolina units and plutons discussed in the text, plus South Carolina references. The quadrangle spans GA, NC and SC; Blue Ridge thrust sheets and units described only for Georgia/North Carolina (Great Smoky, Helen, Young Harris, Richard Russell, Tallulah Falls sheets; Dahlonega and Hayesville faults) are not recorded. Thrust sheets are tectonic units, not stratigraphic units, and are named only in descriptions. Radiometric ages quoted from other studies for regional metamorphism and mineral resources are not recorded. Descriptions of map units are on the plates (packet 2). SUBSURFACE: none.\nPlates (OCR): p. 17 = sheet 2 (cross sections A-A' etc., structure and metamorphic inset maps, explanation of symbols, sources of data); p. 18 = sheet 1 (geologic map and description of map units). The 1989 open-file version (ngmdb:18948, already read) holds the full description of map units from its own text; this record does not copy it. From the 1998 sheet 1 this packet records the map units of the thrust sheets that extend into South Carolina (Tallulah Falls thrust sheet, Chauga-Walhalla thrust complex, Six Mile, Paris Mountain and Laurens thrust sheets, and the Charlotte thrust sheet southeast of the Lowndesville shear zone) plus the quadrangle-wide alluvium, diabase and silicified breccia; units of the Great Smoky, Young Harris, Richard Russell and Helen thrust sheets (Georgia and North Carolina) are not recorded. Each unit's description is the text printed on the first line of its legend entry, quoted from that line; group headings are recorded as the unit's group. Map-unit letter symbols are not legible in the OCR (Cambrian sign read as '€'), so map_symbol is left out. Cross-section faces, the structure map and the metamorphic map are not legible; only the metamorphic-map footnote about Earles Grove is recorded. Explanation-of-symbols entries are legend-only and not recorded. South Carolina sources of data from sheet 2 recorded as references; Georgia/North Carolina sources skipped. SUBSURFACE: cross sections not legible in the OCR text (labels garbled), so no sections recorded.",
  "files": [
   {
    "url": "https://pubs.usgs.gov/imap/2175/report.pdf",
@@ -54,14 +57,14 @@
   }
  ],
  "summary": {
-  "stored": 76,
+  "stored": 348,
   "quote_match": {
-   "exact": 76
+   "exact": 348
   },
   "verification": {
-   "agree": 8
+   "agree": 36
   },
-  "inferred": 10
+  "inferred": 38
  },
  "ingests": [
   {
@@ -78,6 +81,26 @@
    "quote_not_found": 0,
    "wrong_page": 0,
    "agree": 8,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 0,
+   "image_not_verified": 0,
+   "review_items": 0
+  },
+  {
+   "at": "2026-12-01T12:00:41+00:00",
+   "packets": [
+    "packet-02"
+   ],
+   "reader": "Claude, scheduled Claude Code session 2026-12-01",
+   "values": 272,
+   "stored": 272,
+   "exact": 272,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 28,
    "disagree": 0,
    "unclear": 0,
    "image": 0,
@@ -493,9 +516,3990 @@
     "text_method": "pdf_text",
     "verification": null
    }
+  },
+  {
+   "name": {
+    "value": "Alluvium (Quaternary)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Alluvium (Quaternary)—Unconsolidated, coarse- to fine-textured boul-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "age": {
+    "value": "Quaternary",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Alluvium (Quaternary)—Unconsolidated, coarse- to fine-textured boul-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 0.0,
+     "older_ma": 2.58,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "Unconsolidated, coarse- to fine-textured",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Alluvium (Quaternary)—Unconsolidated, coarse- to fine-textured boul-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "rank": {
+    "value": "surficial deposit",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.428,
+    "inferred": true,
+    "locator": null,
+    "quote": "Alluvium (Quaternary)—Unconsolidated, coarse- to fine-textured boul-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Diabase dikes (Jurassic and Triassic?)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Diabase dikes (Jurassic and Triassic?)—Medium-dark-gray to black,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "age": {
+    "value": "Jurassic and Triassic?",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.63,
+    "inferred": false,
+    "locator": null,
+    "quote": "Diabase dikes (Jurassic and Triassic?)—Medium-dark-gray to black,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree",
+    "normalized": {
+     "younger_ma": 145.0,
+     "older_ma": 251.902,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "Medium-dark-gray to black,",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Diabase dikes (Jurassic and Triassic?)—Medium-dark-gray to black,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "rank": {
+    "value": "dike",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.428,
+    "inferred": true,
+    "locator": null,
+    "quote": "Diabase dikes (Jurassic and Triassic?)—Medium-dark-gray to black,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Silicified breccia",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.63,
+    "inferred": false,
+    "locator": null,
+    "quote": "Silicified breccia—Cohesive, silicified fault breccia, composed mostly of",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree"
+   },
+   "description": {
+    "value": "Cohesive, silicified fault breccia, composed mostly of",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Silicified breccia—Cohesive, silicified fault breccia, composed mostly of",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Tallulah Falls Formation",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Tallulah Falls Formation (lower Paleozoic and (or) Late Proterozoic)",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "Tallulah Falls",
+     "in_geolex": true,
+     "inferred": true
+    }
+   },
+   "age": {
+    "value": "lower Paleozoic and (or) Late Proterozoic",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Tallulah Falls Formation (lower Paleozoic and (or) Late Proterozoic)",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 443.1673333333333,
+     "older_ma": 1192.5333333333333,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "rank": {
+    "value": "Formation",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.428,
+    "inferred": true,
+    "locator": null,
+    "quote": "Tallulah Falls Formation (lower Paleozoic and (or) Late Proterozoic)",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Quartzite-schist member",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Quartzite-schist member—Very light gray to pale greenish yellow, coarse",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Very light gray to pale greenish yellow, coarse",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Quartzite-schist member—Very light gray to pale greenish yellow, coarse",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "rank": {
+    "value": "Member",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.428,
+    "inferred": true,
+    "locator": null,
+    "quote": "Quartzite-schist member—Very light gray to pale greenish yellow, coarse",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "group": {
+    "value": "Tallulah Falls Formation",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Tallulah Falls Formation (lower Paleozoic and (or) Late Proterozoic)",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Graywacke-schist member",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Graywacke-schist member—Medium-gray to bluish-gray, medium- to",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "graywacke",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Medium-gray to bluish-gray, medium- to",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Graywacke-schist member—Medium-gray to bluish-gray, medium- to",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "rank": {
+    "value": "Member",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.428,
+    "inferred": true,
+    "locator": null,
+    "quote": "Graywacke-schist member—Medium-gray to bluish-gray, medium- to",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "group": {
+    "value": "Tallulah Falls Formation",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Tallulah Falls Formation (lower Paleozoic and (or) Late Proterozoic)",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Garnet-aluminous schist member",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Garnet-aluminous schist member—Silver gray to medium brown, medium",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "aluminous",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Silver gray to medium brown, medium",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Garnet-aluminous schist member—Silver gray to medium brown, medium",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "rank": {
+    "value": "Member",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.428,
+    "inferred": true,
+    "locator": null,
+    "quote": "Garnet-aluminous schist member—Silver gray to medium brown, medium",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "group": {
+    "value": "Tallulah Falls Formation",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Tallulah Falls Formation (lower Paleozoic and (or) Late Proterozoic)",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Graywacke-schist-amphibolite member",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Graywacke-schist-amphibolite member—Interlayered medium-gray, medi-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "graywacke",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Interlayered medium-gray",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Graywacke-schist-amphibolite member—Interlayered medium-gray, medi-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "rank": {
+    "value": "Member",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.428,
+    "inferred": true,
+    "locator": null,
+    "quote": "Graywacke-schist-amphibolite member—Interlayered medium-gray, medi-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "group": {
+    "value": "Tallulah Falls Formation",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Tallulah Falls Formation (lower Paleozoic and (or) Late Proterozoic)",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Undivided rocks of the Tallulah Falls Formation",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Undivided rocks of the Tallulah Falls Formation",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "group": {
+    "value": "Tallulah Falls Formation",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.63,
+    "inferred": false,
+    "locator": null,
+    "quote": "Tallulah Falls Formation (lower Paleozoic and (or) Late Proterozoic)",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree"
+   }
+  },
+  {
+   "name": {
+    "value": "Mylonitized rocks of the Tallulah Falls thrust sheet",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mylonitized rocks of the Tallulah Falls thrust sheet—Variably mylonitic;",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Variably mylonitic;",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mylonitized rocks of the Tallulah Falls thrust sheet—Variably mylonitic;",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Toxaway Gneiss",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Toxaway Gneiss (Middle Proterozoic)—Light to medium gray, massive to",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "Toxaway",
+     "in_geolex": true,
+     "inferred": true
+    }
+   },
+   "age": {
+    "value": "Middle Proterozoic",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Toxaway Gneiss (Middle Proterozoic)—Light to medium gray, massive to",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 1192.5333333333333,
+     "older_ma": 1846.2666666666667,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "Light to medium gray, massive to",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Toxaway Gneiss (Middle Proterozoic)—Light to medium gray, massive to",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "rank": {
+    "value": "Gneiss",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.504,
+    "inferred": true,
+    "locator": null,
+    "quote": "Toxaway Gneiss (Middle Proterozoic)—Light to medium gray, massive to",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree"
+   }
+  },
+  {
+   "name": {
+    "value": "Undifferentiated granite, granodiorite, and quartz diorite gneisses",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Undifferentiated granite, granodiorite, and quartz diorite gneisses",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "age": {
+    "value": "Cambrian to Mississippian",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.504,
+    "inferred": true,
+    "locator": null,
+    "quote": "Undifferentiated granite, granodiorite, and quartz diorite gneisses",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree",
+    "note": "age continues on the next legend line",
+    "normalized": {
+     "younger_ma": 323.2,
+     "older_ma": 538.8,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   }
+  },
+  {
+   "name": {
+    "value": "Henderson Gneiss",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.63,
+    "inferred": false,
+    "locator": null,
+    "quote": "Henderson Gneiss (Cambrian)—Includes an augen gneiss and an",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree",
+    "normalized": {
+     "canonical": "Henderson",
+     "in_geolex": true,
+     "inferred": true
+    }
+   },
+   "age": {
+    "value": "Cambrian",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Henderson Gneiss (Cambrian)—Includes an augen gneiss and an",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 485.4,
+     "older_ma": 538.8,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "Includes an augen gneiss and an",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Henderson Gneiss (Cambrian)—Includes an augen gneiss and an",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "rank": {
+    "value": "Gneiss",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.504,
+    "inferred": true,
+    "locator": null,
+    "quote": "Henderson Gneiss (Cambrian)—Includes an augen gneiss and an",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree"
+   }
+  },
+  {
+   "name": {
+    "value": "Mylonitic Henderson Gneiss",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mylonitic Henderson Gneiss (Cambrian)",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "mylonitic henderson",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "age": {
+    "value": "Cambrian",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mylonitic Henderson Gneiss (Cambrian)",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 485.4,
+     "older_ma": 538.8,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   }
+  },
+  {
+   "name": {
+    "value": "Chauga River Formation of Hatcher (1969)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Chauga River Formation of Hatcher (1969) (Lower Cambrian or Late",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "Chauga River",
+     "in_geolex": true,
+     "inferred": true
+    }
+   },
+   "rank": {
+    "value": "Formation",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.504,
+    "inferred": true,
+    "locator": null,
+    "quote": "Chauga River Formation of Hatcher (1969) (Lower Cambrian or Late",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree"
+   },
+   "age": {
+    "value": "Lower Cambrian or Late Proterozoic",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.428,
+    "inferred": true,
+    "locator": null,
+    "quote": "Chauga River Formation of Hatcher (1969) (Lower Cambrian or Late",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "age continues on the next legend line",
+    "normalized": {
+     "younger_ma": 521.0,
+     "older_ma": 1192.5333333333333,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   }
+  },
+  {
+   "name": {
+    "value": "Lower and upper phyllonitic schist members",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Lower and upper phyllonitic schist members—Fine- to medium-grained,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "phyllonitic",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Fine- to medium-grained,",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Lower and upper phyllonitic schist members—Fine- to medium-grained,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "rank": {
+    "value": "Member",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.428,
+    "inferred": true,
+    "locator": null,
+    "quote": "Lower and upper phyllonitic schist members—Fine- to medium-grained,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "group": {
+    "value": "Chauga River Formation of Hatcher (1969)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Chauga River Formation of Hatcher (1969) (Lower Cambrian or Late",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Carbonate member",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Carbonate member—Light-gray, fine- to medium-grained marble contain-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "carbonate",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Light-gray, fine- to medium-grained marble",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.63,
+    "inferred": false,
+    "locator": null,
+    "quote": "Carbonate member—Light-gray, fine- to medium-grained marble contain-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree",
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "rank": {
+    "value": "Member",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.504,
+    "inferred": true,
+    "locator": null,
+    "quote": "Carbonate member—Light-gray, fine- to medium-grained marble contain-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree"
+   },
+   "group": {
+    "value": "Chauga River Formation of Hatcher (1969)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.63,
+    "inferred": false,
+    "locator": null,
+    "quote": "Chauga River Formation of Hatcher (1969) (Lower Cambrian or Late",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree"
+   }
+  },
+  {
+   "name": {
+    "value": "Poor Mountain Formation as used by Hatcher (1969)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Poor Mountain Formation as used by Hatcher (1969) (Lower",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "Poor Mountain",
+     "in_geolex": true,
+     "inferred": true
+    }
+   },
+   "age": {
+    "value": "Lower Cambrian and (or) Late Proterozoic",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.428,
+    "inferred": true,
+    "locator": null,
+    "quote": "Poor Mountain Formation as used by Hatcher (1969) (Lower",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "age continues on the next legend line",
+    "normalized": {
+     "younger_ma": 521.0,
+     "older_ma": 1192.5333333333333,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "rank": {
+    "value": "Formation",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.504,
+    "inferred": true,
+    "locator": null,
+    "quote": "Poor Mountain Formation as used by Hatcher (1969) (Lower",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree"
+   }
+  },
+  {
+   "name": {
+    "value": "Amphibolite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Amphibolite—Thinly laminated, very fine grained, alternating quart-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Thinly laminated, very fine grained, alternating",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Amphibolite—Thinly laminated, very fine grained, alternating quart-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Poor Mountain Formation as used by Hatcher (1969)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Poor Mountain Formation as used by Hatcher (1969) (Lower",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Quartzite to calcareous quartzite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Quartzite to calcareous quartzite—Quartzite is mostly light gray, fine",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "quartzite to calcareous",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Quartzite is mostly light gray, fine",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Quartzite to calcareous quartzite—Quartzite is mostly light gray, fine",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Poor Mountain Formation as used by Hatcher (1969)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.63,
+    "inferred": false,
+    "locator": null,
+    "quote": "Poor Mountain Formation as used by Hatcher (1969) (Lower",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree"
+   }
+  },
+  {
+   "name": {
+    "value": "Walhalla metamorphic suite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Walhalla metamorphic suite (informal name) (lower Paleozoic and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "walhalla metamorphic",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "rank": {
+    "value": "informal metamorphic suite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.428,
+    "inferred": true,
+    "locator": null,
+    "quote": "Walhalla metamorphic suite (informal name) (lower Paleozoic and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "age": {
+    "value": "lower Paleozoic and (or) Late Proterozoic",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.428,
+    "inferred": true,
+    "locator": null,
+    "quote": "Walhalla metamorphic suite (informal name) (lower Paleozoic and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "age continues on the next legend line",
+    "normalized": {
+     "younger_ma": 443.1673333333333,
+     "older_ma": 1192.5333333333333,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   }
+  },
+  {
+   "name": {
+    "value": "Alternating biotite feldspathic gneiss, amphibolite, and hornblende gneiss",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Alternating biotite feldspathic gneiss, amphibolite, and hornblende",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "alternating biotite feldspathic",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "group": {
+    "value": "Walhalla metamorphic suite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Walhalla metamorphic suite (informal name) (lower Paleozoic and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Hornblende gneiss and amphibolite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Hornblende gneiss and amphibolite—Medium-gray to dark-gray, fine-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "gneiss and",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Medium-gray to dark-gray",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.63,
+    "inferred": false,
+    "locator": null,
+    "quote": "Hornblende gneiss and amphibolite—Medium-gray to dark-gray, fine-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree",
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Walhalla metamorphic suite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.63,
+    "inferred": false,
+    "locator": null,
+    "quote": "Walhalla metamorphic suite (informal name) (lower Paleozoic and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree"
+   }
+  },
+  {
+   "name": {
+    "value": "Injected hornblende gneiss",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Injected hornblende gneiss—Migmatite composed of hornblende gneiss",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "injected hornblende",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Migmatite composed of hornblende gneiss",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Injected hornblende gneiss—Migmatite composed of hornblende gneiss",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Walhalla metamorphic suite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Walhalla metamorphic suite (informal name) (lower Paleozoic and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Garnet-quartz rock (gondite)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Garnet-quartz rock (gondite)—Fine- to medium-grained, equigranular",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Fine- to medium-grained, equigranular",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Garnet-quartz rock (gondite)—Fine- to medium-grained, equigranular",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Walhalla metamorphic suite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Walhalla metamorphic suite (informal name) (lower Paleozoic and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Epidosite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.63,
+    "inferred": false,
+    "locator": null,
+    "quote": "Epidosite—Medium-grained equigranular rock composed mainly of epi-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree"
+   },
+   "description": {
+    "value": "Medium-grained equigranular rock composed mainly of",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Epidosite—Medium-grained equigranular rock composed mainly of epi-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Walhalla metamorphic suite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Walhalla metamorphic suite (informal name) (lower Paleozoic and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Fine-grained biotite gneiss and schist",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Fine-grained biotite gneiss and schist—Pale yellowish brown to yellow-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "grained biotite gneiss and",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Pale yellowish brown to",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Fine-grained biotite gneiss and schist—Pale yellowish brown to yellow-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Walhalla metamorphic suite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Walhalla metamorphic suite (informal name) (lower Paleozoic and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Biotite-muscovite gneiss and schist",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Biotite-muscovite gneiss and schist—Light- to dark-gray, fine- to",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "gneiss and",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Light- to dark-gray, fine- to",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Biotite-muscovite gneiss and schist—Light- to dark-gray, fine- to",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Walhalla metamorphic suite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Walhalla metamorphic suite (informal name) (lower Paleozoic and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Leucocratic plagioclase-quartz gneiss",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Leucocratic plagioclase-quartz gneiss—Very light gray, fine-grained,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "leucocratic plagioclase quartz",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Very light gray, fine-grained,",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Leucocratic plagioclase-quartz gneiss—Very light gray, fine-grained,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Walhalla metamorphic suite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Walhalla metamorphic suite (informal name) (lower Paleozoic and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Muscovitic schist",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Muscovitic schist—Gray, fine- to coarse-grained, muscovite-quartz schist,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "muscovitic",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Gray, fine- to coarse-grained, muscovite-quartz schist,",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Muscovitic schist—Gray, fine- to coarse-grained, muscovite-quartz schist,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Walhalla metamorphic suite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Walhalla metamorphic suite (informal name) (lower Paleozoic and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Undifferentiated granodiorite gneiss and granitic gneiss",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Undifferentiated granodiorite gneiss and granitic gneiss (Devonian",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "granodiorite gneiss and granitic",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "age": {
+    "value": "Devonian and Silurian",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.428,
+    "inferred": true,
+    "locator": null,
+    "quote": "Undifferentiated granodiorite gneiss and granitic gneiss (Devonian",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "age continues on the next legend line",
+    "normalized": {
+     "younger_ma": 358.9,
+     "older_ma": 443.8,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   }
+  },
+  {
+   "name": {
+    "value": "Lineated leucogranite (Silurian)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.63,
+    "inferred": false,
+    "locator": null,
+    "quote": "Lineated leucogranite (Silurian)—Very light gray, generally medium-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree"
+   },
+   "age": {
+    "value": "Silurian",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Lineated leucogranite (Silurian)—Very light gray, generally medium-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 419.2,
+     "older_ma": 443.8,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "Very light gray, generally",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Lineated leucogranite (Silurian)—Very light gray, generally medium-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Caesars Head Granite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Caesars Head Granite (Early Silurian to Ordovician?)—Light-gray,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "Caesars Head",
+     "in_geolex": true,
+     "inferred": true
+    }
+   },
+   "age": {
+    "value": "Early Silurian to Ordovician?",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Caesars Head Granite (Early Silurian to Ordovician?)—Light-gray,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 435.6,
+     "older_ma": 485.4,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "Light-gray,",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Caesars Head Granite (Early Silurian to Ordovician?)—Light-gray,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "rank": {
+    "value": "Granite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.504,
+    "inferred": true,
+    "locator": null,
+    "quote": "Caesars Head Granite (Early Silurian to Ordovician?)—Light-gray,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree"
+   }
+  },
+  {
+   "name": {
+    "value": "Biotite granitoid gneiss (Walhalla thrust sheet)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Biotite granitoid gneiss (Early Silurian to Ordovician?)—White to light-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "granitoid",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "age": {
+    "value": "Early Silurian to Ordovician?",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.63,
+    "inferred": false,
+    "locator": null,
+    "quote": "Biotite granitoid gneiss (Early Silurian to Ordovician?)—White to light-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree",
+    "normalized": {
+     "younger_ma": 435.6,
+     "older_ma": 485.4,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "White to",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Biotite granitoid gneiss (Early Silurian to Ordovician?)—White to light-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Porphyritic granite gneiss (Paleozoic)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Porphyritic granite gneiss (Paleozoic)—Same mineralogy as DSg but",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "age": {
+    "value": "Paleozoic",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Porphyritic granite gneiss (Paleozoic)—Same mineralogy as DSg but",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 251.902,
+     "older_ma": 538.8,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "Same mineralogy as DSg but",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Porphyritic granite gneiss (Paleozoic)—Same mineralogy as DSg but",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Mixed dark-gray hornblende gabbro and light-gray granitoid",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mixed dark-gray hornblende gabbro and light-gray granitoid",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "mixed dark gray hornblende",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "age": {
+    "value": "Paleozoic",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.428,
+    "inferred": true,
+    "locator": null,
+    "quote": "Mixed dark-gray hornblende gabbro and light-gray granitoid",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "age continues on the next legend line",
+    "normalized": {
+     "younger_ma": 251.902,
+     "older_ma": 538.8,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   }
+  },
+  {
+   "name": {
+    "value": "Injected gneiss and schist (migmatite)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Injected gneiss and schist (migmatite)—Biotite-plagioclase-quartz gneiss",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "injected gneiss and",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Biotite-plagioclase-quartz gneiss",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Injected gneiss and schist (migmatite)—Biotite-plagioclase-quartz gneiss",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Mica schist",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mica schist—Biotite-muscovite schist and biotite schist. Minerals are",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Biotite-muscovite schist and biotite schist. Minerals are",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mica schist—Biotite-muscovite schist and biotite schist. Minerals are",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Biotite-muscovite schist",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Biotite-muscovite schist—Generally medium grained but locally coarse-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Generally medium grained but locally",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Biotite-muscovite schist—Generally medium grained but locally coarse-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "White-mica schist",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "White-mica schist—Highly muscovitic, medium- to coarse-grained white-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "white mica",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Highly muscovitic, medium- to coarse-grained",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "White-mica schist—Highly muscovitic, medium- to coarse-grained white-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Fine-grained felsic gneiss",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Fine-grained felsic gneiss—Very light gray, fine-grained, equigranular,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "grained felsic",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Very light gray, fine-grained, equigranular,",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Fine-grained felsic gneiss—Very light gray, fine-grained, equigranular,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Felsic gneiss",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Felsic gneiss—Light gray, fine to medium grained, variably layered,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Light gray, fine to medium grained, variably layered,",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Felsic gneiss—Light gray, fine to medium grained, variably layered,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Staurolite-mica schist",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Staurolite-mica schist—Gray schist composed mainly of muscovite,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "staurolite mica",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Gray schist composed mainly of muscovite,",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Staurolite-mica schist—Gray schist composed mainly of muscovite,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Sillimanite-mica schist",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Sillimanite-mica schist—Medium-gray sillimanite-mica schist, variably",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "sillimanite mica",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Medium-gray sillimanite-mica schist, variably",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Sillimanite-mica schist—Medium-gray sillimanite-mica schist, variably",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Megacrystic sillimanite-mica schist",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Megacrystic sillimanite-mica schist—Light-gray, generally fine grained",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "sillimanite mica",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Light-gray, generally fine grained",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Megacrystic sillimanite-mica schist—Light-gray, generally fine grained",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Garnet-quartz rock (gondite)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Garnet-quartz rock (gondite)—Gray, thinly layered, fine- to medium-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Gray, thinly layered, fine- to",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Garnet-quartz rock (gondite)—Gray, thinly layered, fine- to medium-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Magnetite-quartz rock",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Magnetite-quartz rock—Dark-gray, medium-grained, equigranular mag-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Dark-gray, medium-grained, equigranular",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Magnetite-quartz rock—Dark-gray, medium-grained, equigranular mag-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Mica schist",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mica schist—Containing relatively high amounts of interlayered gondite,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Containing relatively high amounts of interlayered gondite,",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mica schist—Containing relatively high amounts of interlayered gondite,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Megacrystic biotite (muscovite) gneiss",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Megacrystic biotite (muscovite) gneiss—Dark-gray, thickly layered",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Dark-gray, thickly layered",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Megacrystic biotite (muscovite) gneiss—Dark-gray, thickly layered",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Amphibolite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Amphibolite—Dark-gray, fine- to medium-grained, thinly to thickly layered",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Dark-gray, fine- to medium-grained, thinly to thickly layered",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Amphibolite—Dark-gray, fine- to medium-grained, thinly to thickly layered",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Quartzite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Quartzite—Light-tan, fine- to medium-grained quartzite and muscovite-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Light-tan, fine- to medium-grained quartzite and",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.63,
+    "inferred": false,
+    "locator": null,
+    "quote": "Quartzite—Light-tan, fine- to medium-grained quartzite and muscovite-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree",
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Microcline gneiss, biotite schist, and mixed granitoid",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Microcline gneiss, biotite schist, and mixed granitoid—Granitoid is",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "microcline",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Granitoid is",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Microcline gneiss, biotite schist, and mixed granitoid—Granitoid is",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Calc-silicate gneiss and schist",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Calc-silicate gneiss and schist—Biotite-muscovite schist (€Zs) and biotite-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "calc silicate gneiss and",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Biotite-muscovite schist (€Zs) and",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Calc-silicate gneiss and schist—Biotite-muscovite schist (€Zs) and biotite-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Biotite-plagioclase-quartz gneiss",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Biotite-plagioclase-quartz gneiss—Gray to dark-gray, medium-grained,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "plagioclase quartz",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Gray to dark-gray, medium-grained,",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Biotite-plagioclase-quartz gneiss—Gray to dark-gray, medium-grained,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Interlayered biotite gneiss and biotite-muscovite schist",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Interlayered biotite gneiss and biotite-muscovite schist—Biotite-pla-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "gneiss and biotite muscovite",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Biotite-pla",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Interlayered biotite gneiss and biotite-muscovite schist—Biotite-pla-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Elberton Granite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Elberton Granite (Mississippian)—Very light gray, locally pinkish gray,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "elberton",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "age": {
+    "value": "Mississippian",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Elberton Granite (Mississippian)—Very light gray, locally pinkish gray,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 323.2,
+     "older_ma": 358.9,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "Very light gray, locally pinkish gray,",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Elberton Granite (Mississippian)—Very light gray, locally pinkish gray,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "rank": {
+    "value": "Granite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.428,
+    "inferred": true,
+    "locator": null,
+    "quote": "Elberton Granite (Mississippian)—Very light gray, locally pinkish gray,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Biotite granitoid gneiss (Six Mile thrust sheet)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Biotite granitoid gneiss (Early Silurian to Ordovician?)—Light-gray,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "granitoid",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "age": {
+    "value": "Early Silurian to Ordovician?",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Biotite granitoid gneiss (Early Silurian to Ordovician?)—Light-gray,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 435.6,
+     "older_ma": 485.4,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "Light-gray,",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Biotite granitoid gneiss (Early Silurian to Ordovician?)—Light-gray,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Metagabbro of Anderson",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Metagabbro of Anderson (Paleozoic?)—Metagabbro, amphibolite, and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "age": {
+    "value": "Paleozoic?",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Metagabbro of Anderson (Paleozoic?)—Metagabbro, amphibolite, and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 251.902,
+     "older_ma": 538.8,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "Metagabbro, amphibolite, and",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Metagabbro of Anderson (Paleozoic?)—Metagabbro, amphibolite, and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Altered ultramafic rocks of Inner Piedmont",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.63,
+    "inferred": false,
+    "locator": null,
+    "quote": "Altered ultramafic rocks of Inner Piedmont—Dominantly chlorite-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree"
+   },
+   "description": {
+    "value": "Dominantly",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Altered ultramafic rocks of Inner Piedmont—Dominantly chlorite-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Biotite (hornblende-sillimanite-microcline-muscovite) gneiss",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Biotite (hornblende-sillimanite-microcline-muscovite) gneiss—Chiefly",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Chiefly",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Biotite (hornblende-sillimanite-microcline-muscovite) gneiss—Chiefly",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Marble",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Marble—White to light-gray, fine- to medium-grained calcite marble; mod-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "White to light-gray, fine- to medium-grained calcite marble",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Marble—White to light-gray, fine- to medium-grained calcite marble; mod-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Granite of Cold Point",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Granite of Cold Point (Pennsylvanian)—Fine-grained leucocratic biotite gran-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "age": {
+    "value": "Pennsylvanian",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Granite of Cold Point (Pennsylvanian)—Fine-grained leucocratic biotite gran-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 298.9,
+     "older_ma": 323.2,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "Fine-grained leucocratic biotite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.63,
+    "inferred": false,
+    "locator": null,
+    "quote": "Granite of Cold Point (Pennsylvanian)—Fine-grained leucocratic biotite gran-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree",
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Granite gneiss of Gray Court",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Granite gneiss of Gray Court (Devonian)—Medium-grained megacrystic",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "age": {
+    "value": "Devonian",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Granite gneiss of Gray Court (Devonian)—Medium-grained megacrystic",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 358.9,
+     "older_ma": 419.2,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "Medium-grained megacrystic",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Granite gneiss of Gray Court (Devonian)—Medium-grained megacrystic",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Biotite granite gneiss (Paleozoic)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Biotite granite gneiss (Paleozoic)—Fine- to coarse-grained, both hori-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "age": {
+    "value": "Paleozoic",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Biotite granite gneiss (Paleozoic)—Fine- to coarse-grained, both hori-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 251.902,
+     "older_ma": 538.8,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "Fine- to coarse-grained, both",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Biotite granite gneiss (Paleozoic)—Fine- to coarse-grained, both hori-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Undifferentiated granite gneiss and granodiorite gneiss (Laurens thrust sheet)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Undifferentiated granite gneiss and granodiorite gneiss (Paleozoic)—",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "granite gneiss and",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "age": {
+    "value": "Paleozoic",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Undifferentiated granite gneiss and granodiorite gneiss (Paleozoic)—",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 251.902,
+     "older_ma": 538.8,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   }
+  },
+  {
+   "name": {
+    "value": "Porphyritic granite gneiss (Paleozoic)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Porphyritic granite gneiss (Paleozoic)—Very light gray, medium to",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "age": {
+    "value": "Paleozoic",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Porphyritic granite gneiss (Paleozoic)—Very light gray, medium to",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 251.902,
+     "older_ma": 538.8,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "Very light gray, medium to",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Porphyritic granite gneiss (Paleozoic)—Very light gray, medium to",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Sillimanite-mica schist (Paris Mountain thrust sheet)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.428,
+    "inferred": true,
+    "locator": null,
+    "quote": "| ezep | Sillimanite-mica echist—Medium grained, composed mainly of silliman-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "printed 'echist' (OCR)",
+    "normalized": {
+     "canonical": "sillimanite mica",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Medium grained, composed mainly of",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "| ezep | Sillimanite-mica echist—Medium grained, composed mainly of silliman-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Granite gneiss (Paleozoic)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Granite gneiss (Paleozoic)—Medium- to coarse-grained; principal miner-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "age": {
+    "value": "Paleozoic",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Granite gneiss (Paleozoic)—Medium- to coarse-grained; principal miner-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 251.902,
+     "older_ma": 538.8,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "Medium- to coarse-grained; principal",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Granite gneiss (Paleozoic)—Medium- to coarse-grained; principal miner-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "[ee] Siliceous crystal-lithic metatuff",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "[ee] Siliceous crystal-lithic metatuff—Light medium gray to pale yellow gray,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Light medium gray to pale yellow gray,",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "[ee] Siliceous crystal-lithic metatuff—Light medium gray to pale yellow gray,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Rocks commonly assigned to the Carolina slate belt",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Rocks commonly assigned to the Carolina slate belt (Cambrian and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Phyllite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Phyllite—Light creamy gray, fine grained and mostly thinly bedded; con-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Light creamy gray, fine grained and mostly thinly bedded",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Phyllite—Light creamy gray, fine grained and mostly thinly bedded; con-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Rocks commonly assigned to the Carolina slate belt",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Rocks commonly assigned to the Carolina slate belt (Cambrian and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Quartzite and quartz-muscovite schist",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Quartzite and quartz-muscovite schist—Interbedded creamy white to",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "quartzite and quartz muscovite",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Interbedded creamy white to",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Quartzite and quartz-muscovite schist—Interbedded creamy white to",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Rocks commonly assigned to the Carolina slate belt",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Rocks commonly assigned to the Carolina slate belt (Cambrian and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Phyllite and tuff",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Phyllite and tuff—Thinly layered to massive, light creamy gray phyllite,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Thinly layered to massive, light creamy gray phyllite,",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Phyllite and tuff—Thinly layered to massive, light creamy gray phyllite,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Rocks commonly assigned to the Carolina slate belt",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.63,
+    "inferred": false,
+    "locator": null,
+    "quote": "Rocks commonly assigned to the Carolina slate belt (Cambrian and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree"
+   }
+  },
+  {
+   "name": {
+    "value": "Biotite gneiss",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Biotite gneiss—Medium-gray to pale-yellowish-gray, medium- to coarse-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Medium-gray to pale-yellowish-gray, medium- to",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.63,
+    "inferred": false,
+    "locator": null,
+    "quote": "Biotite gneiss—Medium-gray to pale-yellowish-gray, medium- to coarse-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree",
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Rocks commonly assigned to the Charlotte belt",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Rocks commonly assigned to the Charlotte belt (lower Paleozoic and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Biotite schist",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.63,
+    "inferred": false,
+    "locator": null,
+    "quote": "Biotite schist—Medium gray, medium to coarse grained, thinly to thickly",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree"
+   },
+   "description": {
+    "value": "Medium gray, medium to coarse grained, thinly to thickly",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Biotite schist—Medium gray, medium to coarse grained, thinly to thickly",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Rocks commonly assigned to the Charlotte belt",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Rocks commonly assigned to the Charlotte belt (lower Paleozoic and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Muscovite-biotite schist",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Muscovite-biotite schist—Light gray, mostly medium grained; contains",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Light gray, mostly medium grained; contains",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Muscovite-biotite schist—Light gray, mostly medium grained; contains",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Rocks commonly assigned to the Charlotte belt",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Rocks commonly assigned to the Charlotte belt (lower Paleozoic and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Quartz-feldspar gneiss",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Quartz-feldspar gneiss—Light gray, fine to medium grained, equigranu-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "feldspar",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Light gray, fine to medium grained",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Quartz-feldspar gneiss—Light gray, fine to medium grained, equigranu-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Rocks commonly assigned to the Charlotte belt",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Rocks commonly assigned to the Charlotte belt (lower Paleozoic and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Muscovite schist",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Muscovite schist—Pale grayish yellow, medium grained, thinly to thickly",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Pale grayish yellow, medium grained, thinly to thickly",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Muscovite schist—Pale grayish yellow, medium grained, thinly to thickly",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Rocks commonly assigned to the Charlotte belt",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Rocks commonly assigned to the Charlotte belt (lower Paleozoic and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Amphibolite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Amphibolite—Dark greenish gray, fine to medium grained; consists most-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Dark greenish gray, fine to medium grained; consists",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Amphibolite—Dark greenish gray, fine to medium grained; consists most-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Rocks commonly assigned to the Charlotte belt",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Rocks commonly assigned to the Charlotte belt (lower Paleozoic and",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Mostly phyllonite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.63,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mostly phyllonite—Light cream white to yellowish tan and commonly",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree"
+   },
+   "description": {
+    "value": "Light cream white to yellowish tan and commonly",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mostly phyllonite—Light cream white to yellowish tan and commonly",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Rocks commonly included in the Lowndesville belt of Griffin (1979)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Rocks commonly included in the Lowndesville belt of Griffin (1979)",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Undifferentiated cataclastic and mylonitic rocks of the Lowndesville shear zone",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Undifferentiated cataclastic and mylonitic rocks of the Lowndesville",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Coronaca Granite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Coronaca Granite (Permian?)}—Light gray to pale pinkish gray, massive,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "Coronaca",
+     "in_geolex": true,
+     "inferred": true
+    }
+   },
+   "age": {
+    "value": "Permian?",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.63,
+    "inferred": false,
+    "locator": null,
+    "quote": "Coronaca Granite (Permian?)}—Light gray to pale pinkish gray, massive,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree",
+    "normalized": {
+     "younger_ma": 251.902,
+     "older_ma": 298.9,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "Light gray to pale pinkish gray, massive,",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Coronaca Granite (Permian?)}—Light gray to pale pinkish gray, massive,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "rank": {
+    "value": "Granite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.428,
+    "inferred": true,
+    "locator": null,
+    "quote": "Coronaca Granite (Permian?)}—Light gray to pale pinkish gray, massive,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Granitic to dioritic gneiss (Mississippian)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Granitic to dioritic gneiss (Mississippian)—Light to dark gray, medium to",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "granitic to dioritic",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "age": {
+    "value": "Mississippian",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Granitic to dioritic gneiss (Mississippian)—Light to dark gray, medium to",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 323.2,
+     "older_ma": 358.9,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "Light to dark gray, medium to",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Granitic to dioritic gneiss (Mississippian)—Light to dark gray, medium to",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Concord Plutonic Suite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Concord Plutonic Suite (Devonian and Silurian)",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "concord plutonic",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "age": {
+    "value": "Devonian and Silurian",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Concord Plutonic Suite (Devonian and Silurian)",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 358.9,
+     "older_ma": 443.8,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "rank": {
+    "value": "Suite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.428,
+    "inferred": true,
+    "locator": null,
+    "quote": "Concord Plutonic Suite (Devonian and Silurian)",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Pyroxenite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Pyroxenite—Dark gray to greenish black, coarse to medium grained,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Dark gray to greenish black, coarse to medium grained,",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Pyroxenite—Dark gray to greenish black, coarse to medium grained,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Concord Plutonic Suite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Concord Plutonic Suite (Devonian and Silurian)",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Undivided gabbro and syenite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Undivided gabbro and syenite—Occurs in the Trotters Shoals complex",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "gabbro and",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Occurs in the Trotters Shoals complex",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Undivided gabbro and syenite—Occurs in the Trotters Shoals complex",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Concord Plutonic Suite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Concord Plutonic Suite (Devonian and Silurian)",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Hornblende gabbro",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Hornblende gabbro—Mostly medium to coarse grained, medium to dark",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Mostly medium to coarse grained, medium to dark",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Hornblende gabbro—Mostly medium to coarse grained, medium to dark",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   },
+   "group": {
+    "value": "Concord Plutonic Suite",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Concord Plutonic Suite (Devonian and Silurian)",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Quartz diorite (Paleozoic)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Quartz diorite (Paleozoic)—Medium gray, fine to medium grained,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "age": {
+    "value": "Paleozoic",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Quartz diorite (Paleozoic)—Medium gray, fine to medium grained,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 251.902,
+     "older_ma": 538.8,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "Medium gray, fine to medium grained,",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Quartz diorite (Paleozoic)—Medium gray, fine to medium grained,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Mixed diorite gneiss and granite gneiss (Paleozoic)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mixed diorite gneiss and granite gneiss (Paleozoic)—Occurs in both",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "mixed diorite gneiss and",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "age": {
+    "value": "Paleozoic",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mixed diorite gneiss and granite gneiss (Paleozoic)—Occurs in both",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 251.902,
+     "older_ma": 538.8,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "Occurs in both",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mixed diorite gneiss and granite gneiss (Paleozoic)—Occurs in both",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Mafic-ultramafic complex",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.428,
+    "inferred": true,
+    "locator": null,
+    "quote": "[ERR Mofic-uttramafic complex—Heterogeneous assemblage of unciferentiat-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "OCR reads 'Mofic-uttramafic complex'"
+   },
+   "description": {
+    "value": "Heterogeneous assemblage of",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "[ERR Mofic-uttramafic complex—Heterogeneous assemblage of unciferentiat-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "[Tm Undifferentiated ultramafic rocks",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "[Tm Undifferentiated ultramafic rocks—Small bodies or lenses; mostly talc-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Small bodies or lenses; mostly",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "[Tm Undifferentiated ultramafic rocks—Small bodies or lenses; mostly talc-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
+  },
+  {
+   "name": {
+    "value": "Granitic gneiss (Paleozoic and (or) Late Proterozoic)",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.63,
+    "inferred": false,
+    "locator": null,
+    "quote": "Granitic gneiss (Paleozoic and (or) Late Proterozoic)—Present as iso-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree",
+    "normalized": {
+     "canonical": "granitic",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "age": {
+    "value": "Paleozoic and (or) Late Proterozoic",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Granitic gneiss (Paleozoic and (or) Late Proterozoic)—Present as iso-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 251.902,
+     "older_ma": 1192.5333333333333,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "Present as",
+    "source_id": "ngmdb:13044",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.535,
+    "inferred": false,
+    "locator": null,
+    "quote": "Granitic gneiss (Paleozoic and (or) Late Proterozoic)—Present as iso-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "first line of the legend entry (continues on following lines)"
+   }
   }
  ],
- "observations": [],
+ "observations": [
+  {
+   "kind": "outcrop",
+   "label": {
+    "value": "Earles Grove",
+    "source_id": "ngmdb:13044",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "2A single occurrence of rocks assigned to the sillimanite zone at Earles Grove in Oconee County, S.C., is",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "location": {
+    "value": "Earles Grove, Oconee County, S.C.",
+    "source_id": "ngmdb:13044",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "2A single occurrence of rocks assigned to the sillimanite zone at Earles Grove in Oconee County, S.C., is",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "intervals": [
+    {
+     "description": {
+      "value": "small amounts of coarse-grained kyanite-quartz rock surrounded by garnetiferous sillimanite-mica schist of the Six Mile thrust sheet; single occurrence of rocks assigned to the sillimanite zone",
+      "source_id": "ngmdb:13044",
+      "page": 17,
+      "extraction_method": "llm",
+      "confidence": 0.65,
+      "inferred": false,
+      "locator": null,
+      "quote": "unusual, There, small amounts of coarse-grained kyanite-quartz rock are surrounded by garnetiferous silli-",
+      "quote_match": "exact",
+      "text_method": "ocr",
+      "verification": null
+     }
+    }
+   ]
+  }
+ ],
  "structures": [
   {
    "kind": "fault",
@@ -1220,6 +5224,293 @@
     "quote_match": "exact",
     "text_method": "pdf_text",
     "verification": "agree"
+   }
+  },
+  {
+   "citation": {
+    "value": "Bell, Henry, III, and Luce, R.W., 1983, Geologic map of the Ellicott Rock Wilderness and additions, South Carolina, North Carolina, and Georgia: U.S. Geological Survey Miscellaneous Field Studies Map MF-1287-B, scale 1:48,000.",
+    "source_id": "ngmdb:13044",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.52,
+    "inferred": true,
+    "locator": null,
+    "quote": "Bell, Henry, Ill, and Luce, R.W., 1983, Geologic map of the Ellicott Rock Wilderness",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "OCR reads 'Ill' for III"
+   }
+  },
+  {
+   "citation": {
+    "value": "Bramlett, Kenneth, and Griffin, V.S., Jr., 1978, Geology of the Greer and Greenville-Spartanburg airport area, South Carolina: South Carolina Division of Geology, Geologic Notes, v. 22, no. 1, p. 32-39.",
+    "source_id": "ngmdb:13044",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Bramlett, Kenneth, and Griffin, V.S., Jr., 1978, Geology of the Greer and Greenville-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Brown, C.Q., and Cazeau, C.J., 1964, Geology of Clemson quadrangle, South Carolina: South Carolina Division of Geology Map Series MS-9, scale 1:24,000.",
+    "source_id": "ngmdb:13044",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Brown, C.Q., and Cazeau, C.J., 1964, Geology of Clemson quadrangle, South",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Bryan, J.G., and Griffin, V.S., Jr., 1981, Ultramafic bodies in the Piedmont of northwestern South Carolina: South Carolina Geology, v. 25, no. 2, p. 69-78.",
+    "source_id": "ngmdb:13044",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Bryan, J.G., and Griffin, V.S., Jr., 1981, Ultramafic bodies in the Piedmont of north-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Bynum, FJ., Jr., 1982, The geology of the south one-half of the Ware Shoals West quadrangle, S.C.: Athens, University of Georgia, unpublished M.S. thesis, 97 p.",
+    "source_id": "ngmdb:13044",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Bynum, FJ., Jr., 1982, The geology of the south one-half of the Ware Shoals West",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Cazeau, C.J., 1966, Geology of the La France quadrangle, South Carolina: South Carolina Division of Geology Map Series MS-10, scale 1:24,000.",
+    "source_id": "ngmdb:13044",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Division of Geology Map Series MS-10, scale 1:24,000.",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Chalcraft, R.G., Lawrence, D.P., and Taylor, C.A., Jr., 1978, The petrology of the Greenwood pluton, Greenwood County, South Carolina—A preliminary report, in Snoke, A.W., ed., Geological investigations of the eastern Piedmont, southern Appalachians, Carolina Geological Society Field Trip Guidebook, October 7-8, 1978: Columbia, South Carolina Geological Survey, p. 40-46.",
+    "source_id": "ngmdb:13044",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Chalcraft, R.G., Lawrence, D.P., and Taylor, C.A., Jr., 1978, The petrology of the",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Griffin, V.S., Jr., 1972, Progress report on a geologic study in Abbeville and McCormick Counties, South Carolina: South Carolina Division of Geology, Geologic Notes, v. 16, no. 3, p. 59-78, scale 1:300,000.",
+    "source_id": "ngmdb:13044",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "1972, Progress report on a geologic study in Abbeville and McCormick",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Griffin, V.S., Jr., 1974c, Progress report on a geologic study in Anderson County, South Carolina: South Carolina Division of Geology, Geologic Notes, v. 18, no. 1, p. 13-23, approximate scale 1:300,000.",
+    "source_id": "ngmdb:13044",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "1974c, Progress report on a geologic study in Anderson County, South",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Griffin, V.S., Jr., 1981, Geology of the Anderson South, Hartwell NE, La France and Saylors Crossroads (7.5-minute) quadrangles and the Anderson (15-minute) quadrangle, South Carolina: South Carolina Geological Survey Map Series MS-25, 28 p., scales 1:24,000 and 1:62,500.",
+    "source_id": "ngmdb:13044",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "—1981, Geology of the Anderson South, Hartwell NE, La France and Saylors",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Hatcher, R.D., Jr., 1970, Stratigraphy of the Brevard zone and Poor Mountain area, northwestern South Carolina: Geological Society of America Bulletin, v. 81, no. 3.",
+    "source_id": "ngmdb:13044",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "1970, Stratigraphy of the Brevard zone and Poor Mountain area, northwest-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Hatcher, R.D., Jr., 1977, Macroscopic polyphase folding illustrated by the Toxaway dome, eastern Blue Ridge, South Carolina-North Carolina: Geological Society of America Bulletin, v. 88, no. 11, p. 1678-1688.",
+    "source_id": "ngmdb:13044",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "1977, Macroscopic polyphase folding illustrated by the Toxaway dome, eastern",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Hatcher, R.D., Jr., and Griffin, V.S., Jr., 1969, Preliminary detailed geologic map of northwestern South Carolina, in Carolina Geological Society Guidebook, October 3-5, 1969: South Carolina Division of Geology, Geologic Notes, v. 13, no. 4.",
+    "source_id": "ngmdb:13044",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Hatcher, R.D., Jr., and Griffin, V.S., Jr., 1969, Preliminary detailed geologic map of",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Hudson, W.C., 1946, Exploration of Georgia and South Carolina sillimanite deposits: U.S. Bureau of Mines Report of Investigations 3927, 44 p.",
+    "source_id": "ngmdb:13044",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Hudson, W.C., 1946, Exploration of Georgia and South Carolina sillimanite deposits:",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Koch, N.C., 1968, Ground-water resources of Greenville County, South Carolina: South Carolina Division of Geology Bulletin 38, 47 p., figure 3, scale 1:150,000.",
+    "source_id": "ngmdb:13044",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Koch, N.C., 1968, Ground-water resources of Greenville County, South Carolina:",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "McConnell, K.I., and Griffin, V.S., Jr., 1973, Petrology of the Anderson metagabbro: South Carolina Division of Geology, Geologic Notes, v. 17, no. 3, p. 68-82.",
+    "source_id": "ngmdb:13044",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "McConnell, K.I., and Griffin, V.S., Jr., 1973, Petrology of the Anderson metagabbro:",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Medlin, J.H., 1968b, Geologic map of the Mt. Carmel pluton, McCormick County: South Carolina Division of Geology, Open-File Report 9, scale 1:24,000.",
+    "source_id": "ngmdb:13044",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Carolina Division of Geology, Open-File Report 9, scale 1:24,000.",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Overstreet, W.C., and Bell, Henry, III, 1965, Geologic map of the crystalline rocks of South Carolina: U.S. Geological Survey Miscellaneous Investigations Map I-413.",
+    "source_id": "ngmdb:13044",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.52,
+    "inferred": true,
+    "locator": null,
+    "quote": "Overstreet, W.C., and Bell, Henry, Ill, 1965, Geologic map of the crystalline rocks of",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "OCR reads 'Ill' for III"
+   }
+  },
+  {
+   "citation": {
+    "value": "Weisenfluh, G.A., and Snoke, A.W., 1978, An epizonal trondhjemite-quartz keratophyre complex near Calhoun Falls, South Carolina: South Carolina Geological Survey, Geologic Notes, v. 22, no. 2, p. 48-73.",
+    "source_id": "ngmdb:13044",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Weisenfluh, G.A., and Snoke, A.W., 1978, An epizonal trondhjemite-quartz kerato-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
    }
   }
  ],
