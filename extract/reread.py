@@ -8,6 +8,7 @@
     python -m extract.reread --queue                                          # rebuild data/review/reread_queue.json
     python -m extract.reread --add ngmdb:X --pages 4 --reason "OCR misread digits"   # add a queue item
     python -m extract.reread --add ngmdb:X --pages 11-18 --reason water_tests --detail "Tables 3-6: chemistry"
+    python -m extract.reread --done ngmdb:X:water_tests:p11-18                # close a queue item whose task is done
 
 A re-read builds packets of exactly the chosen pages (triage is not asked)
 in .cache/packets/<id>/reread/ (names reread-01, reread-02, ... never
@@ -25,10 +26,13 @@ review queue drops items for those pages and adds the new ones.
 The re-read queue (data/review/reread_queue.json) lists what needs a
 re-read: the "SUBSURFACE:" notes lines of data/extracted (documents with
 cross sections, contours or tops noted but no subsurface values stored),
-the known re-reads below, and items added with --add. An item is done once
-an ingest records its queue id on all its pages; a blank page (listed in the
-packet index's `skipped.blank`, or left out of a re-read as blank and recorded
-by its ingest) never gets a packet and counts as covered.
+the known re-reads below, and items added with --add. An item is done only
+when a re-reader marks it done (--done ID) after its whole task is read; it
+then stays done. `pages_covered` says whether ingests recording its queue id
+cover all its pages, which alone never closes it (the task may be only partly
+done). A blank page (listed in the packet index's `skipped.blank`, or left out
+of a re-read as blank and recorded by its ingest) never gets a packet and
+counts as covered.
 """
 
 from __future__ import annotations
@@ -303,17 +307,21 @@ def blank_pages(sid: str, d: dict | None, cache_dir: Path = CACHE) -> set[int]:
     return out | set((index.get("skipped") or {}).get("blank", []))
 
 
-def _status(item: dict, d: dict | None, blank: set[int] = frozenset()) -> dict:
-    """pending, or done (with done_at) once ingests carrying the item's queue id cover all its pages (blank
-    pages count as covered)."""
-    covered, last = set(blank), None
+def _pages_covered(item: dict, d: dict | None, blank: set[int] = frozenset()) -> bool:
+    """Whether ingests carrying the item's queue id cover all its pages (blank pages count as covered).
+    Reported only: coverage never closes an item, since its task may be only partly done."""
+    covered = set(blank)
     for i in (d or {}).get("ingests") or []:
         rr = i.get("reread") or {}
         if item["id"] in rr.get("queue_ids", []):
             covered |= set(rr.get("pages", []))
-            last = i.get("at")
-    if set(item["pages"]) <= covered:
-        return {"status": "done", "done_at": last}
+    return set(item["pages"]) <= covered
+
+
+def _status(old: dict | None) -> dict:
+    """done (with done_at) once an item was marked done (mark_done, or done in the queue file), else pending."""
+    if (old or {}).get("status") == "done":
+        return {"status": "done", "done_at": old.get("done_at")}
     return {"status": "pending"}
 
 
@@ -351,12 +359,13 @@ def build_queue(extracted_dir: Path = EXTRACTED, known: list[dict] | None = None
             items.setdefault(iid, dict(i))
     out = []
     for iid, item in items.items():
-        item = {k: v for k, v in item.items() if k not in ("status", "done_at")}
+        item = {k: v for k, v in item.items() if k not in ("status", "done_at", "pages_covered")}
         item.setdefault("ocr", False)
         item.setdefault("images", wants_images(item))
         item["added_at"] = old_items.get(iid, {}).get("added_at") or _now()
         d = docs.get(item["source_id"])
-        out.append(item | _status(item, d, blank_pages(item["source_id"], d, cache_dir)))
+        out.append(item | {"pages_covered": _pages_covered(item, d, blank_pages(item["source_id"], d, cache_dir))}
+                   | _status(old_items.get(iid)))
     order = {"ROADMAP 1.9": 0, "manual": 1, "notes": 2}
     out.sort(key=lambda i: (i["status"] != "pending", order.get(i["origin"], 3), i["source_id"], i["pages"]))
     tally: dict[str, int] = {}
@@ -387,6 +396,19 @@ def add_item(q: dict | None, sid: str, pages: list[int], reason: str, detail: st
     q["items"] = [i for i in q.get("items", []) if i["id"] != iid] + [
         {"id": iid, "source_id": sid, "pages": pages, "reason": code, "detail": detail, "origin": "manual",
          "ocr": ocr, "status": "pending", "added_at": _now()}]
+    return q
+
+
+def mark_done(q: dict | None, ids: list[str], at: str | None = None) -> dict:
+    """Mark queue items done (a re-reader's call once the item's whole task is read); unknown ids are refused."""
+    q = q or {"items": []}
+    by = {i["id"]: i for i in q.get("items", [])}
+    unknown = [i for i in ids if i not in by]
+    if unknown:
+        raise RereadError(f"no re-read queue item {', '.join(unknown)} (see data/review/reread_queue.json)")
+    for iid in ids:
+        if by[iid].get("status") != "done":
+            by[iid].update(status="done", done_at=at or _now())
     return q
 
 
@@ -454,11 +476,15 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--queue", action="store_true", help="rebuild data/review/reread_queue.json")
     ap.add_argument("--add", action="store_true", help="add the id, --pages and --reason to the re-read queue")
     ap.add_argument("--detail", help="with --add: what to read on those pages (default: the reason)")
+    ap.add_argument("--done", nargs="+", metavar="ITEM_ID",
+                    help="mark re-read queue items done (their whole task read; page coverage alone never closes one)")
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args(argv)
     try:
-        if args.queue or args.add:
+        if args.queue or args.add or args.done:
             q = load_queue()
+            if args.done:
+                q = mark_done(q, args.done)
             if args.add:
                 if not (args.id and args.pages and args.reason):
                     ap.error("--add needs an id, --pages and --reason")
