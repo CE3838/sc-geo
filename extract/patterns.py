@@ -52,7 +52,13 @@ _UNITS = {"ft": 1.0, "feet": 1.0, "foot": 1.0, "'": 1.0, "m": 1 / 0.3048, "meter
 _UNIT_RE = r"(feet|foot|ft\.?|meters?|metres?|m\b|inch(?:es)?|in\.?|cm|mm|km|'|\")"
 _RANGE = re.compile(rf"({_NUM})\s*{_UNIT_RE}?\s*(?:-|–|—|to)\s*({_NUM})\s*{_UNIT_RE}", re.I)
 _SINGLE = re.compile(rf"({_NUM})\s*{_UNIT_RE}", re.I)
-_FT_IN = re.compile(rf"({_NUM})\s*'\s*({_NUM})\s*\"")
+# 'in' as a word, not a unit: '3 ft 2 in places' is not 3 ft 2 in.
+_NOT_IN_WORD = r"(?!\s+(?:the|a|an|places?|parts?|some|most|many|each|all|this|that|these|those)\b)"
+# Feet and inches written as one length: '6 ft 6 in.', '2 ft. 6 in.', "6'6\"", '6 feet 6 inches'.
+# Only directly adjacent parts (no comma, 'and', ';' or 'to' between) with fewer than 12 inches count;
+# minutes and seconds after degrees (34°19'45") are not feet and inches.
+_FT_IN = re.compile(rf"(?<![\d.,°])(?<!°\s)({_NUM})\s*(?:feet|foot|ft\.?|['′’])\s*"
+                    rf"(\d{{1,2}}(?:\.\d+)?)\s*(?:inch(?:es)?\b|in\.|in\b{_NOT_IN_WORD}|[\"″”])", re.I)
 _UPPER = re.compile(r"as much as|up to|less than|<|maximum|max\.|no more than", re.I)
 _LOWER = re.compile(r"more than|greater than|>|at least|minimum|exceeds|over\b", re.I)
 
@@ -63,6 +69,16 @@ def _unit_factor(u: str) -> float:
     key = u.lower().strip()
     key = key if key in _UNITS else (key.split()[0] if key.split() else key)
     return _UNITS[key.rstrip(".") if key not in ("in.",) else "in"]
+
+
+def _join_ft_in(s: str) -> str:
+    """Rewrite each feet-and-inches length as one value in feet ('6 ft 6 in.' -> '6.5 ft')."""
+    def one(m):
+        inches = _f(m.group(2))
+        if inches >= 12:
+            return m.group(0)
+        return f"{_f(m.group(1)) + inches / 12!r} ft"
+    return _FT_IN.sub(one, s)
 
 
 def length_ft(text, default_unit: str | None = None) -> dict | None:
@@ -77,10 +93,7 @@ def length_ft(text, default_unit: str | None = None) -> dict | None:
         return {"min_ft": v, "max_ft": v, "unit": default_unit, "approximate": False}
     s = re.sub(r"\s+", " ", str(text or ""))[:1000]  # a single value; bounded so no regex can stall
     approx = bool(re.search(r"\b(about|approximately|approx\.?|roughly|ca\.)\b|~", s, re.I))
-    m = _FT_IN.search(s)
-    if m:
-        v = _f(m.group(1)) + _f(m.group(2)) / 12
-        return {"min_ft": v, "max_ft": v, "unit": "ft", "approximate": approx}
+    s = _join_ft_in(s)
     lo = hi = None
     unit = None
     m = _RANGE.search(s)
@@ -144,6 +157,7 @@ def elevation_ft(text, default_unit: str | None = None) -> dict | None:
     s = re.sub(r"\s+", " ", str(text or ""))[:1000]
     if _BELOW_LAND.search(s):
         return None
+    s = _join_ft_in(s)
     plain = length_ft(s, default_unit)
     if not _MINUS.search(s) and not _BELOW_DATUM.search(s) and plain is not None \
             and not _DATUM_NAME.search(s):
