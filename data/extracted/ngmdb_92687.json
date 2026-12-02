@@ -12,7 +12,8 @@
  "reader": "Claude, scheduled Claude Code session 2026-12-02",
  "packets": [
   "packet-01",
-  "packet-02"
+  "packet-02",
+  "packet-03"
  ],
  "blocks_done": [
   "1",
@@ -94,11 +95,19 @@
   "79",
   "80",
   "81",
-  "82"
+  "82",
+  "83",
+  "84",
+  "85",
+  "86",
+  "87",
+  "88",
+  "89",
+  "90"
  ],
  "blocks_total": 88,
- "complete": false,
- "notes": "This record is one note (Sohl, p. A68 = PDF page 74) in Bulletin 1422-A, a multi-author volume; config/catalog_scope.json has no entry for it, so the packets hold the whole volume. Only pages belonging to this record were recorded: the note (p. 74), the summary-table and list entries citing \"Sohl, this report, p. A68\" (pp. 12-13, 49) and the references the note cites (pp. 82, 84, 88). Other authors' notes and entries were not recorded. Page 12 table lists the location as \"Southeastern North Caro-lina\" (not recorded, NC only).\nThis record is one note (Sohl, p. A68 = PDF page 74) in Bulletin 1422-A, a multi-author volume; config/catalog_scope.json has no entry for it, so the packets hold the whole volume. Only pages belonging to this record were recorded: the note (p. 74), the summary-table and list entries citing \"Sohl, this report, p. A68\" (pp. 12-13, 49) and the references the note cites (pp. 82, 84, 88). Other authors' notes and entries were not recorded. Type locality, outcrop thickness and Moore County mapping are in North Carolina; recorded only as the unit definition the note reinstates for North and South Carolina.",
+ "complete": true,
+ "notes": "This record is one note (Sohl, p. A68 = PDF page 74) in Bulletin 1422-A, a multi-author volume; config/catalog_scope.json has no entry for it, so the packets hold the whole volume. Only pages belonging to this record were recorded: the note (p. 74), the summary-table and list entries citing \"Sohl, this report, p. A68\" (pp. 12-13, 49) and the references the note cites (pp. 82, 84, 88). Other authors' notes and entries were not recorded. Page 12 table lists the location as \"Southeastern North Caro-lina\" (not recorded, NC only).\nThis record is one note (Sohl, p. A68 = PDF page 74) in Bulletin 1422-A, a multi-author volume; config/catalog_scope.json has no entry for it, so the packets hold the whole volume. Only pages belonging to this record were recorded: the note (p. 74), the summary-table and list entries citing \"Sohl, this report, p. A68\" (pp. 12-13, 49) and the references the note cites (pp. 82, 84, 88). Other authors' notes and entries were not recorded. Type locality, outcrop thickness and Moore County mapping are in North Carolina; recorded only as the unit definition the note reinstates for North and South Carolina.\nThis record is one note (Sohl, p. A68 = PDF page 74) in Bulletin 1422-A, a multi-author volume; config/catalog_scope.json has no entry for it, so the packets hold the whole volume. Only pages belonging to this record were recorded: the note (p. 74), the summary-table and list entries citing \"Sohl, this report, p. A68\" (pp. 12-13, 49) and the references the note cites (pp. 82, 84, 88). Other authors' notes and entries were not recorded. Only references cited in the Sohl note recorded from the volume reference list.",
  "files": [
   {
    "url": "https://pubs.usgs.gov/bul/1422a/report.pdf",
@@ -109,12 +118,12 @@
   }
  ],
  "summary": {
-  "stored": 23,
+  "stored": 28,
   "quote_match": {
-   "exact": 23
+   "exact": 28
   },
   "verification": {
-   "agree": 3
+   "agree": 4
   },
   "inferred": 4
  },
@@ -153,6 +162,26 @@
    "quote_not_found": 0,
    "wrong_page": 0,
    "agree": 2,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 0,
+   "image_not_verified": 0,
+   "review_items": 0
+  },
+  {
+   "at": "2026-12-02T12:07:35+00:00",
+   "packets": [
+    "packet-03"
+   ],
+   "reader": "Claude, scheduled Claude Code session 2026-12-02",
+   "values": 5,
+   "stored": 5,
+   "exact": 5,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 1,
    "disagree": 0,
    "unclear": 0,
    "image": 0,
@@ -505,6 +534,81 @@
     "inferred": false,
     "locator": null,
     "quote": "Cooke, C. W., 1936, Geology of the Coastal Plain of South Carolina: U.S. Geol. Survey",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Heron, S. D., Jr., 1958, History of terminology and correlations of the basal Cretaceous formations of the Carolinas: South Carolina State Devel. Board, Div. Geology Bull., v. 2, no. 11-12, p. 77-88",
+    "source_id": "ngmdb:92687",
+    "page": 84,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Heron, S. D., Jr., 1958, History of terminology and correlations of the basal Cretaceous",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  },
+  {
+   "citation": {
+    "value": "Heron, S. D., Jr., and Wheeler, W. H., 1964, The Cretaceous formations along the Cape Fear River, North Carolina: Atlantic Coastal Plain Geol. Assoc., 5th Ann. Field Excursion Guidebook",
+    "source_id": "ngmdb:92687",
+    "page": 84,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Heron, S. D., Jr., and Wheeler, W. H., 1964, The Cretaceous formations along the Cape",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Siple, G. E., Brown, P. M., and LeGrand, H. E., 1956, Stratigraphic significance of Foraminifera from an outcrop of the Tuscaloosa formation at Cheraw, South Carolina [abs.]: Geol. Soc. America Bull., v. 67, no. 12, pt. 2, p. 1757-1758",
+    "source_id": "ngmdb:92687",
+    "page": 88,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Siple, G. E., Brown, P. M., and LeGrand, H. E., 1956, Stratigraphic significance of",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Stephenson, L. W., 1907, Some facts relating to the Mesozoic deposits of the Coastal Plain of North Carolina: Johns Hopkins Univ. Circ., new ser., no. 7, p. 93-99",
+    "source_id": "ngmdb:92687",
+    "page": 88,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Stephenson, L. W., 1907, Some facts relating to the Mesozoic deposits of the Coastal",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Stephenson, L. W., 1912, The Cretaceous formations, in Clark, W. B., and others, the Coastal Plain of North Carolina: North Carolina Geol. Econ. Survey, v. 3, p. 73-171",
+    "source_id": "ngmdb:92687",
+    "page": 88,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "1912, The Cretaceous formations, in Clark, W. B., and others, the Coastal Plain",
     "quote_match": "exact",
     "text_method": "pdf_text",
     "verification": null
