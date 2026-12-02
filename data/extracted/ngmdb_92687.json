@@ -11,7 +11,8 @@
  "updated_at": "2026-12-02T12:07:35+00:00",
  "reader": "Claude, scheduled Claude Code session 2026-12-02",
  "packets": [
-  "packet-01"
+  "packet-01",
+  "packet-02"
  ],
  "blocks_done": [
   "1",
@@ -54,11 +55,50 @@
   "40",
   "41",
   "42",
-  "43"
+  "43",
+  "44",
+  "45",
+  "46",
+  "47",
+  "48",
+  "49",
+  "50",
+  "51",
+  "52",
+  "53",
+  "54",
+  "55",
+  "56",
+  "57",
+  "58",
+  "59",
+  "60",
+  "61",
+  "62",
+  "63",
+  "64",
+  "65",
+  "66",
+  "67",
+  "68",
+  "69",
+  "70",
+  "71",
+  "72",
+  "73",
+  "74",
+  "75",
+  "76",
+  "77",
+  "78",
+  "79",
+  "80",
+  "81",
+  "82"
  ],
  "blocks_total": 88,
  "complete": false,
- "notes": "This record is one note (Sohl, p. A68 = PDF page 74) in Bulletin 1422-A, a multi-author volume; config/catalog_scope.json has no entry for it, so the packets hold the whole volume. Only pages belonging to this record were recorded: the note (p. 74), the summary-table and list entries citing \"Sohl, this report, p. A68\" (pp. 12-13, 49) and the references the note cites (pp. 82, 84, 88). Other authors' notes and entries were not recorded. Page 12 table lists the location as \"Southeastern North Caro-lina\" (not recorded, NC only).",
+ "notes": "This record is one note (Sohl, p. A68 = PDF page 74) in Bulletin 1422-A, a multi-author volume; config/catalog_scope.json has no entry for it, so the packets hold the whole volume. Only pages belonging to this record were recorded: the note (p. 74), the summary-table and list entries citing \"Sohl, this report, p. A68\" (pp. 12-13, 49) and the references the note cites (pp. 82, 84, 88). Other authors' notes and entries were not recorded. Page 12 table lists the location as \"Southeastern North Caro-lina\" (not recorded, NC only).\nThis record is one note (Sohl, p. A68 = PDF page 74) in Bulletin 1422-A, a multi-author volume; config/catalog_scope.json has no entry for it, so the packets hold the whole volume. Only pages belonging to this record were recorded: the note (p. 74), the summary-table and list entries citing \"Sohl, this report, p. A68\" (pp. 12-13, 49) and the references the note cites (pp. 82, 84, 88). Other authors' notes and entries were not recorded. Type locality, outcrop thickness and Moore County mapping are in North Carolina; recorded only as the unit definition the note reinstates for North and South Carolina.",
  "files": [
   {
    "url": "https://pubs.usgs.gov/bul/1422a/report.pdf",
@@ -69,14 +109,14 @@
   }
  ],
  "summary": {
-  "stored": 5,
+  "stored": 23,
   "quote_match": {
-   "exact": 5
+   "exact": 23
   },
   "verification": {
-   "agree": 1
+   "agree": 3
   },
-  "inferred": 1
+  "inferred": 4
  },
  "ingests": [
   {
@@ -93,6 +133,26 @@
    "quote_not_found": 0,
    "wrong_page": 0,
    "agree": 1,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 0,
+   "image_not_verified": 0,
+   "review_items": 0
+  },
+  {
+   "at": "2026-12-02T12:07:35+00:00",
+   "packets": [
+    "packet-02"
+   ],
+   "reader": "Claude, scheduled Claude Code session 2026-12-02",
+   "values": 18,
+   "stored": 18,
+   "exact": 18,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 2,
    "disagree": 0,
    "unclear": 0,
    "image": 0,
@@ -178,12 +238,279 @@
     "text_method": "pdf_text",
     "verification": null
    }
+  },
+  {
+   "name": {
+    "value": "Cape Fear Formation",
+    "source_id": "ngmdb:92687",
+    "page": 74,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "REINSTATEMENT OF THE NAME CAPE FEAR FORMATION",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "canonical": "Cape Fear",
+     "in_geolex": true,
+     "inferred": true
+    }
+   },
+   "rank": {
+    "value": "Formation",
+    "source_id": "ngmdb:92687",
+    "page": 74,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "The name Cape Fear Formation was first used by Stephenson in",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "age": {
+    "value": "pre-late Austinian",
+    "source_id": "ngmdb:92687",
+    "page": 74,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "consider the type Cape Fear as pre-late Austinian in age.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "no fossils of definitive age; generally assigned to the Early Cretaceous on indirect evidence"
+   },
+   "description": {
+    "value": "dominantly gray sandstones and interbedded mudstone that weather to a mottled red",
+    "source_id": "ngmdb:92687",
+    "page": 74,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "nantly of gray sandstones and interbedded mudstone that weather to",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "lithology": {
+    "value": "gray sandstones and interbedded mudstone",
+    "source_id": "ngmdb:92687",
+    "page": 74,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "nantly of gray sandstones and interbedded mudstone that weather to",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "thickness": {
+    "value": "300 feet (total thickness on the outcrop, estimated by Stephenson, 1907)",
+    "source_id": "ngmdb:92687",
+    "page": 74,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "on the outcrop to be 300 feet. It has been mapped as the lower part of",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "min_ft": 300.0,
+     "max_ft": 300.0,
+     "unit": "feet",
+     "approximate": false
+    }
+   },
+   "contacts": {
+    "value": "rests upon the Piedmont complex; overlain unconformably by the Black Creek Formation on the Cape Fear River; unconformably overlain by the Middendorf Formation in updip areas",
+    "source_id": "ngmdb:92687",
+    "page": 74,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "overlain by the Middendorf Formation. The Cape Fear Formation has",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "fossils": {
+    "value": "no fossils of definitive age",
+    "source_id": "ngmdb:92687",
+    "page": 74,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "yielded no fossils of definitive age but has generally been assigned to",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Middendorf Formation",
+    "source_id": "ngmdb:92687",
+    "page": 74,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Formation bears a leaf flora that has been correlated with the Black",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "canonical": "Middendorf",
+     "in_geolex": true,
+     "inferred": true
+    }
+   },
+   "rank": {
+    "value": "Formation",
+    "source_id": "ngmdb:92687",
+    "page": 74,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Formation bears a leaf flora that has been correlated with the Black",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "age": {
+    "value": "late Austinian-early Taylorian",
+    "source_id": "ngmdb:92687",
+    "page": 74,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Formation, suggesting a late Austinian-early Taylorian age. A",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "fossils": {
+    "value": "leaf flora correlated with the Black Creek Formation and a pollen flora correlated with the Magothy Formation",
+    "source_id": "ngmdb:92687",
+    "page": 74,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Formation bears a leaf flora that has been correlated with the Black",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "contacts": {
+    "value": "unconformably overlies the Cape Fear Formation in updip areas",
+    "source_id": "ngmdb:92687",
+    "page": 74,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "overlain by the Middendorf Formation. The Cape Fear Formation has",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  },
+  {
+   "name": {
+    "value": "Tuscaloosa Formation",
+    "source_id": "ngmdb:92687",
+    "page": 49,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Geographically restricted from North and South Carolina; its rocks now assigned to",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "canonical": "tuscaloosa",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "Geographically restricted from North and South Carolina; its rocks now assigned to Cape Fear Formation; Tuscaloosa usage remains good elsewhere",
+    "source_id": "ngmdb:92687",
+    "page": 49,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Geographically restricted from North and South Carolina; its rocks now assigned to",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "fossils": {
+    "value": "poorly known microfauna of Woodbinian to basal Austinian age reported from the \"Tuscaloosa\" of South Carolina (Siple and others, 1956); level may be Cape Fear or Middendorf",
+    "source_id": "ngmdb:92687",
+    "page": 74,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "been reported from the \"Tuscaloosa\" of South Carolina (Siple and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
   }
  ],
  "observations": [],
  "structures": [],
  "groundwater": [],
- "references": [],
+ "references": [
+  {
+   "citation": {
+    "value": "Conley, J. F., 1962, Geology and mineral resources of Moore County, North Carolina: North Carolina Div. Mineral Resources Bull. 76",
+    "source_id": "ngmdb:92687",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Conley, J. F., 1962, Geology and mineral resources of Moore County, North Carolina:",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Cooke, C. W., 1936, Geology of the Coastal Plain of South Carolina: U.S. Geol. Survey Bull. 867, 196 p.",
+    "source_id": "ngmdb:92687",
+    "page": 82,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Cooke, C. W., 1936, Geology of the Coastal Plain of South Carolina: U.S. Geol. Survey",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  }
+ ],
  "surfaces": [],
  "contours": [],
  "sections": [],
