@@ -656,7 +656,7 @@ def ingest(result_paths: list[Path], verify_path: Path | None = None, text_dir: 
         **({compact.SECTION: tables} if tables else {}),
     }
     out_dir.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
+    out_path.write_text(dumps(out))
 
     qpath = review_dir / "queue.json"
     old = (_load_json(qpath, "review queue") if qpath.exists() else {}).get("items", [])
@@ -684,6 +684,36 @@ def _table_sig(t: dict) -> tuple:
     cap = (t.get("source_table") or {}).get("value")
     first = t["rows"][0] if t.get("rows") else [None, ""]
     return cap, first[0], normalize(first[1] or "")
+
+
+def _one_line(x) -> bool:
+    """Written on one line by dumps: a stored value (with what it holds), or a list with no object inside that is
+    not a list of lists (a compact table's `rows` get one row per line)."""
+    if isinstance(x, dict):
+        return "source_id" in x and "extraction_method" in x and ("page" in x or "locator" in x)
+    return (not all(isinstance(v, list) for v in x)
+            and not any(isinstance(v, dict) or (isinstance(v, list) and not _one_line(v)) for v in x))
+
+
+def _layout(x, depth: int) -> str:
+    text = json.dumps(x, ensure_ascii=False, separators=(",", ":"))
+    if not isinstance(x, (dict, list)) or not x or len(text) <= LAYOUT_SHORT or _one_line(x):
+        return text
+    pad = "\n" + " " * (depth + 1)
+    if isinstance(x, dict):
+        body = ",".join(pad + json.dumps(k, ensure_ascii=False) + ":" + _layout(v, depth + 1) for k, v in x.items())
+        return "{" + body + "\n" + " " * depth + "}"
+    return "[" + ",".join(pad + _layout(v, depth + 1) for v in x) + "\n" + " " * depth + "]"
+
+
+LAYOUT_SHORT = 120  # containers up to this many characters stay on one line
+
+
+def dumps(doc: dict) -> str:
+    """The data/extracted file layout: plain JSON, one stored value per line (compact inside), records and sections
+    opened one field per line with a one-space indent per level; non-ASCII kept as text. Any JSON reader reads it;
+    it is about a quarter smaller than `indent=1` and still diffs value by value (extract/README.md)."""
+    return _layout(doc, 0) + "\n"
 
 
 def _is_stored(x) -> bool:
