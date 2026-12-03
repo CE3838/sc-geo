@@ -8,10 +8,11 @@
  "kind": "map",
  "schema_version": 1,
  "extracted_at": "2026-12-03T00:04:32+00:00",
- "updated_at": "2026-12-03T00:04:32+00:00",
+ "updated_at": "2026-12-03T00:05:01+00:00",
  "reader": "Claude, scheduled Claude Code session 2026-12-03",
  "packets": [
-  "packet-01"
+  "packet-01",
+  "packet-02"
  ],
  "blocks_done": [
   "1",
@@ -54,11 +55,33 @@
   "40",
   "41",
   "42",
-  "43"
+  "43",
+  "44",
+  "45",
+  "46",
+  "47",
+  "48",
+  "49",
+  "50",
+  "51",
+  "52",
+  "53",
+  "54",
+  "55",
+  "56",
+  "57",
+  "58",
+  "59",
+  "60",
+  "61",
+  "62",
+  "63",
+  "64",
+  "65"
  ],
  "blocks_total": 63,
- "complete": false,
- "notes": "South Carolina only: North Carolina, Georgia, Virginia and foreign deposits left out. Brewer mine geochemical analyses (Table 1 Brewer row, Tables 2-4: rock chemistry and spectrographic analyses of drill-core chips) are not water or rock (engineering) tests and have no schema home; left out. Figure 5 map face and Table 4 column layout garbled. Hole 1 interval top/bottom depths not stated.",
+ "complete": true,
+ "notes": "South Carolina only: North Carolina, Georgia, Virginia and foreign deposits left out. Brewer mine geochemical analyses (Table 1 Brewer row, Tables 2-4: rock chemistry and spectrographic analyses of drill-core chips) are not water or rock (engineering) tests and have no schema home; left out. Figure 5 map face and Table 4 column layout garbled. Hole 1 interval top/bottom depths not stated.\nSouth Carolina only: Pilot Mountain, Fox/Iron Mountain, Ramseur area, Moore County and other North Carolina deposits, and Table 5 (North Carolina soil samples) left out. References: South Carolina-relevant entries only; North Carolina, foreign and general references skipped.",
  "files": [
   {
    "url": "https://pubs.usgs.gov/bul/1562/report.pdf",
@@ -69,14 +92,14 @@
   }
  ],
  "summary": {
-  "stored": 52,
+  "stored": 76,
   "quote_match": {
-   "exact": 52
+   "exact": 76
   },
   "verification": {
-   "agree": 7
+   "agree": 10
   },
-  "inferred": 6
+  "inferred": 7
  },
  "ingests": [
   {
@@ -93,6 +116,26 @@
    "quote_not_found": 0,
    "wrong_page": 0,
    "agree": 7,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 0,
+   "image_not_verified": 0,
+   "review_items": 0
+  },
+  {
+   "at": "2026-12-03T00:05:01+00:00",
+   "packets": [
+    "packet-02"
+   ],
+   "reader": "Claude, scheduled Claude Code session 2026-12-03",
+   "values": 24,
+   "stored": 24,
+   "exact": 24,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 3,
    "disagree": 0,
    "unclear": 0,
    "image": 0,
@@ -890,11 +933,374 @@
     "text_method": "pdf_text",
     "verification": null
    }
+  },
+  {
+   "kind": "other",
+   "label": {
+    "value": "Brewer deposit",
+    "source_id": "ngmdb:21799",
+    "page": 57,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Pilot Mountain deposits suggest that these two systems formed under",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "Brewer mine, Chesterfield County, S.C.",
+    "source_id": "ngmdb:21799",
+    "page": 57,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "occur in small amounts at the Brewer deposit.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "county given in packet 1"
+   },
+   "intervals": [
+    {
+     "description": {
+      "value": "formed at relatively low pressures (less than 2 kilobars) and temperatures ranging 300 to 400°C; kyanite present only as local concentrations",
+      "source_id": "ngmdb:21799",
+      "page": 57,
+      "extraction_method": "llm",
+      "confidence": 0.722,
+      "inferred": false,
+      "locator": null,
+      "quote": "formation at relatively low pressures--less than 2 kilobars--and",
+      "quote_match": "exact",
+      "text_method": "pdf_text",
+      "verification": null
+     }
+    },
+    {
+     "description": {
+      "value": "may represent a somewhat deeper level of erosion into the system; has the greatest amount of copper, molybdenum, and tin",
+      "source_id": "ngmdb:21799",
+      "page": 59,
+      "extraction_method": "llm",
+      "confidence": 0.722,
+      "inferred": false,
+      "locator": null,
+      "quote": "of erosion into the system; it also has the greatest amount of copper,",
+      "quote_match": "exact",
+      "text_method": "pdf_text",
+      "verification": null
+     }
+    }
+   ]
   }
  ],
  "structures": [],
  "groundwater": [],
- "references": [],
+ "references": [
+  {
+   "citation": {
+    "value": "Bell, Henry, III, Marvin, R. F., and Mehnert, H. H., 1972, Potassium-argon ages from ages of hydrothermal alteration in South Carolina: U.S. Geological Survey Professional Paper 800-D, p. D117-D121",
+    "source_id": "ngmdb:21799",
+    "page": 59,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Bell, Henry, III, Marvin, R. F., and Mehnert, H. H., 1972, Potassium-argon ages from",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  },
+  {
+   "citation": {
+    "value": "Bell, Henry, III, and Popenoe, P., 1976, Gravity studies in the Carolina slate belt near the Haile and Brewer mines, northcentral South Carolina: U.S. Geological Survey Journal of Research, v. 4, p. 667-682",
+    "source_id": "ngmdb:21799",
+    "page": 59,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Bell, Henry, III, and Popenoe, P., 1976, Gravity studies in the Carolina slate belt near",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Bell, Henry, III, Carpenter, R. H., and Feiss, P. G., 1980, Volcanogenic ore deposits of the Carolina slate belt",
+    "source_id": "ngmdb:21799",
+    "page": 60,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Bell, Henry, III, and Carpenter, R. H., and Feiss, P. G., 1980, Volcanogenic ore deposits",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Butler, J. R., 1979, The Carolina slate belt in North Carolina and northeastern South Carolina: a review: GSA Abstracts with Programs, v. 11, no. 4",
+    "source_id": "ngmdb:21799",
+    "page": 60,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Butler, J. R.,1979, The Carolina slate belt in North Carolina and northeastern South",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Carpenter, R. H. and Allard, G. O., 1980a, Volcanogenic mineralization near Lincolnton, Georgia, and McCormick, South Carolina",
+    "source_id": "ngmdb:21799",
+    "page": 60,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Carpenter, R. H. and Allard, G. 0., 1980a, Volcanogenic mineralization   near",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Carpenter, R. H. and Allard, G. O., 1980b, Mineralization, alteration, and volcanism in the Lincolnton-McCormick district, Georgia and South Carolina",
+    "source_id": "ngmdb:21799",
+    "page": 60,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "---1980b, Mineralization, alteration, and volcanism in the Lincolnton-McCormick",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Cherrywell, C. H., and Butler, R. J., 1984, Geology of the Brewer gold mine, Chesterfield County, South Carolina (abs.)",
+    "source_id": "ngmdb:21799",
+    "page": 60,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Cherrywell, C. H., and Butler, R. J., 1984, Geology of the Brewer gold mine, Chester-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Espenshade, G. H., and Potter, D. B., 1960, Kyanite, sillimanite, and andalusite deposits of the Southeastern States: U.S. Geological Survey Prof. Paper 336",
+    "source_id": "ngmdb:21799",
+    "page": 61,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Espenshade, G. H., and Potter, D. B., 1960, Kyanite, sillimanite, and andalusite",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Goldsmith, Richard, Milton, D. J., and Horton, J. W., Jr., 1982, Simplified preliminary geologic map of the Charlotte 1°X2° quadrangle, North Carolina and South Carolina: U.S. Geological Survey Open-File Report OF 82-0056",
+    "source_id": "ngmdb:21799",
+    "page": 61,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Goldsmith, Richard, Milton, D. J., and Horton, J. W.,Jr.,1982, Simplified preliminary",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Lieber, O. M., 1856, Report on the survey of South Carolina: 1st annual report",
+    "source_id": "ngmdb:21799",
+    "page": 62,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Lieber, 0. M., 1856, Report on the survey of South Carolina: 1st annual report,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Lieber, O. M., 1858, Report on the survey of South Carolina: 2nd annual report",
+    "source_id": "ngmdb:21799",
+    "page": 62,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "---1858, Report on the survey of South Carolina: 2nd annual report, Columbia,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  },
+  {
+   "citation": {
+    "value": "McCauley, C. K., and Butler, J. R., 1966, Gold resources of South Carolina: South Carolina Division Geology Bulletin 32",
+    "source_id": "ngmdb:21799",
+    "page": 62,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "McCauley, C. K., and Butler, J. R., 1966, Gold resources of South Carolina: South",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Minard, J. P., 1971, Gold occurrences near Jefferson, South Carolina: U.S. Geological Survey Bull. 1334",
+    "source_id": "ngmdb:21799",
+    "page": 62,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Minard, J.P., 1971, Gold occurrences near Jefferson, South Carolina: U.S. Geological",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Nystrom, P. G., Jr., 1972, Geology of the Catarrh NW Quadrangle: M.S. thesis, Univ. South Carolina",
+    "source_id": "ngmdb:21799",
+    "page": 63,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Nystrom, P. G., Jr., 1972, Geology ofthe Catarrh NW Quadrangle: Thesis submitted",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Pardee, J. T., Glass, J. J., and Stevens, R. E., 1937, Massive low fluorine topaz from the Brewer Mine, South Carolina: American Mineralogist, v. 22",
+    "source_id": "ngmdb:21799",
+    "page": 63,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Pardee, J. T., Glass, J. J ., and Stevens, R. E., 1937, Massive low flo urine topaz from",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Peyton, A. L., and Lynch, V. J., 1953, Investigation of the Brewer topaz deposit, Chesterfield County, South Carolina: U.S. Bureau of Mines Report of Investigations 4992",
+    "source_id": "ngmdb:21799",
+    "page": 63,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Peyton, A. L., and Lynch, V. J., 1953, Investigation of the Brewer topaz deposit,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Samson, S. L., Secor, D. T., Jr., Snoke, A. W., and Palmer, A. R., 1982, Geological implications of recently discovered Middle Cambrian trilobites in the Carolina slate belt",
+    "source_id": "ngmdb:21799",
+    "page": 63,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Samson, S. L., Secor , D. T., Jr., Snoke, A. W., and Palmer, A. R., 1982, Geological",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Secor, D. T., Jr., Samson, S. L., Snoke, A. W., and Palmer, A. R., 1983, Confirmation of the Carolina slate belt as an exotic terrane: Science, v. 221",
+    "source_id": "ngmdb:21799",
+    "page": 63,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Secor, D. T., Jr., Samson, S. L., Snoke, A. W., and Palmer, A. R., 1983, Confirmation of",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Tuomey, Michael, 1848, Report on the geology of South Carolina",
+    "source_id": "ngmdb:21799",
+    "page": 64,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Tuomey, Michael, 1848, Report on the geology of South Carolina: Columbia, S. (j., A. S.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Whitney, J. A., Paris, T. A., Carpenter, R. H., and Hartley, M. E., III, 1978, Volcanic evolution of the southern slate belt of Georgia and South Carolina: a primitive oceanic island arc: Journal Geology, v. 86",
+    "source_id": "ngmdb:21799",
+    "page": 64,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Whitney, J. A., Paris, T. A., Carpenter, R. H., and Hartley, M. E., III, 1978, Volcanic",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  }
+ ],
  "surfaces": [],
  "contours": [],
  "sections": [],
