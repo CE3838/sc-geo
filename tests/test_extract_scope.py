@@ -63,3 +63,38 @@ def test_professional_paper_1300_wilderness_chapters_are_scoped():
     url = "https://pubs.usgs.gov/pp/1300/report.pdf"
     assert scopes["ngmdb:76127"]["url"] == url and scopes["ngmdb:76127"]["pdf_pages"] == [386, 388]
     assert scopes["ngmdb:76128"]["url"] == url and scopes["ngmdb:76128"]["pdf_pages"] == [389, 391]
+
+
+def _rec(rid, title="A paper", series=None, citation="", online=True, pdf=(), series_key=None):
+    return {"id": rid, "title": title, "series": series, "series_key": series_key, "citation": citation,
+            "availability": {"online": online, "pdf": list(pdf)}}
+
+
+def test_unscoped_chapters_flags_parts_of_volumes():
+    catalog = [
+        _rec("a", title="Kaolin clays [chapter 2]", series="Bulletin 901"),
+        _rec("b", series="Bulletin 1422-A", citation="X: U.S. Geological Survey Bulletin 1422-A [p. A68]."),
+        _rec("c", series="Professional Paper 1410-B"),  # chapter letter alone: own PDF in modern series
+        _rec("d", series="Miscellaneous Field Studies Map MF-1287-A"),  # map sheet letters are not chapters
+        _rec("e", series_key="USGS B-1529-H"), _rec("f", series_key="USGS B-1529-H"),
+        _rec("g", pdf=["https://x/v.pdf"]), _rec("h", pdf=["https://x/v.pdf"]),
+        _rec("i", title="Offline [chapter 3]", online=False),  # nothing to read
+        _rec("j", title="Scoped [chapter 4]"),
+        _rec("k", title="A plain report", series="Bulletin 12"),
+    ]
+    found = dict(scope.unscoped_chapters(catalog, {"j": {"pdf_pages": [1, 2]}}))
+    assert set(found) == {"a", "b", "e", "f", "g", "h"}
+    assert "title says chapter" in found["a"]
+    assert any(r.startswith("page range in citation") for r in found["b"])
+    assert "chapter letter in series" in found["b"]
+    assert any(r.startswith("volume shared by 2 records") for r in found["e"])
+    assert any(r.startswith("PDF shared by 2 records") for r in found["g"])
+
+
+def test_unscoped_chapters_cli(capsys):
+    assert scope.main(["--unscoped"]) == 0
+    out = capsys.readouterr().out
+    listed = [line.split()[0] for line in out.splitlines() if line.startswith("ngmdb:")]
+    assert listed, out
+    for rid in scope.load():
+        assert rid not in out
