@@ -29,7 +29,7 @@ extract/ingest.py   validate, check every quote on its page, normalize,
 | `schema.json`, `schema.py` | What one document's extraction contains; standard-library validator |
 | `patterns.py` | Deterministic normalizers used after the model: Munsell, lengths to feet, signed elevations, vertical datums, USCS, SPT N, strike/dip, ages to Ma, unit names to Geolex |
 | `ingest.py` | `python -m extract.ingest result.json [--verify verify.json]` |
-| `renormalize.py` | `python -m extract.renormalize [--write]`: recompute normalized fields of committed files (dry run by default) |
+| `renormalize.py` | `python -m extract.renormalize [--write]`: recompute normalized fields of committed files (dry run by default); `--reformat [--write]` only rewrites files into the current layout |
 | `labtests.py` | Water-test parameter names and rock-test types (normalized only when unambiguous, flagged inferred), values with qualifiers, and the review checks for test values (missing units, a "\|" read as a digit, unread values) |
 | `reread.py` | `python -m extract.reread <ID> --pages 1`: re-read chosen pages of a document already read, from `.cache` only; `--next` hands out the re-read queue, `--queue` rebuilds it |
 | `next_batch.py` | `python -m extract.next_batch --n 5`: next pending documents, building text and packets on the fly |
@@ -46,6 +46,12 @@ Where things live:
 - `.checkpoints/pdfs/`, `.checkpoints/extract/`: per-document progress.
 - `data/extracted/<id>.json`: stored values (committed). Each value is short:
   the value, its page, a quote of at most 400 characters, and provenance.
+  Layout (`ingest.dumps`): plain JSON with one stored value per line, compact
+  inside, and records opened one field per line; about a quarter smaller than
+  the earlier `indent=1` layout, which tests still accept until
+  `python -m extract.renormalize --reformat --write` has rewritten a file
+  (whitespace only; the parsed data must be identical). Each file stays under
+  5 MB (`tests/test_extract_data.py`).
 - `data/review/queue.json`: values that need a person (committed).
 - `data/review/reread_queue.json`: pages of documents already read that need a
   re-read, with the reason and status (committed; see Re-reads below).
