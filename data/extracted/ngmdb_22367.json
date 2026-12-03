@@ -8,10 +8,11 @@
  "kind": "map",
  "schema_version": 1,
  "extracted_at": "2026-12-03T11:58:46+00:00",
- "updated_at": "2026-12-03T11:58:46+00:00",
+ "updated_at": "2026-12-03T11:59:22+00:00",
  "reader": "Claude, scheduled Claude Code session 2026-12-03",
  "packets": [
-  "packet-01"
+  "packet-01",
+  "packet-02"
  ],
  "blocks_done": [
   "1",
@@ -44,11 +45,18 @@
   "30",
   "31",
   "32",
-  "33"
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38",
+  "39",
+  "40"
  ],
  "blocks_total": 38,
- "complete": false,
- "notes": "South Carolina only: Georgia and North Carolina dunes, climate, vegetation and dating localities left out. Wind-rose data for Shaw AFB and Myrtle Beach AFB (Figure 7A/7B) are meteorological, garbled in OCR, not recorded. Table 1 particle-size results (weight percent per horizon, Jasper County dunes) are recorded as interval descriptions; they are grain-size analyses, not water or rock tests. Horizon \"All\" and \"Cl\" printed as OCR (likely A11, C1).",
+ "complete": true,
+ "notes": "South Carolina only: Georgia and North Carolina dunes, climate, vegetation and dating localities left out. Wind-rose data for Shaw AFB and Myrtle Beach AFB (Figure 7A/7B) are meteorological, garbled in OCR, not recorded. Table 1 particle-size results (weight percent per horizon, Jasper County dunes) are recorded as interval descriptions; they are grain-size analyses, not water or rock tests. Horizon \"All\" and \"Cl\" printed as OCR (likely A11, C1).\nSouth Carolina only: Alabama, Georgia and Florida pollen, faunal and archeological data and other-state references left out. Thom is printed \"Thorn\" by OCR in the reference list.",
  "files": [
   {
    "url": "https://pubs.usgs.gov/bul/2069/report.pdf",
@@ -59,12 +67,12 @@
   }
  ],
  "summary": {
-  "stored": 49,
+  "stored": 62,
   "quote_match": {
-   "exact": 49
+   "exact": 62
   },
   "verification": {
-   "agree": 29
+   "agree": 31
   },
   "inferred": 13
  },
@@ -83,6 +91,26 @@
    "quote_not_found": 0,
    "wrong_page": 0,
    "agree": 29,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 0,
+   "image_not_verified": 0,
+   "review_items": 0
+  },
+  {
+   "at": "2026-12-03T11:59:22+00:00",
+   "packets": [
+    "packet-02"
+   ],
+   "reader": "Claude, scheduled Claude Code session 2026-12-03",
+   "values": 13,
+   "stored": 13,
+   "exact": 13,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 2,
    "disagree": 0,
    "unclear": 0,
    "image": 0,
@@ -204,6 +232,101 @@
     "inferred": false,
     "locator": null,
     "quote": "of remnant channels on the lowest terrace and that another",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "inland dunes (eolian sand)",
+    "source_id": "ngmdb:22367",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Two sets of",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "two sets of dunes are present along the Great Pee Dee River in South Carolina",
+    "source_id": "ngmdb:22367",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "dunes also are present along the Great Pee Dee River in",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "depositional_environment": {
+    "value": "formed by strong, recurrent or persistent winds from the southwest in the Coastal Plain of the Carolinas",
+    "source_id": "ngmdb:22367",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "and from the southwest in the Coastal Plain of the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "age": {
+    "value": "dune formation had ceased by some time between 5 ka and 3 ka",
+    "source_id": "ngmdb:22367",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "dence suggests that, by some time between 5 ka and 3 ka,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "older (middle Wisconsinan) terraces along the Little Pee Dee River",
+    "source_id": "ngmdb:22367",
+    "page": 34,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Wisconsinan) terraces along the Little Pee Dee River",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "age": {
+    "value": "middle Wisconsinan",
+    "source_id": "ngmdb:22367",
+    "page": 34,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "meandering, also has been suggested for older (middle",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "depositional_environment": {
+    "value": "change in river pattern from braided to meandering (Thom, 1967, 1970)",
+    "source_id": "ngmdb:22367",
+    "page": 34,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "3 ka. A similar change in river pattern, from braided to",
     "quote_match": "exact",
     "text_method": "pdf_text",
     "verification": null
@@ -944,7 +1067,98 @@
  ],
  "structures": [],
  "groundwater": [],
- "references": [],
+ "references": [
+  {
+   "citation": {
+    "value": "Bennet, C.S., Hayes, R.D., Gissendanner, J.W., and Herlong, H.E., 1984, Water resources data, South Carolina water year 1983: U.S. Geological Survey Water-Data Report SC-83-1",
+    "source_id": "ngmdb:22367",
+    "page": 36,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Bennet, C.S., Hayes, R.D., Gissendanner, J.W., and Herlong,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  },
+  {
+   "citation": {
+    "value": "Brooks, M.J., Stone, P.A., Colquhoun, D.J., Brown, J.G., and Steele, K.B., 1986, Geoarchaeological research in the coastal plain portion of the Savannah River valley: Geoarchaeology, v. 1, no. 3",
+    "source_id": "ngmdb:22367",
+    "page": 36,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Brooks, M.J., Stone, P.A., Colquhoun, D.J., Brown, J.G., and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Carver, R.E., and Brook, G.A., 1989, Late Pleistocene paleowind directions, Atlantic Coastal Plain, U.S.A.: Palaeogeography, Palaeoclimatology, Palaeoecology, v. 74",
+    "source_id": "ngmdb:22367",
+    "page": 36,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Carver, R.E., and Brook, G.A., 1989, Late Pleistocene paleowind",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Dudley, T.A., 1978, Soil survey of Dillon County, South Carolina: U.S. Department of Agriculture, Soil Conservation Service",
+    "source_id": "ngmdb:22367",
+    "page": 36,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Dudley, T.A., 1978, Soil survey of Dillon County, South Caro-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Thom, B.G., 1967, Coastal and fluvial landforms, Horry and Marion Counties, South Carolina: Louisiana State University Press, Coastal Studies Series 19",
+    "source_id": "ngmdb:22367",
+    "page": 38,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Thorn, B. G. , 1967, Coastal and fluvial landforms, Horry and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Thom, B.G., 1970, Carolina bays in Horry and Marion Counties, South Carolina: Geological Society of America Bulletin, v. 81, p. 783-814",
+    "source_id": "ngmdb:22367",
+    "page": 38,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "---1970, Carolina bays in Horry and Marion Counties, South",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  }
+ ],
  "surfaces": [],
  "contours": [],
  "sections": [],
