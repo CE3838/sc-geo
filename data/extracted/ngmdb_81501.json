@@ -8,10 +8,11 @@
  "kind": "publication",
  "schema_version": 1,
  "extracted_at": "2026-12-05T11:59:10+00:00",
- "updated_at": "2026-12-05T11:59:14+00:00",
+ "updated_at": "2026-12-05T11:59:19+00:00",
  "reader": "Claude, scheduled Claude Code session 2026-12-05",
  "packets": [
-  "packet-01"
+  "packet-01",
+  "packet-02"
  ],
  "blocks_done": [
   "1",
@@ -52,11 +53,18 @@
   "37",
   "38",
   "39",
-  "40"
+  "40",
+  "41",
+  "42",
+  "43",
+  "44",
+  "45",
+  "46",
+  "47"
  ],
  "blocks_total": 46,
- "complete": false,
- "notes": "Standalone USGS open-file report (not a chapter of a volume); all 47 PDF pages are this record. Content is microfossil occurrence charts for 15 SC boreholes. Recorded: Table 1 boreholes (location, elevation, total depth, year) and, as intervals, only zone labels printed on the same text line as a sample depth (inferred). Table 1 latitude/longitude are printed as decimals under \"Degrees\" but read as packed degrees.minutes-seconds; flagged inferred. Elevation datum not stated. Left out: per-sample taxon presence (X/./?) and abundance/preservation codes; zone and age columns that print separately from the depth column (pairing depends on layout; counts do not always match, e.g. figs 6, 10, 12, 14, 17, 40/41); garbled age rows of pollen charts (figs 7, 15, 18, 24, 26, 28) and dinocyst series rows; samples marked contaminated; the stray template reference \"Reference, 2000, National water quality inventory\"; non-SC references (Drugg 1967, Edwards 1980, 1984, 1989, Kurita and McIntyre 1995, Morgenroth 1966). Fig 2 (Paleocene nomenclature) and Fig 1 (index map) are images with captions only. DOR-37 dinocyst and pollen depths are sampling depths; the figures say add 5 ft for log depths. No water or rock tests. SUBSURFACE: per-sample calcareous nannofossil zones and pollen/dinocyst ages for most samples are in separate figure columns that cannot be paired reliably from the text layer.",
+ "complete": true,
+ "notes": "Standalone USGS open-file report (not a chapter of a volume); all 47 PDF pages are this record. Content is microfossil occurrence charts for 15 SC boreholes. Recorded: Table 1 boreholes (location, elevation, total depth, year) and, as intervals, only zone labels printed on the same text line as a sample depth (inferred). Table 1 latitude/longitude are printed as decimals under \"Degrees\" but read as packed degrees.minutes-seconds; flagged inferred. Elevation datum not stated. Left out: per-sample taxon presence (X/./?) and abundance/preservation codes; zone and age columns that print separately from the depth column (pairing depends on layout; counts do not always match, e.g. figs 6, 10, 12, 14, 17, 40/41); garbled age rows of pollen charts (figs 7, 15, 18, 24, 26, 28) and dinocyst series rows; samples marked contaminated; the stray template reference \"Reference, 2000, National water quality inventory\"; non-SC references (Drugg 1967, Edwards 1980, 1984, 1989, Kurita and McIntyre 1995, Morgenroth 1966). Fig 2 (Paleocene nomenclature) and Fig 1 (index map) are images with captions only. DOR-37 dinocyst and pollen depths are sampling depths; the figures say add 5 ft for log depths. No water or rock tests. SUBSURFACE: per-sample calcareous nannofossil zones and pollen/dinocyst ages for most samples are in separate figure columns that cannot be paired reliably from the text layer.\nPages 41-47 of the standalone report: end of Fig 22 (JAS-426) and Figs 23-28 (LEX-844, ORG-393, ORG-430). JAS-426 borehole details are in Table 1 (packet-01). Recorded only the zone label printed on the same line as a sample depth (1000 ft, lower NP 5; inferred) and the Rhems Formation age note. Left out: taxon presence charts, abundance/preservation codes, zone column printed apart from depths, samples marked contaminated, and the multi-line age rows of the pollen charts (Figs 24, 26, 28), whose pairing with sample columns is garbled. No water or rock tests. SUBSURFACE: per-sample zones/ages for JAS-426, LEX-844, ORG-393 and ORG-430 printed in figure columns that cannot be paired reliably from the text layer.",
  "files": [
   {
    "url": "https://pubs.usgs.gov/of/2006/1353/ofr2006-1353.pdf",
@@ -67,14 +75,14 @@
   }
  ],
  "summary": {
-  "stored": 184,
+  "stored": 192,
   "quote_match": {
-   "exact": 184
+   "exact": 192
   },
   "verification": {
-   "agree": 173
+   "agree": 178
   },
-  "inferred": 81
+  "inferred": 85
  },
  "ingests": [
   {
@@ -111,6 +119,26 @@
    "quote_not_found": 0,
    "wrong_page": 0,
    "agree": 173,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 0,
+   "image_not_verified": 0,
+   "review_items": 0
+  },
+  {
+   "at": "2026-12-05T11:59:19+00:00",
+   "packets": [
+    "packet-02"
+   ],
+   "reader": "Claude, scheduled Claude Code session 2026-12-05",
+   "values": 8,
+   "stored": 8,
+   "exact": 8,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 5,
    "disagree": 0,
    "unclear": 0,
    "image": 0,
@@ -4289,6 +4317,53 @@
      "source": "International Chronostratigraphic Chart v2023/09"
     }
    }
+  },
+  {
+   "name": {
+    "value": "Rhems Formation",
+    "source_id": "ngmdb:81501",
+    "page": 45,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "The Rhems Formation is mainly or entirely Danian in age.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "canonical": "Rhems",
+     "in_geolex": true,
+     "inferred": true
+    }
+   },
+   "rank": {
+    "value": "Formation",
+    "source_id": "ngmdb:81501",
+    "page": 45,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "The Rhems Formation is mainly or entirely Danian in age.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "rank from the unit name"
+   },
+   "age": {
+    "value": "mainly or entirely Danian",
+    "source_id": "ngmdb:81501",
+    "page": 45,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "The Rhems Formation is mainly or entirely Danian in age.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
   }
  ],
  "observations": [
@@ -8076,6 +8151,97 @@
     "table": true,
     "note": "Year column of Table 1 (year drilled, not labelled further)"
    }
+  },
+  {
+   "kind": "boring",
+   "label": {
+    "value": "JAS-426",
+    "source_id": "ngmdb:81501",
+    "page": 41,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "DNR/DOE C-15 borehole (JAS-426), Jasper County, South Carolina.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "sidewall-core samples (Figure 22)"
+   },
+   "depth_reference": {
+    "value": "land surface",
+    "source_id": "ngmdb:81501",
+    "page": 41,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "Depth (Ft)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "note": "sample depths given as Depth (Ft); taken as depth below land surface"
+   },
+   "intervals": [
+    {
+     "top": {
+      "value": "1000 ft",
+      "source_id": "ngmdb:81501",
+      "page": 41,
+      "extraction_method": "llm",
+      "confidence": 0.85,
+      "inferred": false,
+      "locator": null,
+      "quote": "1000 lower NP 5",
+      "quote_match": "exact",
+      "text_method": "pdf_text",
+      "verification": "agree",
+      "table": true,
+      "normalized": {
+       "min_ft": 1000.0,
+       "max_ft": 1000.0,
+       "unit": "ft",
+       "approximate": false
+      }
+     },
+     "bottom": {
+      "value": "1000 ft",
+      "source_id": "ngmdb:81501",
+      "page": 41,
+      "extraction_method": "llm",
+      "confidence": 0.68,
+      "inferred": true,
+      "locator": null,
+      "quote": "1000 lower NP 5",
+      "quote_match": "exact",
+      "text_method": "pdf_text",
+      "verification": "agree",
+      "table": true,
+      "note": "single sample depth; bottom = top",
+      "normalized": {
+       "min_ft": 1000.0,
+       "max_ft": 1000.0,
+       "unit": "ft",
+       "approximate": false
+      }
+     },
+     "description": {
+      "value": "lower NP 5",
+      "source_id": "ngmdb:81501",
+      "page": 41,
+      "extraction_method": "llm",
+      "confidence": 0.68,
+      "inferred": true,
+      "locator": null,
+      "quote": "1000 lower NP 5",
+      "quote_match": "exact",
+      "text_method": "pdf_text",
+      "verification": "agree",
+      "table": true,
+      "note": "Calcareous nannofossil zone (or age) label printed on the same line as the sample depth in the figure depth column; read as that sample's zone"
+     }
+    }
+   ]
   }
  ],
  "structures": [],
