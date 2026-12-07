@@ -1,13 +1,13 @@
 {
  "about": "Documents already read whose chosen pages need a re-read (python -m extract.reread; see extract/SESSION.md).",
- "count": 52,
- "pending": 16,
+ "count": 55,
+ "pending": 18,
  "by_reason": {
-  "subsurface_fields": 9,
+  "subsurface_fields": 11,
   "first_read_skimmed_unit_headings_only_fu": 1,
   "first_read_skimmed_formation_headings_on": 1,
   "image_pages": 10,
-  "map_faces_and_remaining_sections": 1,
+  "gaffney_sections_and_map_faces": 1,
   "section_boundaries_and_contour_labels": 1,
   "plate_1_sections_and_thickness_labels": 1,
   "rock_tests": 1,
@@ -16,6 +16,7 @@
   "logs": 2,
   "map_face": 4,
   "map_face_drill_holes_unit_symbols_and_cr": 1,
+  "map_faces_and_remaining_sections": 1,
   "structure_sections_and_plate_map_faces_n": 1,
   "section_boundaries_contour_values_and_ga": 1,
   "plate_contour_values_and_plate_1_cross_s": 1,
@@ -464,7 +465,7 @@
    "status": "pending"
   },
   {
-   "id": "ngmdb:2428:map_faces_and_remaining_sections:p40-47",
+   "id": "ngmdb:2428:gaffney_sections_and_map_faces:p40-47",
    "source_id": "ngmdb:2428",
    "pages": [
     40,
@@ -476,11 +477,11 @@
     46,
     47
    ],
-   "reason": "map_faces_and_remaining_sections",
-   "detail": "page 46: units along and faults of structure sections B-B', C-C', D-D'; page 42: Gaffney structure sections (names, ends, units, faults); pages 40-42, 44-45: map-face unit labels, faults, mines and prospects; re-record all values of pages 40-47 (members/facies p40 and p44, section A-A' and names of B-D on p46)",
+   "reason": "gaffney_sections_and_map_faces",
+   "detail": "page 42: Gaffney structure sections A, B, C (names, ends, units along, faults); pages 40-42, 44-45: map-face unit labels and faults; B-B' small Cambrian label cluster on p46 if legible; re-record all values of pages 40-47",
    "origin": "manual",
    "ocr": false,
-   "added_at": "2026-12-07T00:04:15+00:00",
+   "added_at": "2026-12-07T11:59:38+00:00",
    "images": true,
    "status": "pending"
   },
@@ -679,6 +680,44 @@
    "ocr": false,
    "added_at": "2026-11-24T11:57:11+00:00",
    "images": false,
+   "status": "pending"
+  },
+  {
+   "id": "ngmdb:36659:subsurface_fields:p16-19",
+   "source_id": "ngmdb:36659",
+   "pages": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "reason": "subsurface_fields",
+   "detail": "SUBSURFACE: Figures 6-9 (pages 16-19) are predevelopment potentiometric-contour maps of the Floridan aquifer system and Tertiary sand aquifer, the Black Creek, Middendorf and Cape Fear aquifers (contour interval 50 feet, datum National Geodetic Vertical Datum of 1929); the map faces are garbled in the text layer and no contour labels are legible, so none are recorded.",
+   "origin": "notes",
+   "ocr": false,
+   "images": true,
+   "added_at": "2026-12-07T11:59:38+00:00",
+   "status": "pending"
+  },
+  {
+   "id": "ngmdb:36659:subsurface_fields:p44-47,60-63",
+   "source_id": "ngmdb:36659",
+   "pages": [
+    44,
+    45,
+    46,
+    47,
+    60,
+    61,
+    62,
+    63
+   ],
+   "reason": "subsurface_fields",
+   "detail": "SUBSURFACE: Figures 14-17 (pages 44-47, plates pages 60-63) show predevelopment potentiometric contours derived from field measurements and from model output, contour interval 50 feet, National Geodetic Vertical Datum of 1929; no legible field-derived contour labels.",
+   "origin": "notes",
+   "ocr": false,
+   "images": true,
+   "added_at": "2026-12-07T11:59:38+00:00",
    "status": "pending"
   },
   {
@@ -947,6 +986,28 @@
    "images": true,
    "status": "done",
    "done_at": "2026-12-06T12:05:06+00:00"
+  },
+  {
+   "id": "ngmdb:2428:map_faces_and_remaining_sections:p40-47",
+   "source_id": "ngmdb:2428",
+   "pages": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+   ],
+   "reason": "map_faces_and_remaining_sections",
+   "detail": "page 46: units along and faults of structure sections B-B', C-C', D-D'; page 42: Gaffney structure sections (names, ends, units, faults); pages 40-42, 44-45: map-face unit labels, faults, mines and prospects; re-record all values of pages 40-47 (members/facies p40 and p44, section A-A' and names of B-D on p46)",
+   "origin": "manual",
+   "ocr": false,
+   "added_at": "2026-12-07T00:04:15+00:00",
+   "images": true,
+   "status": "done",
+   "done_at": "2026-12-07T11:59:30+00:00"
   },
   {
    "id": "ngmdb:2428:structure_sections_and_plate_map_faces_n:p40-47",
