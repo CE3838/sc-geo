@@ -1,0 +1,427 @@
+{
+ "source_id": "ngmdb:93111",
+ "title": "Earthquakes in South Carolina and vicinity 1698-2009",
+ "citation": "Dart, R.L., Talwani, Pradeep, and Stevenson, Donald, 2010, Earthquakes in South Carolina and vicinity 1698-2009: U.S. Geological Survey Open-File Report OF-2010-1059, map scale 1:1,100,000.",
+ "year": 2010,
+ "scale": 1100000,
+ "publisher": "U.S. Geological Survey",
+ "kind": "publication",
+ "schema_version": 1,
+ "extracted_at": "2026-12-07T00:00:01+00:00",
+ "updated_at": "2026-12-07T00:00:01+00:00",
+ "reader": "Claude, scheduled Claude Code session 2026-12-06",
+ "packets": [
+  "packet-01"
+ ],
+ "blocks_done": [
+  "1"
+ ],
+ "blocks_total": 1,
+ "complete": true,
+ "notes": "Packet 1 (page 1, the single map sheet). Scope: whole sheet, one map, not a multi-paper volume. Recorded: the Middleton Place-Summerville seismic zone and the three faults the text associates with it (Sawmill Branch, Woodstock, Ashley River), the South Carolina liquefaction-feature zone, the Ten Mile Hill sand blow crater, and South Carolina references. Not recorded (no schema field): the table of notable earthquakes of magnitude > 4.0 (year, date, lat/long, magnitude, catalog), the text history of notable earthquakes and intensities, the MPSSZ largest event (magnitude 3.1 at 10.3 km depth), the seismic hazard (PGA %g) bands, which are computed probabilistic values, seismic network history, and Monticello Reservoir induced seismicity (shallow, less than 2.5 km, magnitude less than 2.5). The map faces (epicenters, seismic stations, isoseismal circles) are scattered place names in the text layer and are not recorded. The text states that no known seismogenic faults have been mapped at the ground surface within the State. References skipped as not South Carolina geology: Dart and Hansen 2008 (Ohio), Tarr and Wheeler 2006 (Virginia), Engdahl 1988, ESRI 1993, Street and others 2002 (Kentucky).",
+ "files": [
+  {
+   "url": "https://pubs.usgs.gov/of/2010/1059/pdf/OF10-1059.pdf",
+   "via": "pubs_index",
+   "sha256": "62afa19de0379373de8113702e7471ac2c32bce2d427b4681fdc487a194c4912",
+   "pages": 1,
+   "first_page": 1
+  }
+ ],
+ "summary": {
+  "stored": 24,
+  "quote_match": {
+   "exact": 24
+  },
+  "verification": {
+   "agree": 3
+  },
+  "inferred": 1
+ },
+ "ingests": [
+  {
+   "at": "2026-12-07T00:00:01+00:00",
+   "packets": [
+    "packet-01"
+   ],
+   "reader": "Claude, scheduled Claude Code session 2026-12-06",
+   "values": 24,
+   "stored": 24,
+   "exact": 24,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 3,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 0,
+   "image_not_verified": 0,
+   "review_items": 0
+  }
+ ],
+ "units": [],
+ "observations": [],
+ "structures": [
+  {
+   "kind": "other",
+   "name": {
+    "value": "Middleton Place-Summerville seismic zone (MPSSZ)",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "The Middleton Place-Summerville seismic zone (MPSSZ) is the most active (nonreservoir induced)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "the most active (nonreservoir induced) seismic source zone in the Coastal Plain; depth of earthquakes ranged between 3 and 11 km",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "The depth of earthquakes in MPSSZ ranged between 3 and 11 km.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "fault",
+   "name": {
+    "value": "Sawmill Branch fault",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "These events are associated with the N.30°W. oriented Sawmill Branch fault, based on their locations.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "N.30°W. oriented; MPSSZ events are associated with it, based on their locations",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "These events are associated with the N.30°W. oriented Sawmill Branch fault, based on their locations.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "Middleton Place-Summerville seismic zone",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "The Middleton Place-Summerville seismic zone (MPSSZ) is the most active (nonreservoir induced)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "'These events' refers to the MPSSZ earthquakes described in the preceding sentences"
+   }
+  },
+  {
+   "kind": "fault",
+   "name": {
+    "value": "Woodstock fault",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Events near Summerville are associated with the N.23°E. trending Woodstock fault. The Ashley River",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "N.23°E. trending; events near Summerville are associated with it",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Events near Summerville are associated with the N.23°E. trending Woodstock fault. The Ashley River",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "near Summerville",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Events near Summerville are associated with the N.23°E. trending Woodstock fault. The Ashley River",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "fault",
+   "name": {
+    "value": "Ashley River fault",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "N.23°E. trending Woodstock fault. The Ashley River",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "description": {
+    "value": "a third active fault in the area",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "fault is a third active fault in the area.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "other",
+   "name": {
+    "value": "Charleston, Bluffton, and Georgetown liquefaction features",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "named the Charleston, Bluffton, and Georgetown liquefaction features.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "along the Atlantic coast from Wilmington, N.C., to Savannah, Ga., approximately 50 km inland",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "N.C., to Savannah, Ga., approximately 50 km inland.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "zone of South Carolina liquefaction features, divided into three adjoining areas",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "The zone of South Carolina liquefaction features extends along the Atlantic coast from Wilmington,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "other",
+   "name": {
+    "value": "Sand blow crater on Ten Mile Hill",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Sand blow crater on Ten Mile Hill.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "Ten Mile Hill",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Sand blow crater on Ten Mile Hill.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "age": {
+    "value": "August 31, 1886",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "ton, South Carolina, earthquake of August 31, 1886.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "resulted from ground shaking associated with the Charleston, South Carolina, earthquake of August 31, 1886",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "The feature resulted from ground shaking associated with the Charles-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  }
+ ],
+ "groundwater": [],
+ "references": [
+  {
+   "citation": {
+    "value": "Bollinger, G.A., and Stover, C.W., 1976, List of intensities for the Charleston 1886, South Carolina earthquake: U.S. Geological Survey Open-File Report 76-66, 33 p.",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Bollinger, G.A., and Stover, C.W., 1976, List of intensities for the Charleston 1886, South Carolina",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "entry continues on following lines of the same column; en dashes written as hyphens"
+   }
+  },
+  {
+   "citation": {
+    "value": "Crone, A.J., and Wheeler, R.L., 2000, Data for Quaternary faults, liquefaction features, and possible tectonic features in the Central and Eastern United States, east of the Rocky Mountain front: U.S. Geological Survey Open-File Report 00-260, 332 p.",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Crone, A.J., and Wheeler, R.L., 2000, Data for Quaternary faults, liquefaction features, and possible",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "entry continues on following lines of the same column; en dashes written as hyphens"
+   }
+  },
+  {
+   "citation": {
+    "value": "Obermeier, S.F., Weems, R.E., and Jacobson, R.B. 1987, Earthquake-induced liquefaction features in the coastal South Carolina region: U.S. Geological Survey Open-File Report 87-504.",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Obermeier, S.F., Weems, R.E., and Jacobson, R.B. 1987, Earthquake-induced liquefaction features in",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "entry continues on following lines of the same column; en dashes written as hyphens"
+   }
+  },
+  {
+   "citation": {
+    "value": "von Hake, C.A., 1976, Earthquake history of South Carolina: U.S. Geological Survey Earthquake Information Bulletin, v. 8, no. 6, p. 34-38.",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "von Hake, C.A., 1976, Earthquake history of South Carolina: U.S. Geological Survey Earthquake In-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "entry continues on following lines of the same column; en dashes written as hyphens"
+   }
+  },
+  {
+   "citation": {
+    "value": "Stover, C.W., and Coffman, J.L., 1993, Seismicity of the United States earthquakes, 1568-1989 (Revised): U.S. Geologcal Survey Professional Paper 1527, p. 327-331.",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Stover, C.W., and Coffman, J.L., 1993, Seismicity of the United States earthquakes, 1568–1989 (Re-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "note": "entry continues on following lines of the same column; en dashes written as hyphens"
+   }
+  },
+  {
+   "citation": {
+    "value": "Wheeler, R.C., 2003, Tectonic summaries for web-served earthquake responses, southeastern North America: U.S. Geological Survey Open-File Report 03-343, 27 p.",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Wheeler, R.C., 2003, Tectonic summaries for web-served earthquake responses, southeastern North",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "note": "entry continues on following lines of the same column; en dashes written as hyphens"
+   }
+  },
+  {
+   "citation": {
+    "value": "Petersen, M.D., Frankel, A.D., Harmsen, S.C., Mueller, C.S., Haller, K.M., Wheeler, R.L., Wesson, R.L., Zeng, Yuehua, Boyd, O.S., Perkins, D.M., Luco, Nicolas, Field, E.H., Wills, C.J., and Rukstales, K.S., 2008, Documentation for the 2008 Update of the United States National Seismic Hazard Maps: U.S. Geological Survey Open-File Report 2008-1128, 61 p.",
+    "source_id": "ngmdb:93111",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Petersen, M.D., Frankel, A.D., Harmsen, S.C., Mueller, C.S., Haller, K.M., Wheeler, R.L., Wesson,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "entry continues on following lines of the same column; en dashes written as hyphens"
+   }
+  }
+ ],
+ "surfaces": [],
+ "contours": [],
+ "sections": [],
+ "water_tests": [],
+ "rock_tests": []
+}
