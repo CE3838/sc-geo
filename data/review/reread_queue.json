@@ -1,9 +1,9 @@
 {
  "about": "Documents already read whose chosen pages need a re-read (python -m extract.reread; see extract/SESSION.md).",
- "count": 55,
- "pending": 18,
+ "count": 57,
+ "pending": 19,
  "by_reason": {
-  "subsurface_fields": 11,
+  "subsurface_fields": 13,
   "first_read_skimmed_unit_headings_only_fu": 1,
   "first_read_skimmed_formation_headings_on": 1,
   "image_pages": 10,
@@ -12,7 +12,6 @@
   "plate_1_sections_and_thickness_labels": 1,
   "rock_tests": 1,
   "water_tests": 13,
-  "stratigraphic_column_cell_alignment_not_": 1,
   "logs": 2,
   "map_face": 4,
   "map_face_drill_holes_unit_symbols_and_cr": 1,
@@ -22,6 +21,7 @@
   "plate_contour_values_and_plate_1_cross_s": 1,
   "hole_label_32_129_vs_43_129_for_the_same": 1,
   "hole_label_43_129_vs_32_129_for_the_same": 1,
+  "stratigraphic_column_cell_alignment_not_": 1,
   "section_holes_on_b_b_c_c_f_f_h_h_and_con": 1
  },
  "items": [
@@ -669,20 +669,6 @@
    "status": "pending"
   },
   {
-   "id": "ngmdb:98103:stratigraphic_column_cell_alignment_not_:p1",
-   "source_id": "ngmdb:98103",
-   "pages": [
-    1
-   ],
-   "reason": "stratigraphic_column_cell_alignment_not_",
-   "detail": "page 1: assign Quaternary unit ages (Q1-Q6, ka) and epochs to each formation from the column image, and the Upper/Middle/Lower Coastal Plain subcolumn of each unit; re-record existing unit names",
-   "origin": "manual",
-   "ocr": false,
-   "added_at": "2026-11-24T11:57:11+00:00",
-   "images": false,
-   "status": "pending"
-  },
-  {
    "id": "ngmdb:36659:subsurface_fields:p16-19",
    "source_id": "ngmdb:36659",
    "pages": [
@@ -814,6 +800,51 @@
    "ocr": false,
    "images": true,
    "added_at": "2026-12-06T00:00:48+00:00",
+   "status": "pending"
+  },
+  {
+   "id": "ngmdb:82631:subsurface_fields:p14,22-25",
+   "source_id": "ngmdb:82631",
+   "pages": [
+    14,
+    22,
+    23,
+    24,
+    25
+   ],
+   "reason": "subsurface_fields",
+   "detail": "SUBSURFACE: Figure 2 (page 14) potentiometric contours of the Middendorf aquifer, November 2001 (contour interval 25 feet, NGVD 29); Figures 6A-6D (pages 22-25) estimated predevelopment potentiometric contours for the Floridan-Tertiary sand, Black Creek, Middendorf and Cape Fear aquifers (variable interval, NGVD 29). Labels are scattered on the map faces and cannot be tied to lines, so none are re",
+   "origin": "notes",
+   "ocr": false,
+   "images": true,
+   "added_at": "2026-12-08T00:03:23+00:00",
+   "status": "pending"
+  },
+  {
+   "id": "ngmdb:82631:subsurface_fields:p60-68,81-85",
+   "source_id": "ngmdb:82631",
+   "pages": [
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    81,
+    82,
+    83,
+    84,
+    85
+   ],
+   "reason": "subsurface_fields",
+   "detail": "SUBSURFACE: Figures 18A-18D and 20A-20D (pages 60-68) and Figures 25-29 (pages 81-85) are simulated potentiometric surfaces (NGVD 29), not observed contours, so no contours are recorded.",
+   "origin": "notes",
+   "ocr": false,
+   "images": true,
+   "added_at": "2026-12-08T00:03:23+00:00",
    "status": "pending"
   },
   {
@@ -1538,6 +1569,21 @@
    "images": false,
    "status": "done",
    "done_at": "2026-11-07T23:58:59+00:00"
+  },
+  {
+   "id": "ngmdb:98103:stratigraphic_column_cell_alignment_not_:p1",
+   "source_id": "ngmdb:98103",
+   "pages": [
+    1
+   ],
+   "reason": "stratigraphic_column_cell_alignment_not_",
+   "detail": "page 1: assign Quaternary unit ages (Q1-Q6, ka) and epochs to each formation from the column image, and the Upper/Middle/Lower Coastal Plain subcolumn of each unit; re-record existing unit names",
+   "origin": "manual",
+   "ocr": false,
+   "added_at": "2026-11-24T11:57:11+00:00",
+   "images": false,
+   "status": "done",
+   "done_at": "2026-12-08T00:03:16+00:00"
   },
   {
    "id": "ngmdb:98755:section_holes_on_b_b_c_c_f_f_h_h_and_con:p3-10",

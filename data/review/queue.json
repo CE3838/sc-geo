@@ -1,6 +1,6 @@
 {
  "about": "Extracted values that need a human look (see review/README.md).",
- "count": 700,
+ "count": 702,
  "items": [
   {
    "source_id": "ngmdb:27394",
@@ -8851,6 +8851,85 @@
     "pdf_sha256": "4e66baa8a91373c234b02f03331c7f3bc92dc21c36666f89cb9369d3b1194bd6",
     "unclear": true
    }
+  },
+  {
+   "source_id": "ngmdb:98103",
+   "path": "units[23].contacts",
+   "problem": "image_not_verified",
+   "value": "gradation (sawteeth) on both sides, with the Upper and Lower Coastal Plain units of the same row",
+   "page": 1,
+   "quote": "Ocala Limestone",
+   "added_at": "2026-12-08T00:03:14+00:00",
+   "image": {
+    "tile": "p1-250dpi-crop1290_270_1720_2400-r5c1",
+    "box": [
+     255,
+     535,
+     550,
+     745
+    ],
+    "dpi": 250,
+    "page_px_box": [
+     4734,
+     6323,
+     5029,
+     6533
+    ],
+    "pt_box": [
+     1363.39,
+     1821.02,
+     1448.35,
+     1881.5
+    ],
+    "pdf_sha256": "d61e11f297fa85c2418e03e30885264244049aa246f1bcbc70f0b32e698a43fd"
+   },
+   "verdict": "unclear",
+   "note": "p1 crop1290 r5c1: left sawtooth (x50-120) is at the Upper edge, but the right sawtooth (x1150-1215) is inside the pink Ocala box, about 180 px short of the Lower edge; the drawing does not settle that it joins the Lower Coastal Plain units.",
+   "verify": {
+    "verdict": "unclear",
+    "note": "p1 crop1290 r5c1: left sawtooth (x50-120) is at the Upper edge, but the right sawtooth (x1150-1215) is inside the pink Ocala box, about 180 px short of the Lower edge; the drawing does not settle that it joins the Lower Coastal Plain units."
+   },
+   "detail": "values read from an image are stored only after a verify pass re-views the tile and agrees"
+  },
+  {
+   "source_id": "ngmdb:98103",
+   "path": "units[47].contacts",
+   "problem": "image_not_verified",
+   "value": "questionable correlation (question marks) with the units on both sides",
+   "page": 1,
+   "quote": "Waccamaw Formation (lecto- stratotype",
+   "added_at": "2026-12-08T00:03:15+00:00",
+   "image": {
+    "tile": "p1-250dpi-crop1680_270_2140_2400-r2c1",
+    "box": [
+     615,
+     400,
+     890,
+     640
+    ],
+    "dpi": 250,
+    "page_px_box": [
+     6448,
+     2550,
+     6723,
+     2790
+    ],
+    "pt_box": [
+     1857.02,
+     734.4,
+     1936.22,
+     803.52
+    ],
+    "pdf_sha256": "d61e11f297fa85c2418e03e30885264244049aa246f1bcbc70f0b32e698a43fd"
+   },
+   "verdict": "disagree",
+   "note": "crop1680 r2c1: question marks (x955, y425 and y610) are only on the right of the Waccamaw box, between it and Daniel Island beds; none between it and the Wicomico/unit Q6 box on the left.",
+   "verify": {
+    "verdict": "disagree",
+    "note": "crop1680 r2c1: question marks (x955, y425 and y610) are only on the right of the Waccamaw box, between it and Daniel Island beds; none between it and the Wicomico/unit Q6 box on the left.",
+    "value": "questionable correlation (question marks) with Daniel Island beds"
+   },
+   "detail": "values read from an image are stored only after a verify pass re-views the tile and agrees"
   }
  ]
 }
