@@ -8,10 +8,11 @@
  "kind": "publication",
  "schema_version": 1,
  "extracted_at": "2026-12-08T12:00:08+00:00",
- "updated_at": "2026-12-08T12:00:08+00:00",
+ "updated_at": "2026-12-08T12:03:11+00:00",
  "reader": "Claude, scheduled Claude Code session 2026-12-08",
  "packets": [
-  "packet-01"
+  "packet-01",
+  "packet-02"
  ],
  "blocks_done": [
   "1",
@@ -40,11 +41,20 @@
   "26",
   "27",
   "28",
-  "29"
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38"
  ],
  "blocks_total": 36,
- "complete": false,
- "notes": "Biostratigraphic study; only South Carolina wells recorded (Georgia, Florida, North Carolina and offshore COST GE-1 wells left out). Table 1 altitudes: footnote marks print as \"«\" or \"6\" before some values; metric values confirm the feet. Depths are original drilling depths; figures 4-7 give the altitude to subtract for depth below sea level. Correlation figures (3-9) are garbled OCR; boundary depths read only from the text. Alternative ages of units K2/K3 by Gohn and others and Brown and others are mentioned in notes, not as separate values. No water or rock tests. References are in packet-02. SUBSURFACE: none beyond the schema.",
+ "complete": true,
+ "notes": "Biostratigraphic study; only South Carolina wells recorded (Georgia, Florida, North Carolina and offshore COST GE-1 wells left out). Table 1 altitudes: footnote marks print as \"«\" or \"6\" before some values; metric values confirm the feet. Depths are original drilling depths; figures 4-7 give the altitude to subtract for depth below sea level. Correlation figures (3-9) are garbled OCR; boundary depths read only from the text. Alternative ages of units K2/K3 by Gohn and others and Brown and others are mentioned in notes, not as separate values. No water or rock tests. References are in packet-02. SUBSURFACE: none beyond the schema.\nAges of units of Brown and others (1979) and Gohn and others (1978a, 1980) recorded as reinterpreted in the Summary (p. 35); the earlier authors' ages are in the quotes. Unit K3 is \"Santonian(?)-Coniacian\" on p. 35 but \"Santonian-Coniacian\" on p. 20 (packet-01), and p. 30 says \"the Coniacian and possibly part of the Santonian\"; both pages kept. Figures 10 and 11 (p. 31-34) are garbled OCR and were not read. References: only South Carolina-relevant and regional Southeast Georgia Embayment entries recorded; European, Western Interior, Gulf Coast and New Jersey references skipped. No wells, tests or subsurface values on these pages beyond regional thicknesses held in unit thickness. SUBSURFACE: none beyond the schema.",
  "files": [
   {
    "url": "https://pubs.usgs.gov/pp/1222/report.pdf",
@@ -55,14 +65,14 @@
   }
  ],
  "summary": {
-  "stored": 161,
+  "stored": 252,
   "quote_match": {
-   "exact": 161
+   "exact": 252
   },
   "verification": {
-   "agree": 124
+   "agree": 134
   },
-  "inferred": 69
+  "inferred": 98
  },
  "ingests": [
   {
@@ -79,6 +89,26 @@
    "quote_not_found": 0,
    "wrong_page": 0,
    "agree": 124,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 0,
+   "image_not_verified": 0,
+   "review_items": 0
+  },
+  {
+   "at": "2026-12-08T12:03:11+00:00",
+   "packets": [
+    "packet-02"
+   ],
+   "reader": "Claude, scheduled Claude Code session 2026-12-08",
+   "values": 91,
+   "stored": 91,
+   "exact": 91,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 10,
    "disagree": 0,
    "unclear": 0,
    "image": 0,
@@ -272,6 +302,1168 @@
     "quote_match": "exact",
     "text_method": "pdf_text",
     "verification": "agree"
+   }
+  },
+  {
+   "name": {
+    "value": "unit A",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "A (Navarroan) and unit B (Tayloran), both unchanged;",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "rank": {
+    "value": "informal unit",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "A (Navarroan) and unit B (Tayloran), both unchanged;",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "age": {
+    "value": "Navarroan (unchanged)",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "A (Navarroan) and unit B (Tayloran), both unchanged;",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "note": "Age as reinterpreted by Valentine (this study)."
+   },
+   "group": {
+    "value": "units of Brown and others (1979)",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "established by Brown and others (1979) as follows: unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "unit B",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "A (Navarroan) and unit B (Tayloran), both unchanged;",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "rank": {
+    "value": "informal unit",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "A (Navarroan) and unit B (Tayloran), both unchanged;",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "age": {
+    "value": "Tayloran (unchanged)",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "A (Navarroan) and unit B (Tayloran), both unchanged;",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "Age as reinterpreted by Valentine (this study)."
+   },
+   "group": {
+    "value": "units of Brown and others (1979)",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "established by Brown and others (1979) as follows: unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "unit C",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "unit C (Austinian), now restricted to a late Austinian",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "rank": {
+    "value": "informal unit",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "unit C (Austinian), now restricted to a late Austinian",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "age": {
+    "value": "late Austinian (early Campanian and Santonian)",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "(early Campanian and Santonian) Age; unit D (Eagle-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "Age as reinterpreted by Valentine (this study).",
+    "normalized": {
+     "younger_ma": 79.76666666666667,
+     "older_ma": 86.3,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "group": {
+    "value": "units of Brown and others (1979)",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "established by Brown and others (1979) as follows: unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  },
+  {
+   "name": {
+    "value": "unit D",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "(early Campanian and Santonian) Age; unit D (Eagle-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "rank": {
+    "value": "informal unit",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "(early Campanian and Santonian) Age; unit D (Eagle-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "age": {
+    "value": "middle and early Austinian (Santonian and Coniacian)",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "(Santonian and Coniacian) Age; unit E (Woodbinian),",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "note": "Age as reinterpreted by Valentine (this study).",
+    "normalized": {
+     "younger_ma": 83.6,
+     "older_ma": 89.8,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "group": {
+    "value": "units of Brown and others (1979)",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "established by Brown and others (1979) as follows: unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "unit E",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "(Santonian and Coniacian) Age; unit E (Woodbinian),",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "rank": {
+    "value": "informal unit",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "(Santonian and Coniacian) Age; unit E (Woodbinian),",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "age": {
+    "value": "late and middle Eaglefordian (Turonian)",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "now assigned a late and middle Eaglefordian (Turonian)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "note": "Age as reinterpreted by Valentine (this study).",
+    "normalized": {
+     "younger_ma": 89.8,
+     "older_ma": 93.9,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "group": {
+    "value": "units of Brown and others (1979)",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "established by Brown and others (1979) as follows: unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "unit F",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Age; and unit F (Washitan and Fredericksburgian), now",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "rank": {
+    "value": "informal unit",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Age; and unit F (Washitan and Fredericksburgian), now",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "age": {
+    "value": "Eaglefordian and questionable Woodbinian or older",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "assigned an Eaglefordian and questionable Woodbinian",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "note": "Age as reinterpreted by Valentine (this study)."
+   },
+   "group": {
+    "value": "units of Brown and others (1979)",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "established by Brown and others (1979) as follows: unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "unit K6",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "(1978a, 1980) are interpreted as follows: unit K6",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "rank": {
+    "value": "informal unit",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "(1978a, 1980) are interpreted as follows: unit K6",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "age": {
+    "value": "Maestrichtian-Campanian; Navarroan-Tayloran (unchanged)",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "(Maestrichtian-Campanian; Navarroan-Tayloran), unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "Age as reinterpreted by Valentine (this study).",
+    "normalized": {
+     "younger_ma": 72.1,
+     "older_ma": 83.6,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "map_symbol": {
+    "value": "K6",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "(1978a, 1980) are interpreted as follows: unit K6",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "group": {
+    "value": "units of Gohn and others (1978a, 1980)",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "The ages of the stratigraphic units of Gohn and others",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "unit K5",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "K5 (Campanian; Tayloran-Austinian), and unit K4",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "rank": {
+    "value": "informal unit",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "K5 (Campanian; Tayloran-Austinian), and unit K4",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "age": {
+    "value": "Campanian; Tayloran-Austinian (unchanged)",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "K5 (Campanian; Tayloran-Austinian), and unit K4",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "note": "Age as reinterpreted by Valentine (this study).",
+    "normalized": {
+     "younger_ma": 72.1,
+     "older_ma": 83.6,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "map_symbol": {
+    "value": "K5",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "K5 (Campanian; Tayloran-Austinian), and unit K4",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "group": {
+    "value": "units of Gohn and others (1978a, 1980)",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "The ages of the stratigraphic units of Gohn and others",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "unit K4",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "K5 (Campanian; Tayloran-Austinian), and unit K4",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "rank": {
+    "value": "informal unit",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "K5 (Campanian; Tayloran-Austinian), and unit K4",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "age": {
+    "value": "Campanian-Santonian; Austinian (unchanged)",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "(Campanian-Santonian; Austinian), all unchanged; unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "Age as reinterpreted by Valentine (this study).",
+    "normalized": {
+     "younger_ma": 72.1,
+     "older_ma": 86.3,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "map_symbol": {
+    "value": "K4",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "K5 (Campanian; Tayloran-Austinian), and unit K4",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "group": {
+    "value": "units of Gohn and others (1978a, 1980)",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "The ages of the stratigraphic units of Gohn and others",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "unit K3",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "K3 (late Cenomanian; middle Eaglefordian), now as-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "rank": {
+    "value": "informal unit",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "K3 (late Cenomanian; middle Eaglefordian), now as-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "age": {
+    "value": "Santonian(?)-Coniacian (Austinian)",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "signed a Santonian(?)-Coniacian (Austinian) Age; unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "Age as reinterpreted by Valentine (this study).",
+    "normalized": {
+     "younger_ma": 83.6,
+     "older_ma": 89.8,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "map_symbol": {
+    "value": "K3",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "K3 (late Cenomanian; middle Eaglefordian), now as-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "group": {
+    "value": "units of Gohn and others (1978a, 1980)",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "The ages of the stratigraphic units of Gohn and others",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "unit K2",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "K2 (late Cenomanian; middle Eaglefordian), now",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "rank": {
+    "value": "informal unit",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "K2 (late Cenomanian; middle Eaglefordian), now",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "age": {
+    "value": "Turonian (late and middle Eaglefordian)",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "signed a Turonian (late and middle Eaglefordian) Age;",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "Age as reinterpreted by Valentine (this study).",
+    "normalized": {
+     "younger_ma": 89.8,
+     "older_ma": 93.9,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "map_symbol": {
+    "value": "K2",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "K2 (late Cenomanian; middle Eaglefordian), now",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "group": {
+    "value": "units of Gohn and others (1978a, 1980)",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "The ages of the stratigraphic units of Gohn and others",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "unit K1",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "and unit Kl (Late(?) Cretaceous), now questionably",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "OCR prints \"Kl\" for K1."
+   },
+   "rank": {
+    "value": "informal unit",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "and unit Kl (Late(?) Cretaceous), now questionably",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "age": {
+    "value": "questionably Turonian and Cenomanian",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "assigned a Turonian and Cenomanian Age.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "Age as reinterpreted by Valentine (this study).",
+    "normalized": {
+     "younger_ma": 89.8,
+     "older_ma": 100.5,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "map_symbol": {
+    "value": "K1",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "and unit Kl (Late(?) Cretaceous), now questionably",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "OCR \"Kl\"."
+   },
+   "group": {
+    "value": "units of Gohn and others (1978a, 1980)",
+    "source_id": "ngmdb:74465",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "The ages of the stratigraphic units of Gohn and others",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "present only in the lowermost part of the sedimentary section in several wells (Clubhouse Crossroads, Parris Island, GGS 363); may be unfossiliferous",
+    "source_id": "ngmdb:74465",
+    "page": 30,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Unit Kl is present only",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "lowermost sedimentary unit",
+    "source_id": "ngmdb:74465",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "The lowermost sedimentary unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "canonical": "lowermost sedimentary",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "rank": {
+    "value": "informal unit",
+    "source_id": "ngmdb:74465",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "The lowermost sedimentary unit",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "thickness": {
+    "value": "a few tens of feet",
+    "source_id": "ngmdb:74465",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "bayment basin onshore is a few tens of feet thick and is",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "lithology": {
+    "value": "marginal marine and possibly nonmarine clastic strata",
+    "source_id": "ngmdb:74465",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "composed of marginal marine and possibly nonmarine",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "age": {
+    "value": "Turonian or late Cenomanian",
+    "source_id": "ngmdb:74465",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "fossiliferous, and I infer their age to be Turonian or late",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "Age inferred by the author; poorly fossiliferous.",
+    "normalized": {
+     "younger_ma": 89.8,
+     "older_ma": 96.10000000000001,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "contacts": {
+    "value": "bounded below by crystalline and metamorphic basement rocks and above by Turonian marine clastic beds",
+    "source_id": "ngmdb:74465",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "ment rocks and above by Turonian marine clastic beds.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "laterally persistent onshore in the Southeast Georgia Embayment basin; extends northeastward at least as far as the Clubhouse Crossroads core",
+    "source_id": "ngmdb:74465",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "as the Clubhouse Crossroads core. These beds are poorly",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "lower Turonian marine shale and calcareous sandstone",
+    "source_id": "ngmdb:74465",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "transgressive lower Turonian marine shale and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "rank": {
+    "value": "informal unit",
+    "source_id": "ngmdb:74465",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "transgressive lower Turonian marine shale and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "lithology": {
+    "value": "marine shale and calcareous sandstone",
+    "source_id": "ngmdb:74465",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "calcareous sandstone as much as 175 ft thick that extend",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "thickness": {
+    "value": "as much as 175 ft",
+    "source_id": "ngmdb:74465",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "calcareous sandstone as much as 175 ft thick that extend",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "min_ft": null,
+     "max_ft": 175.0,
+     "unit": "ft",
+     "approximate": false
+    }
+   },
+   "age": {
+    "value": "lower Turonian",
+    "source_id": "ngmdb:74465",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "transgressive lower Turonian marine shale and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 92.53333333333333,
+     "older_ma": 93.9,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "depositional_environment": {
+    "value": "transgressive marine",
+    "source_id": "ngmdb:74465",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "transgressive lower Turonian marine shale and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "extend throughout the Southeast Georgia Embayment beneath the South Carolina and Georgia coasts",
+    "source_id": "ngmdb:74465",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "the South Carolina and Georgia coasts. Offshore, the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Santonian-Coniacian strata",
+    "source_id": "ngmdb:74465",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Santonian-Coniacian strata constitute a marine clastic",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "rank": {
+    "value": "informal unit",
+    "source_id": "ngmdb:74465",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Santonian-Coniacian strata constitute a marine clastic",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "thickness": {
+    "value": "about 650 ft",
+    "source_id": "ngmdb:74465",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "interval about 650 ft thick that extends from the Cape",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "min_ft": 650.0,
+     "max_ft": 650.0,
+     "unit": "ft",
+     "approximate": true
+    }
+   },
+   "lithology": {
+    "value": "marine clastic",
+    "source_id": "ngmdb:74465",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Santonian-Coniacian strata constitute a marine clastic",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "age": {
+    "value": "Santonian-Coniacian",
+    "source_id": "ngmdb:74465",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Santonian-Coniacian strata constitute a marine clastic",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 83.6,
+     "older_ma": 89.8,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "somewhat coarser than the underlying Turonian beds; extends from the Cape Fear Arch southwestward along the coast into the basin",
+    "source_id": "ngmdb:74465",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Santonian-Coniacian rocks are somewhat coarser than",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "clastic red beds",
+    "source_id": "ngmdb:74465",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "The oldest sedimentary rocks in this region are clastic",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "canonical": "clastic red",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "oldest sedimentary rocks in the region, encountered in the subsurface near the Clubhouse Crossroads well, interlayered with basalt flows",
+    "source_id": "ngmdb:74465",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Clubhouse Crossroads well that are interlayered with",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "age": {
+    "value": "Late Triassic to Early Jurassic",
+    "source_id": "ngmdb:74465",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "basalt flows of Late Triassic to Early Jurassic age (Gohn",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "Age as given for the interlayered basalt flows (Gohn and others, 1978b).",
+    "normalized": {
+     "younger_ma": 182.6,
+     "older_ma": 237.0,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
    }
   }
  ],
@@ -2367,9 +3559,205 @@
    ]
   }
  ],
- "structures": [],
+ "structures": [
+  {
+   "kind": "other",
+   "name": {
+    "value": "Cape Fear Arch",
+    "source_id": "ngmdb:74465",
+    "page": 36,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Fear Arch region, as a progradational Continental Shelf",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "relatively stable Cape Fear Arch region; Upper Cretaceous and basement rocks were warped downward south of it",
+    "source_id": "ngmdb:74465",
+    "page": 36,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "warped downward south of the relatively stable Cape",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  }
+ ],
  "groundwater": [],
- "references": [],
+ "references": [
+  {
+   "citation": {
+    "value": "Brown, P. M., Brown, D. L., Reid, M. S., and Lloyd, O. B., 1979, Evaluation of the geologic and hydrologic factors related to the waste-storage potential of Mesozoic aquifers in the southern part of the Atlantic Coastal Plain, South Carolina and Georgia: U.S. Geological Survey Professional Paper 1088, 37 p.",
+    "source_id": "ngmdb:74465",
+    "page": 36,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Brown, P. M., Brown, D. L., Reid, M. S., and Lloyd, 0. B., 1979,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Gohn, G. S., Bybell, L. M., Christopher, R. A., Owens, J. P., and Smith, C. C., in press, A stratigraphic framework for Cretaceous and Paleogene sediments along the South Carolina and Georgia coastal margins, in Arden, D. D., and Beck, B. F., eds., Southeastern Coastal Plain Geology, Symposium: Georgia Geological Survey Bulletin.",
+    "source_id": "ngmdb:74465",
+    "page": 37,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Gohn, G. S., Bybell, L. M., Christopher, R. A., Owens, J. P., and Smith,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Gohn, G. S., Christopher, R. A., Smith, C. C., and Owens, J. P., 1978a, Preliminary stratigraphic cross sections of Atlantic Coastal Plain sediments of the Southeastern United States-Cretaceous sediments along the South Carolina coastal margin: U.S. Geological Survey Miscellaneous Field Studies Map MF-1015-A.",
+    "source_id": "ngmdb:74465",
+    "page": 37,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Gohn, G. S., Christopher, R. A., Smith, C. C., and Owens, J. P., 1978a,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Gohn, G. S., Gottfried, D., Lanphere, M. A., and Higgins, B. B., 1978b, Regional implications of Triassic or Jurassic age for basalt and sedimentary red beds in the South Carolina Coastal Plain: Science, v. 202, no. 4370, p. 887-889.",
+    "source_id": "ngmdb:74465",
+    "page": 37,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Gohn, G. S., Gottfried, D., Lanphere, M. A., and Higgins, B. B., 1978b,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Gohn, G. S., Higgins, B. B., Smith, C. C., and Owens, J. P., 1977, Lithostratigraphy of the deep corehole (Clubhouse Crossroads Corehole 1) near Charleston, South Carolina: U.S. Geological Survey Professional Paper 1028-E, p. 59-70.",
+    "source_id": "ngmdb:74465",
+    "page": 37,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Gohn, G. S., Higgins, B. B., Smith, C. C., and Owens, J. P., 1977,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Gohn, G. S., Smith, C. C., Christopher, R. A., and Owens, J. P., 1980, Preliminary stratigraphic cross sections of Atlantic Coastal Plain sediments of the Southeastern United States-Cretaceous sediments along the Georgia coastal margin: U.S. Geological Survey Miscellaneous Field Studies Map MF-1015-C.",
+    "source_id": "ngmdb:74465",
+    "page": 37,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Gohn, G. S., Smith, C. C., Christopher, R. A., and Owens, J. P., 1980,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  },
+  {
+   "citation": {
+    "value": "Hattner, J. G., and Wise, S. W., Jr., 1979, Calcareous nannofossils from the type section of the Peedee Formation (Cretaceous) and neighboring localities in South Carolina: Geological Society of America Abstracts with Programs, v. 11, no. 4, p. 182.",
+    "source_id": "ngmdb:74465",
+    "page": 37,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Hattner, J. G., and Wise, S. W., Jr., 1979, Calcareous nannofossils",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Hattner, J. G., and Wise, S. W., Jr., 1980, Upper Cretaceous calcareous nannofossil biostratigraphy of South Carolina: South Carolina Geology, v. 24, no. 2, p. 41-117.",
+    "source_id": "ngmdb:74465",
+    "page": 37,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "of South Carolina: South Carolina Geology, v. 24, no. 2, p. 41-117.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Hazel, J. E., Bybell, L. M., Christopher, R. A., Fredericksen, N. O., May, F. E., McLean, D. M., Poore, R. Z., Smith, C. C., Sohl, N. F., Valentine, P. C., and Witmer, R. J., 1977, Biostratigraphy of the deep corehole (Clubhouse Crossroads Corehole 1) near Charleston, South Carolina: U.S. Geological Survey Professional Paper 1028-F, p. 71-89.",
+    "source_id": "ngmdb:74465",
+    "page": 37,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Valentine, P. C., and Witmer, R. J., 1977, Biostratigraphy of the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Valentine, P. C., 1979b, Regional stratigraphy and structure of the Southeast Georgia Embayment, in Scholle, P. A., ed., Geological studies of the COST GE-1 well, United States South Atlantic Outer Continental Shelf area: U.S. Geological Survey Circular 800, p. 7-17.",
+    "source_id": "ngmdb:74465",
+    "page": 38,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "1979b, Regional stratigraphy and structure of the Southeast",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Zupan, A. J., and Abbott, W. H., 1976, Comparative geology of onshore and offshore South Carolina, in Hathaway, J. C., and others, eds., Preliminary summary of the 1976 Atlantic Margin Coring Project of the U.S. Geological Survey: U.S. Geological Survey Open-File Report 76-844, p. 206-214.",
+    "source_id": "ngmdb:74465",
+    "page": 38,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Zupan, A. J., and Abbott, W. H., 1976, Comparative geology of on-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  }
+ ],
  "surfaces": [
   {
    "surface": {
