@@ -8,12 +8,13 @@
  "kind": "map",
  "schema_version": 1,
  "extracted_at": "2026-12-08T23:56:34+00:00",
- "updated_at": "2026-12-08T23:58:33+00:00",
+ "updated_at": "2026-12-08T23:59:42+00:00",
  "reader": "Claude, scheduled Claude Code session 2026-12-08",
  "packets": [
   "packet-01",
   "packet-02",
-  "packet-03"
+  "packet-03",
+  "packet-04"
  ],
  "blocks_done": [
   "1",
@@ -138,11 +139,52 @@
   "130",
   "131",
   "132",
-  "133"
+  "133",
+  "134",
+  "135",
+  "136",
+  "137",
+  "138",
+  "139",
+  "140",
+  "141",
+  "142",
+  "143",
+  "144",
+  "145",
+  "146",
+  "147",
+  "148",
+  "149",
+  "150",
+  "151",
+  "152",
+  "153",
+  "154",
+  "155",
+  "156",
+  "157",
+  "158",
+  "159",
+  "160",
+  "161",
+  "162",
+  "163",
+  "164",
+  "165",
+  "166",
+  "167",
+  "168",
+  "169",
+  "170",
+  "171",
+  "172",
+  "173",
+  "174"
  ],
  "blocks_total": 299,
  "complete": false,
- "notes": "Pages 1-50: introduction, general chapter and start of the Maryland chapter. Only South Carolina content recorded. Chemical analyses of granites (p. 19 South Carolina range from 13 analyses by Earle Sloan) are not rock tests in the schema and are not recorded. Maryland and other states skipped. Page 2 is a garbled OCR of a figure.\nPages 51-90: rest of the Maryland chapter and start of the Virginia chapter. No South Carolina content on these pages; nothing recorded.\nPages 91-133: rest of the Virginia chapter and start of the North Carolina chapter. No South Carolina content on these pages; nothing recorded.",
+ "notes": "Pages 1-50: introduction, general chapter and start of the Maryland chapter. Only South Carolina content recorded. Chemical analyses of granites (p. 19 South Carolina range from 13 analyses by Earle Sloan) are not rock tests in the schema and are not recorded. Maryland and other states skipped. Page 2 is a garbled OCR of a figure.\nPages 51-90: rest of the Maryland chapter and start of the Virginia chapter. No South Carolina content on these pages; nothing recorded.\nPages 91-133: rest of the Virginia chapter and start of the North Carolina chapter. No South Carolina content on these pages; nothing recorded.\nPages 134-174: North Carolina chapter. Only units whose area the text says reaches South Carolina are recorded (Whiteside granite of the Pisgah quadrangle, which covers parts of North and South Carolina; Carolina gneiss, named for its extent in North and South Carolina). The Carolina gneiss description continues in the next packet. The pointer on p. 153 to the contorted biotite granite gneiss at Beverly, Pickens County, S. C. is left for its own description in later pages. North Carolina quarries skipped.",
  "files": [
   {
    "url": "https://pubs.usgs.gov/bul/0426/report.pdf",
@@ -153,14 +195,14 @@
   }
  ],
  "summary": {
-  "stored": 12,
+  "stored": 19,
   "quote_match": {
-   "exact": 12
+   "exact": 19
   },
   "verification": {
-   "agree": 2
+   "agree": 4
   },
-  "inferred": 2
+  "inferred": 3
  },
  "ingests": [
   {
@@ -222,9 +264,146 @@
    "image": 0,
    "image_not_verified": 0,
    "review_items": 0
+  },
+  {
+   "at": "2026-12-08T23:59:42+00:00",
+   "packets": [
+    "packet-04"
+   ],
+   "reader": "Claude, scheduled Claude Code session 2026-12-08",
+   "values": 9,
+   "stored": 7,
+   "exact": 7,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 2,
+   "wrong_page": 0,
+   "agree": 2,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 0,
+   "image_not_verified": 0,
+   "review_items": 2
   }
  ],
- "units": [],
+ "units": [
+  {
+   "name": {
+    "value": "Whiteside granite",
+    "source_id": "ngmdb:19936",
+    "page": 174,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Whiteside granite.....Biotite-muscovite granite, slightly schistose.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "canonical": "Whiteside",
+     "in_geolex": true,
+     "inferred": true
+    }
+   },
+   "age": {
+    "value": "Post-Cambrian",
+    "source_id": "ngmdb:19936",
+    "page": 174,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Post-Cambrian: -",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "normalized": {
+     "younger_ma": 485.4,
+     "older_ma": 538.8,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "lithology": {
+    "value": "Biotite-muscovite granite, slightly schistose",
+    "source_id": "ngmdb:19936",
+    "page": 174,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Whiteside granite.....Biotite-muscovite granite, slightly schistose.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true
+   }
+  },
+  {
+   "name": {
+    "value": "Carolina gneiss",
+    "source_id": "ngmdb:19936",
+    "page": 174,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "The Carolina gneiss, so named because of its great extent in\nNorth and .South Carolina",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "age": {
+    "value": "Archean",
+    "source_id": "ngmdb:19936",
+    "page": 174,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "The Carolina gneiss, so named because of its great extent in\nNorth and .South Carolina, is the oldest formation in the region.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "listed under Archean in the table of formations; the sentence quoted says it is the oldest formation in the region",
+    "normalized": {
+     "younger_ma": 2500.0,
+     "older_ma": 4031.0,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "lithology": {
+    "value": "interbedded mica gneiss, mica schist, and fine granitoid layers of light or dark gray color",
+    "source_id": "ngmdb:19936",
+    "page": 174,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "interbedded mica gneiss, mica\nschist, and fine granitoid layers of light or dark gray color",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "the oldest and most extensive formation in the mountain region; in places granite masses up to 100 feet thick cut through the gneiss at all angles",
+    "source_id": "ngmdb:19936",
+    "page": 174,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "granite masses up to 100 feet thick cut through the gneiss at all\nangles",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "description continues on the next page (next packet)"
+   }
+  }
+ ],
  "observations": [
   {
    "kind": "other",
