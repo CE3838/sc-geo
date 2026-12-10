@@ -8,8 +8,8 @@
  "kind": "map",
  "schema_version": 1,
  "extracted_at": "2026-12-10T00:02:05+00:00",
- "updated_at": "2026-12-10T00:02:05+00:00",
- "reader": "Claude, scheduled Claude Code session 2026-12-09",
+ "updated_at": "2026-12-10T11:57:33+00:00",
+ "reader": "Claude, scheduled Claude Code session 2026-12-10",
  "packets": [
   "packet-01"
  ],
@@ -20,7 +20,7 @@
  ],
  "blocks_total": 3,
  "complete": true,
- "notes": "Regional atlas (SC to MS) at 1:2,500,000; only South Carolina content recorded. All three sheets are OCR of map plates: plate faces, Table 1 (correlation chart) and the hydrogeologic sections (figs. 5-12) are garbled; no contour labels, well labels, section names, distances or unit elevations are legible in the text, so none were recorded (an image re-read of the plates was queued). Pages 2-3 interleave several text columns on one OCR line, so quotes are single-line fragments; values that join two fragments are flagged inferred with a note. Plate 1A explanation dates the Black Mingo Formation as Early Eocene and Late Paleocene (Sabinian); the Plate 1B explanation groups Black Mingo and Ellenton Formations as Paleocene (Sabinian and Midwayan); both on page 1. References: only those relevant to South Carolina recorded; general and other-state references skipped. No water or rock tests. SUBSURFACE: none beyond the schema fields.",
+ "notes": "Regional atlas (SC to MS) at 1:2,500,000; only South Carolina content recorded. All three sheets are OCR of map plates: plate faces, Table 1 (correlation chart) and the hydrogeologic sections (figs. 5-12) are garbled; no contour labels, well labels, section names, distances or unit elevations are legible in the text, so none were recorded (an image re-read of the plates was queued). Pages 2-3 interleave several text columns on one OCR line, so quotes are single-line fragments; values that join two fragments are flagged inferred with a note. Plate 1A explanation dates the Black Mingo Formation as Early Eocene and Late Paleocene (Sabinian); the Plate 1B explanation groups Black Mingo and Ellenton Formations as Paleocene (Sabinian and Midwayan); both on page 1. References: only those relevant to South Carolina recorded; general and other-state references skipped. No water or rock tests. SUBSURFACE: none beyond the schema fields.\nRe-read of page 3 (sheet 3) to flag reference authors that are omitted in print and carried from the preceding entry (Siple 1969 and 1975; Van Nieuwenhuise and Colquhoun 1982b; Woolen and Colquhoun 1977b): these citations are now inferred. Added two South Carolina references missed before (Valentine 1982; Gohn and others 1979, whose page range is garbled in OCR) and the Cape Fear arch. Page 3 is OCR of a map plate with several text columns on each line; plate face, sections (figs. 11-12) and Table 1 are garbled. References: only those relevant to South Carolina recorded; general and other-state references and garbled entries (Pooser 1965; Gohn and others 1978, MF-1015-B) skipped. No water or rock tests. SUBSURFACE: none beyond the schema fields.",
  "files": [
   {
    "url": "https://pubs.usgs.gov/ha/701/plate-1.pdf",
@@ -45,14 +45,14 @@
   }
  ],
  "summary": {
-  "stored": 183,
+  "stored": 190,
   "quote_match": {
-   "exact": 183
+   "exact": 190
   },
   "verification": {
    "agree": 52
   },
-  "inferred": 36
+  "inferred": 43
  },
  "ingests": [
   {
@@ -74,6 +74,998 @@
    "image": 0,
    "image_not_verified": 0,
    "review_items": 0
+  },
+  {
+   "at": "2026-12-10T11:57:33+00:00",
+   "packets": [
+    "reread-01"
+   ],
+   "reader": "Claude, scheduled Claude Code session 2026-12-10",
+   "values": 64,
+   "stored": 64,
+   "exact": 64,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 12,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 0,
+   "image_not_verified": 0,
+   "review_items": 0,
+   "reread": {
+    "packets": [
+     "reread-01"
+    ],
+    "pages": [
+     3
+    ],
+    "reason": "Authors omitted in print (carried from preceding entry) were not flagged inferred",
+    "queue_ids": []
+   }
+  }
+ ],
+ "history": [
+  {
+   "at": "2026-12-10T11:57:33+00:00",
+   "reason": "Authors omitted in print (carried from preceding entry) were not flagged inferred",
+   "packets": [
+    "reread-01"
+   ],
+   "pages": [
+    3
+   ],
+   "replaced": [
+    {
+     "section": "units",
+     "record": {
+      "name": {
+       "value": "Cooper Formation",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.268,
+       "inferred": false,
+       "locator": null,
+       "quote": "Since the report was prepared the Cooper Formation in the",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null,
+       "normalized": {
+        "canonical": "Cooper",
+        "in_geolex": true,
+        "inferred": true
+       }
+      },
+      "rank": {
+       "value": "raised to group (Weems and Lemon, 1984)",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.268,
+       "inferred": false,
+       "locator": null,
+       "quote": "South Carolina has been raised to group and its",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null,
+       "note": "Table 1 footnote: since the report was prepared the Cooper Formation in South Carolina has been raised to group and its members to formation rank"
+      }
+     }
+    },
+    {
+     "section": "structures",
+     "record": {
+      "kind": "fault",
+      "name": {
+       "value": "Millet fault",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "Likewise, the postulated Millet fault of Faye and Prowell (1982) is not recognizable at",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      },
+      "certainty": {
+       "value": "postulated",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "the postulated Millet fault of Faye and Prowell (1982)",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      },
+      "location": {
+       "value": "Burke County, GA and Allendale and Barnwell Counties, S.C.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.52,
+       "inferred": true,
+       "locator": null,
+       "quote": "Barnwell Counties, S.C., has been shown by subsequent drilling (Bechtel Corporation,",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null,
+       "note": "'Burke County, GA and Allendale and' is on the previous OCR line fragment"
+      },
+      "description": {
+       "value": "supposedly displaced upper Cretaceous rocks several hundred feet; shown by subsequent drilling not to exist; not recognizable at the top of any aquifer or confining unit mapped",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.52,
+       "inferred": true,
+       "locator": null,
+       "quote": "supposedly displaced upper Cretaceous rocks several hundred feet and affected the",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null,
+       "note": "summary joins several OCR line fragments in one column"
+      }
+     }
+    },
+    {
+     "section": "structures",
+     "record": {
+      "kind": "lineament",
+      "name": {
+       "value": "unnamed northwest-trending structural lineament or possible fault",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "An unnamed northwest-trending structural lineament or possible fault centered in",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      },
+      "certainty": {
+       "value": "inferred",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "Marion and Dillon Counties, S.C., and Robeson County, N.C., is inferred on the basis",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      },
+      "location": {
+       "value": "Marion and Dillon Counties, S.C., and Robeson County, N.C.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "Marion and Dillon Counties, S.C., and Robeson County, N.C., is inferred on the basis",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      },
+      "description": {
+       "value": "inferred from an anomalous change in dip on the upper surface of the A4 aquifer; subparallel to the Triassic Florence basin, possibly indicating border faulting continued into Late Cretaceous time",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.52,
+       "inferred": true,
+       "locator": null,
+       "quote": "subparallel alignment of this postulated structural component with the so-called",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null,
+       "note": "OCR reads 'otananomalousch in dip' for 'of an anomalous change in dip'; summary joins several line fragments"
+      }
+     }
+    },
+    {
+     "section": "groundwater",
+     "record": {
+      "aquifer": {
+       "value": "A4 regional aquifer",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "the A4 aquifer in South Carolina and adjacent counties of North Carolina.",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      },
+      "role": {
+       "value": "aquifer",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "A4 REGIONAL AQUIFER",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      },
+      "unit": {
+       "value": "Cape Fear Formation (in part equivalent)",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "feldspathic quartz sand considered, in part, equivalent to the outcropping Cape Fear",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null,
+       "normalized": {
+        "canonical": "Cape Fear",
+        "in_geolex": true,
+        "inferred": true
+       }
+      },
+      "location": {
+       "value": "South Carolina and adjacent counties of North Carolina",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "the A4 aquifer in South Carolina and adjacent counties of North Carolina.",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      },
+      "description": {
+       "value": "top formed by poorly sorted, nonmarine, mottled red to reddish-brown, fine to coarse grained, feldspathic quartz sand",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.52,
+       "inferred": true,
+       "locator": null,
+       "quote": "Poorly sorted, nonmarine, mottled red to reddish-brown, fine to coarse grained,",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null,
+       "note": "'feldspathic quartz sand' is on the next OCR line fragment"
+      }
+     }
+    },
+    {
+     "section": "groundwater",
+     "record": {
+      "aquifer": {
+       "value": "A4 regional aquifer",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "Formation and in part, equivalent to Unit F (Brown and others, 1972) forms the top of",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      },
+      "unit": {
+       "value": "Unit F (Brown and others, 1972) (in part equivalent)",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "Formation and in part, equivalent to Unit F (Brown and others, 1972) forms the top of",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      },
+      "location": {
+       "value": "South Carolina and adjacent counties of North Carolina",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "the A4 aquifer in South Carolina and adjacent counties of North Carolina.",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "groundwater",
+     "record": {
+      "aquifer": {
+       "value": "A4 regional aquifer",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "not crop out in South Carolina, equivalent menke exposed locally along the Cape",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      },
+      "location": {
+       "value": "South Carolina",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "not crop out in South Carolina",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      },
+      "description": {
+       "value": "does not crop out in South Carolina",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "not crop out in South Carolina, equivalent menke exposed locally along the Cape",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "groundwater",
+     "record": {
+      "aquifer": {
+       "value": "A4 regional aquifer",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "to 30 feet per mile in Georgia, northern Florida, South Carolina, and adjacent counties",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      },
+      "location": {
+       "value": "Georgia, northern Florida, South Carolina, and adjacent counties of North Carolina",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "to 30 feet per mile in Georgia, northern Florida, South Carolina, and adjacent counties",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      },
+      "description": {
+       "value": "upper surface slopes gently seaward at a gradient of 15 to 30 feet per mile",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.612,
+       "inferred": true,
+       "locator": null,
+       "quote": "to 30 feet per mile in Georgia, northern Florida, South Carolina, and adjacent counties",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "note": "'slopes gently seaward at a gradient of 15' is on the previous OCR line fragment"
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Bechtel Corporation, 1982, Studies of the postulated Millet Fault - Report prepared for Georgia Power Company with Southern Company Services, v. 1 and 2.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "Bechtel Corporation, 1982, Studies of the postulated Millet Fault - Report prepared",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Blackwelder, B.W., and Ward, L.W., 1979, Stratigraphic revision of the Pliocene deposits of North and South Carolina: South Carolina Geological Survey Geologic Notes, v. 23, no. 1, p. 33-49.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "Blackwelder, B.W., and Ward, L.W., 1979, Stratigraphic revision of the Pliocene",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Blackwelder, B.W., Ward, L.W., Gohn, G.S., and Poore, R.Z., 1979, Stratigraphic revision of Eocene, Oligocene, and Lower Miocene Formations of South Carolina: South Carolina Geological Survey Geologic Notes, v. 23, no. 1, p. 2-32.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "Blackwelder, B.W., Ward, L.W., Gohn, G.S., and Poore, R.Z., 1979, Stratigraphic",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Brown, P.M., Brown, D.L., Reid, M.S., and Lloyd, O.B., Jr., 1979, Evaluation of the geologic and hydrologic factors related to the waste-storage potential of Mesozoic aquifers in the southern part of the Atlantic Coastal Plain, South Carolina, and Georgia: U.S. Geological Survey Professional Paper 1088, 37 p.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.612,
+       "inferred": true,
+       "locator": null,
+       "quote": "Brown, P. M., Brown, D.L., Reid, M. S., and Lloyd, O. B., dr., 1979, Evaluation of the",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "note": "OCR 'dr.' read as 'Jr.'"
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Colquhoun, D.J., Heron, S.D., Jr., Johnson, H.S., Jr., Pooser, W.K., and Siple, G.E., 1969, Up-dip Paleocene-Eocene stratigraphy reviewed: South Carolina Geological Survey Geologic Notes, v. 13, no. 1, p. 1-25.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.52,
+       "inferred": true,
+       "locator": null,
+       "quote": "Colquhoun, D.J., Heron, S.D., Jr.,Johnson,H.S.,dr., Pooser, W.K., and Siple, G.E.,",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null,
+       "note": "OCR 'dr.' read as 'Jr.'"
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Colquhoun, D.J., Oldham, R.W., Bishop, J.W., and Howell, P.D., 1982, Updip delineation of the Tertiary limestone aquifer, South Carolina: Final Technical Completion Report to Office of Water Policy, Department of the Interior, 93 p.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "Colquhoun, D.J., Oldham, R.W., Bishop, J.W., and Howell, P.D., 1982, Updip",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Colquhoun, D.J., Woolen, I.D., Van Nieuwenhuise, D.S., Padgett, G.G., Oldham, R.W., Boylan, D.C., Bishop, J.W., and Howell, P.D., 1983, Surface and subsurface stratigraphy, structure, and aquifers of the South Carolina Coastal Plain, Report to Department of Health and Environmental Control, Ground Water Protection Division, 78 p.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "stratigraphy, structure, and aquifers of the South Carolina Coastal Plain, Report",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Cooke, C.W., 1936, Geology of the Coastal Plain of South Carolina: U.S. Geological Survey Bulletin 867, 196 p.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "Cooke, C.W., 1936, Geology of the Coastal Plain of South Carolina: U.S. Geological",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Daniels, David L., Zietz, Isidore, and Popenoe, Peter, 1983, Distribution of subsurface Lower Mesozoic rocks in the southeastern United States, as interpreted from regional aeromagnetic and gravity maps, in Gohn, Gregory S., ed., Studies related to the Charleston, South Carolina earthquake of 1886 - tectonics and seismicity: U.S. Geological Survey Professional Paper 1313, p. K1-K24.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.52,
+       "inferred": true,
+       "locator": null,
+       "quote": "Daniels, David L., Zietz, Isidore, and Popenoe, Peter, 1983, Distribution of subsurface",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null,
+       "note": "OCR 'Gregory So' read as 'Gregory S.'"
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Faye, R.F., and Prowell, D.C., 1982, Effects of Late Cretaceous and Cenozoic faulting on the geology and hydrology of the Coastal Plain near the Savannah River, Georgia and South Carolina: U.S. Geological Survey Open-File Report 82-156, 73 p.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "Faye, R.F., and Prowell, D.C., 1982, Effects of Late Cretaceous and Cenozoic faulting",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Gohn, G.S., Christopher, R.A., Smith, C.C., and Owens, J.P., 1978, Preliminary cross sections of Atlantic Coastal Plain sediments of the southeastern U.S.--Cretaceous sediments along the South Carolina Coastal Margin: U.S. Geological Survey Miscellaneous Field Studies Map MF-1015-A, 2 sheets.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "Cretaceous sediments along the South Carolina Coastal Margin: U.S. Geological",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Gohn, G.S., Higgins, B.B., Smith, C.C., and Owens, J.P., 1977, Lithostratigraphy of the deep corehole (Clubhouse Crossroads corehole 1) near Charleston, South Carolina, in Rankin, D.W., ed., Studies related to the Charleston, South Carolina, earthquake of 1886--A preliminary report: U.S. Geological Survey Professional Paper 1028, p. 59-70.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.765,
+       "inferred": false,
+       "locator": null,
+       "quote": "Gohn, G.S., Higgins, B.B., Smith, C.C., and Owens, J.P., 1977, Lithostratigraphy of",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Gohn, G.S., and others, 1983, The Fishburne Formation (Lower Eocene), a newly defined subsurface unit in the South Carolina Coastal Plain: U.S. Geological Survey Bulletin 1537-C, 16 p.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.612,
+       "inferred": true,
+       "locator": null,
+       "quote": "‘ormation (Lower Eocene), a newly defined subsurface unit in the South Carolina",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "note": "author list garbled in OCR ('Sohn, GS., Ge fe nee re and Hee L.E.'); only the first author read"
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Hazel, J.E., Bybell, L.M., Christopher, R.A., Frederiksen, N.O., May, F.E., McLean, D.M., Poore, R.Z., Smith, C.C., Sohl, N.F., Valentine, P.C., and Witmer, R.J., 1977, Biostratigraphy of the deep corehole (Clubhouse Crossroads Corehole 1) near Charleston, South Carolina, in Rankin, D.W., ed., Studies related to the Charleston, South Carolina, earthquake of 1886--A preliminary report: U.S. Geological Survey Professional Paper 1028, p. 71-89.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "1977, Biostratigraphy of the deep corehole (Clubhouse Crossroads Corehole 1)",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Popenoe, Peter, and Zietz, Isidore, 1977, The nature of the geophysical basement beneath the Coastal Plain of South Carolina and northern Georgia, in Rankin, D.W., ed., Studies related to the Charleston, South Carolina, earthquake of 1886--A preliminary report: U.S. Geological Survey Professional Paper 1028-I.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "Popenoe, Peter, and Zietz, Isidore, 1977, The nature of the geophysical basement",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Prowell, D.C., Christopher, R.A., Edwards, L.E., Bybell, L.M., and Gill, H.E., 1985, Geologic section of the updip Coastal Plain from central Georgia to western South Carolina: U.S. Geological Survey Miscellaneous Field Studies Map MF-1737, 10 p., 1 sheet.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "Prowell, D.C., Christopher, R.A., Edwards, L.E., Bybell, L.M., and Gill, H.E., 1985,",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Renken, R.A., 1984, The hydrogeologic framework for the Southeastern Coastal Plain aquifer system of the United States: U.S. Geological Survey Water-Resources Investigations Report 84-4243, 26 p., 8 plates.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "Renken, R.A., 1984, The hydrogeologic framework for the Southeastern Coastal Plain",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Siple, G.E., 1967, Geology and ground water in the Savannah River Plant and vicinity, South Carolina: U.S. Geological Survey Water-Supply Paper 1841, 113 p.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "Siple, G.E., 1967, Geology and ground water in the Savannah River Plant and vicinity,",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Siple, G.E., 1969, Salt-water encroachment of Tertiary limestones along coastal South Carolina: South Carolina Geological Survey Geologic Notes, v. 13, no. 2, p. 51-65.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.765,
+       "inferred": false,
+       "locator": null,
+       "quote": "1969, Salt-water encroachment of Tertiary limestones along coastal South",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Siple, G.E., 1975, Ground-water resources of Orangeburg County, South Carolina: South Carolina State Development Board Bulletin No. 36, 59 p.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "1975, Ground-water resources of Orangeburg County, South Carolina:",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Swift, P.J., and Heron, D.S., Jr., 1969, Stratigraphy of the Carolina Cretaceous: Southeastern Geology, v. 10, no. 4, p. 201-241.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "Swift, P.J., and Heron, D.S., Jr., 1969, Stratigraphy of the Carolina Cretaceous:",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Van Nieuwenhuise, D.S., and Colquhoun, D.J., 1982a, Contact relationships of the Black Mingo and Peedee Formations--the Cretaceous-Tertiary boundary in South Carolina, U.S.A.: South Carolina Geology, v. 26, no. 1, p. 1-14.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "Van Nieuwenhuise, D.S., and Colquhoun, D.J., 1982a, Contact relationships of the",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Van Nieuwenhuise, D.S., and Colquhoun, D.J., 1982b, The Paleocene-Lower Eocene Black Mingo Group of the east central Coastal Plain of South Carolina: South Carolina Geology, v. 26, no. 2, p. 47-68.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.765,
+       "inferred": false,
+       "locator": null,
+       "quote": "1982b, The Paleocene-Lower Eocene Black Mingo Group of the east",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Van Nieuwenhuise, D.S., and Kanes, W.H., 1976, Lithology and ostracode assemblages of the Peedee Formation at Burches Ferry, South Carolina: South Carolina Geological Survey Geologic Notes, v. 20, no. 3, p. 73-87.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "Van Nieuwenhuise, D.S., and Kanes, W.H., 1976, Lithology and ostracode assem-",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Weems, R.E. and Lemon, Jr., E.M., 1984, Geologic map of the Stallsville quadrangle: U.S. Geological Survey Geological Quadrangle Map, GQ-1581.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "Weems, R.E. and Lemon, Jr., E.M., 1984, Geologic map of the Stallsville quadrangle:",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Woolen, I.D., and Colquhoun, D.J., 1977a, The Black Creek-Peedee contact in Florence County, South Carolina: South Carolina Geological Survey Geologic Notes, v. 21, no. 1, p. 20-41.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "Woolen, I.D., and Colquhoun, D.J., 1977a, The Black Creek-Peedee contact in",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "references",
+     "record": {
+      "citation": {
+       "value": "Woolen, I.D., and Colquhoun, D.J., 1977b, The Black Creek and Middendorf Formations in Darlington and Chesterfield Counties, South Carolina, their type areas: South Carolina Geological Survey Notes, v. 21, no. 4, p. 164-197.",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.65,
+       "inferred": false,
+       "locator": null,
+       "quote": "1977b, The Black Creek and Middendorf Formations in Darlington and",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "contours",
+     "record": {
+      "kind": "structure",
+      "surface": {
+       "value": "top of the A4 regional aquifer",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "Structure contour—Showsaltitude of top of the A4",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "unit": {
+       "value": "A4 regional aquifer",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "Structure contour—Showsaltitude of top of the A4",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "interval": {
+       "value": "100 and 500 feet",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.252,
+       "inferred": true,
+       "locator": null,
+       "quote": "100 and 500 feet. National Geodetic Vertical",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "note": "'Interval' ends the previous OCR line fragment",
+       "normalized": {
+        "min_ft": 500.0,
+        "max_ft": 500.0,
+        "unit": "feet",
+        "approximate": false
+       }
+      },
+      "datum": {
+       "value": "National Geodetic Vertical Datum of 1929",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.252,
+       "inferred": true,
+       "locator": null,
+       "quote": "100 and 500 feet. National Geodetic Vertical",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree",
+       "note": "'Datum of 1929' is on the next OCR line fragment",
+       "normalized": "NGVD29"
+      },
+      "units": {
+       "value": "feet",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "100 and 500 feet",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      },
+      "figure": {
+       "value": "Plate 3",
+       "source_id": "ngmdb:16102",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.315,
+       "inferred": false,
+       "locator": null,
+       "quote": "PLATE 3.—Geology and configuration of the A4 regional aquifer.",
+       "quote_match": "exact",
+       "text_method": "ocr",
+       "verification": "agree"
+      }
+     }
+    }
+   ]
   }
  ],
  "units": [
@@ -652,13 +1644,13 @@
     "source_id": "ngmdb:16102",
     "page": 3,
     "extraction_method": "llm",
-    "confidence": 0.52,
+    "confidence": 0.612,
     "inferred": true,
     "locator": null,
     "quote": "Barnwell Counties, S.C., has been shown by subsequent drilling (Bechtel Corporation,",
     "quote_match": "exact",
     "text_method": "ocr",
-    "verification": null,
+    "verification": "agree",
     "note": "'Burke County, GA and Allendale and' is on the previous OCR line fragment"
    },
    "description": {
@@ -730,6 +1722,36 @@
     "text_method": "ocr",
     "verification": null,
     "note": "OCR reads 'otananomalousch in dip' for 'of an anomalous change in dip'; summary joins several line fragments"
+   }
+  },
+  {
+   "kind": "other",
+   "name": {
+    "value": "Cape Fear arch",
+    "source_id": "ngmdb:16102",
+    "page": 3,
+    "extraction_method": "llm",
+    "confidence": 0.765,
+    "inferred": false,
+    "locator": null,
+    "quote": "The Cape Fear and the Peninsular arches form two major salients of the",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree"
+   },
+   "description": {
+    "value": "major salient of the Southeastern United States Coastal Plain; resulted in the nondeposition or erosion of Tertiary clastic rocks in eastern South Carolina",
+    "source_id": "ngmdb:16102",
+    "page": 3,
+    "extraction_method": "llm",
+    "confidence": 0.52,
+    "inferred": true,
+    "locator": null,
+    "quote": "nondeposition or erosion of Tertiary clastic rocks in eastern South Carolina as well as",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "joins OCR line fragments of one column; that the Cape Fear arch (not the Peninsular arch) caused the effect in South Carolina is inferred from the paired listing"
    }
   }
  ],
@@ -1676,6 +2698,79 @@
   },
   {
    "aquifer": {
+    "value": "Floridan aquifer system",
+    "source_id": "ngmdb:16102",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "are included as part of the Floridan aquifer system in South Carolina",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:16102",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.52,
+    "inferred": true,
+    "locator": null,
+    "quote": "the Floridan aquifer system",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "role taken from 'aquifer system'"
+   },
+   "unit": {
+    "value": "Santee Formation and its shallow subsurface equivalents (limestone)",
+    "source_id": "ngmdb:16102",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "limestone of the outcropping Santee Formation and its shallow subsurface equivalents are included as part of the Floridan aquifer system in South Carolina",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "canonical": "Santee",
+     "in_geolex": true,
+     "inferred": true
+    }
+   },
+   "location": {
+    "value": "Orangeburg, Clarendon, and Calhoun Counties",
+    "source_id": "ngmdb:16102",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "northward to include limestone beds in Orangeburg, Clarendon, and Calhoun Counties",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "extent of the Floridan as mapped by Miller (1982b) shifted northward to include limestone beds in Orangeburg, Clarendon, and Calhoun Counties",
+    "source_id": "ngmdb:16102",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "shifting the extent of the Floridan as mapped by Miller (1982b) northward to include limestone beds in Orangeburg, Clarendon, and Calhoun Counties",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
     "value": "A4 regional aquifer",
     "source_id": "ngmdb:16102",
     "page": 3,
@@ -1766,13 +2861,13 @@
     "source_id": "ngmdb:16102",
     "page": 3,
     "extraction_method": "llm",
-    "confidence": 0.65,
+    "confidence": 0.765,
     "inferred": false,
     "locator": null,
     "quote": "Formation and in part, equivalent to Unit F (Brown and others, 1972) forms the top of",
     "quote_match": "exact",
     "text_method": "ocr",
-    "verification": null
+    "verification": "agree"
    },
    "location": {
     "value": "South Carolina and adjacent counties of North Carolina",
@@ -1861,87 +2956,56 @@
     "source_id": "ngmdb:16102",
     "page": 3,
     "extraction_method": "llm",
-    "confidence": 0.612,
+    "confidence": 0.52,
     "inferred": true,
     "locator": null,
     "quote": "to 30 feet per mile in Georgia, northern Florida, South Carolina, and adjacent counties",
     "quote_match": "exact",
     "text_method": "ocr",
-    "verification": "agree",
+    "verification": null,
     "note": "'slopes gently seaward at a gradient of 15' is on the previous OCR line fragment"
    }
   },
   {
    "aquifer": {
-    "value": "Floridan aquifer system",
+    "value": "A4 regional aquifer",
     "source_id": "ngmdb:16102",
-    "page": 1,
+    "page": 3,
     "extraction_method": "llm",
     "confidence": 0.65,
     "inferred": false,
     "locator": null,
-    "quote": "are included as part of the Floridan aquifer system in South Carolina",
+    "quote": "well south of the Fall Line such as in eastern Georgia and South Carolina, its location",
     "quote_match": "exact",
     "text_method": "ocr",
     "verification": null
    },
-   "role": {
-    "value": "aquifer",
-    "source_id": "ngmdb:16102",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.52,
-    "inferred": true,
-    "locator": null,
-    "quote": "the Floridan aquifer system",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "role taken from 'aquifer system'"
-   },
-   "unit": {
-    "value": "Santee Formation and its shallow subsurface equivalents (limestone)",
-    "source_id": "ngmdb:16102",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.65,
-    "inferred": false,
-    "locator": null,
-    "quote": "limestone of the outcropping Santee Formation and its shallow subsurface equivalents are included as part of the Floridan aquifer system in South Carolina",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "normalized": {
-     "canonical": "Santee",
-     "in_geolex": true,
-     "inferred": true
-    }
-   },
    "location": {
-    "value": "Orangeburg, Clarendon, and Calhoun Counties",
+    "value": "eastern Georgia and South Carolina",
     "source_id": "ngmdb:16102",
-    "page": 1,
+    "page": 3,
     "extraction_method": "llm",
     "confidence": 0.65,
     "inferred": false,
     "locator": null,
-    "quote": "northward to include limestone beds in Orangeburg, Clarendon, and Calhoun Counties",
+    "quote": "well south of the Fall Line such as in eastern Georgia and South Carolina, its location",
     "quote_match": "exact",
     "text_method": "ocr",
     "verification": null
    },
    "description": {
-    "value": "extent of the Floridan as mapped by Miller (1982b) shifted northward to include limestone beds in Orangeburg, Clarendon, and Calhoun Counties",
+    "value": "updip limit shown well south of the Fall Line; its location is due to erosion or nondeposition of equivalent strata",
     "source_id": "ngmdb:16102",
-    "page": 1,
+    "page": 3,
     "extraction_method": "llm",
-    "confidence": 0.65,
-    "inferred": false,
+    "confidence": 0.52,
+    "inferred": true,
     "locator": null,
-    "quote": "shifting the extent of the Floridan as mapped by Miller (1982b) northward to include limestone beds in Orangeburg, Clarendon, and Calhoun Counties",
+    "quote": "is due to erosion or nondeposition of equivalent strata.",
     "quote_match": "exact",
     "text_method": "ocr",
-    "verification": null
+    "verification": null,
+    "note": "joins two OCR line fragments of one column"
    }
   }
  ],
@@ -2090,13 +3154,13 @@
     "source_id": "ngmdb:16102",
     "page": 3,
     "extraction_method": "llm",
-    "confidence": 0.65,
+    "confidence": 0.765,
     "inferred": false,
     "locator": null,
     "quote": "Faye, R.F., and Prowell, D.C., 1982, Effects of Late Cretaceous and Cenozoic faulting",
     "quote_match": "exact",
     "text_method": "ocr",
-    "verification": null
+    "verification": "agree"
    }
   },
   {
@@ -2120,13 +3184,13 @@
     "source_id": "ngmdb:16102",
     "page": 3,
     "extraction_method": "llm",
-    "confidence": 0.765,
+    "confidence": 0.65,
     "inferred": false,
     "locator": null,
     "quote": "Gohn, G.S., Higgins, B.B., Smith, C.C., and Owens, J.P., 1977, Lithostratigraphy of",
     "quote_match": "exact",
     "text_method": "ocr",
-    "verification": "agree"
+    "verification": null
    }
   },
   {
@@ -2135,13 +3199,13 @@
     "source_id": "ngmdb:16102",
     "page": 3,
     "extraction_method": "llm",
-    "confidence": 0.612,
+    "confidence": 0.52,
     "inferred": true,
     "locator": null,
     "quote": "‘ormation (Lower Eocene), a newly defined subsurface unit in the South Carolina",
     "quote_match": "exact",
     "text_method": "ocr",
-    "verification": "agree",
+    "verification": null,
     "note": "author list garbled in OCR ('Sohn, GS., Ge fe nee re and Hee L.E.'); only the first author read"
    }
   },
@@ -2226,13 +3290,14 @@
     "source_id": "ngmdb:16102",
     "page": 3,
     "extraction_method": "llm",
-    "confidence": 0.765,
-    "inferred": false,
+    "confidence": 0.52,
+    "inferred": true,
     "locator": null,
     "quote": "1969, Salt-water encroachment of Tertiary limestones along coastal South",
     "quote_match": "exact",
     "text_method": "ocr",
-    "verification": "agree"
+    "verification": null,
+    "note": "author omitted in print; carried from the preceding entry"
    }
   },
   {
@@ -2241,13 +3306,14 @@
     "source_id": "ngmdb:16102",
     "page": 3,
     "extraction_method": "llm",
-    "confidence": 0.65,
-    "inferred": false,
+    "confidence": 0.52,
+    "inferred": true,
     "locator": null,
     "quote": "1975, Ground-water resources of Orangeburg County, South Carolina:",
     "quote_match": "exact",
     "text_method": "ocr",
-    "verification": null
+    "verification": null,
+    "note": "author omitted in print; carried from the preceding entry"
    }
   },
   {
@@ -2286,13 +3352,14 @@
     "source_id": "ngmdb:16102",
     "page": 3,
     "extraction_method": "llm",
-    "confidence": 0.765,
-    "inferred": false,
+    "confidence": 0.52,
+    "inferred": true,
     "locator": null,
     "quote": "1982b, The Paleocene-Lower Eocene Black Mingo Group of the east",
     "quote_match": "exact",
     "text_method": "ocr",
-    "verification": "agree"
+    "verification": null,
+    "note": "author omitted in print; carried from the preceding entry"
    }
   },
   {
@@ -2346,13 +3413,45 @@
     "source_id": "ngmdb:16102",
     "page": 3,
     "extraction_method": "llm",
-    "confidence": 0.65,
-    "inferred": false,
+    "confidence": 0.612,
+    "inferred": true,
     "locator": null,
     "quote": "1977b, The Black Creek and Middendorf Formations in Darlington and",
     "quote_match": "exact",
     "text_method": "ocr",
+    "verification": "agree",
+    "note": "author omitted in print; carried from the preceding entry"
+   }
+  },
+  {
+   "citation": {
+    "value": "Valentine, P.C., 1982, Upper Cretaceous subsurface stratigraphy and structure of coastal Georgia and South Carolina: U.S. Geological Survey Professional Paper 1222, 33 p.",
+    "source_id": "ngmdb:16102",
+    "page": 3,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Valentine, P.C., 1982, Upper Cretaceous subsurface stratigraphy and structure of",
+    "quote_match": "exact",
+    "text_method": "ocr",
     "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Gohn, G.S., Bybell, L.M., Christopher, R.A., Owens, J.P., and Smith, C.C., 1979, A stratigraphic framework for Cretaceous and Paleogene margins along the South Carolina and Georgia coastal sediments, in Arden, D.D., Beck, B.F., and Morrow, E., eds., Symposium on the geology of the Southeastern Coastal Plain",
+    "source_id": "ngmdb:16102",
+    "page": 3,
+    "extraction_method": "llm",
+    "confidence": 0.52,
+    "inferred": true,
+    "locator": null,
+    "quote": "stratigraphic framework for Cretaceous and Paleogene margins along the South",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "OCR 'Gohn, GSS.' read as 'Gohn, G.S.'; the publication and pages after 'Coastal Plain: Georgia' are garbled in OCR and left out"
    }
   }
  ],
