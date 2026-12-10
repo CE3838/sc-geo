@@ -1,6 +1,6 @@
 {
  "about": "Extracted values that need a human look (see review/README.md).",
- "count": 738,
+ "count": 741,
  "items": [
   {
    "source_id": "ngmdb:27394",
@@ -9424,6 +9424,84 @@
    "page": 221,
    "quote": "Sloan gives the absorption ratio as\n0,398.",
    "added_at": "2026-12-09T12:04:08+00:00"
+  },
+  {
+   "source_id": "ngmdb:47848",
+   "path": "sections[0].contacts[1].points[1].elevation",
+   "problem": "image_not_verified",
+   "value": 956,
+   "page": 19,
+   "quote": "SOIL",
+   "added_at": "2026-12-10T12:07:41+00:00",
+   "image": {
+    "tile": "p19-250dpi-2x2-r1c1",
+    "box": [
+     708,
+     1118,
+     732,
+     1142
+    ],
+    "dpi": 250,
+    "page_px_box": [
+     708,
+     1118,
+     732,
+     1142
+    ],
+    "pt_box": [
+     203.9,
+     321.98,
+     210.82,
+     328.9
+    ],
+    "pdf_sha256": "a0a84dd0cb830b4f7c0e58799699ff76726177135cf5058034e64a2268dbbb68"
+   },
+   "verdict": "disagree",
+   "note": "the box sits on the thin ground-surface line; the thick soil-base line at x=720 in tile r1c1 is near y=1150, about 953 ft",
+   "verify": {
+    "verdict": "disagree",
+    "value": 953,
+    "note": "the box sits on the thin ground-surface line; the thick soil-base line at x=720 in tile r1c1 is near y=1150, about 953 ft"
+   },
+   "detail": "values read from an image are stored only after a verify pass re-views the tile and agrees"
+  },
+  {
+   "source_id": "ngmdb:47848",
+   "path": "sections[1].contacts[1].points[5].distance",
+   "problem": "image_locator_invalid",
+   "value": 677,
+   "page": 22,
+   "quote": "SOIL",
+   "added_at": "2026-12-10T12:07:41+00:00",
+   "detail": "box [1050, 108, 1074, 132] is outside tile p22-250dpi-2x2-r2c1 (1062 x 1420 px)",
+   "image": {
+    "tile": "p22-250dpi-2x2-r2c1",
+    "box": [
+     1050,
+     108,
+     1074,
+     132
+    ]
+   }
+  },
+  {
+   "source_id": "ngmdb:47848",
+   "path": "sections[1].contacts[1].points[5].elevation",
+   "problem": "image_locator_invalid",
+   "value": 894,
+   "page": 22,
+   "quote": "SOIL",
+   "added_at": "2026-12-10T12:07:41+00:00",
+   "detail": "box [1050, 108, 1074, 132] is outside tile p22-250dpi-2x2-r2c1 (1062 x 1420 px)",
+   "image": {
+    "tile": "p22-250dpi-2x2-r2c1",
+    "box": [
+     1050,
+     108,
+     1074,
+     132
+    ]
+   }
   }
  ]
 }
