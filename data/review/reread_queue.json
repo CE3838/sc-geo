@@ -1,7 +1,7 @@
 {
  "about": "Documents already read whose chosen pages need a re-read (python -m extract.reread; see extract/SESSION.md).",
- "count": 59,
- "pending": 16,
+ "count": 60,
+ "pending": 17,
  "by_reason": {
   "subsurface_fields": 13,
   "map_face": 5,
@@ -11,6 +11,7 @@
   "map_faces_and_bb_cluster": 1,
   "section_boundaries_and_contour_labels": 1,
   "plate_1_sections_and_thickness_labels": 1,
+  "table_1_latitudes_and_longitudes_garbled": 1,
   "logs": 2,
   "water_tests": 13,
   "map_face_drill_holes_unit_symbols_and_cr": 1,
@@ -540,6 +541,20 @@
    "ocr": false,
    "added_at": "2026-12-01T12:09:58+00:00",
    "images": true,
+   "status": "pending"
+  },
+  {
+   "id": "ngmdb:47515:table_1_latitudes_and_longitudes_garbled:p17",
+   "source_id": "ngmdb:47515",
+   "pages": [
+    17
+   ],
+   "reason": "table_1_latitudes_and_longitudes_garbled",
+   "detail": "Table 1 (page 17): read each well's latitude and longitude from the page image; the text layer splits and garbles them (e.g. 08 03 '15 6W). Altitudes and screen depths are already stored.",
+   "origin": "manual",
+   "ocr": false,
+   "added_at": "2026-12-10T12:11:06+00:00",
+   "images": false,
    "status": "pending"
   },
   {
