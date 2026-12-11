@@ -8,8 +8,8 @@
  "kind": "map",
  "schema_version": 1,
  "extracted_at": "2026-12-08T00:04:43+00:00",
- "updated_at": "2026-12-08T00:05:29+00:00",
- "reader": "Claude, scheduled Claude Code session 2026-12-08",
+ "updated_at": "2026-12-11T11:58:29+00:00",
+ "reader": "Claude, Claude Code re-read session 2026-12-11",
  "packets": [
   "packet-01",
   "packet-02"
@@ -69,7 +69,7 @@
  ],
  "blocks_total": 51,
  "complete": true,
- "notes": "Packet 1 (pages 1-42) of a ground-water model report for Vogtle Electric Generation Plant, Burke County, Georgia; the model area includes the Savannah River Site (SRS) in Aiken, Barnwell and Allendale Counties, South Carolina. South Carolina only: Georgia content (VEGP production wells and Table 2, Belair Fault, Burke County seismic channel features, Georgia observation wells 31Z015-31Z077, Georgia water use) is left out. Left out as model/simulated values: Tables 3-7 (simulated and estimated transmissivity and leakance, simulated pumpage, time of travel), model boundaries, recharge, calibration residuals and all scenario maps (Figures 9-23, pages 27-42). Table 3 and 4 field estimates are regional statistics for Georgia and South Carolina combined, not per site, and are not recorded. Table 1 is water use. Figure 2 and 4 are schematic. The A/M Area trichloroethylene values are maxima (\"as high as\") quoted from Washington Savannah River Company (2007) for that site.\nSUBSURFACE: Figures 5-8 (pages 17-20) are measured potentiometric surfaces for September 2002 (Upper Three Runs aquifer, contour interval 40 feet; Gordon aquifer, Dublin and Midville aquifer systems, contour interval 20 feet; datum NAVD 88; modified from Cherry, 2003). Contour labels are scattered on the map faces and cannot be tied to lines; none recorded. Figure 3 (page 15) maps hydrogeologic units beneath the Savannah River alluvium (legend units only).\nPacket 2 (pages 43-54): Scenario C and its simulated water-level change and particle-tracking maps (pages 43-50), model limitations and summary (pages 51-52), references (pages 52-53), back matter (page 54). Simulated values left out. Recorded the suggested Upper Three Runs-Gordon hydraulic connection near the Pen Branch Fault on SRS (page 51) and the South Carolina and Savannah River Site references. Skipped references: Georgia-only works (Clark and Zisa; Clarke, Brooks and Faye; Fanning 1997, 2003; Pierce and others; Prowell and O'Connor (Belair fault zone); Summerour and others; Waddell and others) and modelling software manuals (Harbaugh and others; McDonald and Harbaugh; Pollock).\nSUBSURFACE: none (Figures 24-29 are simulated water-level change).",
+ "notes": "Packet 1 (pages 1-42) of a ground-water model report for Vogtle Electric Generation Plant, Burke County, Georgia; the model area includes the Savannah River Site (SRS) in Aiken, Barnwell and Allendale Counties, South Carolina. South Carolina only: Georgia content (VEGP production wells and Table 2, Belair Fault, Burke County seismic channel features, Georgia observation wells 31Z015-31Z077, Georgia water use) is left out. Left out as model/simulated values: Tables 3-7 (simulated and estimated transmissivity and leakance, simulated pumpage, time of travel), model boundaries, recharge, calibration residuals and all scenario maps (Figures 9-23, pages 27-42). Table 3 and 4 field estimates are regional statistics for Georgia and South Carolina combined, not per site, and are not recorded. Table 1 is water use. Figure 2 and 4 are schematic. The A/M Area trichloroethylene values are maxima (\"as high as\") quoted from Washington Savannah River Company (2007) for that site.\nSUBSURFACE: Figures 5-8 (pages 17-20) are measured potentiometric surfaces for September 2002 (Upper Three Runs aquifer, contour interval 40 feet; Gordon aquifer, Dublin and Midville aquifer systems, contour interval 20 feet; datum NAVD 88; modified from Cherry, 2003). Contour labels are scattered on the map faces and cannot be tied to lines; none recorded. Figure 3 (page 15) maps hydrogeologic units beneath the Savannah River alluvium (legend units only).\nPacket 2 (pages 43-54): Scenario C and its simulated water-level change and particle-tracking maps (pages 43-50), model limitations and summary (pages 51-52), references (pages 52-53), back matter (page 54). Simulated values left out. Recorded the suggested Upper Three Runs-Gordon hydraulic connection near the Pen Branch Fault on SRS (page 51) and the South Carolina and Savannah River Site references. Skipped references: Georgia-only works (Clark and Zisa; Clarke, Brooks and Faye; Fanning 1997, 2003; Pierce and others; Prowell and O'Connor (Belair fault zone); Summerour and others; Waddell and others) and modelling software manuals (Harbaugh and others; McDonald and Harbaugh; Pollock).\nSUBSURFACE: none (Figures 24-29 are simulated water-level change).\nRe-read of pages 15 and 17-20 with images (reason subsurface_fields). Page 15 (Figure 3): the map shows which hydrogeologic unit lies beneath the Savannah River alluvium; it gives no elevations, depths or thicknesses, so nothing fits surfaces, contours or sections; recorded the Pen Branch Fault as drawn across the Savannah River Site and the P-19 well cluster. Pages 17-20 (Figures 5-8): one groundwater record per aquifer for the September 2002 measured potentiometric surface. The observation wells on Figure 5 carry no labels in South Carolina; the labelled wells of Figure 6 (31Z015, 31Z073, 31Z074, 31Z076, 31Z077) are in Georgia and left out. Georgia content left out.\nSUBSURFACE: Figures 5-8 (pages 17-20) are measured potentiometric (water-level) contours for September 2002, datum NAVD 88 (Upper Three Runs aquifer, interval 40 ft, labels 100-260 ft; Gordon aquifer, interval 20 ft, labels 100-240 ft; Dublin aquifer system, interval 20 ft, labels 120-220 ft; Midville aquifer system, interval 20 ft, labels 160-220 ft). The schema's contours hold only structure and isopach maps, so the labels are not stored. Figure 3 (page 15) shows the subcrop of hydrogeologic units beneath the Savannah River alluvial valley without elevations.",
  "files": [
   {
    "url": "https://pubs.usgs.gov/of/2007/1363/pdf/ofr2007-1363.pdf",
@@ -80,14 +80,15 @@
   }
  ],
  "summary": {
-  "stored": 90,
+  "stored": 115,
   "quote_match": {
-   "exact": 90
+   "exact": 111,
+   "image": 4
   },
   "verification": {
-   "agree": 22
+   "agree": 29
   },
-  "inferred": 11
+  "inferred": 18
  },
  "ingests": [
   {
@@ -129,6 +130,42 @@
    "image": 0,
    "image_not_verified": 0,
    "review_items": 0
+  },
+  {
+   "at": "2026-12-11T11:58:29+00:00",
+   "packets": [
+    "reread-01"
+   ],
+   "reader": "Claude, Claude Code re-read session 2026-12-11",
+   "values": 25,
+   "stored": 25,
+   "exact": 21,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 7,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 4,
+   "image_not_verified": 0,
+   "review_items": 0,
+   "reread": {
+    "packets": [
+     "reread-01"
+    ],
+    "pages": [
+     15,
+     17,
+     18,
+     19,
+     20
+    ],
+    "reason": "subsurface_fields",
+    "queue_ids": [
+     "ngmdb:82807:subsurface_fields:p15,17-20"
+    ]
+   }
   }
  ],
  "units": [],
@@ -160,6 +197,84 @@
     "quote_match": "exact",
     "text_method": "pdf_text",
     "verification": null
+   }
+  },
+  {
+   "kind": "well",
+   "label": {
+    "value": "P-19 well cluster",
+    "source_id": "ngmdb:82807",
+    "page": 15,
+    "extraction_method": "llm-image",
+    "confidence": 0.6,
+    "inferred": false,
+    "locator": "https://pubs.usgs.gov/of/2007/1363/pdf/ofr2007-1363.pdf#page=15&viewrect=419.62,307.58,30.81,26.5",
+    "quote": "P-19 well cluster",
+    "quote_match": "image",
+    "text_method": "image",
+    "verification": "agree",
+    "image": {
+     "tile": "p15-250dpi-2x2-r1c2",
+     "box": [
+      455,
+      1068,
+      562,
+      1160
+     ],
+     "dpi": 250,
+     "page_px_box": [
+      1457,
+      1068,
+      1564,
+      1160
+     ],
+     "pt_box": [
+      419.62,
+      307.58,
+      450.43,
+      334.08
+     ],
+     "pdf_sha256": "96544751f8d4c7e66e6500e7dcc439fd9b8f4bf19646c52a62885613adfb9893"
+    },
+    "text_match": true
+   },
+   "location": {
+    "value": "Savannah River Site, South Carolina, beside the Pen Branch Fault",
+    "source_id": "ngmdb:82807",
+    "page": 15,
+    "extraction_method": "llm-image",
+    "confidence": 0.48,
+    "inferred": true,
+    "locator": "https://pubs.usgs.gov/of/2007/1363/pdf/ofr2007-1363.pdf#page=15&viewrect=409.54,299.52,40.89,34.56",
+    "quote": "P-19 well cluster",
+    "quote_match": "image",
+    "text_method": "image",
+    "verification": "agree",
+    "image": {
+     "tile": "p15-250dpi-2x2-r1c2",
+     "box": [
+      420,
+      1040,
+      562,
+      1160
+     ],
+     "dpi": 250,
+     "page_px_box": [
+      1422,
+      1040,
+      1564,
+      1160
+     ],
+     "pt_box": [
+      409.54,
+      299.52,
+      450.43,
+      334.08
+     ],
+     "pdf_sha256": "96544751f8d4c7e66e6500e7dcc439fd9b8f4bf19646c52a62885613adfb9893"
+    },
+    "text_match": true,
+    "note": "position read from the map face"
    }
   }
  ],
@@ -275,6 +390,110 @@
     "quote_match": "exact",
     "text_method": "pdf_text",
     "verification": null
+   }
+  },
+  {
+   "kind": "fault",
+   "name": {
+    "value": "Pen Branch Fault",
+    "source_id": "ngmdb:82807",
+    "page": 15,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Pen Branch Fault—Approximately located; D, downthrown side; U, upthrown side",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "Approximately located; D, downthrown side; U, upthrown side",
+    "source_id": "ngmdb:82807",
+    "page": 15,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Pen Branch Fault—Approximately located; D, downthrown side; U, upthrown side",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "sense": {
+    "value": "downthrown on the northwest side (D marked northwest of the trace on the Savannah River Site)",
+    "source_id": "ngmdb:82807",
+    "page": 15,
+    "extraction_method": "llm-image",
+    "confidence": 0.48,
+    "inferred": true,
+    "locator": "https://pubs.usgs.gov/of/2007/1363/pdf/ofr2007-1363.pdf#page=15&viewrect=380.74,332.64,12.96,18.14",
+    "quote": "D U",
+    "quote_match": "image",
+    "text_method": "image",
+    "verification": "agree",
+    "image": {
+     "tile": "p15-250dpi-2x2-r1c2",
+     "box": [
+      320,
+      1155,
+      365,
+      1218
+     ],
+     "dpi": 250,
+     "page_px_box": [
+      1322,
+      1155,
+      1367,
+      1218
+     ],
+     "pt_box": [
+      380.74,
+      332.64,
+      393.7,
+      350.78
+     ],
+     "pdf_sha256": "96544751f8d4c7e66e6500e7dcc439fd9b8f4bf19646c52a62885613adfb9893"
+    },
+    "text_match": true,
+    "note": "side read from the D and U letters on the map face"
+   },
+   "location": {
+    "value": "crosses the Savannah River Site, South Carolina, southwest to northeast, passing beside the P-19 well cluster",
+    "source_id": "ngmdb:82807",
+    "page": 15,
+    "extraction_method": "llm-image",
+    "confidence": 0.48,
+    "inferred": true,
+    "locator": "https://pubs.usgs.gov/of/2007/1363/pdf/ofr2007-1363.pdf#page=15&viewrect=360.58,259.2,146.88,115.2",
+    "quote": "Savannah River Site",
+    "quote_match": "image",
+    "text_method": "image",
+    "verification": "agree",
+    "image": {
+     "tile": "p15-250dpi-2x2-r1c2",
+     "box": [
+      250,
+      900,
+      760,
+      1300
+     ],
+     "dpi": 250,
+     "page_px_box": [
+      1252,
+      900,
+      1762,
+      1300
+     ],
+     "pt_box": [
+      360.58,
+      259.2,
+      507.46,
+      374.4
+     ],
+     "pdf_sha256": "96544751f8d4c7e66e6500e7dcc439fd9b8f4bf19646c52a62885613adfb9893"
+    },
+    "note": "course read from the trace drawn on the map face"
    }
   }
  ],
@@ -891,6 +1110,269 @@
     "inferred": false,
     "locator": null,
     "quote": "Runs) and A2 (Gordon) near the Pen Branch Fault on SRS has",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Upper Three Runs aquifer",
+    "source_id": "ngmdb:82807",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "in the Upper Three Runs aquifer during September 2002.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:82807",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "in the Upper Three Runs aquifer during September 2002.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "role from the name"
+   },
+   "date": {
+    "value": "September 2002",
+    "source_id": "ngmdb:82807",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "in the Upper Three Runs aquifer during September 2002.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": "2002-09"
+   },
+   "description": {
+    "value": "measured potentiometric surface (altitude at which water level would have stood in tightly cased wells); contour interval 40 feet; datum NAVD 88; modified from Cherry, 2003",
+    "source_id": "ngmdb:82807",
+    "page": 17,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Contour interval 40 feet. Datum is NAVD 88",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Gordon aquifer",
+    "source_id": "ngmdb:82807",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "in the Gordon aquifer during September 2002.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:82807",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "in the Gordon aquifer during September 2002.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "role from the name"
+   },
+   "date": {
+    "value": "September 2002",
+    "source_id": "ngmdb:82807",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "in the Gordon aquifer during September 2002.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": "2002-09"
+   },
+   "location": {
+    "value": "near Vogtle Electric Generation Plant, Georgia and South Carolina",
+    "source_id": "ngmdb:82807",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Georgia and South Carolina, September 2002 (modified from Cherry, 2003).",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "description": {
+    "value": "measured potentiometric surface (altitude at which water level would have stood in tightly cased wells); contour interval 20 feet; datum NAVD 88; modified from Cherry, 2003",
+    "source_id": "ngmdb:82807",
+    "page": 18,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Contour interval 20 feet. Datum is NAVD 88",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Dublin aquifer system",
+    "source_id": "ngmdb:82807",
+    "page": 19,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "in the Dublin aquifer system during September 2002.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:82807",
+    "page": 19,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "in the Dublin aquifer system during September 2002.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "note": "role from the name"
+   },
+   "date": {
+    "value": "September 2002",
+    "source_id": "ngmdb:82807",
+    "page": 19,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "in the Dublin aquifer system during September 2002.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": "2002-09"
+   },
+   "location": {
+    "value": "near Vogtle Electric Generation Plant, Georgia and South Carolina",
+    "source_id": "ngmdb:82807",
+    "page": 19,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "system, Georgia and South Carolina, September 2002 (modified from Cherry, 2003).",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "measured potentiometric surface (altitude at which water level would have stood in tightly cased wells); contour interval 20 feet; datum NAVD 88; modified from Cherry, 2003",
+    "source_id": "ngmdb:82807",
+    "page": 19,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Contour interval 20 feet. Datum is NAVD 88",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "aquifer": {
+    "value": "Midville aquifer system",
+    "source_id": "ngmdb:82807",
+    "page": 20,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "in the Midville aquifer system during September 2002.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "role": {
+    "value": "aquifer",
+    "source_id": "ngmdb:82807",
+    "page": 20,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "in the Midville aquifer system during September 2002.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "note": "role from the name"
+   },
+   "date": {
+    "value": "September 2002",
+    "source_id": "ngmdb:82807",
+    "page": 20,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "in the Midville aquifer system during September 2002.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": "2002-09"
+   },
+   "location": {
+    "value": "near Vogtle Electric Generation Plant, Georgia and South Carolina",
+    "source_id": "ngmdb:82807",
+    "page": 20,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "system, Georgia and South Carolina, September 2002 (modified from Cherry, 2003).",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "measured potentiometric surface (altitude at which water level would have stood in tightly cased wells); contour interval 20 feet; datum NAVD 88; modified from Cherry, 2003",
+    "source_id": "ngmdb:82807",
+    "page": 20,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Contour interval 20 feet. Datum is NAVD 88",
     "quote_match": "exact",
     "text_method": "pdf_text",
     "verification": null

@@ -1,7 +1,7 @@
 {
  "about": "Documents already read whose chosen pages need a re-read (python -m extract.reread; see extract/SESSION.md).",
  "count": 61,
- "pending": 16,
+ "pending": 15,
  "by_reason": {
   "subsurface_fields": 13,
   "map_face": 5,
@@ -9,7 +9,7 @@
   "first_read_skimmed_formation_headings_on": 1,
   "image_pages": 11,
   "map_faces_and_bb_cluster": 1,
-  "section_boundaries_and_contour_labels": 1,
+  "section_boundaries": 1,
   "plate_1_sections_and_thickness_labels": 1,
   "table_1_latitudes_and_longitudes_garbled": 1,
   "logs": 2,
@@ -504,21 +504,20 @@
    "status": "pending"
   },
   {
-   "id": "ngmdb:36413:section_boundaries_and_contour_labels:p2-3,5-8",
+   "id": "ngmdb:36413:section_boundaries:p2,5-8",
    "source_id": "ngmdb:36413",
    "pages": [
     2,
-    3,
     5,
     6,
     7,
     8
    ],
-   "reason": "section_boundaries_and_contour_labels",
-   "detail": "pages 2, 5-8: geohydrologic cross sections A-A', A'-A\", B-B', B'-B\", C-C', C'-C\", E-E', F-F', G-G', H-H' (not D-D', North Carolina only): aquifer and confining-unit boundaries at each South Carolina well, read off the section scales; page 3: structure-contour labels of the four aquifer surface maps in South Carolina. Well-data tables were re-read on 2026-12-01 (re-record them unchanged).",
+   "reason": "section_boundaries",
+   "detail": "pages 2, 5-8: geohydrologic sections A-A', A'-A\", B-B', B'-B\", C-C', C'-C\", E-E', F-F', G-G', H-H' (not D-D', North Carolina only): aquifer and confining-unit boundaries at each South Carolina well, read off the section scales (surfaces, section contacts and units_along). Well-data tables were re-read on 2026-12-01 (re-record them unchanged). Page 3 contour labels were read on 2026-12-11.",
    "origin": "manual",
    "ocr": false,
-   "added_at": "2026-12-01T11:56:00+00:00",
+   "added_at": "2026-12-11T12:12:27+00:00",
    "images": true,
    "status": "pending"
   },
@@ -711,24 +710,6 @@
    "ocr": false,
    "images": true,
    "added_at": "2026-12-06T00:00:48+00:00",
-   "status": "pending"
-  },
-  {
-   "id": "ngmdb:82807:subsurface_fields:p15,17-20",
-   "source_id": "ngmdb:82807",
-   "pages": [
-    15,
-    17,
-    18,
-    19,
-    20
-   ],
-   "reason": "subsurface_fields",
-   "detail": "SUBSURFACE: Figures 5-8 (pages 17-20) are measured potentiometric surfaces for September 2002 (Upper Three Runs aquifer, contour interval 40 feet; Gordon aquifer, Dublin and Midville aquifer systems, contour interval 20 feet; datum NAVD 88; modified from Cherry, 2003). Contour labels are scattered on the map faces and cannot be tied to lines; none recorded. Figure 3 (page 15) maps hydrogeologic un",
-   "origin": "notes",
-   "ocr": false,
-   "images": true,
-   "added_at": "2026-12-08T12:12:05+00:00",
    "status": "pending"
   },
   {
@@ -1803,6 +1784,25 @@
    "added_at": "2026-12-08T00:03:23+00:00",
    "status": "done",
    "done_at": "2026-12-10T23:57:36+00:00"
+  },
+  {
+   "id": "ngmdb:82807:subsurface_fields:p15,17-20",
+   "source_id": "ngmdb:82807",
+   "pages": [
+    15,
+    17,
+    18,
+    19,
+    20
+   ],
+   "reason": "subsurface_fields",
+   "detail": "SUBSURFACE: Figures 5-8 (pages 17-20) are measured potentiometric surfaces for September 2002 (Upper Three Runs aquifer, contour interval 40 feet; Gordon aquifer, Dublin and Midville aquifer systems, contour interval 20 feet; datum NAVD 88; modified from Cherry, 2003). Contour labels are scattered on the map faces and cannot be tied to lines; none recorded. Figure 3 (page 15) maps hydrogeologic un",
+   "origin": "notes",
+   "ocr": false,
+   "images": true,
+   "added_at": "2026-12-08T12:12:05+00:00",
+   "status": "done",
+   "done_at": "2026-12-11T11:58:29+00:00"
   }
  ]
 }
