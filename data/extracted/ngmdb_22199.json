@@ -8,10 +8,11 @@
  "kind": "map",
  "schema_version": 1,
  "extracted_at": "2026-12-11T12:00:34+00:00",
- "updated_at": "2026-12-11T12:00:34+00:00",
+ "updated_at": "2026-12-11T23:57:11+00:00",
  "reader": "Claude, scheduled Claude Code session 2026-12-11",
  "packets": [
-  "packet-01"
+  "packet-01",
+  "packet-02"
  ],
  "blocks_done": [
   "1",
@@ -38,11 +39,33 @@
   "23",
   "24",
   "25",
-  "26"
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38",
+  "39",
+  "40",
+  "41",
+  "42",
+  "43",
+  "44",
+  "45",
+  "46",
+  "47",
+  "48"
  ],
  "blocks_total": 82,
  "complete": false,
- "notes": "South Carolina only: the quadrangle is mostly in North Carolina and Tennessee (about 7 percent in South Carolina, p. 12). Recorded only the Inner Piedmont units, thrust sheets and faults that the text places in the Piedmont of North and South Carolina (Chauga-Walhalla complex, Six Mile sheet, Caesars Head Granite, Henderson Gneiss, granite gneiss SOg, units CZab and CZms, Brevard fault zone) and the Toxaway dome on the North Carolina-South Carolina border; their presence in the South Carolina part is not stated unit by unit. Valley and Ridge, west and central Blue Ridge, Murphy belt and east flank Blue Ridge units in North Carolina and Tennessee were skipped. Map symbols are copied as printed in the text layer, where the Cambrian sign is printed as a pound sign (e.g. '£h'). Plates 1 and 2 (pp. 1-2) are OCR of map sheets and mostly unreadable; nothing quoted from them except the Toxaway Gneiss legend label. Mineral deposits (e.g. the worked-out vermiculite deposit near Tigerville, S.C., p. 11) have no schema field. No references in this packet.\nSUBSURFACE: none.",
+ "notes": "South Carolina only: the quadrangle is mostly in North Carolina and Tennessee (about 7 percent in South Carolina, p. 12). Recorded only the Inner Piedmont units, thrust sheets and faults that the text places in the Piedmont of North and South Carolina (Chauga-Walhalla complex, Six Mile sheet, Caesars Head Granite, Henderson Gneiss, granite gneiss SOg, units CZab and CZms, Brevard fault zone) and the Toxaway dome on the North Carolina-South Carolina border; their presence in the South Carolina part is not stated unit by unit. Valley and Ridge, west and central Blue Ridge, Murphy belt and east flank Blue Ridge units in North Carolina and Tennessee were skipped. Map symbols are copied as printed in the text layer, where the Cambrian sign is printed as a pound sign (e.g. '£h'). Plates 1 and 2 (pp. 1-2) are OCR of map sheets and mostly unreadable; nothing quoted from them except the Toxaway Gneiss legend label. Mineral deposits (e.g. the worked-out vermiculite deposit near Tigerville, S.C., p. 11) have no schema field. No references in this packet.\nSUBSURFACE: none.\nSouth Carolina only: pp. 27-48 cover the Blue Ridge and Valley and Ridge (North Carolina and Tennessee; skipped), geochronology and tectonic summary, and mineral resources. Recorded the Inner Piedmont items also recorded in packet-01 (Henderson Gneiss, Caesars Head Granite, granitic gneiss SOg, Brevard zone), the small foliated granitic gneiss bodies crossing the Six Mile/Chauga-Walhalla boundary, the Brevard belt limestone lenses (p. 40 names a South Carolina county) and the one South Carolina deposit of Table 5 (G1 Tigerville, Greenville County). The Sr initial ratio of unit SOg is 0.7050 on p. 35 but 0.7045 in Table 1 (p. 20, packet-01); both kept. Tables 3 and 4 (pp. 37-38: mineral commodities and gold/silver production by county, including Greenville, Oconee, Pickens and Spartanburg Counties, S.C.) have no schema field and were not recorded. Table 5 commodity columns (A, Ch, C, N, O, T, V) cannot be aligned in the text layer, so the commodity marked 'M' for G1 is not recorded. No reference list in this packet (in-text citations only).",
  "files": [
   {
    "url": "https://pubs.usgs.gov/bul/1979/plate-2.pdf",
@@ -67,14 +90,15 @@
   }
  ],
  "summary": {
-  "stored": 46,
+  "stored": 74,
   "quote_match": {
-   "exact": 46
+   "exact": 74
   },
   "verification": {
-   "agree": 16
+   "agree": 21,
+   "unclear": 1
   },
-  "inferred": 6
+  "inferred": 10
  },
  "ingests": [
   {
@@ -96,6 +120,26 @@
    "image": 0,
    "image_not_verified": 0,
    "review_items": 0
+  },
+  {
+   "at": "2026-12-11T23:57:11+00:00",
+   "packets": [
+    "packet-02"
+   ],
+   "reader": "Claude, scheduled Claude Code session 2026-12-11",
+   "values": 28,
+   "stored": 28,
+   "exact": 28,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 5,
+   "disagree": 0,
+   "unclear": 1,
+   "image": 0,
+   "image_not_verified": 0,
+   "review_items": 1
   }
  ],
  "units": [
@@ -714,9 +758,388 @@
     "verification": null,
     "note": "linked to the unit name on the plate legend by inference"
    }
+  },
+  {
+   "name": {
+    "value": "Henderson Gneiss",
+    "source_id": "ngmdb:22199",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "for the Henderson Gneiss fall",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "canonical": "Henderson",
+     "in_geolex": true,
+     "inferred": true
+    }
+   },
+   "map_symbol": {
+    "value": "£h",
+    "source_id": "ngmdb:22199",
+    "page": 31,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "(unit £h, pl. 1) and predated intrusion of the Caesars Head",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "Cambrian sign printed as a pound sign"
+   },
+   "age": {
+    "value": "between 535 and 592 Ma (207Pb/206Pb zircon and Rb/Sr whole rock ages)",
+    "source_id": "ngmdb:22199",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "between 535 and 592 Ma (table 1)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "preceding lines name 207Pb/206Pb zircon ages (Odum and Fullagar, 1973; Sinha and Glover, 1978) and Rb/Sr whole rock ages (Odum and Fullagar, 1973)"
+   },
+   "description": {
+    "value": "In the Inner Piedmont a major period of deformation, thrust emplacement, and metamorphism postdated intrusion of the Henderson Gneiss and predated intrusion of the Caesars Head Granite",
+    "source_id": "ngmdb:22199",
+    "page": 31,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "metamorphism postdated intrusion of the Henderson Gneiss",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Henderson Gneiss",
+    "source_id": "ngmdb:22199",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "The strontium initial ratio of 0. 7039 for the Hender-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "name hyphenated across lines: 'Hender-' / 'son Gneiss'",
+    "normalized": {
+     "canonical": "Henderson",
+     "in_geolex": true,
+     "inferred": true
+    }
+   },
+   "description": {
+    "value": "strontium initial ratio of 0.7039 for the Henderson Gneiss in the Inner Piedmont precludes significant crustal contamination and suggests that a mantle to lower crust magma source underlay this area during the Cambrian",
+    "source_id": "ngmdb:22199",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "The strontium initial ratio of 0. 7039 for the Hender-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "note": "printed '0. 7039' with a space"
+   }
+  },
+  {
+   "name": {
+    "value": "Caesars Head Granite",
+    "source_id": "ngmdb:22199",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "determined for the Caesars Head Granite (Stem and Horton,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "canonical": "Caesars Head",
+     "in_geolex": true,
+     "inferred": true
+    }
+   },
+   "map_symbol": {
+    "value": "SOc",
+    "source_id": "ngmdb:22199",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Granite (unit SOc, pl. 1) that locally cuts the boundary",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "age": {
+    "value": "435 Ma (preliminary discordant 207Pb/206Pb zircon age)",
+    "source_id": "ngmdb:22199",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "cordant 207Pb/206Pb zircon age of 435 Ma has been",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "line before reads 'A preliminary dis-'"
+   },
+   "contacts": {
+    "value": "locally cuts the boundary between the Six Mile and Walhalla thrust sheets in the Greenville quadrangle",
+    "source_id": "ngmdb:22199",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "between the Six Mile and Walhalla thrust sheets in the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "line before: 'Granite (unit SOc, pl. 1) that locally cuts the boundary'"
+   }
+  },
+  {
+   "name": {
+    "value": "foliated granitic gneiss (small bodies)",
+    "source_id": "ngmdb:22199",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "foliated granitic gneiss that locally cross the boundary",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "line before: 'unpub. data) have been determined for small bodies of'; unnamed",
+    "normalized": {
+     "canonical": "foliated granitic",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "rank": {
+    "value": "informal unit",
+    "source_id": "ngmdb:22199",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "foliated granitic gneiss that locally cross the boundary",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "unnamed bodies"
+   },
+   "age": {
+    "value": "419 and 385 Ma (two preliminary concordant 207Pb/206Pb zircon ages)",
+    "source_id": "ngmdb:22199",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "of 419 and 385 Ma (T.W. Stem and A.E. Nelson, 1989,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "contacts": {
+    "value": "locally cross the boundary between the Six Mile and Chauga-Walhalla thrust sheets in the Greenville quadrangle",
+    "source_id": "ngmdb:22199",
+    "page": 32,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "between the Six Mile and Chauga-Walhalla thrust sheets in",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "granitic gneiss",
+    "source_id": "ngmdb:22199",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "pegmatites and 0. 7050 for the granitic gneiss unit SOg in",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "canonical": "granitic",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "map_symbol": {
+    "value": "SOg",
+    "source_id": "ngmdb:22199",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "pegmatites and 0. 7050 for the granitic gneiss unit SOg in",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "strontium initial ratio of 0.7050 for the granitic gneiss unit SOg in the Blue Ridge indicates magma sources from or contamination with upper crustal continental material",
+    "source_id": "ngmdb:22199",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "pegmatites and 0. 7050 for the granitic gneiss unit SOg in",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "Table 1 (p. 20) prints Sr initial ratio 0.7045 for SOg; pages disagree"
+   }
+  },
+  {
+   "name": {
+    "value": "limestone lenses in the Brevard belt",
+    "source_id": "ngmdb:22199",
+    "page": 38,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "lenses in the Brevard belt along the western edge of the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "line before ends 'Likewise, the limestone'",
+    "normalized": {
+     "canonical": "limestone lenses in the brevard",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "rank": {
+    "value": "informal unit",
+    "source_id": "ngmdb:22199",
+    "page": 38,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "lenses in the Brevard belt along the western edge of the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "lithology": {
+    "value": "limestone",
+    "source_id": "ngmdb:22199",
+    "page": 38,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "lenses in the Brevard belt along the western edge of the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "limestone resources in the Brevard belt at the western edge of the Inner Piedmont in McDowell, Buncombe, Henderson, and Transylvania Counties, N.C., and Oconee County, S.C. (Conrad, 1960)",
+    "source_id": "ngmdb:22199",
+    "page": 40,
+    "extraction_method": "llm",
+    "confidence": 0.476,
+    "inferred": true,
+    "locator": null,
+    "quote": "Counties, N.C., and Ocoee County, S.C. (Conrad, 1960); a",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "unclear",
+    "note": "printed 'Ocoee County, S.C.'; read as Oconee County (no Ocoee County in S.C.); unclear"
+   }
   }
  ],
- "observations": [],
+ "observations": [
+  {
+   "kind": "other",
+   "label": {
+    "value": "G1",
+    "source_id": "ngmdb:22199",
+    "page": 48,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "G1   Tigerville   Biotitite and",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "Table 5 map number; deposit name Tigerville"
+   },
+   "location": {
+    "value": "Tigerville, Greenville County, South Carolina",
+    "source_id": "ngmdb:22199",
+    "page": 48,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "Greenville County:",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "table": true,
+    "note": "composed from the deposit name and the table's 'South Carolina' and 'Greenville County:' headings"
+   },
+   "intervals": [
+    {
+     "description": {
+      "value": "Biotitite and ultramafic (?) rock undivided; apparently mined out and workings backfilled",
+      "source_id": "ngmdb:22199",
+      "page": 48,
+      "extraction_method": "llm",
+      "confidence": 0.85,
+      "inferred": false,
+      "locator": null,
+      "quote": "G1   Tigerville   Biotitite and",
+      "quote_match": "exact",
+      "text_method": "pdf_text",
+      "verification": "agree",
+      "table": true,
+      "note": "rock type continues 'ultramafic (?) rock' / 'undivided.'; remarks 'Apparently mined out and workings backfilled.' (Hunter, 1950, p. 125; Bush, 1976; O.F. Stewart, unpub. data); no depths"
+     }
+    }
+   ]
+  }
+ ],
  "structures": [
   {
    "kind": "fault",
@@ -806,6 +1229,64 @@
     "inferred": false,
     "locator": null,
     "quote": "defined in the Knoxville quadrangle from existing mapping,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "fault",
+   "name": {
+    "value": "Brevard zone",
+    "source_id": "ngmdb:22199",
+    "page": 31,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Brevard zone.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "Retrogression to greenschist-facies metamorphic grade occurs along the Brevard zone",
+    "source_id": "ngmdb:22199",
+    "page": 31,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "greenschist-facies metamorphic grade occurs along the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "kind": "fault",
+   "name": {
+    "value": "Brevard zone",
+    "source_id": "ngmdb:22199",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "The Brevard zone may coincide with a fundamental",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "description": {
+    "value": "may coincide with a fundamental break in crustal character that defines a boundary between largely ensialic rocks to the west and largely ensimatic rocks to the east",
+    "source_id": "ngmdb:22199",
+    "page": 35,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "The Brevard zone may coincide with a fundamental",
     "quote_match": "exact",
     "text_method": "pdf_text",
     "verification": null
