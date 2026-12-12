@@ -1,6 +1,6 @@
 {
  "about": "Extracted values that need a human look (see review/README.md).",
- "count": 743,
+ "count": 746,
  "items": [
   {
    "source_id": "ngmdb:27394",
@@ -9527,6 +9527,48 @@
    "verify": {
     "verdict": "unclear",
     "note": "page 19 entry matches (authors, 1955, title, Spartanburg County, p. 3-23); report number printed 'RME 3H7': reading H as 4 (3147) is likely but the digit is not clearly shown; flagged inferred"
+   }
+  },
+  {
+   "source_id": "ngmdb:36413",
+   "path": "sections[0].contacts[0].certainty",
+   "problem": "verify_disagree",
+   "value": "solid; dashed near its updip end where it meets land surface",
+   "page": 2,
+   "quote": "Dashed where approximately located.",
+   "added_at": "2026-12-12T00:23:11+00:00",
+   "verify": {
+    "verdict": "disagree",
+    "value": "solid",
+    "note": "on G-G' this line is drawn solid up to where it merges with land surface (130 dpi crop); no dashed part"
+   }
+  },
+  {
+   "source_id": "ngmdb:36413",
+   "path": "sections[0].contacts[6].certainty",
+   "problem": "verify_disagree",
+   "value": "solid; dashed in part",
+   "page": 2,
+   "quote": "Dashed where approximately located.",
+   "added_at": "2026-12-12T00:23:12+00:00",
+   "verify": {
+    "verdict": "disagree",
+    "value": "solid",
+    "note": "on G-G' the top of the Middendorf line is drawn solid from LEX-154 to CHN-186"
+   }
+  },
+  {
+   "source_id": "ngmdb:36413",
+   "path": "sections[1].contacts[4].certainty",
+   "problem": "verify_disagree",
+   "value": "solid; dashed near its updip end",
+   "page": 2,
+   "quote": "Dashed where approximately located.",
+   "added_at": "2026-12-12T00:23:12+00:00",
+   "verify": {
+    "verdict": "disagree",
+    "value": "solid",
+    "note": "on H-H' the top of the Black Creek line is drawn solid from AK-266 to BFT-10; no dashed updip end"
    }
   }
  ]
