@@ -1,6 +1,6 @@
 {
  "about": "Extracted values that need a human look (see review/README.md).",
- "count": 747,
+ "count": 751,
  "items": [
   {
    "source_id": "ngmdb:27394",
@@ -9583,6 +9583,146 @@
     "value": "solid",
     "note": "on H-H' the top of the Black Creek line is drawn solid from AK-266 to BFT-10; no dashed updip end"
    }
+  },
+  {
+   "source_id": "ngmdb:16102",
+   "path": "contours[2].values[1]",
+   "problem": "image_unclear",
+   "value": "-500",
+   "page": 2,
+   "quote": "500",
+   "added_at": "2026-12-13T12:22:22+00:00",
+   "image": {
+    "tile": "p2-300dpi-crop1220_220_1380_420-r1c1",
+    "box": [
+     410,
+     383,
+     466,
+     412
+    ],
+    "dpi": 300,
+    "page_px_box": [
+     5493,
+     1299,
+     5549,
+     1328
+    ],
+    "pt_box": [
+     1318.32,
+     311.76,
+     1331.76,
+     318.72
+    ],
+    "pdf_sha256": "099204290c5149220a1af10709548d5c8d270998a24c886e210d2bbe10b7753b",
+    "unclear": true
+   }
+  },
+  {
+   "source_id": "ngmdb:16102",
+   "path": "contours[2].values[2]",
+   "problem": "image_unclear",
+   "value": "-1000",
+   "page": 2,
+   "quote": "1000",
+   "added_at": "2026-12-13T12:22:22+00:00",
+   "image": {
+    "tile": "p2-300dpi-crop1220_220_1380_420-r1c1",
+    "box": [
+     105,
+     681,
+     183,
+     714
+    ],
+    "dpi": 300,
+    "page_px_box": [
+     5188,
+     1597,
+     5266,
+     1630
+    ],
+    "pt_box": [
+     1245.12,
+     383.28,
+     1263.84,
+     391.2
+    ],
+    "pdf_sha256": "099204290c5149220a1af10709548d5c8d270998a24c886e210d2bbe10b7753b",
+    "unclear": true
+   }
+  },
+  {
+   "source_id": "ngmdb:16102",
+   "path": "contours[3].values[3]",
+   "problem": "image_unclear",
+   "value": "-1500",
+   "page": 2,
+   "quote": "1500",
+   "added_at": "2026-12-13T12:22:22+00:00",
+   "image": {
+    "tile": "p2-300dpi-crop2780_180_2920_400-r1c1",
+    "box": [
+     198,
+     645,
+     274,
+     675
+    ],
+    "dpi": 300,
+    "page_px_box": [
+     11781,
+     1395,
+     11857,
+     1425
+    ],
+    "pt_box": [
+     2827.44,
+     334.8,
+     2845.68,
+     342.0
+    ],
+    "pdf_sha256": "099204290c5149220a1af10709548d5c8d270998a24c886e210d2bbe10b7753b",
+    "unclear": true
+   }
+  },
+  {
+   "source_id": "ngmdb:16102",
+   "path": "sections[0].holes[4].total_depth",
+   "problem": "image_not_verified",
+   "value": -1270,
+   "page": 2,
+   "quote": "bottom of well 5 line",
+   "added_at": "2026-12-13T12:22:25+00:00",
+   "image": {
+    "tile": "p2-250dpi-crop1340_905_2240_1225-r1c3",
+    "box": [
+     89,
+     635,
+     119,
+     665
+    ],
+    "dpi": 250,
+    "page_px_box": [
+     6244,
+     3777,
+     6274,
+     3807
+    ],
+    "pt_box": [
+     1798.27,
+     1087.78,
+     1806.91,
+     1096.42
+    ],
+    "pdf_sha256": "099204290c5149220a1af10709548d5c8d270998a24c886e210d2bbe10b7753b",
+    "unclear": true
+   },
+   "verdict": "disagree",
+   "note": "bottom cap of this well is at about y 632-638 in the tile, about -1220 to -1240 ft, just below the C3 top; -1270 is too deep",
+   "verify": {
+    "verdict": "disagree",
+    "value": -1230,
+    "note": "bottom cap of this well is at about y 632-638 in the tile, about -1220 to -1240 ft, just below the C3 top; -1270 is too deep"
+   },
+   "detail": "values read from an image are stored only after a verify pass re-views the tile and agrees"
   }
  ]
 }
