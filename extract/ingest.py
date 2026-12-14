@@ -503,6 +503,14 @@ def ingest(result_paths: list[Path], verify_path: Path | None = None, text_dir: 
     def from_contour(path: str) -> bool:
         return path.startswith("contours[") or path.split(".", 1)[0] in contour_surfaces
 
+    def attach_coordinates(path: str, val: dict, entry: dict) -> None:
+        """A printed location (read from text or a page image) gets its derived coordinate, or why not."""
+        derived, why = derive_coordinates(path, val, entry, cfg, {"year": rec.get("year"), "bbox": rec.get("bbox")})
+        if derived:
+            entry["derived_coordinates"] = derived
+        elif why:
+            entry["coordinates_not_derived"] = why
+
     for path, val in schema.iter_values(result):
         counts["values"] += 1
         tiles.prepare(path, val)
@@ -515,6 +523,7 @@ def ingest(result_paths: list[Path], verify_path: Path | None = None, text_dir: 
             if norm not in (None, [], {}):
                 entry["normalized"] = norm
             if entry:
+                attach_coordinates(path, val, entry)
                 stored[path] = entry
                 counts["stored"] += 1
             continue
@@ -549,11 +558,7 @@ def ingest(result_paths: list[Path], verify_path: Path | None = None, text_dir: 
         norm = normalized(path, val, lexicon)
         if norm not in (None, [], {}):
             entry["normalized"] = norm
-        derived, why = derive_coordinates(path, val, entry, cfg, {"year": rec.get("year"), "bbox": rec.get("bbox")})
-        if derived:
-            entry["derived_coordinates"] = derived
-        elif why:
-            entry["coordinates_not_derived"] = why
+        attach_coordinates(path, val, entry)
         stored[path] = entry
         counts["stored"] += 1
         if path.split("[", 1)[0] in labtests.TESTS:  # units never guessed, "|" read as a digit, unread values
