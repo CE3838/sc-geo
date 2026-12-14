@@ -1,7 +1,7 @@
 {
  "about": "Documents already read whose chosen pages need a re-read (python -m extract.reread; see extract/SESSION.md).",
  "count": 63,
- "pending": 15,
+ "pending": 14,
  "by_reason": {
   "subsurface_fields": 14,
   "first_read_skimmed_unit_headings_only_fu": 1,
@@ -10,7 +10,6 @@
   "map_faces_and_bb_cluster": 1,
   "section_boundaries": 2,
   "plate_1_sections_and_thickness_labels": 1,
-  "table_1_latitudes_and_longitudes_garbled": 1,
   "logs": 2,
   "map_face": 5,
   "water_tests": 13,
@@ -20,6 +19,7 @@
   "structure_sections_and_plate_map_faces_n": 1,
   "section_boundaries_contour_values_and_ga": 1,
   "plate_contour_values_and_plate_1_cross_s": 1,
+  "table_1_latitudes_and_longitudes_garbled": 1,
   "hole_label_32_129_vs_43_129_for_the_same": 1,
   "hole_label_43_129_vs_32_129_for_the_same": 1,
   "rock_tests": 1,
@@ -541,20 +541,6 @@
    "ocr": false,
    "added_at": "2026-12-01T12:09:58+00:00",
    "images": true,
-   "status": "pending"
-  },
-  {
-   "id": "ngmdb:47515:table_1_latitudes_and_longitudes_garbled:p17",
-   "source_id": "ngmdb:47515",
-   "pages": [
-    17
-   ],
-   "reason": "table_1_latitudes_and_longitudes_garbled",
-   "detail": "Table 1 (page 17): read each well's latitude and longitude from the page image; the text layer splits and garbles them (e.g. 08 03 '15 6W). Altitudes and screen depths are already stored.",
-   "origin": "manual",
-   "ocr": false,
-   "added_at": "2026-12-10T12:11:06+00:00",
-   "images": false,
    "status": "pending"
   },
   {
@@ -1086,6 +1072,21 @@
    "images": true,
    "status": "done",
    "done_at": "2026-12-01T12:09:41+00:00"
+  },
+  {
+   "id": "ngmdb:47515:table_1_latitudes_and_longitudes_garbled:p17",
+   "source_id": "ngmdb:47515",
+   "pages": [
+    17
+   ],
+   "reason": "table_1_latitudes_and_longitudes_garbled",
+   "detail": "Table 1 (page 17): read each well's latitude and longitude from the page image; the text layer splits and garbles them (e.g. 08 03 '15 6W). Altitudes and screen depths are already stored.",
+   "origin": "manual",
+   "ocr": false,
+   "added_at": "2026-12-10T12:11:06+00:00",
+   "images": false,
+   "status": "done",
+   "done_at": "2026-12-14T00:03:01+00:00"
   },
   {
    "id": "ngmdb:48337:water_tests:p15-18",
