@@ -64,6 +64,11 @@ hold only those pages; the packet header says `Scope: PDF pages ... only`.
 Read and cite only those pages: other authors' papers in the same PDF are not
 this record. `extract.ingest` refuses a result that cites a page outside the
 scope. When a scope changes, `next_batch` rebuilds that record's packets.
+`python -m extract.scope --unscoped` lists records that look like a chapter
+or note of a volume but have no entry yet. If a packet you were given turns
+out to be the whole volume of such a record, stop before reading it, add the
+record's range (checked against the page text) to `config/catalog_scope.json`
+and run `next_batch` again.
 
 ## 2. Read each packet
 

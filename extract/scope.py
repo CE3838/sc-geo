@@ -72,3 +72,77 @@ def describe(page_list: list[int]) -> str:
         else:
             runs.append([p, p])
     return ", ".join(f"{a}-{b}" if a != b else str(a) for a, b in runs)
+
+
+CATALOG_PATH = ROOT / "data" / "catalog" / "sc_catalog.json"
+_PAGE_RANGE = re.compile(r"\[p\.\s*([^\]]+)\]")
+_CHAPTER_TITLE = re.compile(r"\bchapter\b", re.I)
+# A chapter letter after a report number ("Bulletin 1422-A"); map sheets ("Map I-1251-A", "MF-1287-A") are not chapters.
+_REPORT_SERIES = re.compile(r"^(Bulletin|Professional Paper|Water-Supply Paper|Circular)\s+\d+-[A-Z]\b")
+
+
+def unscoped_chapters(catalog: list[dict], scopes: dict[str, dict] | None = None) -> list[tuple[str, list[str]]]:
+    """Online catalog records that look like one chapter or note of a volume but have no scope entry.
+
+    Signals: the title says "chapter"; the citation gives a page range ("[p. A68]");
+    several records share one series key or one PDF URL. A chapter letter in a
+    report series ("Bulletin 1422-A") is shown as a reason but does not list a
+    record alone, since most lettered chapters have their own PDF.
+    Returns [(record id, [reasons])] in catalog order.
+    """
+    scopes = load() if scopes is None else scopes
+    keys: dict[str, int] = {}
+    pdfs: dict[str, int] = {}
+    for r in catalog:
+        if r.get("series_key"):
+            keys[r["series_key"]] = keys.get(r["series_key"], 0) + 1
+        for u in set((r.get("availability") or {}).get("pdf") or []):
+            pdfs[_bare(u)] = pdfs.get(_bare(u), 0) + 1
+    out = []
+    for r in catalog:
+        avail = r.get("availability") or {}
+        if r["id"] in scopes or not avail.get("online"):
+            continue
+        reasons = []
+        if _CHAPTER_TITLE.search(r.get("title") or ""):
+            reasons.append("title says chapter")
+        m = _PAGE_RANGE.search(r.get("citation") or "")
+        if m:
+            reasons.append(f"page range in citation (p. {m.group(1).strip()})")
+        if keys.get(r.get("series_key") or "", 0) > 1:
+            reasons.append(f"volume shared by {keys[r['series_key']]} records ({r['series_key']})")
+        for u in sorted(set(avail.get("pdf") or [])):
+            if pdfs[_bare(u)] > 1:
+                reasons.append(f"PDF shared by {pdfs[_bare(u)]} records ({u})")
+        if reasons and _REPORT_SERIES.search(r.get("series") or ""):
+            reasons.append("chapter letter in series")
+        if reasons:
+            out.append((r["id"], reasons))
+    return out
+
+
+def main(argv: list[str] | None = None) -> int:
+    import argparse
+
+    ap = argparse.ArgumentParser(prog="python -m extract.scope", description=__doc__.splitlines()[0])
+    ap.add_argument("--unscoped", action="store_true",
+                    help="list online catalog records that look like one chapter of a volume but have no scope entry")
+    args = ap.parse_args(argv)
+    if not args.unscoped:
+        ap.print_help()
+        return 0
+    catalog = json.loads(CATALOG_PATH.read_text())
+    by_id = {r["id"]: r for r in catalog}
+    found = unscoped_chapters(catalog)
+    for rid, reasons in found:
+        r = by_id[rid]
+        print(f"{rid}  {r.get('series') or '-'}  {(r.get('title') or '')[:70]}")
+        for why in reasons:
+            print(f"    {why}")
+    print(f"{len(found)} unscoped record(s); check each against the volume's page text before adding it to "
+          f"config/catalog_scope.json")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
