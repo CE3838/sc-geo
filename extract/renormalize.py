@@ -2,6 +2,7 @@
 
     python -m extract.renormalize                      # dry run over data/extracted: report what would change
     python -m extract.renormalize data/extracted/x.json --write
+    python -m extract.renormalize --reformat [--write]  # only rewrite files into the current layout (ingest.dumps)
 
 Only `normalized` (also of the column parameters of compact water-test tables), `derived_coordinates` (with `coordinates_not_derived`, why an unlabelled
 State Plane location was left blank) and `navd88` (extract/elevations.py,
@@ -28,7 +29,12 @@ DERIVED = ("normalized", "derived_coordinates", "navd88", "coordinates_not_deriv
 
 
 def dumps(doc: dict) -> str:
-    """The extracted-file format ingest writes."""
+    """The extracted-file format ingest writes (ingest.dumps)."""
+    return ingest.dumps(doc)
+
+
+def dumps_legacy(doc: dict) -> str:
+    """The earlier format (`indent=1`), still accepted in committed files until they are reformatted."""
     return json.dumps(doc, indent=1, ensure_ascii=False) + "\n"
 
 
@@ -101,12 +107,36 @@ def _renormalize_tables(out: dict, doc: dict) -> list[dict]:
     return changes
 
 
+def _reformat(files: list[Path], write: bool) -> int:
+    """Rewrite files not yet in the current layout; the parsed data must be identical before and after."""
+    report = {"reformat": True, "write": write, "reformatted": [], "bytes_before": 0, "bytes_after": 0}
+    for f in files:
+        text = Path(f).read_text()
+        doc = json.loads(text)
+        new = dumps(doc)
+        if new == text:
+            continue
+        if json.loads(new) != doc:  # never happens: the layout only moves whitespace
+            raise SystemExit(f"{f}: reformatting would change its data")
+        report["reformatted"].append(Path(f).name)
+        report["bytes_before"] += len(text.encode())
+        report["bytes_after"] += len(new.encode())
+        if write:
+            Path(f).write_text(new)
+    print(json.dumps(report, indent=1, ensure_ascii=False))
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="Recompute normalized fields of extracted files (dry run by default).")
     ap.add_argument("files", nargs="*", type=Path, help="extracted files (default: data/extracted/*.json)")
-    ap.add_argument("--write", action="store_true", help="write the recomputed files")
+    ap.add_argument("--write", action="store_true", help="write the recomputed (or reformatted) files")
+    ap.add_argument("--reformat", action="store_true",
+                    help="only rewrite files into the current layout (dumps); data unchanged, nothing recomputed")
     args = ap.parse_args(argv)
     files = args.files or sorted(ingest.OUT_DIR.glob("*.json"))
+    if args.reformat:
+        return _reformat(files, args.write)
     lexicon = ingest._lexicon()
     grid = ingest.default_grid()
     catalog = ingest._catalog()
