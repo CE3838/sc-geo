@@ -138,3 +138,24 @@ def test_committed_files_keep_their_readings_and_format(path, lexicon):
     assert renormalize.dumps(doc) == text  # an unchanged file is written back byte for byte
     new, _ = renormalize.renormalize_doc(doc, lexicon)
     assert strip(new) == strip(doc)
+
+
+def test_feet_and_inches_are_recomputed_as_one_length():
+    wrong = lambda vals: {"min_ft": min(vals), "max_ft": max(vals), "values_ft": vals, "unit": "ft",
+                          "approximate": False}
+    doc = copy.deepcopy(DOC) | {"units": [
+        {"name": stored("Wando Formation"), "thickness": stored("6 ft 6 in.", normalized=wrong([6.0, 0.5]))},
+        {"name": stored("Penholoway Formation"), "thickness": stored("4 ft 0 in.", normalized=wrong([4.0, 0.0]))},
+        {"name": stored("Ten Mile Hill beds"), "thickness": stored("2-3 ft", normalized={
+            "min_ft": 2.0, "max_ft": 3.0, "unit": "ft", "approximate": False})},
+    ]}
+    new, changes = renormalize.renormalize_doc(doc, Lexicon([]))
+    t = [u["thickness"]["normalized"] for u in new["units"]]
+    assert t[0] == {"min_ft": 6.5, "max_ft": 6.5, "unit": "ft", "approximate": False}
+    assert t[1] == {"min_ft": 4.0, "max_ft": 4.0, "unit": "ft", "approximate": False}
+    assert t[2] == doc["units"][2]["thickness"]["normalized"]
+    got = {c["path"] for c in changes if c["key"] == "normalized"}
+    assert {"units[0].thickness", "units[1].thickness"} <= got and "units[2].thickness" not in got
+    assert strip(new) == strip(doc)
+    again, more = renormalize.renormalize_doc(new, Lexicon([]))
+    assert more == [] and again == new
