@@ -8,8 +8,8 @@
  "kind": "publication",
  "schema_version": 1,
  "extracted_at": "2026-12-16T00:10:58+00:00",
- "updated_at": "2026-12-16T00:10:58+00:00",
- "reader": "Claude, scheduled Claude Code session 2026-12-15",
+ "updated_at": "2026-12-17T12:02:53+00:00",
+ "reader": "Claude, Claude Code re-read session 2026-12-17",
  "packets": [
   "packet-01"
  ],
@@ -52,7 +52,7 @@
  ],
  "blocks_total": 35,
  "complete": true,
- "notes": "Tables 2-5 are scanned typescript; the text layer drops blank cells. Column placement of rows with blanks was checked on page images (p16, 23, 24, 26, 27, 28, 34); those values are flagged inferred. Table 4 values split by OCR (e.g. '19 .0') are flagged inferred with the OCR text in a note (unclear spacing). Table 4 rows on p27-28 carry no dates; dates come from the matching p26 row (inferred). HO-692 chloride printed '4?' (p28; image unclear, 42 or 47): not recorded. HO-693 longitude printed 78 30 01 while its cluster is 78 39; recorded as printed. Table 2 altitudes have no datum printed. Figure 3 geohydrologic section (p12) and Figure 5 potentiometric map (p21) are images whose text layer is garbled; Fig. 5 is a potentiometric surface, not a geologic surface; Fig. 3 queued for an image re-read. Figures 2, 6-9 are graphs; not recorded. Text summary ranges (hardness 5-470, alkalinity 10-484 mg/L, iron 5-35,000 ug/L) repeat table values; not recorded again. Specific capacities 1.5-10.5 (gal/min)/ft (p22) are for 8 unnamed wells; recorded as a groundwater description. References: drinking-water regulations and climate data recorded with the SC references; none skipped. SUBSURFACE: Fig. 3 section A-A' contacts and well depths not read (image).",
+ "notes": "Tables 2-5 are scanned typescript; the text layer drops blank cells. Column placement of rows with blanks was checked on page images (p16, 23, 24, 26, 27, 28, 34); those values are flagged inferred. Table 4 values split by OCR (e.g. '19 .0') are flagged inferred with the OCR text in a note (unclear spacing). Table 4 rows on p27-28 carry no dates; dates come from the matching p26 row (inferred). HO-692 chloride printed '4?' (p28; image unclear, 42 or 47): not recorded. HO-693 longitude printed 78 30 01 while its cluster is 78 39; recorded as printed. Table 2 altitudes have no datum printed. Figure 3 geohydrologic section (p12) and Figure 5 potentiometric map (p21) are images whose text layer is garbled; Fig. 5 is a potentiometric surface, not a geologic surface; Fig. 3 queued for an image re-read. Figures 2, 6-9 are graphs; not recorded. Text summary ranges (hardness 5-470, alkalinity 10-484 mg/L, iron 5-35,000 ug/L) repeat table values; not recorded again. Specific capacities 1.5-10.5 (gal/min)/ft (p22) are for 8 unnamed wells; recorded as a groundwater description. References: drinking-water regulations and climate data recorded with the SC references; none skipped. SUBSURFACE: Fig. 3 section A-A' contacts and well depths not read (image).\nRe-read p12 (Figure 3, section A-A', image; page rotated). Extends the stored section: its page-4 and page-19 values are repeated verbatim. Contacts read at each well line off the section's own scales (inferred; elevation about +/-10 ft, distance about +/-1 mile). The figure prints no well depths, land-surface altitudes or vertical exaggeration; the drawn well lines end at different depths for the same well (HO-218 in both panels), so no depths were read from them. None of the eight section wells is in Table 2, so holes carry labels only. The lower line is drawn about 17 ft lower at HO-218 in the lower panel than in the upper panel; both kept. Explanation example log (HO-218) is legend-only: not recorded.",
  "files": [
   {
    "url": "https://pubs.usgs.gov/wri/1986/4099/report.pdf",
@@ -63,14 +63,15 @@
   }
  ],
  "summary": {
-  "stored": 3762,
+  "stored": 3832,
   "quote_match": {
+   "image": 70,
    "exact": 3762
   },
   "verification": {
-   "agree": 3719
+   "agree": 3789
   },
-  "inferred": 574
+  "inferred": 631
  },
  "ingests": [
   {
@@ -92,6 +93,164 @@
    "image": 0,
    "image_not_verified": 0,
    "review_items": 0
+  },
+  {
+   "at": "2026-12-17T12:02:53+00:00",
+   "packets": [
+    "reread-01"
+   ],
+   "reader": "Claude, Claude Code re-read session 2026-12-17",
+   "values": 77,
+   "stored": 77,
+   "exact": 7,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 77,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 70,
+   "image_not_verified": 0,
+   "review_items": 0,
+   "reread": {
+    "packets": [
+     "reread-01"
+    ],
+    "pages": [
+     12
+    ],
+    "reason": "figure_3_geohydrologic_section_a_a_is_an",
+    "queue_ids": [
+     "ngmdb:36545:figure_3_geohydrologic_section_a_a_is_an:p12"
+    ]
+   }
+  }
+ ],
+ "history": [
+  {
+   "at": "2026-12-17T12:02:53+00:00",
+   "reason": "figure_3_geohydrologic_section_a_a_is_an",
+   "packets": [
+    "reread-01"
+   ],
+   "pages": [
+    12
+   ],
+   "replaced": [
+    {
+     "section": "sections",
+     "record": {
+      "name": {
+       "value": "A-A'",
+       "source_id": "ngmdb:36545",
+       "page": 4,
+       "extraction_method": "llm",
+       "confidence": 0.85,
+       "inferred": false,
+       "locator": null,
+       "quote": "Geohydrologic section A-A' showing the shallow aquifers,",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": "agree"
+      },
+      "figure": {
+       "value": "Figure 3",
+       "source_id": "ngmdb:36545",
+       "page": 4,
+       "extraction_method": "llm",
+       "confidence": 0.68,
+       "inferred": true,
+       "locator": null,
+       "quote": "Geohydrologic section A-A' showing the shallow aquifers,",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": "agree",
+       "note": "figure number 3 from the list of illustrations"
+      },
+      "observations": [
+       {
+        "value": "HO-337",
+        "source_id": "ngmdb:36545",
+        "page": 19,
+        "extraction_method": "llm",
+        "confidence": 0.85,
+        "inferred": false,
+        "locator": null,
+        "quote": "HO-337 and HO-342 (fig. 3) may also be locally important aquifers",
+        "quote_match": "exact",
+        "text_method": "pdf_text",
+        "verification": "agree"
+       },
+       {
+        "value": "HO-342",
+        "source_id": "ngmdb:36545",
+        "page": 19,
+        "extraction_method": "llm",
+        "confidence": 0.85,
+        "inferred": false,
+        "locator": null,
+        "quote": "HO-337 and HO-342 (fig. 3) may also be locally important aquifers",
+        "quote_match": "exact",
+        "text_method": "pdf_text",
+        "verification": "agree"
+       }
+      ],
+      "units_along": [
+       {
+        "unit": {
+         "value": "shallow aquifers",
+         "source_id": "ngmdb:36545",
+         "page": 4,
+         "extraction_method": "llm",
+         "confidence": 0.85,
+         "inferred": false,
+         "locator": null,
+         "quote": "Geohydrologic section A-A' showing the shallow aquifers,",
+         "quote_match": "exact",
+         "text_method": "pdf_text",
+         "verification": "agree"
+        }
+       },
+       {
+        "unit": {
+         "value": "confining unit",
+         "source_id": "ngmdb:36545",
+         "page": 4,
+         "extraction_method": "llm",
+         "confidence": 0.85,
+         "inferred": false,
+         "locator": null,
+         "quote": "confining unit",
+         "quote_match": "exact",
+         "text_method": "pdf_text",
+         "verification": "agree",
+         "normalized": {
+          "canonical": "confining",
+          "in_geolex": false,
+          "inferred": true
+         }
+        }
+       },
+       {
+        "unit": {
+         "value": "Black Creek aquifer",
+         "source_id": "ngmdb:36545",
+         "page": 4,
+         "extraction_method": "llm",
+         "confidence": 0.85,
+         "inferred": false,
+         "locator": null,
+         "quote": "the top of the Black Creek aquifer, and the intervening",
+         "quote_match": "exact",
+         "text_method": "pdf_text",
+         "verification": "agree"
+        }
+       }
+      ]
+     }
+    }
+   ]
   }
  ],
  "units": [
@@ -7523,6 +7682,232 @@
     "verification": "agree",
     "note": "figure number 3 from the list of illustrations"
    },
+   "start": {
+    "label": {
+     "value": "A",
+     "source_id": "ngmdb:36545",
+     "page": 12,
+     "extraction_method": "llm-image",
+     "confidence": 0.6,
+     "inferred": false,
+     "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=68.83,577.73,9.79,9.79",
+     "quote": "A",
+     "quote_match": "image",
+     "text_method": "image",
+     "verification": "agree",
+     "image": {
+      "tile": "p12-250dpi-2x2-r2c1",
+      "box": [
+       239,
+       710,
+       273,
+       744
+      ],
+      "dpi": 250,
+      "page_px_box": [
+       239,
+       2006,
+       273,
+       2040
+      ],
+      "pt_box": [
+       68.83,
+       577.73,
+       78.62,
+       587.52
+      ],
+      "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+     }
+    }
+   },
+   "end": {
+    "label": {
+     "value": "A'",
+     "source_id": "ngmdb:36545",
+     "page": 12,
+     "extraction_method": "llm-image",
+     "confidence": 0.6,
+     "inferred": false,
+     "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=284.83,271.87,10.66,12.39",
+     "quote": "A'",
+     "quote_match": "image",
+     "text_method": "image",
+     "verification": "agree",
+     "image": {
+      "tile": "p12-250dpi-2x2-r1c2",
+      "box": [
+       62,
+       944,
+       99,
+       987
+      ],
+      "dpi": 250,
+      "page_px_box": [
+       989,
+       944,
+       1026,
+       987
+      ],
+      "pt_box": [
+       284.83,
+       271.87,
+       295.49,
+       284.26
+      ],
+      "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+     }
+    }
+   },
+   "datum": {
+    "value": "sea level",
+    "source_id": "ngmdb:36545",
+    "page": 12,
+    "extraction_method": "llm-image",
+    "confidence": 0.6,
+    "inferred": false,
+    "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=101.95,630.14,12.39,22.76",
+    "quote": "SEA LEVEL",
+    "quote_match": "image",
+    "text_method": "image",
+    "verification": "agree",
+    "image": {
+     "tile": "p12-250dpi-2x2-r2c1",
+     "box": [
+      354,
+      892,
+      397,
+      971
+     ],
+     "dpi": 250,
+     "page_px_box": [
+      354,
+      2188,
+      397,
+      2267
+     ],
+     "pt_box": [
+      101.95,
+      630.14,
+      114.34,
+      652.9
+     ],
+     "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+    },
+    "text_match": true,
+    "note": "zero of the elevation scale; numbers below it (100-600) are printed unsigned",
+    "normalized": "MSL"
+   },
+   "horizontal_scale": {
+    "value": "bar scale 0-2 miles, 0-3 kilometers",
+    "source_id": "ngmdb:36545",
+    "page": 12,
+    "extraction_method": "llm-image",
+    "confidence": 0.6,
+    "inferred": false,
+    "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=465.7,95.04,20.16,77.76",
+    "quote": "0 1 2 MILES",
+    "quote_match": "image",
+    "text_method": "image",
+    "verification": "agree",
+    "image": {
+     "tile": "p12-250dpi-2x2-r1c2",
+     "box": [
+      690,
+      330,
+      760,
+      600
+     ],
+     "dpi": 250,
+     "page_px_box": [
+      1617,
+      330,
+      1687,
+      600
+     ],
+     "pt_box": [
+      465.7,
+      95.04,
+      485.86,
+      172.8
+     ],
+     "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+    },
+    "note": "bar scale printed under the explanation; also KILOMETERS 0 1 2 3"
+   },
+   "distance_units": {
+    "value": "miles",
+    "source_id": "ngmdb:36545",
+    "page": 12,
+    "extraction_method": "llm-image",
+    "confidence": 0.48,
+    "inferred": true,
+    "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=465.7,95.04,20.16,77.76",
+    "quote": "MILES",
+    "quote_match": "image",
+    "text_method": "image",
+    "verification": "agree",
+    "image": {
+     "tile": "p12-250dpi-2x2-r1c2",
+     "box": [
+      690,
+      330,
+      760,
+      600
+     ],
+     "dpi": 250,
+     "page_px_box": [
+      1617,
+      330,
+      1687,
+      600
+     ],
+     "pt_box": [
+      465.7,
+      95.04,
+      485.86,
+      172.8
+     ],
+     "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+    },
+    "note": "distances here measured on the miles bar"
+   },
+   "elevation_units": {
+    "value": "feet",
+    "source_id": "ngmdb:36545",
+    "page": 12,
+    "extraction_method": "llm-image",
+    "confidence": 0.6,
+    "inferred": false,
+    "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=118.66,660.38,114.62,6.63",
+    "quote": "ELEVATION, IN FEET ABOVE SEA LEVEL",
+    "quote_match": "image",
+    "text_method": "image",
+    "verification": "agree",
+    "image": {
+     "tile": "p12-250dpi-2x2-r2c1",
+     "box": [
+      412,
+      997,
+      810,
+      1020
+     ],
+     "dpi": 250,
+     "page_px_box": [
+      412,
+      2293,
+      810,
+      2316
+     ],
+     "pt_box": [
+      118.66,
+      660.38,
+      233.28,
+      667.01
+     ],
+     "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+    },
+    "text_match": true
+   },
    "observations": [
     {
      "value": "HO-337",
@@ -7600,6 +7985,2617 @@
       "quote_match": "exact",
       "text_method": "pdf_text",
       "verification": "agree"
+     }
+    }
+   ],
+   "contacts": [
+    {
+     "kind": "contact",
+     "unit": {
+      "value": "shallow aquifers",
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=139.1,415.87,8.36,73.15",
+      "quote": "SHALLOW AQUIFERS",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r2c1",
+       "box": [
+        483,
+        148,
+        512,
+        402
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        483,
+        1444,
+        512,
+        1698
+       ],
+       "pt_box": [
+        139.1,
+        415.87,
+        147.46,
+        489.02
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "note": "label printed between land surface and the upper line"
+     },
+     "lower_unit": {
+      "value": "confining unit",
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=199.58,428.83,8.36,60.19",
+      "quote": "CONFINING UNIT",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r2c1",
+       "box": [
+        693,
+        193,
+        722,
+        402
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        693,
+        1489,
+        722,
+        1698
+       ],
+       "pt_box": [
+        199.58,
+        428.83,
+        207.94,
+        489.02
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "note": "label printed between the two lines"
+     },
+     "certainty": {
+      "value": "solid",
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=161.28,373.25,23.04,155.52",
+      "quote": "SHALLOW AQUIFERS",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r2c1",
+       "box": [
+        560,
+        0,
+        640,
+        540
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        560,
+        1296,
+        640,
+        1836
+       ],
+       "pt_box": [
+        161.28,
+        373.25,
+        184.32,
+        528.77
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "note": "line drawn solid along the whole section (both panels)"
+     },
+     "points": [
+      {
+       "distance": {
+        "value": 0.0,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=190.66,578.88,6.91,6.91",
+        "quote": "GEO-89",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r2c1",
+         "box": [
+          662,
+          714,
+          686,
+          738
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          662,
+          2010,
+          686,
+          2034
+         ],
+         "pt_box": [
+          190.66,
+          578.88,
+          197.57,
+          585.79
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "miles",
+        "note": "at the GEO-89 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative"
+       },
+       "elevation": {
+        "value": -330,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=190.66,578.88,6.91,6.91",
+        "quote": "GEO-89",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r2c1",
+         "box": [
+          662,
+          714,
+          686,
+          738
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          662,
+          2010,
+          686,
+          2034
+         ],
+         "pt_box": [
+          190.66,
+          578.88,
+          197.57,
+          585.79
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "ft",
+        "note": "at the GEO-89 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative",
+        "normalized": {
+         "min_ft": -330.0,
+         "max_ft": -330.0,
+         "unit": "ft",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 4.3,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=176.54,522.14,6.92,6.92",
+        "quote": "GEO-44",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r2c1",
+         "box": [
+          613,
+          517,
+          637,
+          541
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          613,
+          1813,
+          637,
+          1837
+         ],
+         "pt_box": [
+          176.54,
+          522.14,
+          183.46,
+          529.06
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "miles",
+        "note": "at the GEO-44 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative"
+       },
+       "elevation": {
+        "value": -275,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=176.54,522.14,6.92,6.92",
+        "quote": "GEO-44",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r2c1",
+         "box": [
+          613,
+          517,
+          637,
+          541
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          613,
+          1813,
+          637,
+          1837
+         ],
+         "pt_box": [
+          176.54,
+          522.14,
+          183.46,
+          529.06
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "ft",
+        "note": "at the GEO-44 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative",
+        "normalized": {
+         "min_ft": -275.0,
+         "max_ft": -275.0,
+         "unit": "ft",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 15.6,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=160.99,370.94,6.91,6.92",
+        "quote": "GEO-122",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r1c1",
+         "box": [
+          559,
+          1288,
+          583,
+          1312
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          559,
+          1288,
+          583,
+          1312
+         ],
+         "pt_box": [
+          160.99,
+          370.94,
+          167.9,
+          377.86
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "miles",
+        "note": "at the GEO-122 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative"
+       },
+       "elevation": {
+        "value": -211,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=160.99,370.94,6.91,6.92",
+        "quote": "GEO-122",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r1c1",
+         "box": [
+          559,
+          1288,
+          583,
+          1312
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          559,
+          1288,
+          583,
+          1312
+         ],
+         "pt_box": [
+          160.99,
+          370.94,
+          167.9,
+          377.86
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "ft",
+        "note": "at the GEO-122 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative",
+        "normalized": {
+         "min_ft": -211.0,
+         "max_ft": -211.0,
+         "unit": "ft",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 25.4,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=147.46,240.48,6.91,6.91",
+        "quote": "HO-218",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r1c1",
+         "box": [
+          512,
+          835,
+          536,
+          859
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          512,
+          835,
+          536,
+          859
+         ],
+         "pt_box": [
+          147.46,
+          240.48,
+          154.37,
+          247.39
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "miles",
+        "note": "at the HO-218 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative; drawn at the same depth (about 160) at HO-218 in the lower panel"
+       },
+       "elevation": {
+        "value": -160,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=147.46,240.48,6.91,6.91",
+        "quote": "HO-218",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r1c1",
+         "box": [
+          512,
+          835,
+          536,
+          859
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          512,
+          835,
+          536,
+          859
+         ],
+         "pt_box": [
+          147.46,
+          240.48,
+          154.37,
+          247.39
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "ft",
+        "note": "at the HO-218 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative; drawn at the same depth (about 160) at HO-218 in the lower panel",
+        "normalized": {
+         "min_ft": -160.0,
+         "max_ft": -160.0,
+         "unit": "ft",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 31.1,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=353.38,488.45,6.91,6.91",
+        "quote": "HO-342",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r2c2",
+         "box": [
+          300,
+          400,
+          324,
+          424
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1227,
+          1696,
+          1251,
+          1720
+         ],
+         "pt_box": [
+          353.38,
+          488.45,
+          360.29,
+          495.36
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "miles",
+        "note": "at the HO-342 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative"
+       },
+       "elevation": {
+        "value": -97,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=353.38,488.45,6.91,6.91",
+        "quote": "HO-342",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r2c2",
+         "box": [
+          300,
+          400,
+          324,
+          424
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1227,
+          1696,
+          1251,
+          1720
+         ],
+         "pt_box": [
+          353.38,
+          488.45,
+          360.29,
+          495.36
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "ft",
+        "note": "at the HO-342 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative",
+        "normalized": {
+         "min_ft": -97.0,
+         "max_ft": -97.0,
+         "unit": "ft",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 37.1,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=351.07,408.1,6.91,6.91",
+        "quote": "HO-339",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r2c2",
+         "box": [
+          292,
+          121,
+          316,
+          145
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1219,
+          1417,
+          1243,
+          1441
+         ],
+         "pt_box": [
+          351.07,
+          408.1,
+          357.98,
+          415.01
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "miles",
+        "note": "at the HO-339 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative"
+       },
+       "elevation": {
+        "value": -88,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=351.07,408.1,6.91,6.91",
+        "quote": "HO-339",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r2c2",
+         "box": [
+          292,
+          121,
+          316,
+          145
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1219,
+          1417,
+          1243,
+          1441
+         ],
+         "pt_box": [
+          351.07,
+          408.1,
+          357.98,
+          415.01
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "ft",
+        "note": "at the HO-339 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative",
+        "normalized": {
+         "min_ft": -88.0,
+         "max_ft": -88.0,
+         "unit": "ft",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 41.6,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=343.58,347.33,6.92,6.91",
+        "quote": "HO-380",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r1c2",
+         "box": [
+          266,
+          1206,
+          290,
+          1230
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1193,
+          1206,
+          1217,
+          1230
+         ],
+         "pt_box": [
+          343.58,
+          347.33,
+          350.5,
+          354.24
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "miles",
+        "note": "at the HO-380 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative"
+       },
+       "elevation": {
+        "value": -51,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=343.58,347.33,6.92,6.91",
+        "quote": "HO-380",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r1c2",
+         "box": [
+          266,
+          1206,
+          290,
+          1230
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1193,
+          1206,
+          1217,
+          1230
+         ],
+         "pt_box": [
+          343.58,
+          347.33,
+          350.5,
+          354.24
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "ft",
+        "note": "at the HO-380 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative",
+        "normalized": {
+         "min_ft": -51.0,
+         "max_ft": -51.0,
+         "unit": "ft",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 46.9,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=336.1,277.06,6.91,6.91",
+        "quote": "HO-337",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r1c2",
+         "box": [
+          240,
+          962,
+          264,
+          986
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1167,
+          962,
+          1191,
+          986
+         ],
+         "pt_box": [
+          336.1,
+          277.06,
+          343.01,
+          283.97
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "miles",
+        "note": "at the HO-337 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative"
+       },
+       "elevation": {
+        "value": -22,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=336.1,277.06,6.91,6.91",
+        "quote": "HO-337",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r1c2",
+         "box": [
+          240,
+          962,
+          264,
+          986
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1167,
+          962,
+          1191,
+          986
+         ],
+         "pt_box": [
+          336.1,
+          277.06,
+          343.01,
+          283.97
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "ft",
+        "note": "at the HO-337 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative",
+        "normalized": {
+         "min_ft": -22.0,
+         "max_ft": -22.0,
+         "unit": "ft",
+         "approximate": false
+        }
+       }
+      }
+     ]
+    },
+    {
+     "kind": "contact",
+     "unit": {
+      "value": "confining unit",
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=199.58,428.83,8.36,60.19",
+      "quote": "CONFINING UNIT",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r2c1",
+       "box": [
+        693,
+        193,
+        722,
+        402
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        693,
+        1489,
+        722,
+        1698
+       ],
+       "pt_box": [
+        199.58,
+        428.83,
+        207.94,
+        489.02
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "note": "label printed between the two lines (upper panel)",
+      "normalized": {
+       "canonical": "confining",
+       "in_geolex": false,
+       "inferred": true
+      }
+     },
+     "lower_unit": {
+      "value": "Black Creek aquifer",
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=248.54,402.91,8.36,86.11",
+      "quote": "BLACK CREEK AQUIFER",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r2c1",
+       "box": [
+        863,
+        103,
+        892,
+        402
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        863,
+        1399,
+        892,
+        1698
+       ],
+       "pt_box": [
+        248.54,
+        402.91,
+        256.9,
+        489.02
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "note": "label printed below the lower line"
+     },
+     "certainty": {
+      "value": "solid",
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=213.12,373.25,31.68,155.52",
+      "quote": "BLACK CREEK AQUIFER",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r2c1",
+       "box": [
+        740,
+        0,
+        850,
+        540
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        740,
+        1296,
+        850,
+        1836
+       ],
+       "pt_box": [
+        213.12,
+        373.25,
+        244.8,
+        528.77
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "note": "solid from GEO-44 to HO-218 in the upper panel"
+     },
+     "points": [
+      {
+       "distance": {
+        "value": 4.3,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=236.45,522.14,6.91,6.92",
+        "quote": "GEO-44",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r2c1",
+         "box": [
+          821,
+          517,
+          845,
+          541
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          821,
+          1813,
+          845,
+          1837
+         ],
+         "pt_box": [
+          236.45,
+          522.14,
+          243.36,
+          529.06
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "miles",
+        "note": "at the GEO-44 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative"
+       },
+       "elevation": {
+        "value": -506,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=236.45,522.14,6.91,6.92",
+        "quote": "GEO-44",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r2c1",
+         "box": [
+          821,
+          517,
+          845,
+          541
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          821,
+          1813,
+          845,
+          1837
+         ],
+         "pt_box": [
+          236.45,
+          522.14,
+          243.36,
+          529.06
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "ft",
+        "note": "at the GEO-44 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative",
+        "normalized": {
+         "min_ft": -506.0,
+         "max_ft": -506.0,
+         "unit": "ft",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 15.6,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=214.56,370.94,6.91,6.92",
+        "quote": "GEO-122",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r1c1",
+         "box": [
+          745,
+          1288,
+          769,
+          1312
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          745,
+          1288,
+          769,
+          1312
+         ],
+         "pt_box": [
+          214.56,
+          370.94,
+          221.47,
+          377.86
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "miles",
+        "note": "at the GEO-122 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative"
+       },
+       "elevation": {
+        "value": -416,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=214.56,370.94,6.91,6.92",
+        "quote": "GEO-122",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r1c1",
+         "box": [
+          745,
+          1288,
+          769,
+          1312
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          745,
+          1288,
+          769,
+          1312
+         ],
+         "pt_box": [
+          214.56,
+          370.94,
+          221.47,
+          377.86
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "ft",
+        "note": "at the GEO-122 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative",
+        "normalized": {
+         "min_ft": -416.0,
+         "max_ft": -416.0,
+         "unit": "ft",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 25.4,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=202.18,240.48,6.91,6.91",
+        "quote": "HO-218",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r1c1",
+         "box": [
+          702,
+          835,
+          726,
+          859
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          702,
+          835,
+          726,
+          859
+         ],
+         "pt_box": [
+          202.18,
+          240.48,
+          209.09,
+          247.39
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "miles",
+        "note": "at the HO-218 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative; the lower panel draws this line at about -386 at HO-218"
+       },
+       "elevation": {
+        "value": -369,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=202.18,240.48,6.91,6.91",
+        "quote": "HO-218",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r1c1",
+         "box": [
+          702,
+          835,
+          726,
+          859
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          702,
+          835,
+          726,
+          859
+         ],
+         "pt_box": [
+          202.18,
+          240.48,
+          209.09,
+          247.39
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "ft",
+        "note": "at the HO-218 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative; the lower panel draws this line at about -386 at HO-218",
+        "normalized": {
+         "min_ft": -369.0,
+         "max_ft": -369.0,
+         "unit": "ft",
+         "approximate": false
+        }
+       }
+      }
+     ]
+    },
+    {
+     "kind": "contact",
+     "unit": {
+      "value": "confining unit",
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=199.58,428.83,8.36,60.19",
+      "quote": "CONFINING UNIT",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r2c1",
+       "box": [
+        693,
+        193,
+        722,
+        402
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        693,
+        1489,
+        722,
+        1698
+       ],
+       "pt_box": [
+        199.58,
+        428.83,
+        207.94,
+        489.02
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "note": "dashed continuation of the line below CONFINING UNIT (upper panel)",
+      "normalized": {
+       "canonical": "confining",
+       "in_geolex": false,
+       "inferred": true
+      }
+     },
+     "lower_unit": {
+      "value": "Black Creek aquifer",
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=248.54,402.91,8.36,86.11",
+      "quote": "BLACK CREEK AQUIFER",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r2c1",
+       "box": [
+        863,
+        103,
+        892,
+        402
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        863,
+        1399,
+        892,
+        1698
+       ],
+       "pt_box": [
+        248.54,
+        402.91,
+        256.9,
+        489.02
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "note": "dashed continuation of the line above BLACK CREEK AQUIFER (upper panel)"
+     },
+     "certainty": {
+      "value": "dashed",
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=240.48,530.21,12.96,28.8",
+      "quote": "GEO-44",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r2c1",
+       "box": [
+        835,
+        545,
+        880,
+        645
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        835,
+        1841,
+        880,
+        1941
+       ],
+       "pt_box": [
+        240.48,
+        530.21,
+        253.44,
+        559.01
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "note": "two dashes between GEO-44 and GEO-89; the line is not drawn closer to GEO-89"
+     },
+     "points": [
+      {
+       "distance": {
+        "value": 3.7,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=240.48,529.06,6.91,6.91",
+        "quote": "GEO-44",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r2c1",
+         "box": [
+          835,
+          541,
+          859,
+          565
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          835,
+          1837,
+          859,
+          1861
+         ],
+         "pt_box": [
+          240.48,
+          529.06,
+          247.39,
+          535.97
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "miles",
+        "note": "at the GEO-44 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative; first dash end, between GEO-44 and GEO-89"
+       },
+       "elevation": {
+        "value": -522,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=240.48,529.06,6.91,6.91",
+        "quote": "GEO-44",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r2c1",
+         "box": [
+          835,
+          541,
+          859,
+          565
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          835,
+          1837,
+          859,
+          1861
+         ],
+         "pt_box": [
+          240.48,
+          529.06,
+          247.39,
+          535.97
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "ft",
+        "note": "at the GEO-44 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative; first dash end, between GEO-44 and GEO-89",
+        "normalized": {
+         "min_ft": -522.0,
+         "max_ft": -522.0,
+         "unit": "ft",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 2.0,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=245.95,552.96,6.91,6.91",
+        "quote": "GEO-44",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r2c1",
+         "box": [
+          854,
+          624,
+          878,
+          648
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          854,
+          1920,
+          878,
+          1944
+         ],
+         "pt_box": [
+          245.95,
+          552.96,
+          252.86,
+          559.87
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "miles",
+        "note": "at the GEO-44 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative; last dash end, about 2 miles from A, no well here"
+       },
+       "elevation": {
+        "value": -543,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=245.95,552.96,6.91,6.91",
+        "quote": "GEO-44",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r2c1",
+         "box": [
+          854,
+          624,
+          878,
+          648
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          854,
+          1920,
+          878,
+          1944
+         ],
+         "pt_box": [
+          245.95,
+          552.96,
+          252.86,
+          559.87
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "ft",
+        "note": "at the GEO-44 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative; last dash end, about 2 miles from A, no well here",
+        "normalized": {
+         "min_ft": -543.0,
+         "max_ft": -543.0,
+         "unit": "ft",
+         "approximate": false
+        }
+       }
+      }
+     ]
+    },
+    {
+     "kind": "contact",
+     "unit": {
+      "value": "confining unit",
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=378.43,431.71,16.71,41.47",
+      "quote": "CONFINING UNIT",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r2c2",
+       "box": [
+        387,
+        203,
+        445,
+        347
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        1314,
+        1499,
+        1372,
+        1643
+       ],
+       "pt_box": [
+        378.43,
+        431.71,
+        395.14,
+        473.18
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "note": "label printed between the two lines (lower panel)",
+      "normalized": {
+       "canonical": "confining",
+       "in_geolex": false,
+       "inferred": true
+      }
+     },
+     "lower_unit": {
+      "value": "Black Creek aquifer",
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=437.47,434.59,31.68,35.71",
+      "quote": "BLACK CREEK AQUIFER",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r2c2",
+       "box": [
+        592,
+        213,
+        702,
+        337
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        1519,
+        1509,
+        1629,
+        1633
+       ],
+       "pt_box": [
+        437.47,
+        434.59,
+        469.15,
+        470.3
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "note": "label printed below the lower line (lower panel)"
+     },
+     "certainty": {
+      "value": "solid",
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=419.62,402.05,17.28,169.92",
+      "quote": "BLACK CREEK AQUIFER",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r2c2",
+       "box": [
+        530,
+        100,
+        590,
+        690
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        1457,
+        1396,
+        1517,
+        1986
+       ],
+       "pt_box": [
+        419.62,
+        402.05,
+        436.9,
+        571.97
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "note": "solid from HO-218 to HO-337 in the lower panel"
+     },
+     "points": [
+      {
+       "distance": {
+        "value": 25.4,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=428.54,564.19,6.92,6.91",
+        "quote": "HO-218",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r2c2",
+         "box": [
+          561,
+          663,
+          585,
+          687
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1488,
+          1959,
+          1512,
+          1983
+         ],
+         "pt_box": [
+          428.54,
+          564.19,
+          435.46,
+          571.1
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "miles",
+        "note": "at the HO-218 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative; the upper panel draws this line at about -369 at HO-218 (drafting mismatch)"
+       },
+       "elevation": {
+        "value": -386,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=428.54,564.19,6.92,6.91",
+        "quote": "HO-218",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r2c2",
+         "box": [
+          561,
+          663,
+          585,
+          687
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1488,
+          1959,
+          1512,
+          1983
+         ],
+         "pt_box": [
+          428.54,
+          564.19,
+          435.46,
+          571.1
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "ft",
+        "note": "at the HO-218 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative; the upper panel draws this line at about -369 at HO-218 (drafting mismatch)",
+        "normalized": {
+         "min_ft": -386.0,
+         "max_ft": -386.0,
+         "unit": "ft",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 31.1,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=424.22,488.45,6.92,6.91",
+        "quote": "HO-342",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r2c2",
+         "box": [
+          546,
+          400,
+          570,
+          424
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1473,
+          1696,
+          1497,
+          1720
+         ],
+         "pt_box": [
+          424.22,
+          488.45,
+          431.14,
+          495.36
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "miles",
+        "note": "at the HO-342 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative"
+       },
+       "elevation": {
+        "value": -370,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=424.22,488.45,6.92,6.91",
+        "quote": "HO-342",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r2c2",
+         "box": [
+          546,
+          400,
+          570,
+          424
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1473,
+          1696,
+          1497,
+          1720
+         ],
+         "pt_box": [
+          424.22,
+          488.45,
+          431.14,
+          495.36
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "ft",
+        "note": "at the HO-342 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative",
+        "normalized": {
+         "min_ft": -370.0,
+         "max_ft": -370.0,
+         "unit": "ft",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 37.1,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=418.75,408.1,6.91,6.91",
+        "quote": "HO-339",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r2c2",
+         "box": [
+          527,
+          121,
+          551,
+          145
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1454,
+          1417,
+          1478,
+          1441
+         ],
+         "pt_box": [
+          418.75,
+          408.1,
+          425.66,
+          415.01
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "miles",
+        "note": "at the HO-339 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative"
+       },
+       "elevation": {
+        "value": -348,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=418.75,408.1,6.91,6.91",
+        "quote": "HO-339",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r2c2",
+         "box": [
+          527,
+          121,
+          551,
+          145
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1454,
+          1417,
+          1478,
+          1441
+         ],
+         "pt_box": [
+          418.75,
+          408.1,
+          425.66,
+          415.01
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "ft",
+        "note": "at the HO-339 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative",
+        "normalized": {
+         "min_ft": -348.0,
+         "max_ft": -348.0,
+         "unit": "ft",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 41.6,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=408.67,347.33,6.91,6.91",
+        "quote": "HO-380",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r1c2",
+         "box": [
+          492,
+          1206,
+          516,
+          1230
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1419,
+          1206,
+          1443,
+          1230
+         ],
+         "pt_box": [
+          408.67,
+          347.33,
+          415.58,
+          354.24
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "miles",
+        "note": "at the HO-380 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative"
+       },
+       "elevation": {
+        "value": -303,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=408.67,347.33,6.91,6.91",
+        "quote": "HO-380",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r1c2",
+         "box": [
+          492,
+          1206,
+          516,
+          1230
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1419,
+          1206,
+          1443,
+          1230
+         ],
+         "pt_box": [
+          408.67,
+          347.33,
+          415.58,
+          354.24
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "ft",
+        "note": "at the HO-380 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative",
+        "normalized": {
+         "min_ft": -303.0,
+         "max_ft": -303.0,
+         "unit": "ft",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 46.9,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=399.17,277.06,6.91,6.91",
+        "quote": "HO-337",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r1c2",
+         "box": [
+          459,
+          962,
+          483,
+          986
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1386,
+          962,
+          1410,
+          986
+         ],
+         "pt_box": [
+          399.17,
+          277.06,
+          406.08,
+          283.97
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "miles",
+        "note": "at the HO-337 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative"
+       },
+       "elevation": {
+        "value": -266,
+        "source_id": "ngmdb:36545",
+        "page": 12,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=399.17,277.06,6.91,6.91",
+        "quote": "HO-337",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p12-250dpi-2x2-r1c2",
+         "box": [
+          459,
+          962,
+          483,
+          986
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1386,
+          962,
+          1410,
+          986
+         ],
+         "pt_box": [
+          399.17,
+          277.06,
+          406.08,
+          283.97
+         ],
+         "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+        },
+        "units": "ft",
+        "note": "at the HO-337 well line, read off the section's scales: elevation (100 ft = 90 px here, +/-10 ft), distance from A at GEO-89 on the bar scale (1 mi = 46 px, +/-1 mi); below sea level as negative",
+        "normalized": {
+         "min_ft": -266.0,
+         "max_ft": -266.0,
+         "unit": "ft",
+         "approximate": false
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "holes": [
+    {
+     "label": {
+      "value": "GEO-89",
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.6,
+      "inferred": false,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=90.72,572.26,6.05,21.02",
+      "quote": "GEO-89",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r2c1",
+       "box": [
+        315,
+        691,
+        336,
+        764
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        315,
+        1987,
+        336,
+        2060
+       ],
+       "pt_box": [
+        90.72,
+        572.26,
+        96.77,
+        593.28
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "note": "printed with DeBordieu Colony; under the A label: section start"
+     },
+     "distance": {
+      "value": 0.0,
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=90.72,572.26,6.05,21.02",
+      "quote": "GEO-89",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r2c1",
+       "box": [
+        315,
+        691,
+        336,
+        764
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        315,
+        1987,
+        336,
+        2060
+       ],
+       "pt_box": [
+        90.72,
+        572.26,
+        96.77,
+        593.28
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "units": "miles",
+      "note": "well line position measured on the bar scale (1 mile = 46 px at 250 dpi) from A at GEO-89; about +/-1 mile"
+     }
+    },
+    {
+     "label": {
+      "value": "GEO-44",
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.6,
+      "inferred": false,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=91.01,519.84,5.76,21.02",
+      "quote": "GEO-44",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r2c1",
+       "box": [
+        316,
+        509,
+        336,
+        582
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        316,
+        1805,
+        336,
+        1878
+       ],
+       "pt_box": [
+        91.01,
+        519.84,
+        96.77,
+        540.86
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "note": "printed with Pelican Inn"
+     },
+     "distance": {
+      "value": 4.3,
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=91.01,519.84,5.76,21.02",
+      "quote": "GEO-44",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r2c1",
+       "box": [
+        316,
+        509,
+        336,
+        582
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        316,
+        1805,
+        336,
+        1878
+       ],
+       "pt_box": [
+        91.01,
+        519.84,
+        96.77,
+        540.86
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "units": "miles",
+      "note": "well line position measured on the bar scale (1 mile = 46 px at 250 dpi) from A at GEO-89; about +/-1 mile"
+     }
+    },
+    {
+     "label": {
+      "value": "GEO-122",
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.6,
+      "inferred": false,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=91.87,367.78,5.76,23.04",
+      "quote": "GEO-122",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r1c1",
+       "box": [
+        319,
+        1277,
+        339,
+        1357
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        319,
+        1277,
+        339,
+        1357
+       ],
+       "pt_box": [
+        91.87,
+        367.78,
+        97.63,
+        390.82
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "note": "printed with Perry's Landing"
+     },
+     "distance": {
+      "value": 15.6,
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=91.87,367.78,5.76,23.04",
+      "quote": "GEO-122",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r1c1",
+       "box": [
+        319,
+        1277,
+        339,
+        1357
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        319,
+        1277,
+        339,
+        1357
+       ],
+       "pt_box": [
+        91.87,
+        367.78,
+        97.63,
+        390.82
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "units": "miles",
+      "note": "well line position measured on the bar scale (1 mile = 46 px at 250 dpi) from A at GEO-89; about +/-1 mile"
+     }
+    },
+    {
+     "label": {
+      "value": "HO-218",
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.6,
+      "inferred": false,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=91.87,231.55,5.47,20.74",
+      "quote": "HO-218",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r1c1",
+       "box": [
+        319,
+        804,
+        338,
+        876
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        319,
+        804,
+        338,
+        876
+       ],
+       "pt_box": [
+        91.87,
+        231.55,
+        97.34,
+        252.29
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "note": "printed with Myrtle Beach Air Force Base; drawn at the end of the upper panel and again at the start of the lower panel"
+     },
+     "distance": {
+      "value": 25.4,
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=91.87,231.55,5.47,20.74",
+      "quote": "HO-218",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r1c1",
+       "box": [
+        319,
+        804,
+        338,
+        876
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        319,
+        804,
+        338,
+        876
+       ],
+       "pt_box": [
+        91.87,
+        231.55,
+        97.34,
+        252.29
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "units": "miles",
+      "note": "well line position measured on the bar scale (1 mile = 46 px at 250 dpi) from A at GEO-89; about +/-1 mile"
+     }
+    },
+    {
+     "label": {
+      "value": "HO-342",
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.6,
+      "inferred": false,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=311.62,476.93,5.76,21.31",
+      "quote": "HO-342",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r2c2",
+       "box": [
+        155,
+        360,
+        175,
+        434
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        1082,
+        1656,
+        1102,
+        1730
+       ],
+       "pt_box": [
+        311.62,
+        476.93,
+        317.38,
+        498.24
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "note": "printed with Myrtlewood"
+     },
+     "distance": {
+      "value": 31.1,
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=311.62,476.93,5.76,21.31",
+      "quote": "HO-342",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r2c2",
+       "box": [
+        155,
+        360,
+        175,
+        434
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        1082,
+        1656,
+        1102,
+        1730
+       ],
+       "pt_box": [
+        311.62,
+        476.93,
+        317.38,
+        498.24
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "units": "miles",
+      "note": "well line position measured on the bar scale (1 mile = 46 px at 250 dpi) from A at GEO-89; about +/-1 mile"
+     }
+    },
+    {
+     "label": {
+      "value": "HO-339",
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.6,
+      "inferred": false,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=311.9,404.06,5.76,21.03",
+      "quote": "HO-339",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r2c2",
+       "box": [
+        156,
+        107,
+        176,
+        180
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        1083,
+        1403,
+        1103,
+        1476
+       ],
+       "pt_box": [
+        311.9,
+        404.06,
+        317.66,
+        425.09
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "note": "printed with Dogwood Neck"
+     },
+     "distance": {
+      "value": 37.1,
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=311.9,404.06,5.76,21.03",
+      "quote": "HO-339",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r2c2",
+       "box": [
+        156,
+        107,
+        176,
+        180
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        1083,
+        1403,
+        1103,
+        1476
+       ],
+       "pt_box": [
+        311.9,
+        404.06,
+        317.66,
+        425.09
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "units": "miles",
+      "note": "well line position measured on the bar scale (1 mile = 46 px at 250 dpi) from A at GEO-89; about +/-1 mile"
+     }
+    },
+    {
+     "label": {
+      "value": "HO-380",
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.6,
+      "inferred": false,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=312.48,339.55,5.76,21.03",
+      "quote": "HO-380",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r1c2",
+       "box": [
+        158,
+        1179,
+        178,
+        1252
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        1085,
+        1179,
+        1105,
+        1252
+       ],
+       "pt_box": [
+        312.48,
+        339.55,
+        318.24,
+        360.58
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "note": "printed with North Myrtle Beach"
+     },
+     "distance": {
+      "value": 41.6,
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=312.48,339.55,5.76,21.03",
+      "quote": "HO-380",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r1c2",
+       "box": [
+        158,
+        1179,
+        178,
+        1252
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        1085,
+        1179,
+        1105,
+        1252
+       ],
+       "pt_box": [
+        312.48,
+        339.55,
+        318.24,
+        360.58
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "units": "miles",
+      "note": "well line position measured on the bar scale (1 mile = 46 px at 250 dpi) from A at GEO-89; about +/-1 mile"
+     }
+    },
+    {
+     "label": {
+      "value": "HO-337",
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.6,
+      "inferred": false,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=312.48,269.28,5.76,21.02",
+      "quote": "HO-337",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r1c2",
+       "box": [
+        158,
+        935,
+        178,
+        1008
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        1085,
+        935,
+        1105,
+        1008
+       ],
+       "pt_box": [
+        312.48,
+        269.28,
+        318.24,
+        290.3
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "note": "printed with Eagle Nest; beside the A' label: section end"
+     },
+     "distance": {
+      "value": 46.9,
+      "source_id": "ngmdb:36545",
+      "page": 12,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/wri/1986/4099/report.pdf#page=12&viewrect=312.48,269.28,5.76,21.02",
+      "quote": "HO-337",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p12-250dpi-2x2-r1c2",
+       "box": [
+        158,
+        935,
+        178,
+        1008
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        1085,
+        935,
+        1105,
+        1008
+       ],
+       "pt_box": [
+        312.48,
+        269.28,
+        318.24,
+        290.3
+       ],
+       "pdf_sha256": "a1ad0a95930fc951f48fd78504ddde759d6b65cd9da62afd749e10ad413440d0"
+      },
+      "units": "miles",
+      "note": "well line position measured on the bar scale (1 mile = 46 px at 250 dpi) from A at GEO-89; about +/-1 mile"
      }
     }
    ]
