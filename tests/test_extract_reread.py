@@ -327,7 +327,7 @@ def test_queue_from_subsurface_notes_and_known_rereads(tmp_path):
     assert len(set(ids)) == len(ids)
 
 
-def test_queue_marks_items_done_and_keeps_manual_entries(tmp_path):
+def test_queue_reports_covered_pages_but_only_marking_done_closes_an_item(tmp_path):
     ex = tmp_path / "extracted"
     _extracted(ex, "ngmdb:1", "SUBSURFACE: p. 1 has a section.")
     q = reread.build_queue(ex, known=[], old=None)
@@ -341,10 +341,46 @@ def test_queue_marks_items_done_and_keeps_manual_entries(tmp_path):
     (ex / "ngmdb_1.json").write_text(json.dumps(d))
     q2 = reread.build_queue(ex, known=[], old=q)
     by = {i["id"]: i for i in q2["items"]}
-    assert by[item["id"]]["status"] == "done" and by[item["id"]]["done_at"].startswith("2026-10-09")
+    # page coverage alone does not close the item: its task may be only partly done
+    assert by[item["id"]]["status"] == "pending" and by[item["id"]]["pages_covered"] is True
+    assert "done_at" not in by[item["id"]]
     assert by[item["id"]]["added_at"] == item["added_at"]
-    assert by[manual["id"]]["status"] == "pending"
-    assert q2["pending"] == 1
+    assert by[manual["id"]]["status"] == "pending" and by[manual["id"]]["pages_covered"] is False
+    assert q2["pending"] == 2
+    # an explicit done closes it, and a rebuild keeps it closed
+    q3 = reread.build_queue(ex, known=[], old=reread.mark_done(q2, [item["id"]]))
+    by = {i["id"]: i for i in q3["items"]}
+    assert by[item["id"]]["status"] == "done" and by[item["id"]]["done_at"]
+    assert by[manual["id"]]["status"] == "pending" and q3["pending"] == 1
+    q4 = reread.build_queue(ex, known=[], old=q3)
+    assert {i["id"]: i["status"] for i in q4["items"]} == {item["id"]: "done", manual["id"]: "pending"}
+
+
+def test_marking_done_closes_an_item_with_no_coverage_and_refuses_unknown_ids(tmp_path):
+    ex = tmp_path / "extracted"
+    _extracted(ex, "ngmdb:1", "")
+    item = {"id": "ngmdb:1:logs:p2", "source_id": "ngmdb:1", "pages": [2], "reason": "logs", "detail": "d",
+            "origin": "manual", "status": "pending", "added_at": "2026-10-01"}
+    q = reread.mark_done({"items": [item]}, [item["id"]], at="2026-11-30T00:00:00+00:00")
+    got = reread.build_queue(ex, known=[], old=q)["items"][0]
+    assert got["status"] == "done" and got["done_at"] == "2026-11-30T00:00:00+00:00"
+    assert got["pages_covered"] is False
+    with pytest.raises(reread.RereadError, match="ngmdb:1:logs:p9"):
+        reread.mark_done({"items": [item]}, ["ngmdb:1:logs:p9"])
+
+
+def test_items_already_done_stay_done(tmp_path):
+    ex = tmp_path / "extracted"
+    _extracted(ex, "ngmdb:1", "")
+    done = {"id": "ngmdb:1:logs:p2", "source_id": "ngmdb:1", "pages": [2], "reason": "logs", "detail": "d",
+            "origin": "manual", "status": "done", "done_at": "2026-11-01T00:00:00+00:00", "added_at": "2026-10-01"}
+    known = [{"source_id": "ngmdb:9", "pages": [79], "reason": "logs", "detail": "piezometer logs"}]
+    kid = "ngmdb:9:logs:p79"
+    old = {"items": [done, {"id": kid, "source_id": "ngmdb:9", "pages": [79], "reason": "logs", "detail": "x",
+                            "origin": "ROADMAP 1.9", "status": "done", "done_at": "2026-11-02T00:00:00+00:00"}]}
+    by = {i["id"]: i for i in reread.build_queue(ex, known=known, old=old)["items"]}
+    assert by[done["id"]]["status"] == "done" and by[done["id"]]["done_at"] == done["done_at"]
+    assert by[kid]["status"] == "done" and by[kid]["done_at"] == "2026-11-02T00:00:00+00:00"
 
 
 def test_blank_pages_in_the_packet_index_count_as_covered(tmp_path):
@@ -357,18 +393,18 @@ def test_blank_pages_in_the_packet_index_count_as_covered(tmp_path):
                          "reread": {"reason": "x", "queue_ids": [item["id"]], "pages": [83, 85]}})
     (ex / "ngmdb_1.json").write_text(json.dumps(d))
     old = {"items": [item]}
-    # no packet index: pages 84 and 86 are not known to be blank, so the item is still pending
-    assert reread.build_queue(ex, known=[], old=old, cache_dir=cache)["items"][0]["status"] == "pending"
+    # no packet index: pages 84 and 86 are not known to be blank, so the pages are not covered
+    assert reread.build_queue(ex, known=[], old=old, cache_dir=cache)["items"][0]["pages_covered"] is False
     pk = cache / "packets" / "ngmdb_1"
     pk.mkdir(parents=True)
     (pk / "index.json").write_text(json.dumps({"source_id": "ngmdb:1", "packets": [],
                                                "skipped": {"blank": [84], "toc": [86]}}))
-    # a table-of-contents page is not blank: still pending
-    assert reread.build_queue(ex, known=[], old=old, cache_dir=cache)["items"][0]["status"] == "pending"
+    # a table-of-contents page is not blank: still not covered
+    assert reread.build_queue(ex, known=[], old=old, cache_dir=cache)["items"][0]["pages_covered"] is False
     (pk / "index.json").write_text(json.dumps({"source_id": "ngmdb:1", "packets": [],
                                                "skipped": {"blank": [84, 86], "toc": [85]}}))
     got = reread.build_queue(ex, known=[], old=old, cache_dir=cache)["items"][0]
-    assert got["status"] == "done" and got["done_at"].startswith("2026-10-25")
+    assert got["pages_covered"] is True and got["status"] == "pending"
 
 
 def test_blank_pages_left_out_of_a_reread_are_recorded_and_count_as_covered(env):
@@ -385,15 +421,15 @@ def test_blank_pages_left_out_of_a_reread_are_recorded_and_count_as_covered(env)
     env.run(result([built["packets"][0]["packet"]], [], [AH1]), "rr")
     rr = env.out()["ingests"][-1]["reread"]
     assert rr["pages"] == [3] and rr["blank"] == [6]
-    # page 5 needs OCR (not blank): the item stays pending, even without the cache
+    # page 5 needs OCR (not blank): its pages are not covered, even without the cache
     no_cache = env.tmp / "no-cache"
     assert reread.build_queue(env.kw["out_dir"], known=[], old={"items": [item]},
-                              cache_dir=no_cache)["items"][0]["status"] == "pending"
+                              cache_dir=no_cache)["items"][0]["pages_covered"] is False
     item2 = item | {"id": "q2", "pages": [3, 6]}
     built2 = reread.build(SID, pages=[3, 6], reason="r", queue_ids=["q2"], **env.rkw)
     env.run(result([built2["packets"][0]["packet"]], [], [AH1]), "rr2")
     q = reread.build_queue(env.kw["out_dir"], known=[], old={"items": [item2]}, cache_dir=no_cache)
-    assert q["items"][0]["status"] == "done"
+    assert q["items"][0]["pages_covered"] is True and q["items"][0]["status"] == "pending"
 
 
 def test_next_hands_out_pending_rereads(env, monkeypatch):
@@ -411,10 +447,12 @@ def test_next_hands_out_pending_rereads(env, monkeypatch):
     assert any("ngmdb:404" in m and "no cached text" in m for m in logs)
     idx = json.loads((env.cache / "packets" / "ngmdb_5" / "reread" / "index.json").read_text())
     assert idx["packets"][0]["queue_ids"] == ["b"]
-    # after the re-read is ingested, the item is done
+    # after the re-read is ingested its pages are covered, but it stays pending until marked done
     env.run(result([out[0]["packets"][0]["packet"]], [], [AH1]), "rr")
     q2 = reread.build_queue(env.kw["out_dir"], known=[], old=q)
-    assert {i["id"]: i["status"] for i in q2["items"]}["b"] == "done"
+    b = {i["id"]: i for i in q2["items"]}["b"]
+    assert b["status"] == "pending" and b["pages_covered"] is True
+    assert [o["queue_id"] for o in reread.next_rereads(q2, n=5, log=lambda m: None, **env.rkw)] == ["b"]
 
 
 def test_committed_queue_lists_the_known_rereads():
@@ -439,3 +477,52 @@ def test_add_from_the_command_line_keeps_a_separate_detail(monkeypatch):
     assert item["reason"] == "water_tests" and item["pages"] == list(range(11, 19))
     assert item["detail"] == "Tables 2-6: field properties and water chemistry per well"
     assert item["id"] == "ngmdb:46513:water_tests:p11-18"
+
+
+def _cli_queue(monkeypatch, tmp_path, items, extracted=None):
+    """main() on a queue file in tmp_path, with build_queue reading tmp_path's extracted files."""
+    path, ex = tmp_path / "queue.json", tmp_path / "extracted"
+    ex.mkdir(exist_ok=True)
+    for sid, d in (extracted or {}).items():
+        (ex / f"{packets.safe_id(sid)}.json").write_text(json.dumps(d))
+    reread.write_queue({"items": items}, path)
+    load, write = reread.load_queue, reread.write_queue
+    monkeypatch.setattr(reread, "load_queue", lambda p=None: load(path))
+    monkeypatch.setattr(reread, "write_queue", lambda q, p=None: write(q, path))
+    real = reread.build_queue
+    monkeypatch.setattr(reread, "build_queue", lambda old=None, **kw: real(ex, known=[], old=old,
+                                                                            cache_dir=tmp_path / ".cache"))
+    return lambda: {i["id"]: i for i in json.loads(path.read_text())["items"]}
+
+
+def _covered_doc(sid, qid, pages):
+    return {"source_id": sid, "complete": True, "notes": "", "blocks_done": ["1"], "blocks_total": 1,
+            "ingests": [{"at": "2026-11-20T00:00:00+00:00", "packets": ["reread-01"],
+                         "reread": {"reason": "x", "queue_ids": [qid], "pages": pages}}]}
+
+
+def test_add_does_not_close_other_items_whose_pages_are_covered(monkeypatch, tmp_path):
+    qid = "ngmdb:3:sections:p1-2"
+    partly = {"id": qid, "source_id": "ngmdb:3", "pages": [1, 2], "reason": "sections",
+              "detail": "sections A-A' to H-H'", "origin": "manual", "status": "pending", "added_at": "2026-11-01"}
+    queue = _cli_queue(monkeypatch, tmp_path, [partly], {"ngmdb:3": _covered_doc("ngmdb:3", qid, [1, 2])})
+    assert reread.main(["ngmdb:4", "--add", "--pages", "5", "--reason", "logs"]) == 0
+    by = queue()
+    assert by[qid]["status"] == "pending" and by[qid]["pages_covered"] is True
+    assert by["ngmdb:4:logs:p5"]["status"] == "pending"
+    assert reread.main(["--queue"]) == 0
+    assert queue()[qid]["status"] == "pending"
+
+
+def test_done_from_the_command_line_closes_only_the_named_item(monkeypatch, tmp_path, capsys):
+    a = {"id": "ngmdb:3:sections:p1-2", "source_id": "ngmdb:3", "pages": [1, 2], "reason": "sections",
+         "detail": "d", "origin": "manual", "status": "pending", "added_at": "2026-11-01"}
+    b = a | {"id": "ngmdb:3:logs:p4", "pages": [4], "reason": "logs"}
+    queue = _cli_queue(monkeypatch, tmp_path, [a, b])
+    assert reread.main(["--done", a["id"]]) == 0
+    by = queue()
+    assert by[a["id"]]["status"] == "done" and by[a["id"]]["done_at"]
+    assert by[b["id"]]["status"] == "pending"
+    assert reread.main(["--done", "ngmdb:3:nope:p1"]) == 1
+    assert "ngmdb:3:nope:p1" in capsys.readouterr().err
+    assert queue()[b["id"]]["status"] == "pending"
