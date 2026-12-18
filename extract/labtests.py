@@ -163,6 +163,11 @@ _OTHER_PARAMETERS: list[tuple[str, str, re.Pattern]] = [
     ("CFC-12", "isotope_age", _w(r"\bCFC[- ]?12\b")),
     ("CFC-113", "isotope_age", _w(r"\bCFC[- ]?113\b")),
     ("sulfur hexafluoride", "isotope_age", _w(r"sulfur\s+hexafluoride|\bSF6\b")),
+    # activity ratios of radionuclides (dimensionless) before the single isotopes they name
+    ("radium-228/radium-226 ratio", "isotope_age",
+     _w(r"(?:radium[- ]?228|\b228\s*Ra|\bRa[- ]?228)\s*/\s*(?:radium[- ]?226|226\s*Ra\b|Ra[- ]?226\b)")),
+    ("activity ratio", "isotope_age",
+     _w(r"\bactivity\s+ratio\b|\b2\d\d\s*(?:Ra|U|Th|Pb|Po|Rn)\s*/\s*2\d\d\s*(?:Ra|U|Th|Pb|Po|Rn)\b")),
     ("radium-226", "isotope_age", _w(r"\bradium[- ]?226\b|\bRa[- ]?226\b")),
     ("radium-228", "isotope_age", _w(r"\bradium[- ]?228\b|\bRa[- ]?228\b")),
     ("radon-222", "isotope_age", _w(r"\bradon\b")),
@@ -180,6 +185,9 @@ _OTHER_PARAMETERS: list[tuple[str, str, re.Pattern]] = [
     ("hydraulic conductivity", "hydraulic", _w(r"hydraulic\s+conductivity|\bKsat\b")),
     ("storativity", "hydraulic", _w(r"\bstorativity\b|storage\s+coefficient")),
     ("specific storage", "hydraulic", _w(r"specific\s+storage")),
+    ("porosity", "hydraulic", _w(r"\bporosity\b")),
+    ("residual saturation", "hydraulic", _w(r"\bresidual\s+(?:water\s+)?saturation\b")),
+    ("brooks-corey lambda", "hydraulic", _w(r"brooks[\s–-]*corey|pore[\s-]*size\s+distribution\s+index")),
     ("specific capacity", "hydraulic", _w(r"specific\s+capacity")),
     ("specific yield", "hydraulic", _w(r"specific\s+yield")),
     ("leakance", "hydraulic", _w(r"\bleakance\b")),
@@ -222,6 +230,9 @@ _EXACT.update({
     "cis-1,2-dichloroethylene": ("cis-1,2-dichloroethene", "organic"),
     "trans-1,2-dichloroethylene": ("trans-1,2-dichloroethene", "organic"),
     "xylene": ("xylenes", "organic"), "ammonium": ("ammonia", "nutrient"),
+    # printed alone in aquifer-test and soil-hydraulic tables
+    "storage": ("storativity", "hydraulic"), "lambda": ("brooks-corey lambda", "hydraulic"),
+    "λ": ("brooks-corey lambda", "hydraulic"),
 })
 # A short bracket (a symbol or units: "(Br-)", "[Fe(II)]", "(mg/L as Cl)"); a long one says what was measured.
 _BRACKETS = re.compile(r"\s*[(\[](?:[^()\[\]%]|\([^()%]*\)){1,24}[)\]]")
@@ -288,7 +299,10 @@ def rock_test_type(text) -> dict | None:
 
 
 # Values that have no units: never sent to review for missing units.
-DIMENSIONLESS = {("water_tests", "pH"), ("rock_tests", "poisson_ratio"), ("rock_tests", "specific_gravity")}
+DIMENSIONLESS = {("water_tests", "pH"), ("rock_tests", "poisson_ratio"), ("rock_tests", "specific_gravity"),
+                 ("water_tests", "storativity"), ("water_tests", "porosity"), ("water_tests", "residual saturation"),
+                 ("water_tests", "brooks-corey lambda"), ("water_tests", "radium-228/radium-226 ratio"),
+                 ("water_tests", "activity ratio")}
 
 
 # --- values and qualifiers -------------------------------------------------------------
@@ -401,7 +415,8 @@ def review(path: str, val: dict, record: dict | None) -> list[tuple[str, dict]]:
 
     - ocr_digit: the quote shows a '|' where a digit belongs; the reading must be checked.
     - missing_units (on the `value`): no units in a `units` field, the value's own "units", or the value text.
-      Units are never guessed. pH, Poisson's ratio and specific gravity have none; a value
+      Units are never guessed. pH, Poisson's ratio, specific gravity, storage coefficient, porosity, residual
+      saturation, the Brooks-Corey lambda and isotope activity ratios (228Ra/226Ra) have none; a value
       reported as not detected needs none.
     - unclear_value (on the `value`): the printed value is not a number, a range or a qualifier."""
     out: list[tuple[str, dict]] = []
