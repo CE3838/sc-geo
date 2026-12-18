@@ -216,6 +216,12 @@ Review items specific to tests: `missing_units` (no units printed for a
 value; never fill them in), `ocr_digit` (a "|" in the quote where a digit
 belongs) and `unclear_value`. Mention their counts in the PR body.
 
+Human decisions on queue items live in `data/review/decisions.json` and are
+recorded only by a person with `python -m review.decide` (see
+review/README.md). Ingest applies them again to every document it stores, so
+a settled item stays off the queue and a correction is kept; never edit that
+file in a reading session.
+
 ## 5. Test and commit
 
 ```sh

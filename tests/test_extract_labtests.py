@@ -226,3 +226,40 @@ def test_value_carries_units(value, has):
 ])
 def test_pipe_digit(quote, flag):
     assert lt.pipe_digit(quote) is flag
+
+
+# --- dimensionless quantities: never queued for missing units -------------------------------
+
+@pytest.mark.parametrize("printed,name,category", [
+    ("Storage", "storativity", "hydraulic"),
+    ("Storage (S)", "storativity", "hydraulic"),
+    ("Porosity", "porosity", "hydraulic"),
+    ("Effective porosity", "porosity", "hydraulic"),
+    ("Residual saturation", "residual saturation", "hydraulic"),
+    ("Lambda", "brooks-corey lambda", "hydraulic"),
+    ("Brooks-Corey pore-size distribution index", "brooks-corey lambda", "hydraulic"),
+    ("Radium-228/Radium-226 ratio", "radium-228/radium-226 ratio", "isotope_age"),
+    ("228Ra / 226Ra", "radium-228/radium-226 ratio", "isotope_age"),
+    ("234U/238U activity ratio", "activity ratio", "isotope_age"),
+])
+def test_dimensionless_parameter_names(printed, name, category):
+    assert lt.water_parameter(printed) == {"name": name, "category": category, "inferred": True}
+
+
+@pytest.mark.parametrize("printed", ["Dissolved oxygen (percent saturation at sample temperature)",
+                                     "18O/16O stable isotope ratio", "Radium-226 + Radium-228"])
+def test_near_misses_of_dimensionless_names(printed):
+    n = lt.water_parameter(printed)
+    assert n is None or n["name"] not in {"residual saturation", "radium-228/radium-226 ratio", "activity ratio"}
+
+
+@pytest.mark.parametrize("parameter", ["Storage coefficient", "Storativity", "Porosity", "Residual saturation",
+                                       "Lambda", "228Ra/226Ra", "234U/238U activity ratio"])
+def test_dimensionless_values_need_no_units(parameter):
+    record = {"parameter": {"value": parameter}, "value": {"value": 0.25}}
+    assert ("missing_units", {}) not in lt.review("water_tests[0].value", {"value": 0.25, "quote": "0.25"}, record)
+
+
+def test_other_values_still_need_units():
+    record = {"parameter": {"value": "Chloride"}, "value": {"value": 8.1}}
+    assert ("missing_units", {}) in lt.review("water_tests[0].value", {"value": 8.1, "quote": "8.1"}, record)

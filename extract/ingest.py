@@ -21,8 +21,9 @@ Steps (see extract/README.md for the confidence formula):
 4. Store each value as a model.provenance.StoredValue (extraction_method
    "llm", source_id = catalog id, page, confidence computed here) plus its
    quote, how the quote matched, and the second-pass verdict.
-5. Write data/extracted/<safe-id>.json, update data/review/queue.json and
-   mark the document done in .checkpoints/extract.
+5. Write data/extracted/<safe-id>.json, update data/review/queue.json,
+   apply again the human decisions on the document (data/review/decisions.json,
+   review/decide.py) and mark the document done in .checkpoints/extract.
 """
 
 from __future__ import annotations
@@ -673,12 +674,22 @@ def ingest(result_paths: list[Path], verify_path: Path | None = None, text_dir: 
     qpath.write_text(json.dumps({"about": "Extracted values that need a human look (see review/README.md).",
                                  "count": len(items), "items": items}, indent=1, ensure_ascii=False) + "\n")
 
+    # Human decisions on this document (data/review/decisions.json, review/decide.py) are applied again, so a
+    # re-read neither brings a settled item back to the queue nor loses a correction.
+    from review import decide
+    decided = decide.apply(decisions_path=review_dir / "decisions.json", out_dir=out_dir, review_dir=review_dir,
+                           text_dir=text_dir, catalog=catalog, lexicon=lexicon, write=True, source_ids={sid},
+                           strict=False, grid=grid or False)
+    if decided["files"]:
+        out = _load_json(out_path, "extracted file")
+
     if complete:
         done_dir = Path(done_dir)
         done_dir.mkdir(parents=True, exist_ok=True)
         (done_dir / f"{safe_id(sid)}.json").write_text(json.dumps({"id": sid, "done_at": _now(),
                                                                    "summary": out["summary"]}, indent=1))
-    return counts | {"navd88": navd88, "compact_rows": compact_rows, "review_items": len(review), "complete": complete, "blocks_done": len(done),
+    return counts | {"decisions": {k: decided[k] for k in ("applied", "already", "unmatched", "errors", "settled")},
+                     "navd88": navd88, "compact_rows": compact_rows, "review_items": len(review), "complete": complete, "blocks_done": len(done),
                      "blocks_total": len(all_blocks)}
 
 

@@ -25,6 +25,7 @@ class ExtractionMethod(str, Enum):
     CATALOG_IMPORT = "catalog_import"
     INFERENCE = "inference"
     DATUM_CONVERSION = "datum_conversion"
+    REVIEW = "review"  # set, corrected or given units by a person (review/decide.py)
 
 
 @dataclass(frozen=True)

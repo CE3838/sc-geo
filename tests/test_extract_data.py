@@ -35,9 +35,12 @@ def test_extracted_values_have_provenance_and_short_quotes(path):
     for v in values:
         sv = StoredValue.from_dict(v)
         assert sv.source_id == doc["source_id"]
-        assert sv.extraction_method in (ExtractionMethod.LLM, ExtractionMethod.LLM_IMAGE) and sv.page is not None
-        assert 0 < len(v["quote"]) <= 400
-        if sv.extraction_method is ExtractionMethod.LLM_IMAGE:  # read from a page image (extract/images.py)
+        assert sv.extraction_method in (ExtractionMethod.LLM, ExtractionMethod.LLM_IMAGE, ExtractionMethod.REVIEW)
+        assert sv.page is not None and 0 < len(v["quote"]) <= 400
+        if sv.extraction_method is ExtractionMethod.REVIEW:  # set by a person (review/decide.py), with the decision
+            assert v.get("review") and v["review"][-1].get("decision") and v["review"][-1].get("note")
+            assert v["quote_match"] in ("exact", "ocr", "fuzzy", "image", "not_checked")
+        elif sv.extraction_method is ExtractionMethod.LLM_IMAGE:  # read from a page image (extract/images.py)
             assert v["quote_match"] == "image" and v.get("image", {}).get("box") and sv.locator
             assert v.get("verification") == "agree" and sv.confidence <= 0.6
         else:
