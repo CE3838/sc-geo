@@ -1,6 +1,6 @@
 {
  "about": "Extracted values that need a human look (see review/README.md).",
- "count": 886,
+ "count": 888,
  "items": [
   {
    "source_id": "ngmdb:27394",
@@ -10907,6 +10907,32 @@
    "verify": {
     "verdict": "unclear",
     "note": "printed '7,B'; second digit not clearly 8 (could be 6 or 8)"
+   }
+  },
+  {
+   "source_id": "ngmdb:5847",
+   "path": "observations[6].location",
+   "problem": "verify_unclear",
+   "value": "UTM northing 3794890, easting 351460, Abbeville County, S.C.",
+   "page": 1,
+   "quote": "6 F.L. Brown prospects do. 3894890 351460 do.",
+   "added_at": "2026-12-18T12:07:35+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "page prints 3894890; 37xxxxx reading likely but the digit is not shown on the page"
+   }
+  },
+  {
+   "source_id": "ngmdb:5847",
+   "path": "observations[50].location",
+   "problem": "verify_unclear",
+   "value": "UTM northing 3797850, easting 354280, Antreville 7.5' quadrangle, Anderson County, S.C.",
+   "page": 1,
+   "quote": "38 Unnamed occurrence Antreville 3897850 354280 Beryl",
+   "added_at": "2026-12-18T12:07:35+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "page prints 3897850 (Antreville); 37xxxxx reading likely but not shown on the page"
    }
   }
  ]
