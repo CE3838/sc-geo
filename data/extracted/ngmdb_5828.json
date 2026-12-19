@@ -1,0 +1,610 @@
+{
+ "source_id":"ngmdb:5828",
+ "title":"Mineral resource assessment of mafic and ultramafic rocks in the Greenville 1 degree x 2 degrees quadrangle, South Carolina, Georgia, and North Carolina",
+ "citation":"Lesure, F.G., D'Agostino, J.P., and Gottfried, David, 1993, Mineral resource assessment of mafic and ultramafic rocks in the Greenville 1 degree x 2 degrees quadrangle, South Carolina, Georgia, and North Carolina: U.S. Geological Survey Miscellaneous Field Studies Map MF-2198-C, map scale 1:250,000.",
+ "year":1993,
+ "scale":250000,
+ "publisher":"U.S. Geological Survey",
+ "kind":"publication",
+ "schema_version":1,
+ "extracted_at":"2026-12-19T23:59:00+00:00",
+ "updated_at":"2026-12-19T23:59:28+00:00",
+ "reader":"Claude, scheduled Claude Code session 2026-12-19",
+ "packets":["packet-01"],
+ "blocks_done":["1","2","3","4","5","6","7","8","9","10","12","13","14","15","16","17","18","19","20","21"],
+ "blocks_total":30,
+ "complete":false,
+ "notes":"Mineral resource assessment pamphlet (text layer; two columns interleaved). Recorded: thrust-sheet units that underlie South Carolina (Chauga-Walhalla, Six Mile, Paris Mountain, Laurens, mafic-ultramafic, Charlotte), the Mount Carmel Complex, the mafic complex at Buffalo and the metagabbro at Anderson; the Lowndesville shear zone and Brevard fault zone; the sulfide zone attitude at the Saluda mine (the mine itself is recorded from Table 2 in packet 2); the Tigerville vermiculite deposit. Not recorded: Blue Ridge thrust sheets and Table 2 deposits in Georgia (pages 14-21, Georgia only); Table 1 production by county (no schema field; OCR cell 'Abbeville 27' unclear); assays and resource tonnages (no schema field); resource-potential ratings; Georgia/N.C./general references (skipped). Page 12 is a figure whose OCR is noise. SUBSURFACE: Saluda mine drilling (28 holes, 1928-67; weighted assays of sulfide-rich core) printed without depths or logs.",
+ "files":[
+  {
+   "url":"https://pubs.usgs.gov/mf/2198-C/report.pdf",
+   "via":"pubs_usgs",
+   "sha256":"807d56cc2a65634e082a4b373e6e3ac93b46ed5a8135ec80cb5d33c0c376333c",
+   "pages":30,
+   "first_page":1
+  },
+  {
+   "url":"https://pubs.usgs.gov/mf/2198-C/plate-1.pdf",
+   "via":"pubs_usgs",
+   "sha256":"94cdb3d3bafd5420d6156ec72f299faadb85dd2ad780ee0f417ec8a12d62dac0",
+   "pages":1,
+   "first_page":31
+  }
+ ],
+ "summary":{"stored":88,"quote_match":{"exact":88},"verification":{"unclear":6,"agree":9},"inferred":14},
+ "ingests":[
+  {
+   "at":"2026-12-19T23:59:00+00:00",
+   "packets":["packet-01"],
+   "reader":"Claude, scheduled Claude Code session 2026-12-19",
+   "values":88,
+   "stored":88,
+   "exact":88,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":0,
+   "disagree":0,
+   "unclear":0,
+   "image":0,
+   "image_not_verified":0,
+   "review_items":0
+  },
+  {
+   "at":"2026-12-19T23:59:28+00:00",
+   "packets":["packet-01"],
+   "reader":"Claude, scheduled Claude Code session 2026-12-19",
+   "values":88,
+   "stored":88,
+   "exact":88,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":9,
+   "disagree":0,
+   "unclear":6,
+   "image":0,
+   "image_not_verified":0,
+   "review_items":6
+  }
+ ],
+ "history":[
+  {
+   "at":"2026-12-19T23:59:28+00:00",
+   "reason":"re-ingest of packet-01",
+   "packets":["packet-01"],
+   "pages":[1,2,3,4,5,6,7,8,9,10,12,13,14,15,16,17,18,19,20,21],
+   "replaced":[
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Chauga-Walhalla thrust complex","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Chauga-Walhalla Thrust Complex","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"chauga walhalla thrust","in_geolex":false,"inferred":true}},
+      "rank":{"value":"thrust complex","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Chauga-Walhalla Thrust Complex","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"rank taken from the name"},
+      "age":{"value":"Late Proterozoic to early Paleozoic","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"quartzite, phyllonitic schist, and pegmatite of Late Proterozoic to","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":443.1673333333333,"older_ma":1192.5333333333333,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+      "lithology":{"value":"abundant amphibolite interlayered with quartzofeldspathic and micaceous gneiss and schist, metasandstone, metasiltstone, carbonate rocks, quartzite, phyllonitic schist, and pegmatite","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"gneiss and schist, metasandstone, metasiltstone, carbonate rocks,","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"contains smaller thrust sheets separated by poorly defined thrust faults or tectonic slides; trends northeastward across the quadrangle immediately southeast of the Brevard fault zone; includes rocks of Hatcher's Chauga belt and Griffin's Walhalla nappe","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"defined thrust faults or tectonic slides, trends northeastward across","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Six Mile thrust sheet","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Six Mile Thrust Sheet","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "rank":{"value":"thrust sheet","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Six Mile Thrust Sheet","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"rank taken from the name"},
+      "age":{"value":"Late Proterozoic to early Paleozoic","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"wacke, quartzose schist, and quartzite of Late Proterozoic to early","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":443.1673333333333,"older_ma":1192.5333333333333,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+      "lithology":{"value":"mica schist, sillimanite schist, manganiferous schist, felsic gneiss, amphibolite, quartzofeldspathic gneiss, megacrystic biotite gneiss, metagraywacke, quartzose schist, and quartzite","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"sillimanite schist, manganiferous schist, felsic gneiss, amphibolite,","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"also contains a distinctive quartz-garnet rock (gondite) and mostly Paleozoic plutonic gneiss, pegmatite, and quartz veins","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"A distinctive quartz-garnet rock (gondite) and","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "contacts":{"value":"structurally overlies the Chauga-Walhalla thrust complex","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"overlies the Chauga-Walhalla thrust complex.","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Paris Mountain thrust sheet","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Paris Mountain Thrust Sheet","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "rank":{"value":"thrust sheet","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Paris Mountain Thrust Sheet","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"rank taken from the name"},
+      "age":{"value":"Late Proterozoic to early Paleozoic; granite gneiss of Paleozoic age","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"schist, quartzite, and amphibolite of Late Proterozoic to early","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":251.902,"older_ma":1192.5333333333333,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+      "lithology":{"value":"sillimanite schist, quartzite, and amphibolite, and granite gneiss","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"schist, quartzite, and amphibolite of Late Proterozoic to early","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "contacts":{"value":"thrust over the Six Mile thrust sheet","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"It has beer thrust over the Six Mile thrust sheet.","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"no ultramafic rocks have been reported from the Paris Mountain thrust sheet","source_id":"ngmdb:5828","page":4,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"reported from the Paris Mountain thrust sheet.","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Laurens thrust sheet","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Laurens Thrust Sheet","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "rank":{"value":"thrust sheet","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Laurens Thrust Sheet","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"rank taken from the name"},
+      "age":{"value":"Late Proterozoic to early Paleozoic","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"manite schist, marble, and magnetite-bearing quartzite, all of Late","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":443.1673333333333,"older_ma":1192.5333333333333,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+      "lithology":{"value":"layered biotite gneiss, amphibolite, hornblende gneiss, mica schist, sillimanite schist, marble, and magnetite-bearing quartzite","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"biotite gneiss, amphibolite, hornblende gneiss, mica schist, silli-","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"also includes Paleozoic granitic and granodioritic gneiss","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"included are Paleozoic granitic and granodioritic gneiss. The","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "contacts":{"value":"structurally overlies the Six Mile and Paris Mountain thrust sheets","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Laurens thrust sheet structurally overlies the Six Mile and Paris","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Mafic-ultramafic thrust sheet","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Mafic-Ultramafic Thrust Sheet","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "rank":{"value":"thrust sheet","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Mafic-Ultramafic Thrust Sheet","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"rank taken from the name; the text says the melange may be a separate thrust sheet"},
+      "age":{"value":"probable Late Proterozoic to early Paleozoic","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"A melange of probable Late Proterozoic to early Paleozoic age","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":443.1673333333333,"older_ma":1192.5333333333333,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+      "description":{"value":"melange of fragmental ultramafic and mafic rocks in a quartzofeldspathic matrix, with granitic bodies of Paleozoic age; near the south border of the quadrangle southeast of the Lowndesville shear zone; at least partly equivalent to the Juliette melange","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"that contains fragmental ultramafic and mafic rocks in a quartzo-","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "contacts":{"value":"boundary with the Charlotte volcanic-arc assemblage not observed but inferred to be a thrust fault","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"observed but is inferred to be a thrust fault.","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Charlotte thrust sheet","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Charlotte Thrust Sheet","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "rank":{"value":"thrust sheet","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Charlotte Thrust Sheet","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"rank taken from the name; the text says it may or may not be a distinct thrust sheet"},
+      "age":{"value":"Late Proterozoic to early Paleozoic (metavolcanic and metasedimentary rocks); plutonic rocks of Paleozoic age","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Proterozoic to early Paleozoic age, together with plutonic rocks of","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":251.902,"older_ma":1192.5333333333333,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+      "lithology":{"value":"metatuff, amphibolite, phyllite, quartzite, greenstone, biotite gneiss, biotite schist, quartzofeldspathic gneiss, mica schist, and various types of granitoid gneiss","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"metatuff, amphibolite, phyllite, quartzite, greenstone, biotite gneiss,","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"volcanic-arc assemblage traditionally included in the Kings Mountain belt, Charlotte belt, and Carolina slate belt; also has relatively unmetamorphosed mafic igneous complexes of Paleozoic age ranging from gabbro to syenite and diorite","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Kings Mountain belt, Charlotte belt, and Carolina slate belt (fig.","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "contacts":{"value":"with the adjacent melange complex, overlies rocks of the Six Mile and Laurens thrust sheets along the Lowndesville shear zone","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Mile and Laurens thrust i heets along the Lowndesville shear zone.","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"OCR prints 'thrust i heets'; read as 'thrust sheets'"}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Mount Carmel Complex","source_id":"ngmdb:5828","page":3,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Ragland, 1969). The Mount Carmel Complex (fig. 5), in Abbeville","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Mount Carmel","in_geolex":true,"inferred":true}},
+      "rank":{"value":"Complex","source_id":"ngmdb:5828","page":3,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Ragland, 1969). The Mount Carmel Complex (fig. 5), in Abbeville","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"rank taken from the name"},
+      "lithology":{"value":"gabbro to syenite","source_id":"ngmdb:5828","page":3,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Complex range from gabbro to syenite, and those of the Buffalo","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"relatively unmetamorphosed mafic igneous complex in the Charlotte thrust sheet, in Abbeville and McCormick Counties, S.C.; appears to have an alkalic affinity","source_id":"ngmdb:5828","page":3,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The Mount Carmel Complex appears to have an alkalic","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"mafic complex at Buffalo","source_id":"ngmdb:5828","page":3,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"and McCormick Counties, S.C., and the mafic complex at Buffalo,","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "lithology":{"value":"gabbro to quartz monzonite","source_id":"ngmdb:5828","page":3,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"complex range from gabbro to quartz monzonite. In a comparison","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"12 mi east of the Mount Carmel Complex in Union County, S.C., in the Spartanburg 1° x 2° quadrangle; calc-alkalic or tholeiitic affinity","source_id":"ngmdb:5828","page":3,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"affinity and the complex at Buffalo, a calc-alkalic or tholeiitic affinity","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"metagabbro at Anderson","source_id":"ngmdb:5828","page":3,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"metagabbro, the largest of which is the metagabbro at Anderson","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"largest of the few small masses of metagabbro in the thrust sheets; in the Six Mile thrust sheet","source_id":"ngmdb:5828","page":3,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"(Griffin, 1970) in the Six Mile thrust sheet. Most of the ultramafic","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"observations",
+     "record":{
+      "kind":"other",
+      "label":{"value":"Tigerville vermiculite deposit","source_id":"ngmdb:5828","page":7,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"at Tigerville, Greenville County, S.C., 4.5 mi north of the Green-","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"label descriptive; Piedmont-type vermiculite deposit (deep weathering of biotite-rich schist) that was mined"},
+      "location":{"value":"Tigerville, Greenville County, S.C., 4.5 mi north of the Greenville quadrangle","source_id":"ngmdb:5828","page":7,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"at Tigerville, Greenville County, S.C., 4.5 mi north of the Green-","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"structures",
+     "record":{
+      "kind":"fault",
+      "name":{"value":"Lowndesville shear zone","source_id":"ngmdb:5828","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Mountain, and Laurens thrust sheets. The Lowndesville shear zone","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"in the southeastern part of the quadrangle","source_id":"ngmdb:5828","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"in the southeastern part of the quadrangle separates the Inner","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"separates the Inner Piedmont thrust stack from the Charlotte thrust sheet and a separate mafic-ultramafic thrust sheet","source_id":"ngmdb:5828","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Piedmont thrust stack from the Charlotte thrust sheet and a","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"structures",
+     "record":{
+      "kind":"fault",
+      "name":{"value":"Brevard fault zone","source_id":"ngmdb:5828","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"northwest of the Brevard fault zone. The Inner Piedmont thrust","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"separates the Blue Ridge thrust stack (northwest) from the Inner Piedmont thrust stack (southeast); bounds the Tallulah Falls thrust sheet to the southeast","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"rocks. This thrust sheet is bounded to the southeast by the Brevard","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"structures",
+     "record":{
+      "kind":"other",
+      "name":{"value":"sulfide-bearing zone at the Saluda mine","source_id":"ngmdb:5828","page":6,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The sulfide-bearing zone ranges from 1 to 60ft thick","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"Saluda mine, Abbeville County, S.C.","source_id":"ngmdb:5828","page":6,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The Saluda mine, in Abbeville County, S.C., is in a series of","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "strike_dip":{"value":"dips 20° to 30° to the southeast","source_id":"ngmdb:5828","page":6,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"and dips 20° to 30° to the southeast. Weighted averages of","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"sulfide-bearing zone 1 to 60 ft thick in interlayered amphibolite, siliceous mica schist, marble, and banded quartz-magnetite rock of the Laurens thrust sheet; 28 drill holes 1928-67 covered an area 2,000 ft by 4,500 ft","source_id":"ngmdb:5828","page":6,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The sulfide-bearing zone ranges from 1 to 60ft thick","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Bryan, J.G, and Griffin, V.S., Jr., 1981, Ultramafic bodies in the Piedmont of northwestern South Carolina: South Carolina Geology, v. 25, no. 2, p. 69-78.","source_id":"ngmdb:5828","page":7,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Bryan, J.G, and Griffin, V.S., Jr., 1981, Ultramafic bodies in the","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Butler, J.R., 1989, Review and classification of ultramafic bodies in the Piedmont of the Carolinas, in Mittwede, S.K., and Stoddard, E.F., eds., Ultramafic rocks of the Appalachian Piedmont: Geological Society of America Special Paper 231, p. 19-31.","source_id":"ngmdb:5828","page":7,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Butler, J.R., 1989, Review and classification of ultramafic bodies in","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Bynum, F.J., Jr., 1982, The geology of the south one-half of the Ware Shoals West quadrangle, S.C.: Athens, University of Georgia, M.S. thesis, 81 p.","source_id":"ngmdb:5828","page":8,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Bynum, F.J., Jr. , 1982, The geology of the south one-half of the","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Caldwell, D.W., and White, A.M., 1973, Fluvial monazite deposits in the drainage basins of the Savannah and Saluda Rivers, South Carolina: South Carolina Division of Geology Mineral Resource Series no. 2, 75 p.","source_id":"ngmdb:5828","page":8,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Caldwell, D.W., and White, A.M., 1973, Fluvial monazite deposits","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Cuppels, N.P., and White, A.M., 1973, Fluvial monazite deposits in the drainage basins of the Enoree, Tyger, and Pacolet Rivers, South Carolina: South Carolina Division of Geology Mineral Resource Series no. 1, 74 p.","source_id":"ngmdb:5828","page":8,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Cuppels, N.P. , and White, A.M. , 1973, Fluvial monazite deposits in","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Fullagar, P.D., and Butler, J.R., 1979, 325 to 265 m.y.-old granitic plutons in the Piedmont of the southeastern Appalachians: American Journal of Science, v. 279, no. 2, p. 161-185.","source_id":"ngmdb:5828","page":8,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Fullagar, P.O., and Butler, J .R , 1979, 325 to 265 m.y.-old granitic","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"OCR prints 'Fullagar, P.O.'; read as P.D."}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Gazdik, G.C., 1985, Map showing mines, prospects, and mineral sites in the Ellicott Rock Wilderness and additions, South Carolina, North Carolina, and Georgia: U.S. Geological Survey Miscellaneous Field Studies Map MF-1287-E, scale 1:48,000.","source_id":"ngmdb:5828","page":8,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Gazdik, G.C., 1985, Map showing mines, prospects, and mineral","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"OCR prints 'South Ca~olina'; read as 'South Carolina'"}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Griffin, V.S., Jr., 1969, Migmatitic Inner Piedmont belt of northwestern South Carolina: South Carolina Division of Geology Geologic Notes, v. 13, no. 4, p. 87-104.","source_id":"ngmdb:5828","page":8,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Griffin, V.S. , Jr., 1969, Migmatitic Inner Piedmont belt of north-","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Griffin, V.S., Jr., 1970, A probable pre-Triassic mafic intrusive in the Anderson 15-minute quadrangle, South Carolina: South Carolina Division of Geology Geologic Notes, v. 14, no. 4, p. 97-104.","source_id":"ngmdb:5828","page":8,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"---1970, A probable pre-Triassic mafic intrusive in the Ander-","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"OCR prints 'Geolqgic Notes'; read as 'Geologic Notes'"}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Griffin, V.S., Jr., 1974, Analysis of the Piedmont in northwest South Carolina: Geological Society of America Bulletin, v. 85, no. 7, p. 1123-1138.","source_id":"ngmdb:5828","page":8,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"---1974, Analysis of the Piedmont in northwest South Caro-","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Hatcher, R.D., Jr., 1970, Geology of the Long Creek Soapstone body, Oconee County, South Carolina: South Carolina Division of Geology Geologic Notes, v. 14, no. 2, p. 49-55.","source_id":"ngmdb:5828","page":8,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Hatcher, RD., Jr., 1970, Geology of the Long Creek Soapstone","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"OCR prints 'RD.'; read as R.D."}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Hatcher, R.D., Jr., 1972, Developmental model for the southern Appalachians: Geological Society of America Bulletin, v. 83, no. 9, p. 2735-2760.","source_id":"ngmdb:5828","page":8,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"---1972, Developmental model for the southern Appala-","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Lesure, F.G., Curtin, G.C., Daniels, D.L., and Jackson, J.C., in press, Mineral resource assessment of rare-earth elements, thorium, titanium, and uranium in the Greenville 1° x 2° quadrangle, South Carolina, Georgia, and North Carolina: U.S. Geological Survey Miscellaneous Field Studies Map MF-2198-E, scale 1:250,000.","source_id":"ngmdb:5828","page":9,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Lesure, F.G., Curtin, G.C., Daniels, D.L., and Jackson, J.C., in","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Libby, S.C., 1975, The origin of potassic ultramafic rocks in the Enoree \"Vermiculite\" district, South Carolina: University Park, Pennsylvania State University, Ph.D. dissertation, 117 p.","source_id":"ngmdb:5828","page":9,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Libby, S.C., 1975, The origin of potassic ultramafic rocks in","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Maybin, A.H., III, and Carpenter, R.H., 1990, Geochemistry: A new approach for vermiculite exploration in South Carolina, in Zupan, A.W., and Maybin, A.H., III, eds., Forum on the geology of industrial minerals, 24th, Greenville, S.C., May 2-5, 1988, Proceedings: South Carolina Geological Survey, p. 57-69.","source_id":"ngmdb:5828","page":9,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Maybin, A.H., III, and Carpenter, R.H., 1990, Geochemistry: A","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"McCauley, C.K., 1964, Gem stone resources of South Carolina: South Carolina Division of Geology Bulletin 30, 34 p.","source_id":"ngmdb:5828","page":9,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"McCauley, C.K., 1964, Gem stone resources of South Carolina:","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"McCauley, C.K., and McCauley, J.F., 1964, Corundum resources of South Carolina: South Carolina Division of Geology Bulletin 29, 9 p.","source_id":"ngmdb:5828","page":9,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"McCauley, C.K., and McCauley, J.F., 1964, Corundum resources","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"McClure, W.C., 1963, Geology of the Enoree area, South Carolina: Columbia, University of South Carolina, M.S. thesis, 39 p.","source_id":"ngmdb:5828","page":9,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"McClure, W.C., 1963, Geology of the Enoree area, South Caro-","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"McSween, H.Y., Jr., 1970, Petrology of Charlotte and Kings Mountain Belt rocks in northern Greenwood County, South Carolina: South Carolina Division of Geology Geologic Notes, v. 14, no. 3, p. 57-84.","source_id":"ngmdb:5828","page":9,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"McSween, H.Y., Jr., 1970, Petrology of Charlotte and Kings","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Medlin, J.H., 1968, Comparative petrology of two igneous complexes in the South Carolina Piedmont: University Park, Pennsylvania State University, Ph.D. dissertation, 328 p.","source_id":"ngmdb:5828","page":9,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Medlin, J .H., 1968, Comparative petrology of two igneous com-","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Medlin, J.H., Thornton, C.P., and Gold, D.P., 1972, Petrology of the mafic igneous complexes in the southeastern U.S. Piedmont: II. The Buffalo mafic igneous complex, Union County, South Carolina: Southeastern Geology, v. 14, no. 2, p. 73-106.","source_id":"ngmdb:5828","page":9,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Medlin, J.H., Thornton, C.P., and Gold, D.P., 1972, Petrology of","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Mittwede, S.K., and Zupan A.W., 1985, The Soapstone Hill ultramafic body, Oconee County, South Carolina: Southeastern Geology, v. 25, no. 4, p. 241-248.","source_id":"ngmdb:5828","page":9,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Mittwede, S.K., and Zupan A.W., 1985, The Soapstone Hill","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Nelson, A.E., 1988, Stacked crystalline thrust sheets and episodes of regional metamorphism in northeastern Georgia and northwestern South Carolina-A reinterpretation: U.S. Geological Survey Bulletin 1822, 16 p.","source_id":"ngmdb:5828","page":9,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Nelson, A. E., 1988, Stacked crystalline thrust sheets and episodes","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Nelson, A.E., Horton, J.W., Jr., and Clarke, J.W., 1987, Generalized tectonic map of the Greenville 1° x 2° quadrangle, Georgia, South Carolina, and North Carolina: U.S. Geological Survey Miscellaneous Field Studies Map MF-1898, scale 1:250,000.","source_id":"ngmdb:5828","page":10,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Nelson, A.E., Horton, J .W., Jr., and Clarke, J.W., 1987, General-","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Nelson, A.E., Horton, J.W., Jr., and Clarke, J.W., 1989, Geologic map of the Greenville 1° x 2° quadrangle, Georgia, South Carolina, and North Carolina: U.S. Geological Survey Open-File Report 89-9, scale 1:250,000, 11 p.","source_id":"ngmdb:5828","page":10,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"---1989, Geologic map of the Greenville 1o x 2° quadrangle,","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Nelson, A.E., Horton, J.W., Jr., Lesure, F.G., Bell, Henry, III, and Curtin, G.C., 1990, Thrust sheets and mineral resources in the Greenville 1° x 2° quadrangle, South Carolina, Georgia, and North Carolina, in Zupan, A.W., and Maybin, A.H., III, eds., Forum on the geology of industrial minerals, 24th, Greenville, S.C., May 2-5, 1988, Proceedings: South Carolina Geological Survey, p. 83-93.","source_id":"ngmdb:5828","page":10,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Nelson, A.E., Horton, J .W., Jr., Lesure, F.G ., Bell, Henry, III, and","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Overstreet, W.C., and Bell, Henry, III, 1965a, The crystalline rocks of South Carolina: U.S. Geological Survey Bulletin 1183, 126 p.","source_id":"ngmdb:5828","page":10,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Overstreet, W.C., and Bell, Henry, III, 1965a, The crystalline rocks","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Overstreet, W.C., and Bell, Henry, III, 1965b, Geologic map of the crystalline rocks of South Carolina: U.S. Geological Survey Miscellaneous Geologic Investigations Map I-413, scale 1:250,000.","source_id":"ngmdb:5828","page":10,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"--1965b, Geologic map of the crystalline rocks of South","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"OCR prints 'Map 1-413'; read as I-413"}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Overstreet, W.C., White, A.M., Whitlow, J.W., Theobald, P.K., Jr., Caldwell, D.W., and Cuppels, N.P., 1968, Fluvial monazite deposits in the southeastern United States, with a section on Mineral analyses, by Jerome Stone: U.S. Geological Survey Professional Paper 568, 85 p.","source_id":"ngmdb:5828","page":10,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Overstreet, W.C. , White, A.M. , Whitlow, J .W., Theobald, P.K. , Jr. ,","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Roper, P.J., and Dunn, D.E., 1970, Geology of the Tamassee, Satolah, and Cashiers quadrangles, Oconee County, South Carolina: South Carolina Division of Geology Map Series MS-16, scale 1:24,000.","source_id":"ngmdb:5828","page":10,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Roper, P.J ., and Dunn, D.E. , 1970, Geology of the Tamassee,","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Sloan, Earle, 1908, A catalogue of the mineral localities of South Carolina: South Carolina Geological Survey, ser. 4, Bulletin 2, 505 p. [Reprinted 1958 by South Carolina Division of Geology.]","source_id":"ngmdb:5828","page":10,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Sloan, Earle, 1908, A catalogue of the mineral localities of","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Warner, R.D., Griffin, V.S., Jr., Hoover, R.C., Bryan, J.G., Poe, S.H., and Steiner, J.C., 1986, Mineralogy of ultramafic chlorite-amphibole schists, Inner Piedmont belt, South Carolina: Southeastern Geology, v. 27, no. 2, p. 107-120.","source_id":"ngmdb:5828","page":10,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Warner, R.D., Griffin, V.S., Jr. , Hoover, R.C. , Bryan, J.G., Poe,","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Warner, R.D., Griffin, V.S., Steiner, J.C., Schmitt, R.A., and Bryan, J.G., 1989, Ultramafic chlorite-tremolite-olivine schists: Three bodies from the Inner Piedmont belt, South Carolina, in Mittwede, S.K., and Stoddard, E.F., eds., Ultramafic rocks of the Appalachian Piedmont: Geological Society of America Special Paper 231, p. 63-74.","source_id":"ngmdb:5828","page":10,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Warner, R.D., Griffin, V.S., Steiner, J.C., Schmitt, R.A., and","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Williams, Lloyd, 1967, Heavy minerals in South Carolina: South Carolina Division of Geology Bulletin 35, 35 p.","source_id":"ngmdb:5828","page":10,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Williams, Lloyd, 1967, Heavy minerals in South Carolina: South","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    }
+   ]
+  }
+ ],
+ "units":[
+  {
+   "name":{"value":"Chauga-Walhalla thrust complex","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Chauga-Walhalla Thrust Complex","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"chauga walhalla thrust","in_geolex":false,"inferred":true}},
+   "rank":{"value":"thrust complex","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Chauga-Walhalla Thrust Complex","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"rank taken from the name"},
+   "age":{"value":"Late Proterozoic to early Paleozoic","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"quartzite, phyllonitic schist, and pegmatite of Late Proterozoic to","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":443.1673333333333,"older_ma":1192.5333333333333,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"abundant amphibolite interlayered with quartzofeldspathic and micaceous gneiss and schist, metasandstone, metasiltstone, carbonate rocks, quartzite, phyllonitic schist, and pegmatite","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"gneiss and schist, metasandstone, metasiltstone, carbonate rocks,","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"contains smaller thrust sheets separated by poorly defined thrust faults or tectonic slides; trends northeastward across the quadrangle immediately southeast of the Brevard fault zone; includes rocks of Hatcher's Chauga belt and Griffin's Walhalla nappe","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"defined thrust faults or tectonic slides, trends northeastward across","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"Six Mile thrust sheet","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Six Mile Thrust Sheet","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "rank":{"value":"thrust sheet","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Six Mile Thrust Sheet","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"rank taken from the name"},
+   "age":{"value":"Late Proterozoic to early Paleozoic","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"wacke, quartzose schist, and quartzite of Late Proterozoic to early","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":443.1673333333333,"older_ma":1192.5333333333333,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"mica schist, sillimanite schist, manganiferous schist, felsic gneiss, amphibolite, quartzofeldspathic gneiss, megacrystic biotite gneiss, metagraywacke, quartzose schist, and quartzite","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"sillimanite schist, manganiferous schist, felsic gneiss, amphibolite,","quote_match":"exact","text_method":"pdf_text","verification":"agree"},
+   "description":{"value":"also contains a distinctive quartz-garnet rock (gondite) and mostly Paleozoic plutonic gneiss, pegmatite, and quartz veins","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"A distinctive quartz-garnet rock (gondite) and","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "contacts":{"value":"structurally overlies the Chauga-Walhalla thrust complex","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"overlies the Chauga-Walhalla thrust complex.","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"Paris Mountain thrust sheet","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Paris Mountain Thrust Sheet","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "rank":{"value":"thrust sheet","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Paris Mountain Thrust Sheet","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"rank taken from the name"},
+   "age":{"value":"Late Proterozoic to early Paleozoic; granite gneiss of Paleozoic age","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"schist, quartzite, and amphibolite of Late Proterozoic to early","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":251.902,"older_ma":1192.5333333333333,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"sillimanite schist, quartzite, and amphibolite, and granite gneiss","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"schist, quartzite, and amphibolite of Late Proterozoic to early","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "contacts":{"value":"thrust over the Six Mile thrust sheet","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"It has beer thrust over the Six Mile thrust sheet.","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"no ultramafic rocks have been reported from the Paris Mountain thrust sheet","source_id":"ngmdb:5828","page":4,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"reported from the Paris Mountain thrust sheet.","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"Laurens thrust sheet","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Laurens Thrust Sheet","quote_match":"exact","text_method":"pdf_text","verification":"agree"},
+   "rank":{"value":"thrust sheet","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Laurens Thrust Sheet","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"rank taken from the name"},
+   "age":{"value":"Late Proterozoic to early Paleozoic","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"manite schist, marble, and magnetite-bearing quartzite, all of Late","quote_match":"exact","text_method":"pdf_text","verification":"agree","normalized":{"younger_ma":443.1673333333333,"older_ma":1192.5333333333333,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"layered biotite gneiss, amphibolite, hornblende gneiss, mica schist, sillimanite schist, marble, and magnetite-bearing quartzite","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"biotite gneiss, amphibolite, hornblende gneiss, mica schist, silli-","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"also includes Paleozoic granitic and granodioritic gneiss","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"included are Paleozoic granitic and granodioritic gneiss. The","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "contacts":{"value":"structurally overlies the Six Mile and Paris Mountain thrust sheets","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Laurens thrust sheet structurally overlies the Six Mile and Paris","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"Mafic-ultramafic thrust sheet","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Mafic-Ultramafic Thrust Sheet","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "rank":{"value":"thrust sheet","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Mafic-Ultramafic Thrust Sheet","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"rank taken from the name; the text says the melange may be a separate thrust sheet"},
+   "age":{"value":"probable Late Proterozoic to early Paleozoic","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"A melange of probable Late Proterozoic to early Paleozoic age","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":443.1673333333333,"older_ma":1192.5333333333333,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "description":{"value":"melange of fragmental ultramafic and mafic rocks in a quartzofeldspathic matrix, with granitic bodies of Paleozoic age; near the south border of the quadrangle southeast of the Lowndesville shear zone; at least partly equivalent to the Juliette melange","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"that contains fragmental ultramafic and mafic rocks in a quartzo-","quote_match":"exact","text_method":"pdf_text","verification":"agree"},
+   "contacts":{"value":"boundary with the Charlotte volcanic-arc assemblage not observed but inferred to be a thrust fault","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"observed but is inferred to be a thrust fault.","quote_match":"exact","text_method":"pdf_text","verification":"agree"}
+  },
+  {
+   "name":{"value":"Charlotte thrust sheet","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Charlotte Thrust Sheet","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "rank":{"value":"thrust sheet","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Charlotte Thrust Sheet","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"rank taken from the name; the text says it may or may not be a distinct thrust sheet"},
+   "age":{"value":"Late Proterozoic to early Paleozoic (metavolcanic and metasedimentary rocks); plutonic rocks of Paleozoic age","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Proterozoic to early Paleozoic age, together with plutonic rocks of","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":251.902,"older_ma":1192.5333333333333,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"metatuff, amphibolite, phyllite, quartzite, greenstone, biotite gneiss, biotite schist, quartzofeldspathic gneiss, mica schist, and various types of granitoid gneiss","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"metatuff, amphibolite, phyllite, quartzite, greenstone, biotite gneiss,","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"volcanic-arc assemblage traditionally included in the Kings Mountain belt, Charlotte belt, and Carolina slate belt; also has relatively unmetamorphosed mafic igneous complexes of Paleozoic age ranging from gabbro to syenite and diorite","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Kings Mountain belt, Charlotte belt, and Carolina slate belt (fig.","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "contacts":{"value":"with the adjacent melange complex, overlies rocks of the Six Mile and Laurens thrust sheets along the Lowndesville shear zone","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.476,"inferred":true,"locator":null,"quote":"Mile and Laurens thrust i heets along the Lowndesville shear zone.","quote_match":"exact","text_method":"pdf_text","verification":"unclear","note":"OCR prints 'thrust i heets'; read as 'thrust sheets'"}
+  },
+  {
+   "name":{"value":"Mount Carmel Complex","source_id":"ngmdb:5828","page":3,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Ragland, 1969). The Mount Carmel Complex (fig. 5), in Abbeville","quote_match":"exact","text_method":"pdf_text","verification":"agree","normalized":{"canonical":"Mount Carmel","in_geolex":true,"inferred":true}},
+   "rank":{"value":"Complex","source_id":"ngmdb:5828","page":3,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Ragland, 1969). The Mount Carmel Complex (fig. 5), in Abbeville","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"rank taken from the name"},
+   "lithology":{"value":"gabbro to syenite","source_id":"ngmdb:5828","page":3,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Complex range from gabbro to syenite, and those of the Buffalo","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"relatively unmetamorphosed mafic igneous complex in the Charlotte thrust sheet, in Abbeville and McCormick Counties, S.C.; appears to have an alkalic affinity","source_id":"ngmdb:5828","page":3,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The Mount Carmel Complex appears to have an alkalic","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"mafic complex at Buffalo","source_id":"ngmdb:5828","page":3,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"and McCormick Counties, S.C., and the mafic complex at Buffalo,","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "lithology":{"value":"gabbro to quartz monzonite","source_id":"ngmdb:5828","page":3,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"complex range from gabbro to quartz monzonite. In a comparison","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"12 mi east of the Mount Carmel Complex in Union County, S.C., in the Spartanburg 1° x 2° quadrangle; calc-alkalic or tholeiitic affinity","source_id":"ngmdb:5828","page":3,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"affinity and the complex at Buffalo, a calc-alkalic or tholeiitic affinity","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"metagabbro at Anderson","source_id":"ngmdb:5828","page":3,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"metagabbro, the largest of which is the metagabbro at Anderson","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"largest of the few small masses of metagabbro in the thrust sheets; in the Six Mile thrust sheet","source_id":"ngmdb:5828","page":3,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"(Griffin, 1970) in the Six Mile thrust sheet. Most of the ultramafic","quote_match":"exact","text_method":"pdf_text","verification":null}
+  }
+ ],
+ "observations":[
+  {
+   "kind":"other",
+   "label":{"value":"Tigerville vermiculite deposit","source_id":"ngmdb:5828","page":7,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"at Tigerville, Greenville County, S.C., 4.5 mi north of the Green-","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"label descriptive; Piedmont-type vermiculite deposit (deep weathering of biotite-rich schist) that was mined"},
+   "location":{"value":"Tigerville, Greenville County, S.C., 4.5 mi north of the Greenville quadrangle","source_id":"ngmdb:5828","page":7,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"at Tigerville, Greenville County, S.C., 4.5 mi north of the Green-","quote_match":"exact","text_method":"pdf_text","verification":null}
+  }
+ ],
+ "structures":[
+  {
+   "kind":"fault",
+   "name":{"value":"Lowndesville shear zone","source_id":"ngmdb:5828","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Mountain, and Laurens thrust sheets. The Lowndesville shear zone","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "location":{"value":"in the southeastern part of the quadrangle","source_id":"ngmdb:5828","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"in the southeastern part of the quadrangle separates the Inner","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"separates the Inner Piedmont thrust stack from the Charlotte thrust sheet and a separate mafic-ultramafic thrust sheet","source_id":"ngmdb:5828","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Piedmont thrust stack from the Charlotte thrust sheet and a","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "kind":"fault",
+   "name":{"value":"Brevard fault zone","source_id":"ngmdb:5828","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"northwest of the Brevard fault zone. The Inner Piedmont thrust","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"separates the Blue Ridge thrust stack (northwest) from the Inner Piedmont thrust stack (southeast); bounds the Tallulah Falls thrust sheet to the southeast","source_id":"ngmdb:5828","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"rocks. This thrust sheet is bounded to the southeast by the Brevard","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "kind":"other",
+   "name":{"value":"sulfide-bearing zone at the Saluda mine","source_id":"ngmdb:5828","page":6,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The sulfide-bearing zone ranges from 1 to 60ft thick","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "location":{"value":"Saluda mine, Abbeville County, S.C.","source_id":"ngmdb:5828","page":6,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The Saluda mine, in Abbeville County, S.C., is in a series of","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "strike_dip":{"value":"dips 20° to 30° to the southeast","source_id":"ngmdb:5828","page":6,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"and dips 20° to 30° to the southeast. Weighted averages of","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"sulfide-bearing zone 1 to 60 ft thick in interlayered amphibolite, siliceous mica schist, marble, and banded quartz-magnetite rock of the Laurens thrust sheet; 28 drill holes 1928-67 covered an area 2,000 ft by 4,500 ft","source_id":"ngmdb:5828","page":6,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The sulfide-bearing zone ranges from 1 to 60ft thick","quote_match":"exact","text_method":"pdf_text","verification":null}
+  }
+ ],
+ "groundwater":[],
+ "references":[
+  {
+   "citation":{"value":"Bryan, J.G, and Griffin, V.S., Jr., 1981, Ultramafic bodies in the Piedmont of northwestern South Carolina: South Carolina Geology, v. 25, no. 2, p. 69-78.","source_id":"ngmdb:5828","page":7,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Bryan, J.G, and Griffin, V.S., Jr., 1981, Ultramafic bodies in the","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Butler, J.R., 1989, Review and classification of ultramafic bodies in the Piedmont of the Carolinas, in Mittwede, S.K., and Stoddard, E.F., eds., Ultramafic rocks of the Appalachian Piedmont: Geological Society of America Special Paper 231, p. 19-31.","source_id":"ngmdb:5828","page":7,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Butler, J.R., 1989, Review and classification of ultramafic bodies in","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Bynum, F.J., Jr., 1982, The geology of the south one-half of the Ware Shoals West quadrangle, S.C.: Athens, University of Georgia, M.S. thesis, 81 p.","source_id":"ngmdb:5828","page":8,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Bynum, F.J., Jr. , 1982, The geology of the south one-half of the","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Caldwell, D.W., and White, A.M., 1973, Fluvial monazite deposits in the drainage basins of the Savannah and Saluda Rivers, South Carolina: South Carolina Division of Geology Mineral Resource Series no. 2, 75 p.","source_id":"ngmdb:5828","page":8,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Caldwell, D.W., and White, A.M., 1973, Fluvial monazite deposits","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Cuppels, N.P., and White, A.M., 1973, Fluvial monazite deposits in the drainage basins of the Enoree, Tyger, and Pacolet Rivers, South Carolina: South Carolina Division of Geology Mineral Resource Series no. 1, 74 p.","source_id":"ngmdb:5828","page":8,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Cuppels, N.P. , and White, A.M. , 1973, Fluvial monazite deposits in","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Fullagar, P.D., and Butler, J.R., 1979, 325 to 265 m.y.-old granitic plutons in the Piedmont of the southeastern Appalachians: American Journal of Science, v. 279, no. 2, p. 161-185.","source_id":"ngmdb:5828","page":8,"extraction_method":"llm","confidence":0.476,"inferred":true,"locator":null,"quote":"Fullagar, P.O., and Butler, J .R , 1979, 325 to 265 m.y.-old granitic","quote_match":"exact","text_method":"pdf_text","verification":"unclear","note":"OCR prints 'Fullagar, P.O.'; read as P.D."}
+  },
+  {
+   "citation":{"value":"Gazdik, G.C., 1985, Map showing mines, prospects, and mineral sites in the Ellicott Rock Wilderness and additions, South Carolina, North Carolina, and Georgia: U.S. Geological Survey Miscellaneous Field Studies Map MF-1287-E, scale 1:48,000.","source_id":"ngmdb:5828","page":8,"extraction_method":"llm","confidence":0.476,"inferred":true,"locator":null,"quote":"Gazdik, G.C., 1985, Map showing mines, prospects, and mineral","quote_match":"exact","text_method":"pdf_text","verification":"unclear","note":"OCR prints 'South Ca~olina'; read as 'South Carolina'"}
+  },
+  {
+   "citation":{"value":"Griffin, V.S., Jr., 1969, Migmatitic Inner Piedmont belt of northwestern South Carolina: South Carolina Division of Geology Geologic Notes, v. 13, no. 4, p. 87-104.","source_id":"ngmdb:5828","page":8,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Griffin, V.S. , Jr., 1969, Migmatitic Inner Piedmont belt of north-","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Griffin, V.S., Jr., 1970, A probable pre-Triassic mafic intrusive in the Anderson 15-minute quadrangle, South Carolina: South Carolina Division of Geology Geologic Notes, v. 14, no. 4, p. 97-104.","source_id":"ngmdb:5828","page":8,"extraction_method":"llm","confidence":0.476,"inferred":true,"locator":null,"quote":"---1970, A probable pre-Triassic mafic intrusive in the Ander-","quote_match":"exact","text_method":"pdf_text","verification":"unclear","note":"OCR prints 'Geolqgic Notes'; read as 'Geologic Notes'"}
+  },
+  {
+   "citation":{"value":"Griffin, V.S., Jr., 1974, Analysis of the Piedmont in northwest South Carolina: Geological Society of America Bulletin, v. 85, no. 7, p. 1123-1138.","source_id":"ngmdb:5828","page":8,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"---1974, Analysis of the Piedmont in northwest South Caro-","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Hatcher, R.D., Jr., 1970, Geology of the Long Creek Soapstone body, Oconee County, South Carolina: South Carolina Division of Geology Geologic Notes, v. 14, no. 2, p. 49-55.","source_id":"ngmdb:5828","page":8,"extraction_method":"llm","confidence":0.476,"inferred":true,"locator":null,"quote":"Hatcher, RD., Jr., 1970, Geology of the Long Creek Soapstone","quote_match":"exact","text_method":"pdf_text","verification":"unclear","note":"OCR prints 'RD.'; read as R.D."}
+  },
+  {
+   "citation":{"value":"Hatcher, R.D., Jr., 1972, Developmental model for the southern Appalachians: Geological Society of America Bulletin, v. 83, no. 9, p. 2735-2760.","source_id":"ngmdb:5828","page":8,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"---1972, Developmental model for the southern Appala-","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Lesure, F.G., Curtin, G.C., Daniels, D.L., and Jackson, J.C., in press, Mineral resource assessment of rare-earth elements, thorium, titanium, and uranium in the Greenville 1° x 2° quadrangle, South Carolina, Georgia, and North Carolina: U.S. Geological Survey Miscellaneous Field Studies Map MF-2198-E, scale 1:250,000.","source_id":"ngmdb:5828","page":9,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Lesure, F.G., Curtin, G.C., Daniels, D.L., and Jackson, J.C., in","quote_match":"exact","text_method":"pdf_text","verification":"agree"}
+  },
+  {
+   "citation":{"value":"Libby, S.C., 1975, The origin of potassic ultramafic rocks in the Enoree \"Vermiculite\" district, South Carolina: University Park, Pennsylvania State University, Ph.D. dissertation, 117 p.","source_id":"ngmdb:5828","page":9,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Libby, S.C., 1975, The origin of potassic ultramafic rocks in","quote_match":"exact","text_method":"pdf_text","verification":"agree"}
+  },
+  {
+   "citation":{"value":"Maybin, A.H., III, and Carpenter, R.H., 1990, Geochemistry: A new approach for vermiculite exploration in South Carolina, in Zupan, A.W., and Maybin, A.H., III, eds., Forum on the geology of industrial minerals, 24th, Greenville, S.C., May 2-5, 1988, Proceedings: South Carolina Geological Survey, p. 57-69.","source_id":"ngmdb:5828","page":9,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Maybin, A.H., III, and Carpenter, R.H., 1990, Geochemistry: A","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"McCauley, C.K., 1964, Gem stone resources of South Carolina: South Carolina Division of Geology Bulletin 30, 34 p.","source_id":"ngmdb:5828","page":9,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"McCauley, C.K., 1964, Gem stone resources of South Carolina:","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"McCauley, C.K., and McCauley, J.F., 1964, Corundum resources of South Carolina: South Carolina Division of Geology Bulletin 29, 9 p.","source_id":"ngmdb:5828","page":9,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"McCauley, C.K., and McCauley, J.F., 1964, Corundum resources","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"McClure, W.C., 1963, Geology of the Enoree area, South Carolina: Columbia, University of South Carolina, M.S. thesis, 39 p.","source_id":"ngmdb:5828","page":9,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"McClure, W.C., 1963, Geology of the Enoree area, South Caro-","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"McSween, H.Y., Jr., 1970, Petrology of Charlotte and Kings Mountain Belt rocks in northern Greenwood County, South Carolina: South Carolina Division of Geology Geologic Notes, v. 14, no. 3, p. 57-84.","source_id":"ngmdb:5828","page":9,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"McSween, H.Y., Jr., 1970, Petrology of Charlotte and Kings","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Medlin, J.H., 1968, Comparative petrology of two igneous complexes in the South Carolina Piedmont: University Park, Pennsylvania State University, Ph.D. dissertation, 328 p.","source_id":"ngmdb:5828","page":9,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Medlin, J .H., 1968, Comparative petrology of two igneous com-","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Medlin, J.H., Thornton, C.P., and Gold, D.P., 1972, Petrology of the mafic igneous complexes in the southeastern U.S. Piedmont: II. The Buffalo mafic igneous complex, Union County, South Carolina: Southeastern Geology, v. 14, no. 2, p. 73-106.","source_id":"ngmdb:5828","page":9,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Medlin, J.H., Thornton, C.P., and Gold, D.P., 1972, Petrology of","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Mittwede, S.K., and Zupan A.W., 1985, The Soapstone Hill ultramafic body, Oconee County, South Carolina: Southeastern Geology, v. 25, no. 4, p. 241-248.","source_id":"ngmdb:5828","page":9,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Mittwede, S.K., and Zupan A.W., 1985, The Soapstone Hill","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Nelson, A.E., 1988, Stacked crystalline thrust sheets and episodes of regional metamorphism in northeastern Georgia and northwestern South Carolina-A reinterpretation: U.S. Geological Survey Bulletin 1822, 16 p.","source_id":"ngmdb:5828","page":9,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Nelson, A. E., 1988, Stacked crystalline thrust sheets and episodes","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Nelson, A.E., Horton, J.W., Jr., and Clarke, J.W., 1987, Generalized tectonic map of the Greenville 1° x 2° quadrangle, Georgia, South Carolina, and North Carolina: U.S. Geological Survey Miscellaneous Field Studies Map MF-1898, scale 1:250,000.","source_id":"ngmdb:5828","page":10,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Nelson, A.E., Horton, J .W., Jr., and Clarke, J.W., 1987, General-","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Nelson, A.E., Horton, J.W., Jr., and Clarke, J.W., 1989, Geologic map of the Greenville 1° x 2° quadrangle, Georgia, South Carolina, and North Carolina: U.S. Geological Survey Open-File Report 89-9, scale 1:250,000, 11 p.","source_id":"ngmdb:5828","page":10,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"---1989, Geologic map of the Greenville 1o x 2° quadrangle,","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Nelson, A.E., Horton, J.W., Jr., Lesure, F.G., Bell, Henry, III, and Curtin, G.C., 1990, Thrust sheets and mineral resources in the Greenville 1° x 2° quadrangle, South Carolina, Georgia, and North Carolina, in Zupan, A.W., and Maybin, A.H., III, eds., Forum on the geology of industrial minerals, 24th, Greenville, S.C., May 2-5, 1988, Proceedings: South Carolina Geological Survey, p. 83-93.","source_id":"ngmdb:5828","page":10,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Nelson, A.E., Horton, J .W., Jr., Lesure, F.G ., Bell, Henry, III, and","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Overstreet, W.C., and Bell, Henry, III, 1965a, The crystalline rocks of South Carolina: U.S. Geological Survey Bulletin 1183, 126 p.","source_id":"ngmdb:5828","page":10,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Overstreet, W.C., and Bell, Henry, III, 1965a, The crystalline rocks","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Overstreet, W.C., and Bell, Henry, III, 1965b, Geologic map of the crystalline rocks of South Carolina: U.S. Geological Survey Miscellaneous Geologic Investigations Map I-413, scale 1:250,000.","source_id":"ngmdb:5828","page":10,"extraction_method":"llm","confidence":0.476,"inferred":true,"locator":null,"quote":"--1965b, Geologic map of the crystalline rocks of South","quote_match":"exact","text_method":"pdf_text","verification":"unclear","note":"OCR prints 'Map 1-413'; read as I-413"}
+  },
+  {
+   "citation":{"value":"Overstreet, W.C., White, A.M., Whitlow, J.W., Theobald, P.K., Jr., Caldwell, D.W., and Cuppels, N.P., 1968, Fluvial monazite deposits in the southeastern United States, with a section on Mineral analyses, by Jerome Stone: U.S. Geological Survey Professional Paper 568, 85 p.","source_id":"ngmdb:5828","page":10,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Overstreet, W.C. , White, A.M. , Whitlow, J .W., Theobald, P.K. , Jr. ,","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Roper, P.J., and Dunn, D.E., 1970, Geology of the Tamassee, Satolah, and Cashiers quadrangles, Oconee County, South Carolina: South Carolina Division of Geology Map Series MS-16, scale 1:24,000.","source_id":"ngmdb:5828","page":10,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Roper, P.J ., and Dunn, D.E. , 1970, Geology of the Tamassee,","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Sloan, Earle, 1908, A catalogue of the mineral localities of South Carolina: South Carolina Geological Survey, ser. 4, Bulletin 2, 505 p. [Reprinted 1958 by South Carolina Division of Geology.]","source_id":"ngmdb:5828","page":10,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Sloan, Earle, 1908, A catalogue of the mineral localities of","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Warner, R.D., Griffin, V.S., Jr., Hoover, R.C., Bryan, J.G., Poe, S.H., and Steiner, J.C., 1986, Mineralogy of ultramafic chlorite-amphibole schists, Inner Piedmont belt, South Carolina: Southeastern Geology, v. 27, no. 2, p. 107-120.","source_id":"ngmdb:5828","page":10,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Warner, R.D., Griffin, V.S., Jr. , Hoover, R.C. , Bryan, J.G., Poe,","quote_match":"exact","text_method":"pdf_text","verification":"agree"}
+  },
+  {
+   "citation":{"value":"Warner, R.D., Griffin, V.S., Steiner, J.C., Schmitt, R.A., and Bryan, J.G., 1989, Ultramafic chlorite-tremolite-olivine schists: Three bodies from the Inner Piedmont belt, South Carolina, in Mittwede, S.K., and Stoddard, E.F., eds., Ultramafic rocks of the Appalachian Piedmont: Geological Society of America Special Paper 231, p. 63-74.","source_id":"ngmdb:5828","page":10,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Warner, R.D., Griffin, V.S., Steiner, J.C., Schmitt, R.A., and","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Williams, Lloyd, 1967, Heavy minerals in South Carolina: South Carolina Division of Geology Bulletin 35, 35 p.","source_id":"ngmdb:5828","page":10,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Williams, Lloyd, 1967, Heavy minerals in South Carolina: South","quote_match":"exact","text_method":"pdf_text","verification":null}
+  }
+ ],
+ "surfaces":[],
+ "contours":[],
+ "sections":[],
+ "water_tests":[],
+ "rock_tests":[]
+}
