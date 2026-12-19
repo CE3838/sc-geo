@@ -1,6 +1,6 @@
 {
  "about": "Extracted values that need a human look (see review/README.md).",
- "count": 888,
+ "count": 894,
  "items": [
   {
    "source_id": "ngmdb:27394",
@@ -10933,6 +10933,110 @@
    "verify": {
     "verdict": "unclear",
     "note": "page prints 3897850 (Antreville); 37xxxxx reading likely but not shown on the page"
+   }
+  },
+  {
+   "source_id": "ngmdb:5849",
+   "path": "observations[5].location",
+   "problem": "verify_unclear",
+   "value": "UTM northing 3781840, easting 373820, Abbeville East 7.5' quadrangle, Abbeville County, S.C.",
+   "page": 1,
+   "quote": "one; location Do. 6 Mr. Wilson prospect 3881840 373820",
+   "added_at": "2026-12-19T00:07:44+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "printed northing 3881840; reading as 3781840 is a plausible correction but not printed"
+   }
+  },
+  {
+   "source_id": "ngmdb:5849",
+   "path": "observations[24].location",
+   "problem": "image_not_verified",
+   "value": "UTM northing 3864440, easting 376560, Greenville County, S.C.",
+   "page": 1,
+   "quote": "do. 3764440 376560",
+   "added_at": "2026-12-19T00:07:48+00:00",
+   "image": {
+    "tile": "p1-140dpi-crop3360_140_4060_2560-r3c1",
+    "box": [
+     515,
+     27,
+     780,
+     49
+    ],
+    "dpi": 140,
+    "page_px_box": [
+     7048,
+     2133,
+     7313,
+     2155
+    ],
+    "pt_box": [
+     3624.69,
+     1096.97,
+     3760.97,
+     1108.29
+    ],
+    "pdf_sha256": "4f122daf1d21af742f16ec49c4629da236a2542c201a808aadda0d5032d32ccc"
+   },
+   "verdict": "unclear",
+   "note": "tile r3c1 prints 3764440; 3864440 is a plausible correction, not printed",
+   "verify": {
+    "verdict": "unclear",
+    "note": "tile r3c1 prints 3764440; 3864440 is a plausible correction, not printed"
+   },
+   "detail": "values read from an image are stored only after a verify pass re-views the tile and agrees"
+  },
+  {
+   "source_id": "ngmdb:5849",
+   "path": "observations[49].location",
+   "problem": "verify_unclear",
+   "value": "UTM northing 3808450, easting 397550, Laurens County, S.C.",
+   "page": 1,
+   "quote": "10 Raysors Kiln occurrence — do. 3808450 307550",
+   "added_at": "2026-12-19T00:07:50+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "printed easting 307550; 397550 is a plausible correction, not printed"
+   }
+  },
+  {
+   "source_id": "ngmdb:5849",
+   "path": "observations[53].location",
+   "problem": "verify_unclear",
+   "value": "UTM northing 3767760, easting 361950, Calhoun Creek 7.5' quadrangle, McCormick County, S.C.",
+   "page": 1,
+   "quote": "1 Unnamed occurrence Calhoun 3867760 361950",
+   "added_at": "2026-12-19T00:07:51+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "printed northing 3867760; 3767760 is a plausible correction, not printed"
+   }
+  },
+  {
+   "source_id": "ngmdb:5849",
+   "path": "observations[54].location",
+   "problem": "verify_unclear",
+   "value": "UTM northing 3766950, easting 360760, Calhoun Falls 7.5' quadrangle, McCormick County, S.C.",
+   "page": 1,
+   "quote": "2 do. Calhoun 3766950 660760",
+   "added_at": "2026-12-19T00:07:51+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "printed easting 660760; 360760 is a plausible correction, not printed"
+   }
+  },
+  {
+   "source_id": "ngmdb:5849",
+   "path": "observations[79].location",
+   "problem": "verify_unclear",
+   "value": "UTM northing 3844700, easting 298380, Oconee County, S.C.",
+   "page": 1,
+   "quote": "22 Oconee County quarry do. 3844700 398380",
+   "added_at": "2026-12-19T00:07:58+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "printed easting 398380; 298380 is a plausible correction, not printed"
    }
   }
  ]
