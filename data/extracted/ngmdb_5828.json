@@ -8,13 +8,13 @@
  "kind":"publication",
  "schema_version":1,
  "extracted_at":"2026-12-19T23:59:00+00:00",
- "updated_at":"2026-12-19T23:59:28+00:00",
- "reader":"Claude, scheduled Claude Code session 2026-12-19",
- "packets":["packet-01"],
- "blocks_done":["1","2","3","4","5","6","7","8","9","10","12","13","14","15","16","17","18","19","20","21"],
+ "updated_at":"2026-12-20T00:02:10+00:00",
+ "reader":"Claude, scheduled Claude Code session 2026-12-20",
+ "packets":["packet-01","packet-02"],
+ "blocks_done":["1","2","3","4","5","6","7","8","9","10","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
  "blocks_total":30,
- "complete":false,
- "notes":"Mineral resource assessment pamphlet (text layer; two columns interleaved). Recorded: thrust-sheet units that underlie South Carolina (Chauga-Walhalla, Six Mile, Paris Mountain, Laurens, mafic-ultramafic, Charlotte), the Mount Carmel Complex, the mafic complex at Buffalo and the metagabbro at Anderson; the Lowndesville shear zone and Brevard fault zone; the sulfide zone attitude at the Saluda mine (the mine itself is recorded from Table 2 in packet 2); the Tigerville vermiculite deposit. Not recorded: Blue Ridge thrust sheets and Table 2 deposits in Georgia (pages 14-21, Georgia only); Table 1 production by county (no schema field; OCR cell 'Abbeville 27' unclear); assays and resource tonnages (no schema field); resource-potential ratings; Georgia/N.C./general references (skipped). Page 12 is a figure whose OCR is noise. SUBSURFACE: Saluda mine drilling (28 holes, 1928-67; weighted assays of sulfide-rich core) printed without depths or logs.",
+ "complete":true,
+ "notes":"Mineral resource assessment pamphlet (text layer; two columns interleaved). Recorded: thrust-sheet units that underlie South Carolina (Chauga-Walhalla, Six Mile, Paris Mountain, Laurens, mafic-ultramafic, Charlotte), the Mount Carmel Complex, the mafic complex at Buffalo and the metagabbro at Anderson; the Lowndesville shear zone and Brevard fault zone; the sulfide zone attitude at the Saluda mine (the mine itself is recorded from Table 2 in packet 2); the Tigerville vermiculite deposit. Not recorded: Blue Ridge thrust sheets and Table 2 deposits in Georgia (pages 14-21, Georgia only); Table 1 production by county (no schema field; OCR cell 'Abbeville 27' unclear); assays and resource tonnages (no schema field); resource-potential ratings; Georgia/N.C./general references (skipped). Page 12 is a figure whose OCR is noise. SUBSURFACE: Saluda mine drilling (28 holes, 1928-67; weighted assays of sulfide-rich core) printed without depths or logs.\nPacket 2: Table 2 (South Carolina part, pages 22-23) and Table 3/4 geochemistry, plate (page 31, OCR). Recorded: the 19 S.C. deposits of Table 2 as observations (kind other) with county; rock type, commodity and the remarks from the facing page (p.23, matched by row order) are in each label note. Map numbers are OCR-garbled ('Al', 'Gl', 'Lal', '01'-'09', 'Pl', 'PS'); the notes give the likely reading (A1, G1, La1, O1-O9, P1, P5), but labels use the deposit names as printed. Units from the plate's list of map units (ag, gb, cg, undivided granitic gneiss) and Table 3's Mt. Carmel heading. Not recorded: Table 3 whole-rock chemistry (MgO, TiO2, Co, Cr, Cu, Ni, Pd, Pt) and Table 4 Pd/Pt summaries (chemical analyses fit neither water_tests nor rock_tests; sample localities only on the map); Georgia/N.C. samples; plate face, figure legends and symbols (OCR garbled; legend only). SUBSURFACE: none.",
  "files":[
   {
    "url":"https://pubs.usgs.gov/mf/2198-C/report.pdf",
@@ -31,7 +31,7 @@
    "first_page":31
   }
  ],
- "summary":{"stored":88,"quote_match":{"exact":88},"verification":{"unclear":6,"agree":9},"inferred":14},
+ "summary":{"stored":144,"quote_match":{"exact":144},"verification":{"unclear":7,"agree":48},"inferred":19},
  "ingests":[
   {
    "at":"2026-12-19T23:59:00+00:00",
@@ -68,6 +68,42 @@
    "image":0,
    "image_not_verified":0,
    "review_items":6
+  },
+  {
+   "at":"2026-12-20T00:01:43+00:00",
+   "packets":["packet-02"],
+   "reader":"Claude, scheduled Claude Code session 2026-12-20",
+   "values":56,
+   "stored":56,
+   "exact":56,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":0,
+   "disagree":0,
+   "unclear":0,
+   "image":0,
+   "image_not_verified":0,
+   "review_items":0
+  },
+  {
+   "at":"2026-12-20T00:02:10+00:00",
+   "packets":["packet-02"],
+   "reader":"Claude, scheduled Claude Code session 2026-12-20",
+   "values":56,
+   "stored":56,
+   "exact":56,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":39,
+   "disagree":0,
+   "unclear":1,
+   "image":0,
+   "image_not_verified":0,
+   "review_items":1
   }
  ],
  "history":[
@@ -405,6 +441,209 @@
      }
     }
    ]
+  },
+  {
+   "at":"2026-12-20T00:02:10+00:00",
+   "reason":"re-ingest of packet-02",
+   "packets":["packet-02"],
+   "pages":[22,23,24,25,26,27,28,29,30,31],
+   "replaced":[
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"metagabbro at Anderson","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Six Mile thrust sheet—includes the metagabbro at Anderson (Paleo-","quote_match":"exact","text_method":"ocr","verification":null},
+      "map_symbol":{"value":"ag","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"zoic?) (ag) and the Elberton Granite (Mississippian) (eg)","quote_match":"exact","text_method":"ocr","verification":null},
+      "age":{"value":"Paleozoic?","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"zoic?) (ag) and the Elberton Granite (Mississippian) (eg)","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":251.902,"older_ma":538.8,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+      "description":{"value":"included in the Six Mile thrust sheet","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Six Mile thrust sheet—includes the metagabbro at Anderson (Paleo-","quote_match":"exact","text_method":"ocr","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Concord Plutonic Suite","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Charlotte thrust sheet—Includes the Concord Plutonic Suite (Silurian","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"canonical":"concord plutonic","in_geolex":false,"inferred":true}},
+      "rank":{"value":"Suite","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Charlotte thrust sheet—Includes the Concord Plutonic Suite (Silurian","quote_match":"exact","text_method":"ocr","verification":null,"note":"rank taken from the name"},
+      "map_symbol":{"value":"gb","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"and Devonian) (gb) and the granitic rocks at Coronaca (as used by","quote_match":"exact","text_method":"ocr","verification":null},
+      "age":{"value":"Silurian and Devonian","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"and Devonian) (gb) and the granitic rocks at Coronaca (as used by","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":358.9,"older_ma":443.8,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+      "description":{"value":"included in the Charlotte thrust sheet","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Charlotte thrust sheet—Includes the Concord Plutonic Suite (Silurian","quote_match":"exact","text_method":"ocr","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"granitic rocks at Coronaca","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"and Devonian) (gb) and the granitic rocks at Coronaca (as used by","quote_match":"exact","text_method":"ocr","verification":null},
+      "map_symbol":{"value":"cg","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Fullagar and Butler, 1979; Permian) (cg)","quote_match":"exact","text_method":"ocr","verification":null},
+      "age":{"value":"Permian","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Fullagar and Butler, 1979; Permian) (cg)","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":251.902,"older_ma":298.9,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+      "description":{"value":"included in the Charlotte thrust sheet; name as used by Fullagar and Butler (1979)","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Fullagar and Butler, 1979; Permian) (cg)","quote_match":"exact","text_method":"ocr","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Granite, granodiorite, quartz diorite, and diorite gneiss, undivided","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Granite, granodiorite, quartz diorite, and diorite gneiss, undivided (Penn-","quote_match":"exact","text_method":"ocr","verification":null},
+      "age":{"value":"Pennsylvanian to Cambrian","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"sylvanian to Cambrian)—Shown mostly where rocks cover large","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":298.9,"older_ma":538.8,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+      "description":{"value":"shown mostly where rocks cover large areas or where tectonic boundaries are obscured","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"sylvanian to Cambrian)—Shown mostly where rocks cover large","quote_match":"exact","text_method":"ocr","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Mt. Carmel Complex","source_id":"ngmdb:5828","page":27,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Mt. Carmel Complex (Charlotte thrust sheet) 10","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"mt carmel","in_geolex":false,"inferred":true}},
+      "description":{"value":"in the Charlotte thrust sheet; gabbro samples with diorite, rhyolite and aplite (Table 3)","source_id":"ngmdb:5828","page":27,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Mt. Carmel Complex (Charlotte thrust sheet) 10","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"observations",
+     "record":{
+      "kind":"other",
+      "label":{"value":"Saluda mine","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Saluda mine   Amphibolite, banded iron formation ;","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true,"note":"Map No. printed 'Al' (A1); amphibolite, banded iron formation; massive sulfide deposit; iron sulfides. Remarks (p.23): shaft and several adits; Tennessee Copper Co. drilled 28 holes"},
+      "location":{"value":"Abbeville County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Abbeville County:","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true}
+     }
+    },
+    {
+     "section":"observations",
+     "record":{
+      "kind":"other",
+      "label":{"value":"Unnamed occurrence, Greenwood County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Gl   Unnamed occurrence   Serpentinite   X(?)","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true,"note":"name printed 'Unnamed occurrence'; county added. Map No. printed 'Gl' (G1); serpentinite. Remarks (p.23): altered ultramafic dike 20-30 ft wide, as much as 1 mi long"},
+      "location":{"value":"Greenwood County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Greenwood County:","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true}
+     }
+    },
+    {
+     "section":"observations",
+     "record":{
+      "kind":"other",
+      "label":{"value":"Monore and Powers prospects","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Monore and Powers prospects   Biotite-rich schist or lamproite(?)","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true,"note":"Map No. printed 'Lal' (La1); biotite-rich schist or lamproite(?); vermiculite. Remarks (p.23): two small open cuts in deeply weathered biotite-rich schist"},
+      "location":{"value":"Laurens County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Laurens County:","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true}
+     }
+    },
+    {
+     "section":"observations",
+     "record":{
+      "kind":"other",
+      "label":{"value":"Patterson prospect","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"La2   Patterson prospect   do.   X","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true,"note":"Map No. La2; biotite-rich schist or lamproite(?) (do.); vermiculite. Remarks (p.23): small open cut"},
+      "location":{"value":"Laurens County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Laurens County:","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true}
+     }
+    },
+    {
+     "section":"observations",
+     "record":{
+      "kind":"other",
+      "label":{"value":"Reedy Fork occurrence","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"La3   Reedy Fork occurrence   Soapstone   *","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true,"note":"Map No. La3; soapstone, mined (*). Remarks (p.23): bold outcrop of amphibolite altered to soapstone; sawed for local use"},
+      "location":{"value":"Laurens County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Laurens County:","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true}
+     }
+    },
+    {
+     "section":"observations",
+     "record":{
+      "kind":"other",
+      "label":{"value":"Soapstone Hill deposit","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"01   Soapstone Hill deposit   Soapstone and amphibolite-","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true,"note":"Map No. printed '01' (O1); soapstone and amphibolite-metapyroxenite. Remarks (p.23): old pit in green talc schist; green mica, corundum, tremolite near contact"},
+      "location":{"value":"Oconee County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Oconee County:","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true}
+     }
+    },
+    {
+     "section":"observations",
+     "record":{
+      "kind":"other",
+      "label":{"value":"Kuhtman(?) property","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"02   Kuhtrnan(?) property   Peridotite   *?","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true,"note":"OCR prints 'Kuhtrnan(?)'; read rn as m. Map No. printed '02' (O2); peridotite. Remarks (p.23): large outcrop of peridotite containing corundum; location approximate"},
+      "location":{"value":"Oconee County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Oconee County:","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true}
+     }
+    },
+    {
+     "section":"observations",
+     "record":{
+      "kind":"other",
+      "label":{"value":"Soapstone occurrence, Oconee County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"03   Soapstone occurrence   Soapstone   *","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true,"note":"name printed 'Soapstone occurrence'; county added. Map No. printed '03' (O3). Remarks (p.23): massive, gray-mottled soapstone sawed for local use"},
+      "location":{"value":"Oconee County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Oconee County:","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true}
+     }
+    },
+    {
+     "section":"observations",
+     "record":{
+      "kind":"other",
+      "label":{"value":"Bee Cove Creek prospect","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"04   Bee Cove Creek prospect   Altered ultramafic rock   X","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true,"note":"Map No. printed '04' (O4); altered ultramafic rock. Remarks (p.23): body 20 ft wide; limited trenching for asbestos in 1971"},
+      "location":{"value":"Oconee County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Oconee County:","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true}
+     }
+    },
+    {
+     "section":"observations",
+     "record":{
+      "kind":"other",
+      "label":{"value":"Old Pickens","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"05   Old Pickens   Chlorite schist   *","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true,"note":"Map No. printed '05' (O5); chlorite schist. Remarks (p.23): altered ultramafic body, 300 by 1,400 ft"},
+      "location":{"value":"Oconee County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Oconee County:","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true}
+     }
+    },
+    {
+     "section":"observations",
+     "record":{
+      "kind":"other",
+      "label":{"value":"Fair View Church deposit; S.O. Haynes property","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"06   Fair View Church deposit; S.O.   do.   *","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true,"note":"Map No. printed '06' (O6); chlorite schist (do.). Remarks (p.23): bed quarried for local use; fair grade of soapstone; location approximate"},
+      "location":{"value":"Oconee County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Oconee County:","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true}
+     }
+    },
+    {
+     "section":"observations",
+     "record":{
+      "kind":"other",
+      "label":{"value":"Seneca","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"07   Seneca   do.   X","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true,"note":"Map No. printed '07' (O7); chlorite schist (do.). Remarks (p.23): altered ultramafic body 300 by 600 ft"},
+      "location":{"value":"Oconee County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Oconee County:","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true}
+     }
+    },
+    {
+     "section":"observations",
+     "record":{
+      "kind":"other",
+      "label":{"value":"Walhalla","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"08   Walhalla   do.   X","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true,"note":"Map No. printed '08' (O8); chlorite schist (do.). Remarks (p.23): altered ultramafic body 150 by 600 ft"},
+      "location":{"value":"Oconee County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Oconee County:","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true}
+     }
+    },
+    {
+     "section":"observations",
+     "record":{
+      "kind":"other",
+      "label":{"value":"Long Creek","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"09   Long Creek   do.   X","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true,"note":"Map No. printed '09' (O9); chlorite schist (do.). Remarks (p.23): soapstone partly exposed in area 300 by 700 ft (Hatcher, 1970)"},
+      "location":{"value":"Oconee County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Oconee County:","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true}
+     }
+    },
+    {
+     "section":"observations",
+     "record":{
+      "kind":"other",
+      "label":{"value":"Unnamed prospect, Pickens County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Pl   Unnamed prospect   Ultramafic rock in amphibolite   X","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true,"note":"name printed 'Unnamed prospect'; county added. Map No. printed 'Pl' (P1); ultramafic rock in amphibolite. Remarks (p.23): a few shallow prospect pits"},
+      "location":{"value":"Pickens County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Pickens County:","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true}
+     }
+    },
+    {
+     "section":"observations",
+     "record":{
+      "kind":"other",
+      "label":{"value":"Woodall Mountain","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"P2   Woodall Mountain   Aphanitic hornblende schist   X","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true,"note":"Map No. P2; aphanitic hornblende schist. Remarks (p.23): small amount of asbestos in hornblende schist; location approximate"},
+      "location":{"value":"Pickens County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Pickens County:","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true}
+     }
+    },
+    {
+     "section":"observations",
+     "record":{
+      "kind":"other",
+      "label":{"value":"Hendrix property","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"P3   Hendrix property   Soapstone   X","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true,"note":"Map No. P3; soapstone. Remarks (p.23): fair grade of soapstone observed by Sloan; location approximate"},
+      "location":{"value":"Pickens County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Pickens County:","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true}
+     }
+    },
+    {
+     "section":"observations",
+     "record":{
+      "kind":"other",
+      "label":{"value":"Twelve-mile Creek","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"P4   Twelve-mile Creek   do.   X","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true,"note":"Map No. P4; soapstone (do.). Remarks (p.23): prominent body of soapstone; might be same as No. P5"},
+      "location":{"value":"Pickens County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Pickens County:","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true}
+     }
+    },
+    {
+     "section":"observations",
+     "record":{
+      "kind":"other",
+      "label":{"value":"Clemson","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"PS   Clemson   Chlorite schist   X","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true,"note":"Map No. printed 'PS' (P5); chlorite schist. Remarks (p.23): chlorite schist in area 400 by 1,100 ft along shore of Lake Hartwell"},
+      "location":{"value":"Pickens County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Pickens County:","quote_match":"exact","text_method":"pdf_text","verification":null,"table":true}
+     }
+    }
+   ]
   }
  ],
  "units":[
@@ -468,6 +707,34 @@
   {
    "name":{"value":"metagabbro at Anderson","source_id":"ngmdb:5828","page":3,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"metagabbro, the largest of which is the metagabbro at Anderson","quote_match":"exact","text_method":"pdf_text","verification":null},
    "description":{"value":"largest of the few small masses of metagabbro in the thrust sheets; in the Six Mile thrust sheet","source_id":"ngmdb:5828","page":3,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"(Griffin, 1970) in the Six Mile thrust sheet. Most of the ultramafic","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"metagabbro at Anderson","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Six Mile thrust sheet—includes the metagabbro at Anderson (Paleo-","quote_match":"exact","text_method":"ocr","verification":null},
+   "map_symbol":{"value":"ag","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"zoic?) (ag) and the Elberton Granite (Mississippian) (eg)","quote_match":"exact","text_method":"ocr","verification":null},
+   "age":{"value":"Paleozoic?","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"zoic?) (ag) and the Elberton Granite (Mississippian) (eg)","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":251.902,"older_ma":538.8,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "description":{"value":"included in the Six Mile thrust sheet","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Six Mile thrust sheet—includes the metagabbro at Anderson (Paleo-","quote_match":"exact","text_method":"ocr","verification":null}
+  },
+  {
+   "name":{"value":"Concord Plutonic Suite","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.63,"inferred":false,"locator":null,"quote":"Charlotte thrust sheet—Includes the Concord Plutonic Suite (Silurian","quote_match":"exact","text_method":"ocr","verification":"agree","normalized":{"canonical":"concord plutonic","in_geolex":false,"inferred":true}},
+   "rank":{"value":"Suite","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Charlotte thrust sheet—Includes the Concord Plutonic Suite (Silurian","quote_match":"exact","text_method":"ocr","verification":null,"note":"rank taken from the name"},
+   "map_symbol":{"value":"gb","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.63,"inferred":false,"locator":null,"quote":"and Devonian) (gb) and the granitic rocks at Coronaca (as used by","quote_match":"exact","text_method":"ocr","verification":"agree"},
+   "age":{"value":"Silurian and Devonian","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"and Devonian) (gb) and the granitic rocks at Coronaca (as used by","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":358.9,"older_ma":443.8,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "description":{"value":"included in the Charlotte thrust sheet","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Charlotte thrust sheet—Includes the Concord Plutonic Suite (Silurian","quote_match":"exact","text_method":"ocr","verification":null}
+  },
+  {
+   "name":{"value":"granitic rocks at Coronaca","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"and Devonian) (gb) and the granitic rocks at Coronaca (as used by","quote_match":"exact","text_method":"ocr","verification":null},
+   "map_symbol":{"value":"cg","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Fullagar and Butler, 1979; Permian) (cg)","quote_match":"exact","text_method":"ocr","verification":null},
+   "age":{"value":"Permian","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Fullagar and Butler, 1979; Permian) (cg)","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":251.902,"older_ma":298.9,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "description":{"value":"included in the Charlotte thrust sheet; name as used by Fullagar and Butler (1979)","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Fullagar and Butler, 1979; Permian) (cg)","quote_match":"exact","text_method":"ocr","verification":null}
+  },
+  {
+   "name":{"value":"Granite, granodiorite, quartz diorite, and diorite gneiss, undivided","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Granite, granodiorite, quartz diorite, and diorite gneiss, undivided (Penn-","quote_match":"exact","text_method":"ocr","verification":null},
+   "age":{"value":"Pennsylvanian to Cambrian","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"sylvanian to Cambrian)—Shown mostly where rocks cover large","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":298.9,"older_ma":538.8,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "description":{"value":"shown mostly where rocks cover large areas or where tectonic boundaries are obscured","source_id":"ngmdb:5828","page":31,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"sylvanian to Cambrian)—Shown mostly where rocks cover large","quote_match":"exact","text_method":"ocr","verification":null}
+  },
+  {
+   "name":{"value":"Mt. Carmel Complex","source_id":"ngmdb:5828","page":27,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Mt. Carmel Complex (Charlotte thrust sheet) 10","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"mt carmel","in_geolex":false,"inferred":true}},
+   "description":{"value":"in the Charlotte thrust sheet; gabbro samples with diorite, rhyolite and aplite (Table 3)","source_id":"ngmdb:5828","page":27,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Mt. Carmel Complex (Charlotte thrust sheet) 10","quote_match":"exact","text_method":"pdf_text","verification":null}
   }
  ],
  "observations":[
@@ -475,6 +742,101 @@
    "kind":"other",
    "label":{"value":"Tigerville vermiculite deposit","source_id":"ngmdb:5828","page":7,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"at Tigerville, Greenville County, S.C., 4.5 mi north of the Green-","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"label descriptive; Piedmont-type vermiculite deposit (deep weathering of biotite-rich schist) that was mined"},
    "location":{"value":"Tigerville, Greenville County, S.C., 4.5 mi north of the Greenville quadrangle","source_id":"ngmdb:5828","page":7,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"at Tigerville, Greenville County, S.C., 4.5 mi north of the Green-","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "kind":"other",
+   "label":{"value":"Saluda mine","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Saluda mine   Amphibolite, banded iron formation ;","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true,"note":"Map No. printed 'Al' (A1); amphibolite, banded iron formation; massive sulfide deposit; iron sulfides. Remarks (p.23): shaft and several adits; Tennessee Copper Co. drilled 28 holes"},
+   "location":{"value":"Abbeville County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Abbeville County:","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true}
+  },
+  {
+   "kind":"other",
+   "label":{"value":"Unnamed occurrence, Greenwood County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.68,"inferred":true,"locator":null,"quote":"Gl   Unnamed occurrence   Serpentinite   X(?)","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true,"note":"name printed 'Unnamed occurrence'; county added. Map No. printed 'Gl' (G1); serpentinite. Remarks (p.23): altered ultramafic dike 20-30 ft wide, as much as 1 mi long"},
+   "location":{"value":"Greenwood County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Greenwood County:","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true}
+  },
+  {
+   "kind":"other",
+   "label":{"value":"Monore and Powers prospects","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Monore and Powers prospects   Biotite-rich schist or lamproite(?)","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true,"note":"Map No. printed 'Lal' (La1); biotite-rich schist or lamproite(?); vermiculite. Remarks (p.23): two small open cuts in deeply weathered biotite-rich schist"},
+   "location":{"value":"Laurens County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Laurens County:","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true}
+  },
+  {
+   "kind":"other",
+   "label":{"value":"Patterson prospect","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"La2   Patterson prospect   do.   X","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true,"note":"Map No. La2; biotite-rich schist or lamproite(?) (do.); vermiculite. Remarks (p.23): small open cut"},
+   "location":{"value":"Laurens County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Laurens County:","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true}
+  },
+  {
+   "kind":"other",
+   "label":{"value":"Reedy Fork occurrence","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"La3   Reedy Fork occurrence   Soapstone   *","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true,"note":"Map No. La3; soapstone, mined (*). Remarks (p.23): bold outcrop of amphibolite altered to soapstone; sawed for local use"},
+   "location":{"value":"Laurens County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Laurens County:","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true}
+  },
+  {
+   "kind":"other",
+   "label":{"value":"Soapstone Hill deposit","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"01   Soapstone Hill deposit   Soapstone and amphibolite-","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true,"note":"Map No. printed '01' (O1); soapstone and amphibolite-metapyroxenite. Remarks (p.23): old pit in green talc schist; green mica, corundum, tremolite near contact"},
+   "location":{"value":"Oconee County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Oconee County:","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true}
+  },
+  {
+   "kind":"other",
+   "label":{"value":"Kuhtman(?) property","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.476,"inferred":true,"locator":null,"quote":"02   Kuhtrnan(?) property   Peridotite   *?","quote_match":"exact","text_method":"pdf_text","verification":"unclear","table":true,"note":"OCR prints 'Kuhtrnan(?)'; read rn as m. Map No. printed '02' (O2); peridotite. Remarks (p.23): large outcrop of peridotite containing corundum; location approximate"},
+   "location":{"value":"Oconee County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Oconee County:","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true}
+  },
+  {
+   "kind":"other",
+   "label":{"value":"Soapstone occurrence, Oconee County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.68,"inferred":true,"locator":null,"quote":"03   Soapstone occurrence   Soapstone   *","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true,"note":"name printed 'Soapstone occurrence'; county added. Map No. printed '03' (O3). Remarks (p.23): massive, gray-mottled soapstone sawed for local use"},
+   "location":{"value":"Oconee County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Oconee County:","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true}
+  },
+  {
+   "kind":"other",
+   "label":{"value":"Bee Cove Creek prospect","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"04   Bee Cove Creek prospect   Altered ultramafic rock   X","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true,"note":"Map No. printed '04' (O4); altered ultramafic rock. Remarks (p.23): body 20 ft wide; limited trenching for asbestos in 1971"},
+   "location":{"value":"Oconee County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Oconee County:","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true}
+  },
+  {
+   "kind":"other",
+   "label":{"value":"Old Pickens","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"05   Old Pickens   Chlorite schist   *","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true,"note":"Map No. printed '05' (O5); chlorite schist. Remarks (p.23): altered ultramafic body, 300 by 1,400 ft"},
+   "location":{"value":"Oconee County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Oconee County:","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true}
+  },
+  {
+   "kind":"other",
+   "label":{"value":"Fair View Church deposit; S.O. Haynes property","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"06   Fair View Church deposit; S.O.   do.   *","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true,"note":"Map No. printed '06' (O6); chlorite schist (do.). Remarks (p.23): bed quarried for local use; fair grade of soapstone; location approximate"},
+   "location":{"value":"Oconee County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Oconee County:","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true}
+  },
+  {
+   "kind":"other",
+   "label":{"value":"Seneca","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"07   Seneca   do.   X","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true,"note":"Map No. printed '07' (O7); chlorite schist (do.). Remarks (p.23): altered ultramafic body 300 by 600 ft"},
+   "location":{"value":"Oconee County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Oconee County:","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true}
+  },
+  {
+   "kind":"other",
+   "label":{"value":"Walhalla","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"08   Walhalla   do.   X","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true,"note":"Map No. printed '08' (O8); chlorite schist (do.). Remarks (p.23): altered ultramafic body 150 by 600 ft"},
+   "location":{"value":"Oconee County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Oconee County:","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true}
+  },
+  {
+   "kind":"other",
+   "label":{"value":"Long Creek","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"09   Long Creek   do.   X","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true,"note":"Map No. printed '09' (O9); chlorite schist (do.). Remarks (p.23): soapstone partly exposed in area 300 by 700 ft (Hatcher, 1970)"},
+   "location":{"value":"Oconee County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Oconee County:","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true}
+  },
+  {
+   "kind":"other",
+   "label":{"value":"Unnamed prospect, Pickens County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.68,"inferred":true,"locator":null,"quote":"Pl   Unnamed prospect   Ultramafic rock in amphibolite   X","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true,"note":"name printed 'Unnamed prospect'; county added. Map No. printed 'Pl' (P1); ultramafic rock in amphibolite. Remarks (p.23): a few shallow prospect pits"},
+   "location":{"value":"Pickens County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Pickens County:","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true}
+  },
+  {
+   "kind":"other",
+   "label":{"value":"Woodall Mountain","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"P2   Woodall Mountain   Aphanitic hornblende schist   X","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true,"note":"Map No. P2; aphanitic hornblende schist. Remarks (p.23): small amount of asbestos in hornblende schist; location approximate"},
+   "location":{"value":"Pickens County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Pickens County:","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true}
+  },
+  {
+   "kind":"other",
+   "label":{"value":"Hendrix property","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"P3   Hendrix property   Soapstone   X","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true,"note":"Map No. P3; soapstone. Remarks (p.23): fair grade of soapstone observed by Sloan; location approximate"},
+   "location":{"value":"Pickens County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Pickens County:","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true}
+  },
+  {
+   "kind":"other",
+   "label":{"value":"Twelve-mile Creek","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"P4   Twelve-mile Creek   do.   X","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true,"note":"Map No. P4; soapstone (do.). Remarks (p.23): prominent body of soapstone; might be same as No. P5"},
+   "location":{"value":"Pickens County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Pickens County:","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true}
+  },
+  {
+   "kind":"other",
+   "label":{"value":"Clemson","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"PS   Clemson   Chlorite schist   X","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true,"note":"Map No. printed 'PS' (P5); chlorite schist. Remarks (p.23): chlorite schist in area 400 by 1,100 ft along shore of Lake Hartwell"},
+   "location":{"value":"Pickens County","source_id":"ngmdb:5828","page":22,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Pickens County:","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true}
   }
  ],
  "structures":[
