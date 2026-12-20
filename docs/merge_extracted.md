@@ -56,10 +56,17 @@ The result is a report, `merged-observations.json`, with a count per status in
 the build summary. It changes no polygon, unit or confidence value; whether
 and how disagreements should feed the confidence score is still open.
 
+## Step 3: show linked descriptions on the property card (`web/card.js`)
+
+The viewer fetches `merged-extracted.json` once, when a card first opens, and
+lists each linked description's name, age and lithology with a short
+citation and its pages. Descriptions from the polygon's own map (matched by
+symbol) are shown; those matched by unit name on other maps are inferences
+and sit in a collapsed group. The data package ships `merged-extracted.json`
+and `merged-observations.json` with the rest of `data/geology/`.
+
 ## Later steps
 
-- Show linked descriptions on the property card with their citations and
-  pages, and include `merged-extracted.json` in the data package.
 - Use agreement between a polygon's unit and the linked descriptions (age
   ranges, lithology) in the confidence score, and keep disagreeing
   descriptions as alternatives with citations.
