@@ -1,0 +1,504 @@
+{
+ "source_id": "ngmdb:86253",
+ "title": "Geology of the southern Appalachian Mountains",
+ "citation": "Clark, S.H.B., 2008, Geology of the southern Appalachian Mountains: U.S. Geological Survey Scientific Investigations Map SIM-2830, map scale 1:806,000.",
+ "year": 2008,
+ "scale": 806000,
+ "publisher": "U.S. Geological Survey",
+ "kind": "map",
+ "schema_version": 1,
+ "extracted_at": "2026-12-07T12:06:57+00:00",
+ "updated_at": "2026-12-07T12:06:57+00:00",
+ "reader": "Claude, scheduled Claude Code session 2026-12-07",
+ "packets": [
+  "packet-01"
+ ],
+ "blocks_done": [
+  "1",
+  "2"
+ ],
+ "blocks_total": 2,
+ "complete": true,
+ "notes": "Regional general-interest map of the Southern Appalachian Mountains (Virginia, Tennessee, North Carolina, Georgia and upstate South Carolina; Anderson is on the map face). Both sheets are OCR; the map face gives only scattered place names, so no unit can be tied to a place. South Carolina only: the map does not say which units crop out in South Carolina; recorded the units of the Piedmont Province and of the Blue Ridge and Piedmont Provinces from the Description of Map Units, with their province heading in a note. Left out: Appalachian Plateaus and Valley and Ridge units, and Blue Ridge units described from places outside South Carolina (Grandfather Mountain window, Ocoee basin, Mount Rogers area); and the Blue Ridge unit \"Metasandstone, metasiltstone, and marble\". The OCR text puts \"Gneiss (Middle Proterozoic or older)\" out of order; the page image shows it as the last unit under Rocks of the Blue Ridge and Piedmont Provinces, so it is recorded with that heading. Map-unit symbols are OCR garbage (\"a\", \"ia\", \"iS\", \"yy\", \"SS\") and are not recorded. Contact, thrust and normal fault symbols appear only in the explanation; no structures recorded. Photograph captions, the history narrative (page 2), mineral resources and the glossary describe Tennessee, North Carolina, Georgia and Virginia localities and are not recorded. References: South Carolina and Carolinas entries only; general reading and Tennessee/North Carolina-only references skipped.\nSUBSURFACE: none.",
+ "files": [
+  {
+   "url": "https://pubs.usgs.gov/sim/2830/pdf/sim2830front.pdf",
+   "via": "pubs_index",
+   "sha256": "fdc5705c760e52f6164e0a39b9397c68990922ce542e42de7594299b24687cac",
+   "pages": 1,
+   "first_page": 1
+  },
+  {
+   "url": "https://pubs.usgs.gov/sim/2830/pdf/sim2830back.pdf",
+   "via": "pubs_index",
+   "sha256": "d40bb7055a781ef2d710ad94c897cb269e807c4a0e15440b055dda3d778191f8",
+   "pages": 1,
+   "first_page": 2
+  }
+ ],
+ "summary": {
+  "stored": 27,
+  "quote_match": {
+   "exact": 27
+  },
+  "verification": {
+   "agree": 3
+  },
+  "inferred": 0
+ },
+ "ingests": [
+  {
+   "at": "2026-12-07T12:06:57+00:00",
+   "packets": [
+    "packet-01"
+   ],
+   "reader": "Claude, scheduled Claude Code session 2026-12-07",
+   "values": 27,
+   "stored": 27,
+   "exact": 27,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 3,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 0,
+   "image_not_verified": 0,
+   "review_items": 0
+  }
+ ],
+ "units": [
+  {
+   "name": {
+    "value": "Sandstone, siltstone, and shale deposited in a fault-bounded basin",
+    "source_id": "ngmdb:86253",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Sandstone, siltstone, and shale deposited in a fault-bounded",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "listed under \"Rocks of the Piedmont Province\"; OCR prints a stray \"a\" for the map symbol, which is not recorded"
+   },
+   "age": {
+    "value": "Triassic",
+    "source_id": "ngmdb:86253",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.765,
+    "inferred": false,
+    "locator": null,
+    "quote": "basin (Triassic)",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree",
+    "normalized": {
+     "younger_ma": 201.4,
+     "older_ma": 251.902,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "lithology": {
+    "value": "Sandstone, siltstone, and shale",
+    "source_id": "ngmdb:86253",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Sandstone, siltstone, and shale deposited in a fault-bounded",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "depositional_environment": {
+    "value": "deposited in a fault-bounded basin",
+    "source_id": "ngmdb:86253",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Sandstone, siltstone, and shale deposited in a fault-bounded",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "the word \"basin\" is on the next OCR line"
+   }
+  },
+  {
+   "name": {
+    "value": "Gneiss, schist, and phyllite",
+    "source_id": "ngmdb:86253",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Gneiss, schist, and phyllite (Cambrian to Late Proterozoic)—",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "listed under \"Rocks of the Piedmont Province\""
+   },
+   "age": {
+    "value": "Cambrian to Late Proterozoic",
+    "source_id": "ngmdb:86253",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Gneiss, schist, and phyllite (Cambrian to Late Proterozoic)—",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 485.4,
+     "older_ma": 1192.5333333333333,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "lithology": {
+    "value": "Gneiss, schist, and phyllite; includes quartzite, metasandstone, and metamorphosed igneous rocks",
+    "source_id": "ngmdb:86253",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Includes quartzite, metasandstone, and metamorphosed",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Includes quartzite, metasandstone, and metamorphosed igneous rocks. Includes low-grade metamorphosed sedimentary and volcanic rocks east of Lexington, N.C. Created from offshore sediments, volcanic rocks, and continental material that formed elsewhere and collided with the North American continent",
+    "source_id": "ngmdb:86253",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Includes quartzite, metasandstone, and metamorphosed\nigneous rocks. Includes low-grade metamorphosed sedi-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "hyphenated line breaks joined (sedi-mentary, conti-nental)"
+   }
+  },
+  {
+   "name": {
+    "value": "Rocks of the Brevard fault zone",
+    "source_id": "ngmdb:86253",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Rocks of the Brevard fault zone (Ordovician to Permian)—",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "listed under \"Rocks of the Blue Ridge and Piedmont Provinces\""
+   },
+   "age": {
+    "value": "Ordovician to Permian",
+    "source_id": "ngmdb:86253",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.765,
+    "inferred": false,
+    "locator": null,
+    "quote": "Rocks of the Brevard fault zone (Ordovician to Permian)—",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree",
+    "normalized": {
+     "younger_ma": 251.902,
+     "older_ma": 485.4,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "Highly sheared and deformed rocks in a major fault zone",
+    "source_id": "ngmdb:86253",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Highly sheared and deformed rocks in a major fault zone",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Granitic plutonic rocks",
+    "source_id": "ngmdb:86253",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Granitic plutonic rocks (Permian to Late Proterozoic)—",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "listed under \"Rocks of the Blue Ridge and Piedmont Provinces\""
+   },
+   "age": {
+    "value": "Permian to Late Proterozoic",
+    "source_id": "ngmdb:86253",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Granitic plutonic rocks (Permian to Late Proterozoic)—",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 251.902,
+     "older_ma": 1192.5333333333333,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "lithology": {
+    "value": "Mostly granite, but locally includes some mafic and ultramafic rocks",
+    "source_id": "ngmdb:86253",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mostly granite, but locally includes some mafic and ultrama-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Mostly granite, but locally includes some mafic and ultramafic rocks; some are metamorphosed",
+    "source_id": "ngmdb:86253",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Mostly granite, but locally includes some mafic and ultrama-\nfic rocks; some are metamorphosed",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Gneiss, schist, phyllite, metagraywacke, and amphibolite",
+    "source_id": "ngmdb:86253",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Gneiss, schist, phyllite, metagraywacke, and amphibolite",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "listed under \"Rocks of the Blue Ridge and Piedmont Provinces\""
+   },
+   "age": {
+    "value": "Late Proterozoic",
+    "source_id": "ngmdb:86253",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "(Late Proterozoic\\—Metamorphosed sea-floor sediments",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "OCR prints \"\\\" for the closing parenthesis after the age",
+    "normalized": {
+     "younger_ma": 538.8,
+     "older_ma": 1192.5333333333333,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "lithology": {
+    "value": "Gneiss, schist, phyllite, metagraywacke, and amphibolite",
+    "source_id": "ngmdb:86253",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Gneiss, schist, phyllite, metagraywacke, and amphibolite",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Metamorphosed sea-floor sediments and lava flows",
+    "source_id": "ngmdb:86253",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.765,
+    "inferred": false,
+    "locator": null,
+    "quote": "Metamorphosed sea-floor sediments\nand lava flows",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": "agree"
+   }
+  },
+  {
+   "name": {
+    "value": "Gneiss",
+    "source_id": "ngmdb:86253",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Gneiss (Middle Proterozoic or older)—Fragments of the base-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "listed under \"Rocks of the Blue Ridge and Piedmont Provinces\" (seen in the page image; the OCR text places this entry out of order, after the Blue Ridge list)"
+   },
+   "age": {
+    "value": "Middle Proterozoic or older",
+    "source_id": "ngmdb:86253",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Gneiss (Middle Proterozoic or older)—Fragments of the base-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 1192.5333333333333,
+     "older_ma": 1846.2666666666667,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "lithology": {
+    "value": "Gneiss",
+    "source_id": "ngmdb:86253",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Gneiss (Middle Proterozoic or older)—Fragments of the base-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null
+   },
+   "description": {
+    "value": "Fragments of the basement rock of ancestral North America",
+    "source_id": "ngmdb:86253",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "ment rock of ancestral North America",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "\"base-\" ends the previous OCR line"
+   }
+  }
+ ],
+ "observations": [],
+ "structures": [],
+ "groundwater": [],
+ "references": [
+  {
+   "citation": {
+    "value": "Horton, J.W., Jr., and Zullo, V.A., eds., 1991, The geology of the Carolinas: Knoxville, Tenn., University of Tennessee Press, 406 p.",
+    "source_id": "ngmdb:86253",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Horton, J.W., Jr., and Zullo, V.A., eds., 1991, The geology of the Carolinas:",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "citation runs over several OCR lines; the quote is one of them"
+   }
+  },
+  {
+   "citation": {
+    "value": "Peper, J.D., Gair, J.E., Foose, M.P., Kress, T.H., and Dicken, C.L., 2001, Lithochronologic units and mineral deposits of the Appalachian orogen from Maine to Alabama: U.S. Geological Survey Open-File Report 01-136 (CD-ROM).",
+    "source_id": "ngmdb:86253",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Peper, J.D., Gair, J.E., Foose, M.P., Kress, T.H., and Dicken, C.L., 2001, Litho-",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "citation runs over several OCR lines; the quote is one of them"
+   }
+  },
+  {
+   "citation": {
+    "value": "Rankin, D.W., Drake, A.A., Jr., and Ratcliffe, N.M., 1990, Geologic map of the U.S. Appalachians; the Laurentian margin and the Taconic orogen: in Hatcher, R.D., Jr., Thomas, W.A., and Viele, G.W. (eds.), 1989, The Appalachian-Ouachita orogen in the United States: Boulder, Colo., The Geological Society of America, The Geology of North America, vol. F-2, plate 2.",
+    "source_id": "ngmdb:86253",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "Rankin, D.W., Drake, A.A., Jr., and Ratcliffe, N.M., 1990, Geologic map of the U.S.",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "citation runs over several OCR lines; the quote is one of them; OCR prints a stray \"°\" after \"orogen:\""
+   }
+  },
+  {
+   "citation": {
+    "value": "Robinson, G.R., Jr., Lesure, F.G., Marlow, J.I., II, Foley, N.K., and Clark, S.H.B., 1991, Bedrock geology and mineral resources of the Knoxville 1° X 2° quadrangle, Tennessee, North Carolina, and South Carolina: U.S. Geological Survey Bulletin 1979, 73 p.",
+    "source_id": "ngmdb:86253",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.65,
+    "inferred": false,
+    "locator": null,
+    "quote": "1991, Bedrock geology and mineral resources of the Knoxville 1° X 2° quadrangle,",
+    "quote_match": "exact",
+    "text_method": "ocr",
+    "verification": null,
+    "note": "citation runs over several OCR lines; the quote is one of them"
+   }
+  }
+ ],
+ "surfaces": [],
+ "contours": [],
+ "sections": [],
+ "water_tests": [],
+ "rock_tests": []
+}

@@ -60,6 +60,74 @@ def test_length_several_values_give_their_span():
     assert r["min_ft"] == pytest.approx(0.5 / 0.3048) and r["max_ft"] == 2.0
 
 
+@pytest.mark.parametrize("text,lo,hi", [
+    ("6 ft 6 in.", 6.5, 6.5),
+    ("4 ft 0 in.", 4.0, 4.0),
+    ("2 ft. 6 in.", 2.5, 2.5),
+    ("6'6\"", 6.5, 6.5),
+    ("6′ 6″", 6.5, 6.5),
+    ("6 feet 6 inches", 6.5, 6.5),
+    ("1 foot 3 inches thick", 1.25, 1.25),
+    ("6 ft 6 in thick", 6.5, 6.5),
+    ("1,200 ft 6 in.", 1200.5, 1200.5),
+    ("6 ft 6 in. to 8 ft 3 in.", 6.5, 8.25),
+    ("6 ft 6 in. to 8 ft", 6.5, 8.0),
+    ("6 ft 6 in.-8 ft 3 in.", 6.5, 8.25),
+    ("about 3 ft 9 in.", 3.75, 3.75),
+    ("as much as 5 ft 6 in.", None, 5.5),
+    ("6 in.", 0.5, 0.5),
+    ("120 ft", 120.0, 120.0),
+    ("2-3 ft", 2.0, 3.0),
+])
+def test_length_feet_and_inches_is_one_length(text, lo, hi):
+    r = p.length_ft(text)
+    assert r["min_ft"] == (pytest.approx(lo) if lo is not None else None)
+    assert r["max_ft"] == (pytest.approx(hi) if hi is not None else None)
+    assert "values_ft" not in r
+
+
+def test_length_feet_and_inches_keeps_unit_and_flags():
+    r = p.length_ft("6 ft 6 in.")
+    assert r == {"min_ft": 6.5, "max_ft": 6.5, "unit": "ft", "approximate": False}
+    assert p.length_ft("about 6 ft 6 in.")["approximate"] is True
+
+
+@pytest.mark.parametrize("text,values", [
+    ("10 ft; 6 in. of clay", [10.0, 0.5]),     # two separate lengths, not one
+    ("10 ft, 6 in. thick", [10.0, 0.5]),
+    ("3 ft and 2 in.", [3.0, 2 / 12]),
+    ("10 ft 14 in.", [10.0, 14 / 12]),
+    ("3 ft 2 in places", [3.0, 2 / 12]),       # 'in' as a word: left as before         # 14 inches is not the inch part of a length
+    ("24 ft thick in the type section; maximum 74 ft", [24.0, 74.0]),
+])
+def test_length_separate_values_are_not_merged(text, values):
+    r = p.length_ft(text)
+    assert r["values_ft"] == pytest.approx(values)
+    assert (r["min_ft"], r["max_ft"]) == pytest.approx((min(values), max(values)))
+
+
+def test_degrees_minutes_seconds_are_not_feet_and_inches():
+    for text in ("lat 34°19'45\" N.", "33° 41’ 08.55”", "78° 58’ 52.60”"):
+        assert p._join_ft_in(text) == text
+
+
+def test_length_ordinary_ranges_unchanged():
+    assert (p.length_ft("10 to 15 ft")["min_ft"], p.length_ft("10 to 15 ft")["max_ft"]) == (10.0, 15.0)
+    r = p.length_ft("6 to 8 in.")
+    assert (r["min_ft"], r["max_ft"]) == pytest.approx((0.5, 8 / 12))
+    r = p.length_ft("6 ft to 8 in.")  # a range written oddly stays a range, not one length
+    assert (r["min_ft"], r["max_ft"]) == pytest.approx((6.0, 8 / 12))
+
+
+def test_elevation_feet_and_inches():
+    r = p.elevation_ft("-6 ft 6 in.")
+    assert (r["min_ft"], r["max_ft"]) == pytest.approx((-6.5, -6.5))
+    r = p.elevation_ft("12 ft 3 in. below sea level")
+    assert (r["min_ft"], r["max_ft"]) == pytest.approx((-12.25, -12.25))
+    r = p.elevation_ft("6 ft 6 in.")
+    assert (r["min_ft"], r["max_ft"]) == pytest.approx((6.5, 6.5))
+
+
 def test_length_needs_unit_or_default():
     assert p.length_ft("12") is None
     assert p.length_ft("12", default_unit="m")["max_ft"] == pytest.approx(12 / 0.3048)

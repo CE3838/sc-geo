@@ -291,3 +291,63 @@ def test_docs_cover_image_rereads():
     for text in (session, readme):
         assert "python -m extract.images" in text and "llm-image" in text and "--images" in text
     assert "## Page images" in readme and "viewrect" in readme and "image_not_verified" in readme
+
+
+# --- printed locations read from an image: derived coordinates, as for text values ------------------
+
+LOC = "observations[0].location"
+SP = "Northing 405146.969, Easting 2325576.500"  # unlabelled SC State Plane, about 32.9423, -79.9387
+
+
+def _well(env, location, **kw):
+    r = result()
+    r["observations"] = [{"kind": "well", "label": v("8-161", 1, "8-161"),
+                          "location": v(location, 1, "330112 0801005",
+                                        image=img(env.tile["tile"], [20, 20, 90, 40]), **kw)}]
+    return r
+
+
+def test_image_read_location_gets_inferred_derived_coordinates(env):
+    env.run(_well(env, "lat 330112, long 0801005"), verify=[{"path": LOC, "verdict": "agree"}])
+    loc = env.out()["observations"][0]["location"]
+    assert loc["extraction_method"] == "llm-image" and loc["value"] == "lat 330112, long 0801005"
+    d = loc["derived_coordinates"]
+    assert d["inferred"] is True and d["extraction_method"] == "inference"
+    assert d["source_id"] == SID and d["page"] == 1 and d["locator"] == loc["locator"]
+    assert abs(d["value"]["lat"] - 33.02) < 0.01 and abs(d["value"]["lon"] + 80.168) < 0.01
+    assert d["confidence"] == round(loc["confidence"] * ingest.CONFIG["confidence"]["inferred_factor"], 3)
+    assert d["confidence"] < loc["confidence"]
+    # the same reading from the text layer derives the same point
+    text = _well(env, "lat 330112, long 0801005")
+    del text["observations"][0]["location"]["image"]
+    text["observations"][0]["location"]["quote"] = "8-161"
+    env.run(text)
+    t = env.out()["observations"][0]["location"]["derived_coordinates"]
+    assert t["value"] == d["value"] and t["format"] == d["format"]
+
+
+def test_image_read_unlabelled_state_plane_uses_the_catalog_year_and_bbox(env, monkeypatch):
+    env.run(_well(env, SP), verify=[{"path": LOC, "verdict": "agree"}])
+    loc = env.out()["observations"][0]["location"]
+    assert "derived_coordinates" not in loc and "bbox" in loc["coordinates_not_derived"]
+    monkeypatch.setitem(RECORD, "bbox", [-79.9414, 32.9408, -79.9361, 32.9439])
+    env.run(_well(env, SP), verify=[{"path": LOC, "verdict": "agree"}])
+    d = env.out()["observations"][0]["location"]["derived_coordinates"]
+    assert d["inferred"] is True and d["datum_assumed"] is True
+    assert d["confidence"] <= ingest.ASSUMED_DATUM_CAP
+
+
+def test_image_values_that_are_not_locations_get_no_derived_coordinates(env):
+    env.run(result([_hole(env)]), verify=[{"path": PATH, "verdict": "agree"}])
+    val = env.out()["sections"][0]["holes"][0]["intervals"][0]["bottom"]
+    assert "derived_coordinates" not in val and "coordinates_not_derived" not in val
+
+
+def test_renormalize_backfills_derived_coordinates_for_stored_image_locations(env):
+    from extract import renormalize
+    env.run(_well(env, "lat 330112, long 0801005"), verify=[{"path": LOC, "verdict": "agree"}])
+    doc = env.out()
+    want = doc["observations"][0]["location"].pop("derived_coordinates")  # as stored before the fix
+    new, changes = renormalize.renormalize_doc(doc, Lexicon([]), catalog_rec=RECORD)
+    assert (LOC, "derived_coordinates") in {(c["path"], c["key"]) for c in changes}
+    assert new["observations"][0]["location"]["derived_coordinates"] == want

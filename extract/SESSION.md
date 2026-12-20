@@ -64,6 +64,11 @@ hold only those pages; the packet header says `Scope: PDF pages ... only`.
 Read and cite only those pages: other authors' papers in the same PDF are not
 this record. `extract.ingest` refuses a result that cites a page outside the
 scope. When a scope changes, `next_batch` rebuilds that record's packets.
+`python -m extract.scope --unscoped` lists records that look like a chapter
+or note of a volume but have no entry yet. If a packet you were given turns
+out to be the whole volume of such a record, stop before reading it, add the
+record's range (checked against the page text) to `config/catalog_scope.json`
+and run `next_batch` again.
 
 ## 2. Read each packet
 
@@ -193,11 +198,14 @@ with `"packets": ["reread-01"]` in the result. **Record everything on those
 pages again**, not only what the reason names: ingest replaces every value
 stored from those pages with the new reading. The replaced values are kept
 in the extracted file's `history` (date, reason, packets, pages), and the
-review queue drops the items for those pages and adds the new ones. Then
-refresh the queue so finished items show `done`:
+review queue drops the items for those pages and adds the new ones. When the
+item's whole task is read, mark it done (page coverage alone never closes an
+item; `pages_covered` only reports it). If only part is done, leave it pending
+and update its detail, or add a narrower item for the rest:
 
 ```sh
-python -m extract.reread --queue
+python -m extract.reread --done <ITEM_ID>   # item ids are in data/review/reread_queue.json
+python -m extract.reread --queue            # refresh without closing anything
 ```
 
 To queue a page found wrong while reading: `python -m extract.reread --add

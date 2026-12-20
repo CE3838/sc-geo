@@ -1,0 +1,6118 @@
+{
+ "source_id": "ngmdb:71392",
+ "title": "South Carolina coastal erosion study",
+ "citation": "Denny, J.F., Baldwin, W.E., Schwab, W.C., Warner, J.C., and DeVoe, M.R., 2005, South Carolina coastal erosion study: U.S. Geological Survey Fact Sheet FS-2005-3041, map scale 1:588,000.",
+ "year": 2005,
+ "scale": 588000,
+ "publisher": "U.S. Geological Survey",
+ "kind": "publication",
+ "schema_version": 1,
+ "extracted_at": "2026-12-16T12:00:08+00:00",
+ "updated_at": "2026-12-17T00:00:58+00:00",
+ "reader": "Claude, Claude Code re-read session 2026-12-16",
+ "packets": [
+  "packet-01"
+ ],
+ "blocks_done": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "blocks_total": 4,
+ "complete": true,
+ "notes": "Four-page fact sheet on the Grand Strand (Horry and Georgetown Counties area), South Carolina. Figures 1-4 (sidescan image, cross section B-B' with borings, seismic profile A-A', Holocene thickness map) have a text layer in an unreadable font encoding: their labels, boring names, elevations and contour values cannot be read from the text and are not recorded. Seismic profile A-A' is offshore of Murrells Inlet, S.C. (Figure 3 caption); its endpoints are not printed in text. No water or rock tests. ICS 2004 chart reference skipped (general). SUBSURFACE: Figure 4 thickness classes and Figure 2/3 section labels need an image re-read.\nRe-read of pages 2-3 with images (figure text layer is in an unreadable font encoding). Section B-B' (fig. 2): no boring labels are printed, only a 'Borings' arrow and unlabelled vertical lines, so no holes or observations are recorded; no unit-top numbers are printed, so the Quaternary/Tertiary, Tertiary/Cretaceous and Quaternary/Cretaceous contacts were read off the drawing with the section's own scales (inferred, rounded; the right-hand depth ticks are drawn about 12 m lower than the left-hand ones). Ground surface/sea floor is not recorded. Section units are the fig. 2 explanation's Quaternary, Tertiary and Cretaceous as drawn. Seismic profile A-A' (fig. 3): only the printed unit labels, end labels, vertical exaggeration and scale are recorded; the only printed depth values are axis ticks (MSL, 10, 20 m; 10-30 ms), no reflector traces digitized. Fig. 2 map and fig. 4 isopach map faces carry no contour labels (fig. 4 is a 0.5-6 m color ramp); not recorded.",
+ "files": [
+  {
+   "url": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf",
+   "via": "pubs_index",
+   "sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564",
+   "pages": 4,
+   "first_page": 1
+  }
+ ],
+ "summary": {
+  "stored": 158,
+  "quote_match": {
+   "exact": 50,
+   "image": 108
+  },
+  "verification": {
+   "agree": 124
+  },
+  "inferred": 92
+ },
+ "ingests": [
+  {
+   "at": "2026-12-16T12:00:08+00:00",
+   "packets": [
+    "packet-01"
+   ],
+   "reader": "Claude, scheduled Claude Code session 2026-12-16",
+   "values": 50,
+   "stored": 50,
+   "exact": 50,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 16,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 0,
+   "image_not_verified": 0,
+   "review_items": 0
+  },
+  {
+   "at": "2026-12-17T00:00:58+00:00",
+   "packets": [
+    "reread-01"
+   ],
+   "reader": "Claude, Claude Code re-read session 2026-12-16",
+   "values": 150,
+   "stored": 150,
+   "exact": 42,
+   "ocr": 0,
+   "fuzzy": 0,
+   "quote_not_found": 0,
+   "wrong_page": 0,
+   "agree": 123,
+   "disagree": 0,
+   "unclear": 0,
+   "image": 108,
+   "image_not_verified": 0,
+   "review_items": 0,
+   "reread": {
+    "packets": [
+     "reread-01"
+    ],
+    "pages": [
+     2,
+     3
+    ],
+    "reason": "Figure 2 section B-B' (boring labels, unit tops, MSL elevations) and Figure 3 seismic profile A-A' units; text layer is in an unreadable font encoding",
+    "queue_ids": [
+     "ngmdb:71392:subsurface_fields:p2-3"
+    ]
+   }
+  }
+ ],
+ "history": [
+  {
+   "at": "2026-12-17T00:00:58+00:00",
+   "reason": "Figure 2 section B-B' (boring labels, unit tops, MSL elevations) and Figure 3 seismic profile A-A' units; text layer is in an unreadable font encoding",
+   "packets": [
+    "reread-01"
+   ],
+   "pages": [
+    2,
+    3
+   ],
+   "replaced": [
+    {
+     "section": "units",
+     "record": {
+      "name": {
+       "value": "older Pleistocene headlands",
+       "source_id": "ngmdb:71392",
+       "page": 1,
+       "extraction_method": "llm",
+       "confidence": 0.722,
+       "inferred": false,
+       "locator": null,
+       "quote": "cene headlands (ice-age deposits formed",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null,
+       "note": "'older Pleisto-' ends the previous line of the column; read as older Pleistocene headlands"
+      },
+      "rank": {
+       "value": "informal unit",
+       "source_id": "ngmdb:71392",
+       "page": 1,
+       "extraction_method": "llm",
+       "confidence": 0.578,
+       "inferred": true,
+       "locator": null,
+       "quote": "cene headlands (ice-age deposits formed",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null,
+       "note": "informal descriptive name; rank not printed"
+      },
+      "age": {
+       "value": "Pleistocene (ice-age deposits formed 1.8 million to 10,000 years ago)",
+       "source_id": "ngmdb:71392",
+       "page": 1,
+       "extraction_method": "llm",
+       "confidence": 0.722,
+       "inferred": false,
+       "locator": null,
+       "quote": "1.8 million to 10,000 years ago) in this",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null,
+       "normalized": {
+        "younger_ma": 0.0117,
+        "older_ma": 2.58,
+        "inferred": true,
+        "source": "International Chronostratigraphic Chart v2023/09"
+       }
+      },
+      "description": {
+       "value": "relict headlands; compose the mainland beaches along the Grand Strand",
+       "source_id": "ngmdb:71392",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.722,
+       "inferred": false,
+       "locator": null,
+       "quote": "deposits compose the mainland beaches along the Grand Strand.",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null
+      },
+      "depositional_environment": {
+       "value": "most likely formed at a slightly higher sea level",
+       "source_id": "ngmdb:71392",
+       "page": 1,
+       "extraction_method": "llm",
+       "confidence": 0.722,
+       "inferred": false,
+       "locator": null,
+       "quote": "most likely formed at a slightly higher",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "units",
+     "record": {
+      "name": {
+       "value": "Cretaceous/Tertiary strata",
+       "source_id": "ngmdb:71392",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.722,
+       "inferred": false,
+       "locator": null,
+       "quote": "Seismic-reflection data show Cretaceous/",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null
+      },
+      "rank": {
+       "value": "informal unit",
+       "source_id": "ngmdb:71392",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.578,
+       "inferred": true,
+       "locator": null,
+       "quote": "Seismic-reflection data show Cretaceous/",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null,
+       "note": "informal grouping; rank not printed"
+      },
+      "age": {
+       "value": "Cretaceous/Tertiary (pre-ice-age deposits formed 145 to 1.8 million years ago)",
+       "source_id": "ngmdb:71392",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.722,
+       "inferred": false,
+       "locator": null,
+       "quote": "formed 145 to 1.8 million years ago)",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null,
+       "normalized": {
+        "younger_ma": 2.58,
+        "older_ma": 145.0,
+        "inferred": true,
+        "source": "International Chronostratigraphic Chart v2023/09"
+       }
+      },
+      "description": {
+       "value": "folded, dipping to the southeast, and locally incised by a network of filled paleochannels",
+       "source_id": "ngmdb:71392",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.722,
+       "inferred": false,
+       "locator": null,
+       "quote": "that are folded, dipping to the southeast,",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null
+      },
+      "contacts": {
+       "value": "truncated by a regional unconformity",
+       "source_id": "ngmdb:71392",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.722,
+       "inferred": false,
+       "locator": null,
+       "quote": "and older underlying units are truncated",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "units",
+     "record": {
+      "name": {
+       "value": "channel-fill deposits",
+       "source_id": "ngmdb:71392",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.722,
+       "inferred": false,
+       "locator": null,
+       "quote": "The younger channel-fill deposits",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null
+      },
+      "rank": {
+       "value": "informal unit",
+       "source_id": "ngmdb:71392",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.578,
+       "inferred": true,
+       "locator": null,
+       "quote": "The younger channel-fill deposits",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null,
+       "note": "informal descriptive name"
+      },
+      "age": {
+       "value": "Pleistocene (ice-age) paleochannels",
+       "source_id": "ngmdb:71392",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.722,
+       "inferred": false,
+       "locator": null,
+       "quote": "units are incised by Pleistocene (ice-age) paleochan-",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null,
+       "normalized": {
+        "younger_ma": 0.0117,
+        "older_ma": 2.58,
+        "inferred": true,
+        "source": "International Chronostratigraphic Chart v2023/09"
+       }
+      },
+      "description": {
+       "value": "filled paleochannels cut by the ancestral Pee Dee River during previous sea-level lowstands",
+       "source_id": "ngmdb:71392",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.722,
+       "inferred": false,
+       "locator": null,
+       "quote": "paleochannels cut by the ancestral Pee",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null
+      },
+      "contacts": {
+       "value": "truncated by a regional unconformity",
+       "source_id": "ngmdb:71392",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.722,
+       "inferred": false,
+       "locator": null,
+       "quote": "The channels are truncated by an unconformity eroded during multiple",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "units",
+     "record": {
+      "name": {
+       "value": "younger Holocene sediments",
+       "source_id": "ngmdb:71392",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.722,
+       "inferred": false,
+       "locator": null,
+       "quote": "A patchy, discontinuous veneer of younger Holocene",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null
+      },
+      "rank": {
+       "value": "informal unit",
+       "source_id": "ngmdb:71392",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.578,
+       "inferred": true,
+       "locator": null,
+       "quote": "A patchy, discontinuous veneer of younger Holocene",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null,
+       "note": "informal descriptive name"
+      },
+      "age": {
+       "value": "Holocene",
+       "source_id": "ngmdb:71392",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.722,
+       "inferred": false,
+       "locator": null,
+       "quote": "A patchy, discontinuous veneer of younger Holocene",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null,
+       "normalized": {
+        "younger_ma": 0.0,
+        "older_ma": 0.0117,
+        "inferred": true,
+        "source": "International Chronostratigraphic Chart v2023/09"
+       }
+      },
+      "lithology": {
+       "value": "low-backscatter, relatively well sorted, fine to medium sand",
+       "source_id": "ngmdb:71392",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.722,
+       "inferred": false,
+       "locator": null,
+       "quote": "low-backscatter, relatively well sorted,",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null,
+       "note": "continues 'fine to medium sand' on the next line of the column"
+      },
+      "thickness": {
+       "value": "0.5 to more than 6 meters",
+       "source_id": "ngmdb:71392",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.85,
+       "inferred": false,
+       "locator": null,
+       "quote": "Sediment thickness ranges from 0.5 to more than 6",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": "agree",
+       "normalized": {
+        "min_ft": 19.685039370078737,
+        "max_ft": null,
+        "unit": "meters",
+        "approximate": false
+       }
+      },
+      "contacts": {
+       "value": "overlies the unconformity",
+       "source_id": "ngmdb:71392",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.722,
+       "inferred": false,
+       "locator": null,
+       "quote": "sediments overlies the unconformity.",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "units",
+     "record": {
+      "name": {
+       "value": "shore-oblique sand body offshore of Myrtle Beach",
+       "source_id": "ngmdb:71392",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.722,
+       "inferred": false,
+       "locator": null,
+       "quote": "shore-oblique sand body offshore of",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null,
+       "note": "'Myr-/tle Beach' hyphenated across lines",
+       "normalized": {
+        "canonical": "shore oblique",
+        "in_geolex": false,
+        "inferred": true
+       }
+      },
+      "rank": {
+       "value": "informal unit",
+       "source_id": "ngmdb:71392",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.578,
+       "inferred": true,
+       "locator": null,
+       "quote": "shore-oblique sand body offshore of",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null,
+       "note": "a mapped sand deposit; rank not printed"
+      },
+      "thickness": {
+       "value": "more than 3 m thick",
+       "source_id": "ngmdb:71392",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.722,
+       "inferred": false,
+       "locator": null,
+       "quote": "10 km long, 2 km wide, and more than 3",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null,
+       "note": "'m thick' on the next line of the column",
+       "normalized": {
+        "min_ft": 9.842519685039369,
+        "max_ft": null,
+        "unit": "m",
+        "approximate": false
+       }
+      },
+      "description": {
+       "value": "lying offshore of Myrtle Beach; a potential source of beach-nourishment material",
+       "source_id": "ngmdb:71392",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.722,
+       "inferred": false,
+       "locator": null,
+       "quote": "is the sand body lying offshore of Myrtle Beach, which is a potential",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null
+      }
+     }
+    },
+    {
+     "section": "structures",
+     "record": {
+      "kind": "contact",
+      "name": {
+       "value": "regional unconformity",
+       "source_id": "ngmdb:71392",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.722,
+       "inferred": false,
+       "locator": null,
+       "quote": "by a regional unconformity (gap in the",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null
+      },
+      "description": {
+       "value": "eroded during multiple sea-level cycles; truncates the channel-fill deposits and older units",
+       "source_id": "ngmdb:71392",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.722,
+       "inferred": false,
+       "locator": null,
+       "quote": "The channels are truncated by an unconformity eroded during multiple",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null
+      },
+      "location": {
+       "value": "inner continental shelf off the Grand Strand",
+       "source_id": "ngmdb:71392",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.68,
+       "inferred": true,
+       "locator": null,
+       "quote": "geology of the inner continental shelf",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": "agree",
+       "note": "Grand Strand area from the study context"
+      }
+     }
+    },
+    {
+     "section": "structures",
+     "record": {
+      "kind": "fold",
+      "description": {
+       "value": "Cretaceous/Tertiary strata folded, dipping to the southeast",
+       "source_id": "ngmdb:71392",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.722,
+       "inferred": false,
+       "locator": null,
+       "quote": "that are folded, dipping to the southeast",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": null
+      },
+      "location": {
+       "value": "inner continental shelf off the Grand Strand",
+       "source_id": "ngmdb:71392",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.68,
+       "inferred": true,
+       "locator": null,
+       "quote": "geology of the inner continental shelf",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": "agree",
+       "note": "Grand Strand area from the study context"
+      }
+     }
+    },
+    {
+     "section": "contours",
+     "record": {
+      "kind": "isopach",
+      "surface": {
+       "value": "thickness of offshore Holocene sediment",
+       "source_id": "ngmdb:71392",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.45,
+       "inferred": false,
+       "locator": null,
+       "quote": "the thickness of offshore Holocene sediment as defined through",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": "agree"
+      },
+      "unit": {
+       "value": "Holocene sediment",
+       "source_id": "ngmdb:71392",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.45,
+       "inferred": false,
+       "locator": null,
+       "quote": "the thickness of offshore Holocene sediment",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": "agree"
+      },
+      "units": {
+       "value": "meters",
+       "source_id": "ngmdb:71392",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.45,
+       "inferred": false,
+       "locator": null,
+       "quote": "Sediment thickness ranges from 0.5 to more than 6",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": "agree"
+      },
+      "area": {
+       "value": "Grand Strand area, South Carolina",
+       "source_id": "ngmdb:71392",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.45,
+       "inferred": false,
+       "locator": null,
+       "quote": "Figure 4. Map of the Grand Strand area, South Carolina",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": "agree"
+      },
+      "figure": {
+       "value": "Figure 4",
+       "source_id": "ngmdb:71392",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.45,
+       "inferred": false,
+       "locator": null,
+       "quote": "Figure 4. Map of the Grand Strand area, South Carolina",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": "agree"
+      }
+     }
+    },
+    {
+     "section": "sections",
+     "record": {
+      "name": {
+       "value": "B-B'",
+       "source_id": "ngmdb:71392",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.85,
+       "inferred": false,
+       "locator": null,
+       "quote": "Figure 2. Geologic cross section B–B’ and map of the Grand Strand area",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": "agree"
+      },
+      "figure": {
+       "value": "Figure 2",
+       "source_id": "ngmdb:71392",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.85,
+       "inferred": false,
+       "locator": null,
+       "quote": "Figure 2. Geologic cross section B–B’",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": "agree"
+      },
+      "datum": {
+       "value": "MSL, mean sea level",
+       "source_id": "ngmdb:71392",
+       "page": 2,
+       "extraction_method": "llm",
+       "confidence": 0.85,
+       "inferred": false,
+       "locator": null,
+       "quote": "MSL, mean sea level.",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": "agree",
+       "normalized": "MSL"
+      }
+     }
+    },
+    {
+     "section": "sections",
+     "record": {
+      "name": {
+       "value": "A-A'",
+       "source_id": "ngmdb:71392",
+       "page": 1,
+       "extraction_method": "llm",
+       "confidence": 0.85,
+       "inferred": false,
+       "locator": null,
+       "quote": "A–A’ marks the",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": "agree"
+      },
+      "figure": {
+       "value": "Figure 3",
+       "source_id": "ngmdb:71392",
+       "page": 1,
+       "extraction_method": "llm",
+       "confidence": 0.85,
+       "inferred": false,
+       "locator": null,
+       "quote": "location of the seismic profile displayed in figure 3.",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": "agree"
+      },
+      "datum": {
+       "value": "mean sea level (MSL)",
+       "source_id": "ngmdb:71392",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.85,
+       "inferred": false,
+       "locator": null,
+       "quote": "mean sea level (MSL); depth is calculated by assuming 1,500 meters per",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": "agree",
+       "normalized": "MSL"
+      },
+      "elevation_units": {
+       "value": "meters",
+       "source_id": "ngmdb:71392",
+       "page": 3,
+       "extraction_method": "llm",
+       "confidence": 0.85,
+       "inferred": false,
+       "locator": null,
+       "quote": "approximate depth in meters below",
+       "quote_match": "exact",
+       "text_method": "pdf_text",
+       "verification": "agree",
+       "note": "depth assumes 1,500 m/s sound speed; also shown as two-way traveltime in milliseconds"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "name": {
+    "value": "younger Holocene beach deposits",
+    "source_id": "ngmdb:71392",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "have identified younger Holocene beach",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "rank": {
+    "value": "informal unit",
+    "source_id": "ngmdb:71392",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "have identified younger Holocene beach",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "informal descriptive name; rank not printed"
+   },
+   "age": {
+    "value": "Holocene (formed ~10,000 years ago to present)",
+    "source_id": "ngmdb:71392",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "deposits (formed ~10,000 years ago to",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "normalized": {
+     "younger_ma": 0.0,
+     "older_ma": 0.0117,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "contacts": {
+    "value": "attached to older Pleistocene headlands",
+    "source_id": "ngmdb:71392",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "present) that are attached to older",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "'Pleisto-/cene' hyphenated across lines"
+   },
+   "description": {
+    "value": "identified by numerous borings in onshore coastal plain deposits",
+    "source_id": "ngmdb:71392",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "borings in onshore coastal plain deposits",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "older Pleistocene headlands",
+    "source_id": "ngmdb:71392",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "cene headlands (ice-age deposits formed",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "'older Pleisto-' ends the previous line of the column; read as older Pleistocene headlands"
+   },
+   "rank": {
+    "value": "informal unit",
+    "source_id": "ngmdb:71392",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "cene headlands (ice-age deposits formed",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "informal descriptive name; rank not printed"
+   },
+   "age": {
+    "value": "Pleistocene (ice-age deposits formed 1.8 million to 10,000 years ago)",
+    "source_id": "ngmdb:71392",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "1.8 million to 10,000 years ago) in this",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 0.0117,
+     "older_ma": 2.58,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "relict headlands; compose the mainland beaches along the Grand Strand",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "deposits compose the mainland beaches along the Grand Strand.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "depositional_environment": {
+    "value": "most likely formed at a slightly higher sea level",
+    "source_id": "ngmdb:71392",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "most likely formed at a slightly higher",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "Cretaceous/Tertiary strata",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Seismic-reflection data show Cretaceous/",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "rank": {
+    "value": "informal unit",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "Seismic-reflection data show Cretaceous/",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "informal grouping; rank not printed"
+   },
+   "age": {
+    "value": "Cretaceous/Tertiary (pre-ice-age deposits formed 145 to 1.8 million years ago)",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "formed 145 to 1.8 million years ago)",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 2.58,
+     "older_ma": 145.0,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "folded, dipping to the southeast, and locally incised by a network of filled paleochannels",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "that are folded, dipping to the southeast,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "contacts": {
+    "value": "truncated by a regional unconformity",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "and older underlying units are truncated",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "channel-fill deposits",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "The younger channel-fill deposits",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "rank": {
+    "value": "informal unit",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "The younger channel-fill deposits",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "informal descriptive name"
+   },
+   "age": {
+    "value": "Pleistocene (ice-age) paleochannels",
+    "source_id": "ngmdb:71392",
+    "page": 3,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "units are incised by Pleistocene (ice-age) paleochan-",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 0.0117,
+     "older_ma": 2.58,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "description": {
+    "value": "filled paleochannels cut by the ancestral Pee Dee River during previous sea-level lowstands",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "paleochannels cut by the ancestral Pee",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "contacts": {
+    "value": "truncated by a regional unconformity",
+    "source_id": "ngmdb:71392",
+    "page": 3,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "The channels are truncated by an unconformity eroded during multiple",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "younger Holocene sediments",
+    "source_id": "ngmdb:71392",
+    "page": 3,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "A patchy, discontinuous veneer of younger Holocene",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "rank": {
+    "value": "informal unit",
+    "source_id": "ngmdb:71392",
+    "page": 3,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "A patchy, discontinuous veneer of younger Holocene",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "note": "informal descriptive name"
+   },
+   "age": {
+    "value": "Holocene",
+    "source_id": "ngmdb:71392",
+    "page": 3,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "A patchy, discontinuous veneer of younger Holocene",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "younger_ma": 0.0,
+     "older_ma": 0.0117,
+     "inferred": true,
+     "source": "International Chronostratigraphic Chart v2023/09"
+    }
+   },
+   "lithology": {
+    "value": "low-backscatter, relatively well sorted, fine to medium sand",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "low-backscatter, relatively well sorted,",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "continues 'fine to medium sand' on the next line of the column"
+   },
+   "thickness": {
+    "value": "0.5 to more than 6 meters",
+    "source_id": "ngmdb:71392",
+    "page": 3,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Sediment thickness ranges from 0.5 to more than 6",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "normalized": {
+     "min_ft": 19.685039370078737,
+     "max_ft": null,
+     "unit": "meters",
+     "approximate": false
+    }
+   },
+   "contacts": {
+    "value": "overlies the unconformity",
+    "source_id": "ngmdb:71392",
+    "page": 3,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "sediments overlies the unconformity.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "name": {
+    "value": "shore-oblique sand body offshore of Myrtle Beach",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "shore-oblique sand body offshore of",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "'Myr-/tle Beach' hyphenated across lines",
+    "normalized": {
+     "canonical": "shore oblique",
+     "in_geolex": false,
+     "inferred": true
+    }
+   },
+   "rank": {
+    "value": "informal unit",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "shore-oblique sand body offshore of",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "a mapped sand deposit; rank not printed"
+   },
+   "thickness": {
+    "value": "more than 3 m thick",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "10 km long, 2 km wide, and more than 3",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "'m thick' on the next line of the column",
+    "normalized": {
+     "min_ft": 9.842519685039369,
+     "max_ft": null,
+     "unit": "m",
+     "approximate": false
+    }
+   },
+   "description": {
+    "value": "lying offshore of Myrtle Beach; a potential source of beach-nourishment material",
+    "source_id": "ngmdb:71392",
+    "page": 3,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "is the sand body lying offshore of Myrtle Beach, which is a potential",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  }
+ ],
+ "observations": [],
+ "structures": [
+  {
+   "kind": "contact",
+   "name": {
+    "value": "regional unconformity",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "by a regional unconformity (gap in the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "description": {
+    "value": "eroded during multiple sea-level cycles; truncates the channel-fill deposits and older units",
+    "source_id": "ngmdb:71392",
+    "page": 3,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "The channels are truncated by an unconformity eroded during multiple",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "inner continental shelf off the Grand Strand",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.578,
+    "inferred": true,
+    "locator": null,
+    "quote": "geology of the inner continental shelf",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null,
+    "note": "Grand Strand area from the study context"
+   }
+  },
+  {
+   "kind": "fold",
+   "description": {
+    "value": "Cretaceous/Tertiary strata folded, dipping to the southeast",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "that are folded, dipping to the southeast",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   },
+   "location": {
+    "value": "inner continental shelf off the Grand Strand",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.68,
+    "inferred": true,
+    "locator": null,
+    "quote": "geology of the inner continental shelf",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "note": "Grand Strand area from the study context"
+   }
+  }
+ ],
+ "groundwater": [],
+ "references": [
+  {
+   "citation": {
+    "value": "McCartan, Lucy, Lemon, E.M., Jr., and Weems, R.E., 1984, Geologic map of the area between Charleston and Orangeburg, South Carolina: U.S. Geological Survey Miscellaneous Investigations Map I-1472, 2 sheets, scale 1:250,000.",
+    "source_id": "ngmdb:71392",
+    "page": 4,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "McCartan, Lucy, Lemon, E.M., Jr., and Weems, R.E., 1984",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Owens, J.P., 1989, Geologic map of the Cape Fear region, Florence 1°x2° quadrangle and northern half of the Georgetown 1°x2° quadrangle, North Carolina and South Carolina: U.S. Geological Survey Miscellaneous Investigations Map I-1948-A, 2 sheets, scale 1:250,000.",
+    "source_id": "ngmdb:71392",
+    "page": 4,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Owens, J.P., 1989, Geologic map of the Cape Fear region",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  },
+  {
+   "citation": {
+    "value": "Putney, T.R., Katuna, M.P., and Harris, M.S., 2004, Subsurface stratigraphy and geomorphology of the Grand Strand, Georgetown and Horry Counties, South Carolina: Southeastern Geology, v. 42, no. 4, p. 217-236.",
+    "source_id": "ngmdb:71392",
+    "page": 4,
+    "extraction_method": "llm",
+    "confidence": 0.722,
+    "inferred": false,
+    "locator": null,
+    "quote": "Putney, T.R., Katuna, M.P., and Harris, M.S., 2004, Subsurface",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": null
+   }
+  }
+ ],
+ "surfaces": [],
+ "contours": [
+  {
+   "kind": "isopach",
+   "surface": {
+    "value": "thickness of offshore Holocene sediment",
+    "source_id": "ngmdb:71392",
+    "page": 3,
+    "extraction_method": "llm",
+    "confidence": 0.45,
+    "inferred": false,
+    "locator": null,
+    "quote": "the thickness of offshore Holocene sediment as defined through",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "unit": {
+    "value": "Holocene sediment",
+    "source_id": "ngmdb:71392",
+    "page": 3,
+    "extraction_method": "llm",
+    "confidence": 0.45,
+    "inferred": false,
+    "locator": null,
+    "quote": "the thickness of offshore Holocene sediment",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "units": {
+    "value": "meters",
+    "source_id": "ngmdb:71392",
+    "page": 3,
+    "extraction_method": "llm",
+    "confidence": 0.45,
+    "inferred": false,
+    "locator": null,
+    "quote": "Sediment thickness ranges from 0.5 to more than 6",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "area": {
+    "value": "Grand Strand area, South Carolina",
+    "source_id": "ngmdb:71392",
+    "page": 3,
+    "extraction_method": "llm",
+    "confidence": 0.45,
+    "inferred": false,
+    "locator": null,
+    "quote": "Figure 4. Map of the Grand Strand area, South Carolina",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "figure": {
+    "value": "Figure 4",
+    "source_id": "ngmdb:71392",
+    "page": 3,
+    "extraction_method": "llm",
+    "confidence": 0.45,
+    "inferred": false,
+    "locator": null,
+    "quote": "Figure 4. Map of the Grand Strand area, South Carolina",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   }
+  }
+ ],
+ "sections": [
+  {
+   "name": {
+    "value": "B-B'",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Figure 2. Geologic cross section B–B’ and map of the Grand Strand area",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "figure": {
+    "value": "Figure 2",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "Figure 2. Geologic cross section B–B’",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "datum": {
+    "value": "MSL, mean sea level",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "MSL, mean sea level.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "normalized": "MSL"
+   },
+   "start": {
+    "label": {
+     "value": "B",
+     "source_id": "ngmdb:71392",
+     "page": 2,
+     "extraction_method": "llm-image",
+     "confidence": 0.6,
+     "inferred": false,
+     "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=61.06,279.94,7.48,9.21",
+     "quote": "B",
+     "quote_match": "image",
+     "text_method": "image",
+     "verification": "agree",
+     "image": {
+      "tile": "p2-250dpi-2x2-r1c1",
+      "box": [
+       212,
+       972,
+       238,
+       1004
+      ],
+      "dpi": 250,
+      "page_px_box": [
+       212,
+       972,
+       238,
+       1004
+      ],
+      "pt_box": [
+       61.06,
+       279.94,
+       68.54,
+       289.15
+      ],
+      "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+     },
+     "text_match": true
+    },
+    "location": {
+     "value": "SW, Debordieu Island",
+     "source_id": "ngmdb:71392",
+     "page": 2,
+     "extraction_method": "llm-image",
+     "confidence": 0.6,
+     "inferred": false,
+     "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=50.4,292.61,48.1,18.43",
+     "quote": "SW Debordieu Island",
+     "quote_match": "image",
+     "text_method": "image",
+     "verification": "agree",
+     "image": {
+      "tile": "p2-250dpi-2x2-r1c1",
+      "box": [
+       175,
+       1016,
+       342,
+       1080
+      ],
+      "dpi": 250,
+      "page_px_box": [
+       175,
+       1016,
+       342,
+       1080
+      ],
+      "pt_box": [
+       50.4,
+       292.61,
+       98.5,
+       311.04
+      ],
+      "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+     }
+    }
+   },
+   "end": {
+    "label": {
+     "value": "B'",
+     "source_id": "ngmdb:71392",
+     "page": 2,
+     "extraction_method": "llm-image",
+     "confidence": 0.6,
+     "inferred": false,
+     "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=558.72,279.94,10.37,9.79",
+     "quote": "B'",
+     "quote_match": "image",
+     "text_method": "image",
+     "verification": "agree",
+     "image": {
+      "tile": "p2-250dpi-2x2-r1c2",
+      "box": [
+       938,
+       972,
+       974,
+       1006
+      ],
+      "dpi": 250,
+      "page_px_box": [
+       1940,
+       972,
+       1976,
+       1006
+      ],
+      "pt_box": [
+       558.72,
+       279.94,
+       569.09,
+       289.73
+      ],
+      "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+     },
+     "text_match": true
+    },
+    "location": {
+     "value": "NE, Waites Island",
+     "source_id": "ngmdb:71392",
+     "page": 2,
+     "extraction_method": "llm-image",
+     "confidence": 0.6,
+     "inferred": false,
+     "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=540.29,290.88,36.86,18.43",
+     "quote": "NE Waites Island",
+     "quote_match": "image",
+     "text_method": "image",
+     "verification": "agree",
+     "image": {
+      "tile": "p2-250dpi-2x2-r1c2",
+      "box": [
+       874,
+       1010,
+       1002,
+       1074
+      ],
+      "dpi": 250,
+      "page_px_box": [
+       1876,
+       1010,
+       2004,
+       1074
+      ],
+      "pt_box": [
+       540.29,
+       290.88,
+       577.15,
+       309.31
+      ],
+      "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+     }
+    }
+   },
+   "horizontal_scale": {
+    "value": "bar scale 0-4 Kilometers",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm-image",
+    "confidence": 0.6,
+    "inferred": false,
+    "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=529.34,346.18,32.84,22.46",
+    "quote": "0 4 Kilometers",
+    "quote_match": "image",
+    "text_method": "image",
+    "verification": "agree",
+    "image": {
+     "tile": "p2-250dpi-2x2-r1c2",
+     "box": [
+      836,
+      1202,
+      950,
+      1280
+     ],
+     "dpi": 250,
+     "page_px_box": [
+      1838,
+      1202,
+      1952,
+      1280
+     ],
+     "pt_box": [
+      529.34,
+      346.18,
+      562.18,
+      368.64
+     ],
+     "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+    }
+   },
+   "distance_units": {
+    "value": "Kilometers",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm-image",
+    "confidence": 0.6,
+    "inferred": false,
+    "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=529.34,361.44,32.84,7.2",
+    "quote": "Kilometers",
+    "quote_match": "image",
+    "text_method": "image",
+    "verification": "agree",
+    "image": {
+     "tile": "p2-250dpi-2x2-r1c2",
+     "box": [
+      836,
+      1255,
+      950,
+      1280
+     ],
+     "dpi": 250,
+     "page_px_box": [
+      1838,
+      1255,
+      1952,
+      1280
+     ],
+     "pt_box": [
+      529.34,
+      361.44,
+      562.18,
+      368.64
+     ],
+     "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+    }
+   },
+   "elevation_units": {
+    "value": "meters (DEPTH, IN METERS; ticks MSL, -100, -200)",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm-image",
+    "confidence": 0.6,
+    "inferred": false,
+    "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=36.86,283.68,24.77,61.92",
+    "quote": "DEPTH, IN METERS",
+    "quote_match": "image",
+    "text_method": "image",
+    "verification": "agree",
+    "image": {
+     "tile": "p2-250dpi-2x2-r1c1",
+     "box": [
+      128,
+      985,
+      214,
+      1200
+     ],
+     "dpi": 250,
+     "page_px_box": [
+      128,
+      985,
+      214,
+      1200
+     ],
+     "pt_box": [
+      36.86,
+      283.68,
+      61.63,
+      345.6
+     ],
+     "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+    },
+    "note": "depth axis printed with negative ticks below MSL; elevations recorded as printed, negative below MSL"
+   },
+   "length": {
+    "value": "about 77 km",
+    "source_id": "ngmdb:71392",
+    "page": 2,
+    "extraction_method": "llm-image",
+    "confidence": 0.48,
+    "inferred": true,
+    "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=529.34,346.18,32.84,22.46",
+    "quote": "0 4 Kilometers",
+    "quote_match": "image",
+    "text_method": "image",
+    "verification": "agree",
+    "image": {
+     "tile": "p2-250dpi-2x2-r1c2",
+     "box": [
+      836,
+      1202,
+      950,
+      1280
+     ],
+     "dpi": 250,
+     "page_px_box": [
+      1838,
+      1202,
+      1952,
+      1280
+     ],
+     "pt_box": [
+      529.34,
+      346.18,
+      562.18,
+      368.64
+     ],
+     "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+    },
+    "units": "km",
+    "note": "section frame width (about 1742 px) measured against the 4-km bar (90 px); not printed",
+    "normalized": {
+     "min_ft": 252624.6719160105,
+     "max_ft": 252624.6719160105,
+     "unit": "km",
+     "approximate": true
+    }
+   },
+   "contacts": [
+    {
+     "kind": "contact",
+     "unit": {
+      "value": "Quaternary",
+      "source_id": "ngmdb:71392",
+      "page": 2,
+      "extraction_method": "llm-image",
+      "confidence": 0.6,
+      "inferred": false,
+      "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=63.94,363.46,157.24,8.64",
+      "quote": "Quaternary (1.8 million years ago to present)",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p2-250dpi-2x2-r1c1",
+       "box": [
+        222,
+        1262,
+        768,
+        1292
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        222,
+        1262,
+        768,
+        1292
+       ],
+       "pt_box": [
+        63.94,
+        363.46,
+        221.18,
+        372.1
+       ],
+       "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+      }
+     },
+     "lower_unit": {
+      "value": "Tertiary",
+      "source_id": "ngmdb:71392",
+      "page": 2,
+      "extraction_method": "llm-image",
+      "confidence": 0.6,
+      "inferred": false,
+      "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=228.62,362.21,131.48,10.56",
+      "quote": "Tertiary (65 to 1.8 million years ago)",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p2-overview-136.364dpi",
+       "box": [
+        433,
+        686,
+        682,
+        706
+       ],
+       "dpi": 136.364,
+       "page_px_box": [
+        433,
+        686,
+        682,
+        706
+       ],
+       "pt_box": [
+        228.62,
+        362.21,
+        360.1,
+        372.77
+       ],
+       "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+      }
+     },
+     "certainty": {
+      "value": "solid",
+      "source_id": "ngmdb:71392",
+      "page": 2,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=63.36,313.92,233.28,8.64",
+      "quote": "Quaternary",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p2-250dpi-2x2-r1c1",
+       "box": [
+        220,
+        1090,
+        1030,
+        1120
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        220,
+        1090,
+        1030,
+        1120
+       ],
+       "pt_box": [
+        63.36,
+        313.92,
+        296.64,
+        322.56
+       ],
+       "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+      },
+      "note": "drawn as a solid line; no line types are explained"
+     },
+     "points": [
+      {
+       "distance": {
+        "value": 0.0,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=61.63,317.95,4.61,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          214,
+          1104,
+          230,
+          1120
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          214,
+          1104,
+          230,
+          1120
+         ],
+         "pt_box": [
+          61.63,
+          317.95,
+          66.24,
+          322.56
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 0.0,
+         "max_ft": 0.0,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -59,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=61.63,317.95,4.61,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          214,
+          1104,
+          230,
+          1120
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          214,
+          1104,
+          230,
+          1120
+         ],
+         "pt_box": [
+          61.63,
+          317.95,
+          66.24,
+          322.56
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "note": "read off the drawing with the section's scales (bar 4 km = 90 px; 100 m = 43 px); the right-hand axis ticks sit about 5 px (about 12 m) lower than the left-hand ones, so the MSL line was interpolated between them; elevations about +/-5-10 m",
+        "normalized": {
+         "min_ft": -193.56955380577426,
+         "max_ft": -193.56955380577426,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 3.8,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=85.54,315.65,4.6,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          297,
+          1096,
+          313,
+          1112
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          297,
+          1096,
+          313,
+          1112
+         ],
+         "pt_box": [
+          85.54,
+          315.65,
+          90.14,
+          320.26
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 12467.191601049868,
+         "max_ft": 12467.191601049868,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -41,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=85.54,315.65,4.6,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          297,
+          1096,
+          313,
+          1112
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          297,
+          1096,
+          313,
+          1112
+         ],
+         "pt_box": [
+          85.54,
+          315.65,
+          90.14,
+          320.26
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -134.51443569553805,
+         "max_ft": -134.51443569553805,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 8.8,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=117.79,319.68,4.61,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          409,
+          1110,
+          425,
+          1126
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          409,
+          1110,
+          425,
+          1126
+         ],
+         "pt_box": [
+          117.79,
+          319.68,
+          122.4,
+          324.29
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 28871.391076115488,
+         "max_ft": 28871.391076115488,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -72,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=117.79,319.68,4.61,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          409,
+          1110,
+          425,
+          1126
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          409,
+          1110,
+          425,
+          1126
+         ],
+         "pt_box": [
+          117.79,
+          319.68,
+          122.4,
+          324.29
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -236.22047244094486,
+         "max_ft": -236.22047244094486,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 13.6,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=149.47,318.53,4.61,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          519,
+          1106,
+          535,
+          1122
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          519,
+          1106,
+          535,
+          1122
+         ],
+         "pt_box": [
+          149.47,
+          318.53,
+          154.08,
+          323.14
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 44619.422572178475,
+         "max_ft": 44619.422572178475,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -62,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=149.47,318.53,4.61,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          519,
+          1106,
+          535,
+          1122
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          519,
+          1106,
+          535,
+          1122
+         ],
+         "pt_box": [
+          149.47,
+          318.53,
+          154.08,
+          323.14
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -203.41207349081364,
+         "max_ft": -203.41207349081364,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 14.5,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=155.23,314.21,4.61,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          539,
+          1091,
+          555,
+          1107
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          539,
+          1091,
+          555,
+          1107
+         ],
+         "pt_box": [
+          155.23,
+          314.21,
+          159.84,
+          318.82
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 47572.178477690286,
+         "max_ft": 47572.178477690286,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -27,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=155.23,314.21,4.61,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          539,
+          1091,
+          555,
+          1107
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          539,
+          1091,
+          555,
+          1107
+         ],
+         "pt_box": [
+          155.23,
+          314.21,
+          159.84,
+          318.82
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -88.58267716535433,
+         "max_ft": -88.58267716535433,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 19.9,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=189.79,312.77,4.61,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          659,
+          1086,
+          675,
+          1102
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          659,
+          1086,
+          675,
+          1102
+         ],
+         "pt_box": [
+          189.79,
+          312.77,
+          194.4,
+          317.38
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 65288.713910761144,
+         "max_ft": 65288.713910761144,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -14,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=189.79,312.77,4.61,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          659,
+          1086,
+          675,
+          1102
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          659,
+          1086,
+          675,
+          1102
+         ],
+         "pt_box": [
+          189.79,
+          312.77,
+          194.4,
+          317.38
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -45.93175853018372,
+         "max_ft": -45.93175853018372,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 21.6,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=201.31,318.24,4.61,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          699,
+          1105,
+          715,
+          1121
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          699,
+          1105,
+          715,
+          1121
+         ],
+         "pt_box": [
+          201.31,
+          318.24,
+          205.92,
+          322.85
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 70866.14173228346,
+         "max_ft": 70866.14173228346,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -58,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=201.31,318.24,4.61,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          699,
+          1105,
+          715,
+          1121
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          699,
+          1105,
+          715,
+          1121
+         ],
+         "pt_box": [
+          201.31,
+          318.24,
+          205.92,
+          322.85
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -190.28871391076115,
+         "max_ft": -190.28871391076115,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 29.8,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=254.02,312.77,4.6,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          882,
+          1086,
+          898,
+          1102
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          882,
+          1086,
+          898,
+          1102
+         ],
+         "pt_box": [
+          254.02,
+          312.77,
+          258.62,
+          317.38
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 97769.02887139107,
+         "max_ft": 97769.02887139107,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -13,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=254.02,312.77,4.6,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          882,
+          1086,
+          898,
+          1102
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          882,
+          1086,
+          898,
+          1102
+         ],
+         "pt_box": [
+          254.02,
+          312.77,
+          258.62,
+          317.38
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -42.6509186351706,
+         "max_ft": -42.6509186351706,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 32.0,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=268.42,312.48,4.6,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          932,
+          1085,
+          948,
+          1101
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          932,
+          1085,
+          948,
+          1101
+         ],
+         "pt_box": [
+          268.42,
+          312.48,
+          273.02,
+          317.09
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 104986.87664041994,
+         "max_ft": 104986.87664041994,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -10,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=268.42,312.48,4.6,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          932,
+          1085,
+          948,
+          1101
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          932,
+          1085,
+          948,
+          1101
+         ],
+         "pt_box": [
+          268.42,
+          312.48,
+          273.02,
+          317.09
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -32.80839895013123,
+         "max_ft": -32.80839895013123,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 34.7,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=285.7,315.07,4.6,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          992,
+          1094,
+          1008,
+          1110
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          992,
+          1094,
+          1008,
+          1110
+         ],
+         "pt_box": [
+          285.7,
+          315.07,
+          290.3,
+          319.68
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 113845.14435695538,
+         "max_ft": 113845.14435695538,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -31,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=285.7,315.07,4.6,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          992,
+          1094,
+          1008,
+          1110
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          992,
+          1094,
+          1008,
+          1110
+         ],
+         "pt_box": [
+          285.7,
+          315.07,
+          290.3,
+          319.68
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -101.70603674540682,
+         "max_ft": -101.70603674540682,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 36.0,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=294.34,316.22,4.6,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          1022,
+          1098,
+          1038,
+          1114
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1022,
+          1098,
+          1038,
+          1114
+         ],
+         "pt_box": [
+          294.34,
+          316.22,
+          298.94,
+          320.83
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 118110.23622047243,
+         "max_ft": 118110.23622047243,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -40,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=294.34,316.22,4.6,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          1022,
+          1098,
+          1038,
+          1114
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1022,
+          1098,
+          1038,
+          1114
+         ],
+         "pt_box": [
+          294.34,
+          316.22,
+          298.94,
+          320.83
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -131.2335958005249,
+         "max_ft": -131.2335958005249,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      }
+     ]
+    },
+    {
+     "kind": "contact",
+     "unit": {
+      "value": "Tertiary",
+      "source_id": "ngmdb:71392",
+      "page": 2,
+      "extraction_method": "llm-image",
+      "confidence": 0.6,
+      "inferred": false,
+      "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=228.62,362.21,131.48,10.56",
+      "quote": "Tertiary (65 to 1.8 million years ago)",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p2-overview-136.364dpi",
+       "box": [
+        433,
+        686,
+        682,
+        706
+       ],
+       "dpi": 136.364,
+       "page_px_box": [
+        433,
+        686,
+        682,
+        706
+       ],
+       "pt_box": [
+        228.62,
+        362.21,
+        360.1,
+        372.77
+       ],
+       "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+      }
+     },
+     "lower_unit": {
+      "value": "Cretaceous",
+      "source_id": "ngmdb:71392",
+      "page": 2,
+      "extraction_method": "llm-image",
+      "confidence": 0.6,
+      "inferred": false,
+      "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=366.34,362.88,142.84,8.64",
+      "quote": "Cretaceous (145 to 65 million years ago)",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p2-250dpi-2x2-r1c2",
+       "box": [
+        270,
+        1260,
+        766,
+        1290
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        1272,
+        1260,
+        1768,
+        1290
+       ],
+       "pt_box": [
+        366.34,
+        362.88,
+        509.18,
+        371.52
+       ],
+       "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+      }
+     },
+     "certainty": {
+      "value": "solid",
+      "source_id": "ngmdb:71392",
+      "page": 2,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=63.36,318.24,233.28,23.04",
+      "quote": "Tertiary",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p2-250dpi-2x2-r1c1",
+       "box": [
+        220,
+        1105,
+        1030,
+        1185
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        220,
+        1105,
+        1030,
+        1185
+       ],
+       "pt_box": [
+        63.36,
+        318.24,
+        296.64,
+        341.28
+       ],
+       "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+      },
+      "text_match": true,
+      "note": "drawn as a solid line; no line types are explained"
+     },
+     "points": [
+      {
+       "distance": {
+        "value": 0.0,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=61.63,338.11,4.61,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          214,
+          1174,
+          230,
+          1190
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          214,
+          1174,
+          230,
+          1190
+         ],
+         "pt_box": [
+          61.63,
+          338.11,
+          66.24,
+          342.72
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 0.0,
+         "max_ft": 0.0,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -222,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=61.63,338.11,4.61,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          214,
+          1174,
+          230,
+          1190
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          214,
+          1174,
+          230,
+          1190
+         ],
+         "pt_box": [
+          61.63,
+          338.11,
+          66.24,
+          342.72
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "note": "read off the drawing with the section's scales (bar 4 km = 90 px; 100 m = 43 px); the right-hand axis ticks sit about 5 px (about 12 m) lower than the left-hand ones, so the MSL line was interpolated between them; elevations about +/-5-10 m",
+        "normalized": {
+         "min_ft": -728.3464566929133,
+         "max_ft": -728.3464566929133,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 3.8,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=85.54,335.23,4.6,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          297,
+          1164,
+          313,
+          1180
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          297,
+          1164,
+          313,
+          1180
+         ],
+         "pt_box": [
+          85.54,
+          335.23,
+          90.14,
+          339.84
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 12467.191601049868,
+         "max_ft": 12467.191601049868,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -198,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=85.54,335.23,4.6,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          297,
+          1164,
+          313,
+          1180
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          297,
+          1164,
+          313,
+          1180
+         ],
+         "pt_box": [
+          85.54,
+          335.23,
+          90.14,
+          339.84
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -649.6062992125984,
+         "max_ft": -649.6062992125984,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 8.8,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=117.79,330.34,4.61,4.6",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          409,
+          1147,
+          425,
+          1163
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          409,
+          1147,
+          425,
+          1163
+         ],
+         "pt_box": [
+          117.79,
+          330.34,
+          122.4,
+          334.94
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 28871.391076115488,
+         "max_ft": 28871.391076115488,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -159,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=117.79,330.34,4.61,4.6",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          409,
+          1147,
+          425,
+          1163
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          409,
+          1147,
+          425,
+          1163
+         ],
+         "pt_box": [
+          117.79,
+          330.34,
+          122.4,
+          334.94
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -521.6535433070866,
+         "max_ft": -521.6535433070866,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 14.5,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=155.23,328.03,4.61,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          539,
+          1139,
+          555,
+          1155
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          539,
+          1139,
+          555,
+          1155
+         ],
+         "pt_box": [
+          155.23,
+          328.03,
+          159.84,
+          332.64
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 47572.178477690286,
+         "max_ft": 47572.178477690286,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -140,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=155.23,328.03,4.61,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          539,
+          1139,
+          555,
+          1155
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          539,
+          1139,
+          555,
+          1155
+         ],
+         "pt_box": [
+          155.23,
+          328.03,
+          159.84,
+          332.64
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -459.3175853018372,
+         "max_ft": -459.3175853018372,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 19.9,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=189.79,325.15,4.61,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          659,
+          1129,
+          675,
+          1145
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          659,
+          1129,
+          675,
+          1145
+         ],
+         "pt_box": [
+          189.79,
+          325.15,
+          194.4,
+          329.76
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 65288.713910761144,
+         "max_ft": 65288.713910761144,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -116,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=189.79,325.15,4.61,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          659,
+          1129,
+          675,
+          1145
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          659,
+          1129,
+          675,
+          1145
+         ],
+         "pt_box": [
+          189.79,
+          325.15,
+          194.4,
+          329.76
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -380.5774278215223,
+         "max_ft": -380.5774278215223,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 21.6,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=201.31,323.71,4.61,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          699,
+          1124,
+          715,
+          1140
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          699,
+          1124,
+          715,
+          1140
+         ],
+         "pt_box": [
+          201.31,
+          323.71,
+          205.92,
+          328.32
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 70866.14173228346,
+         "max_ft": 70866.14173228346,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -103,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=201.31,323.71,4.61,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          699,
+          1124,
+          715,
+          1140
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          699,
+          1124,
+          715,
+          1140
+         ],
+         "pt_box": [
+          201.31,
+          323.71,
+          205.92,
+          328.32
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -337.92650918635167,
+         "max_ft": -337.92650918635167,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 29.8,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=254.02,317.66,4.6,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          882,
+          1103,
+          898,
+          1119
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          882,
+          1103,
+          898,
+          1119
+         ],
+         "pt_box": [
+          254.02,
+          317.66,
+          258.62,
+          322.27
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 97769.02887139107,
+         "max_ft": 97769.02887139107,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -54,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=254.02,317.66,4.6,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          882,
+          1103,
+          898,
+          1119
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          882,
+          1103,
+          898,
+          1119
+         ],
+         "pt_box": [
+          254.02,
+          317.66,
+          258.62,
+          322.27
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -177.16535433070865,
+         "max_ft": -177.16535433070865,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 32.0,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=268.42,317.66,4.6,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          932,
+          1103,
+          948,
+          1119
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          932,
+          1103,
+          948,
+          1119
+         ],
+         "pt_box": [
+          268.42,
+          317.66,
+          273.02,
+          322.27
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 104986.87664041994,
+         "max_ft": 104986.87664041994,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -53,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=268.42,317.66,4.6,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          932,
+          1103,
+          948,
+          1119
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          932,
+          1103,
+          948,
+          1119
+         ],
+         "pt_box": [
+          268.42,
+          317.66,
+          273.02,
+          322.27
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -173.8845144356955,
+         "max_ft": -173.8845144356955,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 34.7,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=285.7,317.95,4.6,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          992,
+          1104,
+          1008,
+          1120
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          992,
+          1104,
+          1008,
+          1120
+         ],
+         "pt_box": [
+          285.7,
+          317.95,
+          290.3,
+          322.56
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 113845.14435695538,
+         "max_ft": 113845.14435695538,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -55,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=285.7,317.95,4.6,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          992,
+          1104,
+          1008,
+          1120
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          992,
+          1104,
+          1008,
+          1120
+         ],
+         "pt_box": [
+          285.7,
+          317.95,
+          290.3,
+          322.56
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -180.44619422572177,
+         "max_ft": -180.44619422572177,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 36.0,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=294.34,316.22,4.6,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          1022,
+          1098,
+          1038,
+          1114
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1022,
+          1098,
+          1038,
+          1114
+         ],
+         "pt_box": [
+          294.34,
+          316.22,
+          298.94,
+          320.83
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 118110.23622047243,
+         "max_ft": 118110.23622047243,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -40,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=294.34,316.22,4.6,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          1022,
+          1098,
+          1038,
+          1114
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1022,
+          1098,
+          1038,
+          1114
+         ],
+         "pt_box": [
+          294.34,
+          316.22,
+          298.94,
+          320.83
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -131.2335958005249,
+         "max_ft": -131.2335958005249,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      }
+     ]
+    },
+    {
+     "kind": "contact",
+     "unit": {
+      "value": "Quaternary",
+      "source_id": "ngmdb:71392",
+      "page": 2,
+      "extraction_method": "llm-image",
+      "confidence": 0.6,
+      "inferred": false,
+      "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=63.94,363.46,157.24,8.64",
+      "quote": "Quaternary (1.8 million years ago to present)",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p2-250dpi-2x2-r1c1",
+       "box": [
+        222,
+        1262,
+        768,
+        1292
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        222,
+        1262,
+        768,
+        1292
+       ],
+       "pt_box": [
+        63.94,
+        363.46,
+        221.18,
+        372.1
+       ],
+       "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+      }
+     },
+     "lower_unit": {
+      "value": "Cretaceous",
+      "source_id": "ngmdb:71392",
+      "page": 2,
+      "extraction_method": "llm-image",
+      "confidence": 0.6,
+      "inferred": false,
+      "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=366.34,362.88,142.84,8.64",
+      "quote": "Cretaceous (145 to 65 million years ago)",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p2-250dpi-2x2-r1c2",
+       "box": [
+        270,
+        1260,
+        766,
+        1290
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        1272,
+        1260,
+        1768,
+        1290
+       ],
+       "pt_box": [
+        366.34,
+        362.88,
+        509.18,
+        371.52
+       ],
+       "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+      }
+     },
+     "certainty": {
+      "value": "solid",
+      "source_id": "ngmdb:71392",
+      "page": 2,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=296.64,312.48,268.42,8.64",
+      "quote": "Cretaceous",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p2-250dpi-2x2-r1c2",
+       "box": [
+        28,
+        1085,
+        960,
+        1115
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        1030,
+        1085,
+        1962,
+        1115
+       ],
+       "pt_box": [
+        296.64,
+        312.48,
+        565.06,
+        321.12
+       ],
+       "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+      },
+      "text_match": true,
+      "note": "drawn as a solid line; no line types are explained"
+     },
+     "points": [
+      {
+       "distance": {
+        "value": 36.0,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=294.34,316.22,4.6,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          1022,
+          1098,
+          1038,
+          1114
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1022,
+          1098,
+          1038,
+          1114
+         ],
+         "pt_box": [
+          294.34,
+          316.22,
+          298.94,
+          320.83
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 118110.23622047243,
+         "max_ft": 118110.23622047243,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -40,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=294.34,316.22,4.6,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          1022,
+          1098,
+          1038,
+          1114
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1022,
+          1098,
+          1038,
+          1114
+         ],
+         "pt_box": [
+          294.34,
+          316.22,
+          298.94,
+          320.83
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "note": "read off the drawing with the section's scales (bar 4 km = 90 px; 100 m = 43 px); the right-hand axis ticks sit about 5 px (about 12 m) lower than the left-hand ones, so the MSL line was interpolated between them; elevations about +/-5-10 m",
+        "normalized": {
+         "min_ft": -131.2335958005249,
+         "max_ft": -131.2335958005249,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 37.0,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=300.67,316.51,4.61,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          1044,
+          1099,
+          1060,
+          1115
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1044,
+          1099,
+          1060,
+          1115
+         ],
+         "pt_box": [
+          300.67,
+          316.51,
+          305.28,
+          321.12
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 121391.07611548556,
+         "max_ft": 121391.07611548556,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -42,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=300.67,316.51,4.61,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          1044,
+          1099,
+          1060,
+          1115
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1044,
+          1099,
+          1060,
+          1115
+         ],
+         "pt_box": [
+          300.67,
+          316.51,
+          305.28,
+          321.12
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -137.79527559055117,
+         "max_ft": -137.79527559055117,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 39.1,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=314.21,312.77,4.61,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          1091,
+          1086,
+          1107,
+          1102
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1091,
+          1086,
+          1107,
+          1102
+         ],
+         "pt_box": [
+          314.21,
+          312.77,
+          318.82,
+          317.38
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 128280.83989501312,
+         "max_ft": 128280.83989501312,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -13,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=314.21,312.77,4.61,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c1",
+         "box": [
+          1091,
+          1086,
+          1107,
+          1102
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1091,
+          1086,
+          1107,
+          1102
+         ],
+         "pt_box": [
+          314.21,
+          312.77,
+          318.82,
+          317.38
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -42.6509186351706,
+         "max_ft": -42.6509186351706,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 40.7,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=324.58,316.8,4.6,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          125,
+          1100,
+          141,
+          1116
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1127,
+          1100,
+          1143,
+          1116
+         ],
+         "pt_box": [
+          324.58,
+          316.8,
+          329.18,
+          321.41
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 133530.18372703413,
+         "max_ft": 133530.18372703413,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -45,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=324.58,316.8,4.6,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          125,
+          1100,
+          141,
+          1116
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1127,
+          1100,
+          1143,
+          1116
+         ],
+         "pt_box": [
+          324.58,
+          316.8,
+          329.18,
+          321.41
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -147.63779527559055,
+         "max_ft": -147.63779527559055,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 43.6,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=343.87,313.34,4.61,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          192,
+          1088,
+          208,
+          1104
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1194,
+          1088,
+          1210,
+          1104
+         ],
+         "pt_box": [
+          343.87,
+          313.34,
+          348.48,
+          317.95
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 143044.61942257217,
+         "max_ft": 143044.61942257217,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -16,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=343.87,313.34,4.61,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          192,
+          1088,
+          208,
+          1104
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1194,
+          1088,
+          1210,
+          1104
+         ],
+         "pt_box": [
+          343.87,
+          313.34,
+          348.48,
+          317.95
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -52.49343832020997,
+         "max_ft": -52.49343832020997,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 53.1,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=405.22,313.34,4.6,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          405,
+          1088,
+          421,
+          1104
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1407,
+          1088,
+          1423,
+          1104
+         ],
+         "pt_box": [
+          405.22,
+          313.34,
+          409.82,
+          317.95
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 174212.59842519683,
+         "max_ft": 174212.59842519683,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -14,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=405.22,313.34,4.6,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          405,
+          1088,
+          421,
+          1104
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1407,
+          1088,
+          1423,
+          1104
+         ],
+         "pt_box": [
+          405.22,
+          313.34,
+          409.82,
+          317.95
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -45.93175853018372,
+         "max_ft": -45.93175853018372,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 57.0,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=430.27,317.38,4.61,4.6",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          492,
+          1102,
+          508,
+          1118
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1494,
+          1102,
+          1510,
+          1118
+         ],
+         "pt_box": [
+          430.27,
+          317.38,
+          434.88,
+          321.98
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 187007.87401574804,
+         "max_ft": 187007.87401574804,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -47,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=430.27,317.38,4.61,4.6",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          492,
+          1102,
+          508,
+          1118
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1494,
+          1102,
+          1510,
+          1118
+         ],
+         "pt_box": [
+          430.27,
+          317.38,
+          434.88,
+          321.98
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -154.19947506561678,
+         "max_ft": -154.19947506561678,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 58.2,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=438.34,315.94,4.6,4.6",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          520,
+          1097,
+          536,
+          1113
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1522,
+          1097,
+          1538,
+          1113
+         ],
+         "pt_box": [
+          438.34,
+          315.94,
+          442.94,
+          320.54
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 190944.88188976378,
+         "max_ft": 190944.88188976378,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -34,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=438.34,315.94,4.6,4.6",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          520,
+          1097,
+          536,
+          1113
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1522,
+          1097,
+          1538,
+          1113
+         ],
+         "pt_box": [
+          438.34,
+          315.94,
+          442.94,
+          320.54
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -111.54855643044618,
+         "max_ft": -111.54855643044618,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 58.8,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=442.37,311.9,4.61,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          534,
+          1083,
+          550,
+          1099
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1536,
+          1083,
+          1552,
+          1099
+         ],
+         "pt_box": [
+          442.37,
+          311.9,
+          446.98,
+          316.51
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 192913.38582677164,
+         "max_ft": 192913.38582677164,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -2,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=442.37,311.9,4.61,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          534,
+          1083,
+          550,
+          1099
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1536,
+          1083,
+          1552,
+          1099
+         ],
+         "pt_box": [
+          442.37,
+          311.9,
+          446.98,
+          316.51
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -6.561679790026246,
+         "max_ft": -6.561679790026246,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 60.0,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=449.86,314.78,4.6,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          560,
+          1093,
+          576,
+          1109
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1562,
+          1093,
+          1578,
+          1109
+         ],
+         "pt_box": [
+          449.86,
+          314.78,
+          454.46,
+          319.39
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 196850.3937007874,
+         "max_ft": 196850.3937007874,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -25,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=449.86,314.78,4.6,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          560,
+          1093,
+          576,
+          1109
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1562,
+          1093,
+          1578,
+          1109
+         ],
+         "pt_box": [
+          449.86,
+          314.78,
+          454.46,
+          319.39
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -82.02099737532808,
+         "max_ft": -82.02099737532808,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 62.0,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=462.82,313.06,4.6,4.6",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          605,
+          1087,
+          621,
+          1103
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1607,
+          1087,
+          1623,
+          1103
+         ],
+         "pt_box": [
+          462.82,
+          313.06,
+          467.42,
+          317.66
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 203412.07349081364,
+         "max_ft": 203412.07349081364,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -10,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=462.82,313.06,4.6,4.6",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          605,
+          1087,
+          621,
+          1103
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1607,
+          1087,
+          1623,
+          1103
+         ],
+         "pt_box": [
+          462.82,
+          313.06,
+          467.42,
+          317.66
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -32.80839895013123,
+         "max_ft": -32.80839895013123,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 64.8,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=481.25,312.77,4.61,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          669,
+          1086,
+          685,
+          1102
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1671,
+          1086,
+          1687,
+          1102
+         ],
+         "pt_box": [
+          481.25,
+          312.77,
+          485.86,
+          317.38
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 212598.42519685038,
+         "max_ft": 212598.42519685038,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -8,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=481.25,312.77,4.61,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          669,
+          1086,
+          685,
+          1102
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1671,
+          1086,
+          1687,
+          1102
+         ],
+         "pt_box": [
+          481.25,
+          312.77,
+          485.86,
+          317.38
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -26.246719160104984,
+         "max_ft": -26.246719160104984,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 66.1,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=489.6,314.21,4.61,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          698,
+          1091,
+          714,
+          1107
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1700,
+          1091,
+          1716,
+          1107
+         ],
+         "pt_box": [
+          489.6,
+          314.21,
+          494.21,
+          318.82
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 216863.51706036742,
+         "max_ft": 216863.51706036742,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -19,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=489.6,314.21,4.61,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          698,
+          1091,
+          714,
+          1107
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1700,
+          1091,
+          1716,
+          1107
+         ],
+         "pt_box": [
+          489.6,
+          314.21,
+          494.21,
+          318.82
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -62.33595800524934,
+         "max_ft": -62.33595800524934,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 71.1,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=521.57,313.63,4.61,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          809,
+          1089,
+          825,
+          1105
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1811,
+          1089,
+          1827,
+          1105
+         ],
+         "pt_box": [
+          521.57,
+          313.63,
+          526.18,
+          318.24
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 233267.71653543305,
+         "max_ft": 233267.71653543305,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -14,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=521.57,313.63,4.61,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          809,
+          1089,
+          825,
+          1105
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1811,
+          1089,
+          1827,
+          1105
+         ],
+         "pt_box": [
+          521.57,
+          313.63,
+          526.18,
+          318.24
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -45.93175853018372,
+         "max_ft": -45.93175853018372,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 75.8,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=552.1,315.36,4.6,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          915,
+          1095,
+          931,
+          1111
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1917,
+          1095,
+          1933,
+          1111
+         ],
+         "pt_box": [
+          552.1,
+          315.36,
+          556.7,
+          319.97
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 248687.66404199472,
+         "max_ft": 248687.66404199472,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -27,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=552.1,315.36,4.6,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          915,
+          1095,
+          931,
+          1111
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1917,
+          1095,
+          1933,
+          1111
+         ],
+         "pt_box": [
+          552.1,
+          315.36,
+          556.7,
+          319.97
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -88.58267716535433,
+         "max_ft": -88.58267716535433,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      },
+      {
+       "distance": {
+        "value": 77.2,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=561.6,315.07,4.61,4.61",
+        "quote": "0 4 Kilometers",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          948,
+          1094,
+          964,
+          1110
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1950,
+          1094,
+          1966,
+          1110
+         ],
+         "pt_box": [
+          561.6,
+          315.07,
+          566.21,
+          319.68
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "km",
+        "normalized": {
+         "min_ft": 253280.8398950131,
+         "max_ft": 253280.8398950131,
+         "unit": "km",
+         "approximate": false
+        }
+       },
+       "elevation": {
+        "value": -24,
+        "source_id": "ngmdb:71392",
+        "page": 2,
+        "extraction_method": "llm-image",
+        "confidence": 0.48,
+        "inferred": true,
+        "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=561.6,315.07,4.61,4.61",
+        "quote": "DEPTH, IN METERS",
+        "quote_match": "image",
+        "text_method": "image",
+        "verification": "agree",
+        "image": {
+         "tile": "p2-250dpi-2x2-r1c2",
+         "box": [
+          948,
+          1094,
+          964,
+          1110
+         ],
+         "dpi": 250,
+         "page_px_box": [
+          1950,
+          1094,
+          1966,
+          1110
+         ],
+         "pt_box": [
+          561.6,
+          315.07,
+          566.21,
+          319.68
+         ],
+         "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+        },
+        "units": "m",
+        "normalized": {
+         "min_ft": -78.74015748031495,
+         "max_ft": -78.74015748031495,
+         "unit": "m",
+         "approximate": false
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "units_along": [
+    {
+     "unit": {
+      "value": "Quaternary",
+      "source_id": "ngmdb:71392",
+      "page": 2,
+      "extraction_method": "llm-image",
+      "confidence": 0.6,
+      "inferred": false,
+      "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=63.94,363.46,157.24,8.64",
+      "quote": "Quaternary (1.8 million years ago to present)",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p2-250dpi-2x2-r1c1",
+       "box": [
+        222,
+        1262,
+        768,
+        1292
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        222,
+        1262,
+        768,
+        1292
+       ],
+       "pt_box": [
+        63.94,
+        363.46,
+        221.18,
+        372.1
+       ],
+       "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+      }
+     },
+     "from_distance": {
+      "value": 0.0,
+      "source_id": "ngmdb:71392",
+      "page": 2,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=63.36,311.04,5.76,10.08",
+      "quote": "0 4 Kilometers",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p2-250dpi-2x2-r1c1",
+       "box": [
+        220,
+        1080,
+        240,
+        1115
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        220,
+        1080,
+        240,
+        1115
+       ],
+       "pt_box": [
+        63.36,
+        311.04,
+        69.12,
+        321.12
+       ],
+       "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+      },
+      "units": "km",
+      "normalized": {
+       "min_ft": 0.0,
+       "max_ft": 0.0,
+       "unit": "km",
+       "approximate": false
+      }
+     },
+     "to_distance": {
+      "value": "about 77",
+      "source_id": "ngmdb:71392",
+      "page": 2,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=559.3,312.48,5.76,7.2",
+      "quote": "0 4 Kilometers",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p2-250dpi-2x2-r1c2",
+       "box": [
+        940,
+        1085,
+        960,
+        1110
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        1942,
+        1085,
+        1962,
+        1110
+       ],
+       "pt_box": [
+        559.3,
+        312.48,
+        565.06,
+        319.68
+       ],
+       "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+      },
+      "units": "km",
+      "note": "Quaternary drawn along the whole section",
+      "normalized": {
+       "min_ft": 252624.6719160105,
+       "max_ft": 252624.6719160105,
+       "unit": "km",
+       "approximate": true
+      }
+     }
+    },
+    {
+     "unit": {
+      "value": "Tertiary",
+      "source_id": "ngmdb:71392",
+      "page": 2,
+      "extraction_method": "llm-image",
+      "confidence": 0.6,
+      "inferred": false,
+      "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=228.62,362.21,131.48,10.56",
+      "quote": "Tertiary (65 to 1.8 million years ago)",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p2-overview-136.364dpi",
+       "box": [
+        433,
+        686,
+        682,
+        706
+       ],
+       "dpi": 136.364,
+       "page_px_box": [
+        433,
+        686,
+        682,
+        706
+       ],
+       "pt_box": [
+        228.62,
+        362.21,
+        360.1,
+        372.77
+       ],
+       "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+      }
+     },
+     "from_distance": {
+      "value": 0.0,
+      "source_id": "ngmdb:71392",
+      "page": 2,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=63.36,319.68,5.76,21.6",
+      "quote": "0 4 Kilometers",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p2-250dpi-2x2-r1c1",
+       "box": [
+        220,
+        1110,
+        240,
+        1185
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        220,
+        1110,
+        240,
+        1185
+       ],
+       "pt_box": [
+        63.36,
+        319.68,
+        69.12,
+        341.28
+       ],
+       "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+      },
+      "units": "km",
+      "normalized": {
+       "min_ft": 0.0,
+       "max_ft": 0.0,
+       "unit": "km",
+       "approximate": false
+      }
+     },
+     "to_distance": {
+      "value": 36.0,
+      "source_id": "ngmdb:71392",
+      "page": 2,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=293.76,316.22,5.76,4.61",
+      "quote": "0 4 Kilometers",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p2-250dpi-2x2-r1c1",
+       "box": [
+        1020,
+        1098,
+        1040,
+        1114
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        1020,
+        1098,
+        1040,
+        1114
+       ],
+       "pt_box": [
+        293.76,
+        316.22,
+        299.52,
+        320.83
+       ],
+       "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+      },
+      "units": "km",
+      "note": "Tertiary pinches out between Murrells Inlet and Myrtle Beach",
+      "normalized": {
+       "min_ft": 118110.23622047243,
+       "max_ft": 118110.23622047243,
+       "unit": "km",
+       "approximate": false
+      }
+     }
+    },
+    {
+     "unit": {
+      "value": "Cretaceous",
+      "source_id": "ngmdb:71392",
+      "page": 2,
+      "extraction_method": "llm-image",
+      "confidence": 0.6,
+      "inferred": false,
+      "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=366.34,362.88,142.84,8.64",
+      "quote": "Cretaceous (145 to 65 million years ago)",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p2-250dpi-2x2-r1c2",
+       "box": [
+        270,
+        1260,
+        766,
+        1290
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        1272,
+        1260,
+        1768,
+        1290
+       ],
+       "pt_box": [
+        366.34,
+        362.88,
+        509.18,
+        371.52
+       ],
+       "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+      }
+     },
+     "from_distance": {
+      "value": 0.0,
+      "source_id": "ngmdb:71392",
+      "page": 2,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=63.36,338.4,5.76,5.76",
+      "quote": "0 4 Kilometers",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p2-250dpi-2x2-r1c1",
+       "box": [
+        220,
+        1175,
+        240,
+        1195
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        220,
+        1175,
+        240,
+        1195
+       ],
+       "pt_box": [
+        63.36,
+        338.4,
+        69.12,
+        344.16
+       ],
+       "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+      },
+      "units": "km",
+      "normalized": {
+       "min_ft": 0.0,
+       "max_ft": 0.0,
+       "unit": "km",
+       "approximate": false
+      }
+     },
+     "to_distance": {
+      "value": "about 77",
+      "source_id": "ngmdb:71392",
+      "page": 2,
+      "extraction_method": "llm-image",
+      "confidence": 0.48,
+      "inferred": true,
+      "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=2&viewrect=559.3,319.68,5.76,24.48",
+      "quote": "0 4 Kilometers",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p2-250dpi-2x2-r1c2",
+       "box": [
+        940,
+        1110,
+        960,
+        1195
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        1942,
+        1110,
+        1962,
+        1195
+       ],
+       "pt_box": [
+        559.3,
+        319.68,
+        565.06,
+        344.16
+       ],
+       "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+      },
+      "units": "km",
+      "note": "Cretaceous drawn along the whole section, to the base of the frame",
+      "normalized": {
+       "min_ft": 252624.6719160105,
+       "max_ft": 252624.6719160105,
+       "unit": "km",
+       "approximate": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": {
+    "value": "A-A'",
+    "source_id": "ngmdb:71392",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "A–A’ marks the",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "figure": {
+    "value": "Figure 3",
+    "source_id": "ngmdb:71392",
+    "page": 1,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "location of the seismic profile displayed in figure 3.",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree"
+   },
+   "datum": {
+    "value": "mean sea level (MSL)",
+    "source_id": "ngmdb:71392",
+    "page": 3,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "mean sea level (MSL); depth is calculated by assuming 1,500 meters per",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "normalized": "MSL"
+   },
+   "elevation_units": {
+    "value": "meters",
+    "source_id": "ngmdb:71392",
+    "page": 3,
+    "extraction_method": "llm",
+    "confidence": 0.85,
+    "inferred": false,
+    "locator": null,
+    "quote": "approximate depth in meters below",
+    "quote_match": "exact",
+    "text_method": "pdf_text",
+    "verification": "agree",
+    "note": "depth assumes 1,500 m/s sound speed; also shown as two-way traveltime in milliseconds"
+   },
+   "start": {
+    "label": {
+     "value": "A",
+     "source_id": "ngmdb:71392",
+     "page": 3,
+     "extraction_method": "llm-image",
+     "confidence": 0.6,
+     "inferred": false,
+     "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=3&viewrect=68.54,41.76,8.07,10.08",
+     "quote": "A",
+     "quote_match": "image",
+     "text_method": "image",
+     "verification": "agree",
+     "image": {
+      "tile": "p3-250dpi-2x2-r1c1",
+      "box": [
+       238,
+       145,
+       266,
+       180
+      ],
+      "dpi": 250,
+      "page_px_box": [
+       238,
+       145,
+       266,
+       180
+      ],
+      "pt_box": [
+       68.54,
+       41.76,
+       76.61,
+       51.84
+      ],
+      "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+     },
+     "text_match": true
+    }
+   },
+   "end": {
+    "label": {
+     "value": "A'",
+     "source_id": "ngmdb:71392",
+     "page": 3,
+     "extraction_method": "llm-image",
+     "confidence": 0.6,
+     "inferred": false,
+     "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=3&viewrect=547.2,38.88,11.52,10.08",
+     "quote": "A'",
+     "quote_match": "image",
+     "text_method": "image",
+     "verification": "agree",
+     "image": {
+      "tile": "p3-250dpi-2x2-r1c2",
+      "box": [
+       898,
+       135,
+       938,
+       170
+      ],
+      "dpi": 250,
+      "page_px_box": [
+       1900,
+       135,
+       1940,
+       170
+      ],
+      "pt_box": [
+       547.2,
+       38.88,
+       558.72,
+       48.96
+      ],
+      "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+     }
+    }
+   },
+   "vertical_exaggeration": {
+    "value": "Vertical Exaggeration ~ 150:1",
+    "source_id": "ngmdb:71392",
+    "page": 3,
+    "extraction_method": "llm-image",
+    "confidence": 0.6,
+    "inferred": false,
+    "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=3&viewrect=65.66,266.4,74.31,7.78",
+    "quote": "Vertical Exaggeration ~ 150:1",
+    "quote_match": "image",
+    "text_method": "image",
+    "verification": "agree",
+    "image": {
+     "tile": "p3-250dpi-2x2-r1c1",
+     "box": [
+      228,
+      925,
+      486,
+      952
+     ],
+     "dpi": 250,
+     "page_px_box": [
+      228,
+      925,
+      486,
+      952
+     ],
+     "pt_box": [
+      65.66,
+      266.4,
+      139.97,
+      274.18
+     ],
+     "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+    },
+    "normalized": 150.0
+   },
+   "horizontal_scale": {
+    "value": "bar scale 1 0.5 0 1 km",
+    "source_id": "ngmdb:71392",
+    "page": 3,
+    "extraction_method": "llm-image",
+    "confidence": 0.6,
+    "inferred": false,
+    "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=3&viewrect=441.22,267.26,103.68,9.8",
+    "quote": "1 0.5 0 1 km",
+    "quote_match": "image",
+    "text_method": "image",
+    "verification": "agree",
+    "image": {
+     "tile": "p3-250dpi-2x2-r1c2",
+     "box": [
+      530,
+      928,
+      890,
+      962
+     ],
+     "dpi": 250,
+     "page_px_box": [
+      1532,
+      928,
+      1892,
+      962
+     ],
+     "pt_box": [
+      441.22,
+      267.26,
+      544.9,
+      277.06
+     ],
+     "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+    }
+   },
+   "distance_units": {
+    "value": "km",
+    "source_id": "ngmdb:71392",
+    "page": 3,
+    "extraction_method": "llm-image",
+    "confidence": 0.6,
+    "inferred": false,
+    "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=3&viewrect=530.5,267.26,14.4,6.92",
+    "quote": "1 km",
+    "quote_match": "image",
+    "text_method": "image",
+    "verification": "agree",
+    "image": {
+     "tile": "p3-250dpi-2x2-r1c2",
+     "box": [
+      840,
+      928,
+      890,
+      952
+     ],
+     "dpi": 250,
+     "page_px_box": [
+      1842,
+      928,
+      1892,
+      952
+     ],
+     "pt_box": [
+      530.5,
+      267.26,
+      544.9,
+      274.18
+     ],
+     "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+    }
+   },
+   "units_along": [
+    {
+     "unit": {
+      "value": "Holocene",
+      "source_id": "ngmdb:71392",
+      "page": 3,
+      "extraction_method": "llm-image",
+      "confidence": 0.6,
+      "inferred": false,
+      "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=3&viewrect=436.03,282.82,80.64,19",
+      "quote": "Holocene (10,000 years ago to present)",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p3-250dpi-2x2-r1c2",
+       "box": [
+        512,
+        982,
+        792,
+        1048
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        1514,
+        982,
+        1794,
+        1048
+       ],
+       "pt_box": [
+        436.03,
+        282.82,
+        516.67,
+        301.82
+       ],
+       "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+      },
+      "note": "drawn as a patchy veneer above the unconformity; labelled 'Inlet-associated shoals' where thickest"
+     }
+    },
+    {
+     "unit": {
+      "value": "Pleistocene channels",
+      "source_id": "ngmdb:71392",
+      "page": 3,
+      "extraction_method": "llm-image",
+      "confidence": 0.6,
+      "inferred": false,
+      "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=3&viewrect=200.45,283.39,93.31,19.01",
+      "quote": "Pleistocene channels (1.8 million to 10,000 years ago)",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p3-250dpi-2x2-r1c1",
+       "box": [
+        696,
+        984,
+        1020,
+        1050
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        696,
+        984,
+        1020,
+        1050
+       ],
+       "pt_box": [
+        200.45,
+        283.39,
+        293.76,
+        302.4
+       ],
+       "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+      },
+      "note": "drawn below the unconformity; labelled 'Paleochannel complex' and 'Incised valley' on the profile"
+     }
+    },
+    {
+     "unit": {
+      "value": "Cretaceous/Tertiary",
+      "source_id": "ngmdb:71392",
+      "page": 3,
+      "extraction_method": "llm-image",
+      "confidence": 0.6,
+      "inferred": false,
+      "locator": "https://pubs.usgs.gov/fs/2005/3041/pdf/fs2005-3041.pdf#page=3&viewrect=99.65,283.39,90.43,19.01",
+      "quote": "Cretaceous/Tertiary (145 to 1.8 million years ago)",
+      "quote_match": "image",
+      "text_method": "image",
+      "verification": "agree",
+      "image": {
+       "tile": "p3-250dpi-2x2-r1c1",
+       "box": [
+        346,
+        984,
+        660,
+        1050
+       ],
+       "dpi": 250,
+       "page_px_box": [
+        346,
+        984,
+        660,
+        1050
+       ],
+       "pt_box": [
+        99.65,
+        283.39,
+        190.08,
+        302.4
+       ],
+       "pdf_sha256": "4f810690b8ad8db5d40f757b09eff47a6c3c0c8f63c8e35156a7512f16df7564"
+      },
+      "note": "drawn along the whole profile below the channels"
+     }
+    }
+   ]
+  }
+ ],
+ "water_tests": [],
+ "rock_tests": []
+}
