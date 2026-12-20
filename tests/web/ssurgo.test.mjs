@@ -94,3 +94,24 @@ test('soilAt returns null off the soil map and rejects on errors', async () => {
   await assert.rejects(soilAt(-80, 33, { fetch: fakeFetch([{ status: 500, body: {} }]) }), /HTTP 500/);
   await assert.rejects(soilAt(-80, 33, { fetch: fakeFetch([new TypeError('Failed to fetch')]) }), /Failed to fetch/);
 });
+
+// A fetch that never answers, but rejects when its signal aborts (as fetch does).
+function hangingFetch(calls) {
+  return (url, { signal } = {}) => new Promise((_, reject) => {
+    calls.push(url);
+    signal?.addEventListener('abort', () => reject(signal.reason), { once: true });
+  });
+}
+
+test('soilAt gives up when the service does not answer in time', async () => {
+  const calls = [];
+  await assert.rejects(soilAt(-80, 33, { fetch: hangingFetch(calls), timeoutMs: 20 }), /did not answer/);
+  assert.equal(calls.length, 1);
+});
+
+test('soilAt still stops when the caller aborts', async () => {
+  const ctrl = new AbortController();
+  const p = soilAt(-80, 33, { fetch: hangingFetch([]), signal: ctrl.signal, timeoutMs: 10000 });
+  ctrl.abort();
+  await assert.rejects(p, (err) => err.name === 'AbortError');
+});
