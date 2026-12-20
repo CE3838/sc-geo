@@ -1,6 +1,6 @@
 {
  "about": "Extracted values that need a human look (see review/README.md).",
- "count": 913,
+ "count": 915,
  "items": [
   {
    "source_id": "ngmdb:27394",
@@ -11284,6 +11284,33 @@
    "verify": {
     "verdict": "unclear",
     "note": "authors implied by repeated entry; OCR 'Ill' read as III"
+   }
+  },
+  {
+   "source_id": "ngmdb:4601",
+   "path": "units[0].description",
+   "problem": "verify_disagree",
+   "value": "includes the highest rank metamorphic rocks in the Southeastern States; metamorphic grade increases toward the core (albite-epidote amphibolite facies on the flanks, sillimanite-almandine subfacies in the core); metamorphic climax interpreted as Ordovician",
+   "page": 12,
+   "quote": "the highest rank metamorphic rocks in the Southeastern",
+   "added_at": "2026-12-20T12:00:29+00:00",
+   "verify": {
+    "verdict": "disagree",
+    "value": "includes the highest rank metamorphic rocks in the Southeastern States",
+    "note": "page 12 supports only this part; metamorphic facies by zone and the Ordovician metamorphic climax are stated on page 13"
+   }
+  },
+  {
+   "source_id": "ngmdb:4601",
+   "path": "structures[0].location",
+   "problem": "verify_unclear",
+   "value": "crosses North and South Carolina southwestward from about 2 miles west of Marion, N.C., to a point on the South Carolina-Georgia border about 23 miles upstream along the Tugaloo River from the Anderson-Oconee County line",
+   "page": 12,
+   "quote": "border, about 23 miles upstream along the Tugaloo",
+   "added_at": "2026-12-20T12:00:29+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "OCR 'Tugaloo Biver' read as River; rest matches page 12"
    }
   }
  ]
