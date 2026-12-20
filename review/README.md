@@ -15,7 +15,10 @@ Tools for human review of extracted values, especially those flagged
     layer (value stored);
   - `verify_disagree` / `verify_unclear`: the second reading pass disagreed or
     could not tell (value stored with lower confidence; `verify` holds the
-    second pass's value and note).
+    second pass's value and note);
+  - `ocr_misread_inferred`: the reader marked the printed text unclear and
+    flagged the value inferred (for example garbled OCR read from the page
+    image; value stored, `note` holds the reader's note).
   Re-ingesting a document replaces its items.
 - `data/review/needs_access.json` -- catalog records with no legal open full
   text (metadata only), for library or interlibrary access. Written by
