@@ -545,6 +545,8 @@ def ingest(result_paths: list[Path], verify_path: Path | None = None, text_dir: 
             queue(path, val, "inexact_quote", match=match)  # the page has a real text layer
         if verdict in ("disagree", "unclear"):
             queue(path, val, f"verify_{verdict}", verify={k: v for k, v in check.items() if k != "path"})
+        if val["inferred"] and _UNCLEAR.search(val.get("note") or ""):  # the reader corrected garbled text
+            queue(path, val, "ocr_misread_inferred", note=val["note"])
         sv = StoredValue(value=val["value"], source_id=sid, page=val["page"], extraction_method=ExtractionMethod.LLM,
                          confidence=confidence(rec, pg.get("method", "pdf_text"), match, verdict, val["inferred"], cfg,
                                                     section=path.split("[", 1)[0], map_sheet=val["page"] in sheets,
@@ -681,6 +683,8 @@ def ingest(result_paths: list[Path], verify_path: Path | None = None, text_dir: 
     return counts | {"navd88": navd88, "compact_rows": compact_rows, "review_items": len(review), "complete": complete, "blocks_done": len(done),
                      "blocks_total": len(all_blocks)}
 
+
+_UNCLEAR = re.compile(r"\bunclear\b", re.I)  # a reader's note that the printed text is uncertain
 
 SECTIONS = ("units", "observations", "structures", "groundwater", "references") + SUBSURFACE + labtests.TESTS
 

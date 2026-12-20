@@ -302,6 +302,44 @@ def test_inexact_quote_on_text_layer_page_is_reviewed(env, tmp_path):
     assert any(i["path"] == "units[0].description" and i["problem"] == "inexact_quote" for i in q)
 
 
+def _ocr_misread_result(tmp_path, **label):
+    r = json.loads(json.dumps(RESULT))
+    r["observations"][0]["label"] = v("17", 2, "AUGER HOLE 12", table=True, **label)
+    p = tmp_path / "r.json"
+    p.write_text(json.dumps(r))
+    return p
+
+
+def _ocr_items(e):
+    q = json.loads((e["review_dir"] / "queue.json").read_text())["items"]
+    return [i for i in q if i["problem"] == "ocr_misread_inferred"]
+
+
+def test_inferred_reading_of_unclear_ocr_is_reviewed(env, tmp_path):
+    e, _ = env
+    note = "unclear: OCR '12'; read as 17 from the page image"
+    p = _ocr_misread_result(tmp_path, inferred=True, note=note)
+    ingest.ingest([p], **e)
+    label = _out(e)["observations"][0]["label"]
+    assert label["value"] == "17" and label["inferred"] is True  # still stored
+    items = _ocr_items(e)
+    assert [(i["path"], i["value"], i["page"], i["note"]) for i in items] == [
+        ("observations[0].label", "17", 2, note)]
+    ingest.ingest([p], **e)  # re-ingest replaces the item, never duplicates it
+    assert len(_ocr_items(e)) == 1
+
+
+@pytest.mark.parametrize("label", [
+    {"inferred": True, "note": "read from the page image"},          # inferred, nothing unclear
+    {"inferred": True},                                              # inferred, no note
+    {"inferred": False, "note": "unclear: OCR '12'; read as printed"},  # unclear, but read as printed
+])
+def test_other_inferred_or_unclear_values_are_not_queued_as_ocr_misreads(env, tmp_path, label):
+    e, _ = env
+    ingest.ingest([_ocr_misread_result(tmp_path, **label)], **e)
+    assert _ocr_items(e) == []
+
+
 def test_page_out_of_range_is_review_not_crash(env, tmp_path):
     e, _ = env
     r = json.loads(json.dumps(RESULT))
