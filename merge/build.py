@@ -1,13 +1,17 @@
 """Build the merged geologic map of South Carolina.
 
 1. Pick GIS sources (source_list): every catalog record with a GeMS
-   download; else its SCGS FTP polygon shapefiles (merge/scgs.py); else its
-   GIS download; plus EXTRA_SOURCES (USGS Charleston-region and Greenville
+   download (with its SCGS FTP polygon shapefiles, if any, as the fallback
+   when the GeMS download fails); else its SCGS FTP polygon shapefiles
+   (merge/scgs.py); else its GIS download; plus EXTRA_SOURCES (USGS Charleston-region and Greenville
    1x2 degree GeMS databases, SCGS quadrangles the catalog did not link) and
    SGMC (from harvest/sgmc.py). Maps that cannot be read here (file
    geodatabase only, no public GIS, or coarser than 1:1,000,000) are listed
    as skipped with the reason, without downloading them.
-2. Download each once into .cache/sources (resumable; never committed).
+2. Download each once into .cache/sources (resumable; never committed). A
+   refused request (HTTP 401/403, such as a human-verification check) is
+   not retried, and a host that refuses two files is not asked again in
+   that run.
 3. Normalize each to the merge schema (merge/sources.py), cached in
    .cache/normalized.
 4. Overlay into one seamless layer per kind (surficial, bedrock) with
@@ -107,7 +111,8 @@ def download(url: str, dest: Path, log: Callable[..., None] = print, tries: int 
             return dest
         except OSError as err:
             # A host that will not connect twice in a row is down: do not wait out every try.
-            if attempt == tries - 1 or (attempt >= 1 and _host_down(err)):
+            # A client error (refused, not found) will not change on a retry.
+            if attempt == tries - 1 or (attempt >= 1 and _host_down(err)) or _client_error(err):
                 raise
             time.sleep(2 ** (attempt + 1))
     raise AssertionError("unreachable")
@@ -130,7 +135,10 @@ def source_list(catalog: list[dict]) -> list[dict]:
         avail = r.get("availability", {})
         polys = [u for u in avail.get("scgs_ftp") or [] if re.search(r"_poly\.zip$", u, re.I)]
         if avail.get("gems_download"):
-            out.append({**r, "kind": "gems", "download": avail["gems_download"]})
+            src = {**r, "kind": "gems", "download": avail["gems_download"]}
+            if polys:
+                src["fallback"] = _shapefile_source(r, polys)
+            out.append(src)
         elif polys:
             out.append(_shapefile_source(r, polys))
         elif avail.get("gis_download"):
@@ -172,6 +180,16 @@ def normalize_zip(zf: zipfile.ZipFile, rec: dict) -> list[dict]:
     return out
 
 
+def _client_error(err: Exception) -> bool:
+    """An HTTP 4xx answer other than a timeout or rate limit: retrying gets the same answer."""
+    return isinstance(err, urllib.error.HTTPError) and 400 <= err.code < 500 and err.code not in (408, 429)
+
+
+def _refused(err: Exception) -> bool:
+    """The host refused access (HTTP 401/403, e.g. a human-verification check); never worked around."""
+    return isinstance(err, urllib.error.HTTPError) and err.code in (401, 403)
+
+
 def _host_down(err: Exception) -> bool:
     """A connection failure (the host is unreachable), not an error about one file."""
     if isinstance(err, urllib.error.HTTPError):
@@ -200,8 +218,10 @@ def mirrors(url: str) -> list[str]:
 def _skip_dead_hosts(fetch: Callable[[str, Path], Path]) -> Callable[[str, Path], Path]:
     """Try each mirror of a URL; after a host (per scheme) fails to connect for HOST_STRIKES different
     files, fail its other downloads at once to stay in the time budget (the SCDNR FTP host serves
-    about 35 packages)."""
+    about 35 packages). A host that refuses access (HTTP 401/403) for HOST_STRIKES files is not asked
+    again in that run either."""
     strikes: dict[str, int] = {}
+    refusals: dict[str, int] = {}
 
     def guarded(url: str, dest: Path) -> Path:
         last: OSError | None = None
@@ -211,6 +231,9 @@ def _skip_dead_hosts(fetch: Callable[[str, Path], Path]) -> Callable[[str, Path]
             if strikes.get(key, 0) >= HOST_STRIKES:
                 last = OSError(f"{parts.hostname} unreachable earlier in this run")
                 continue
+            if refusals.get(key, 0) >= HOST_STRIKES:
+                last = OSError(f"{parts.hostname} refused access earlier in this run (HTTP 401/403); not asked again")
+                continue
             try:
                 result = fetch(candidate, dest)
                 strikes[key] = 0
@@ -218,6 +241,8 @@ def _skip_dead_hosts(fetch: Callable[[str, Path], Path]) -> Callable[[str, Path]
             except OSError as err:
                 if _host_down(err):
                     strikes[key] = strikes.get(key, 0) + 1
+                if _refused(err):
+                    refusals[key] = refusals.get(key, 0) + 1
                 last = err
         raise last if last else OSError(f"no download URL for {url}")
 
@@ -246,6 +271,28 @@ def normalize_shapefiles(rec: dict, cache: Path, fetch: Callable[[str, Path], Pa
     return feats, meta
 
 
+_ERRORS = (OSError, ValueError, zipfile.BadZipFile, KeyError, IndexError, struct.error)
+
+
+def _normalized(rec: dict, cache: Path, fetch: Callable[[str, Path], Path], lex: Lexicon | None,
+                suffix: str = "") -> tuple[list[dict], dict]:
+    """One source in the merge schema, from .cache/normalized or downloaded and normalized once."""
+    norm = cache / "normalized" / f"{_safe(rec['id'])}{suffix}.v{NORMALIZE_VERSION}.geojson"
+    if norm.exists():
+        data = json.loads(norm.read_text())
+        return data["features"], data.get("meta", {})
+    if rec.get("kind") == "shapefile":
+        feats, meta = normalize_shapefiles(rec, cache, fetch, lex)
+    else:
+        path = fetch(rec["download"], cache / "sources" / f"{_safe(rec['id'])}.zip")
+        with zipfile.ZipFile(path) as zf:
+            feats = normalize_zip(zf, rec)
+        meta = {"format": "GeMS shapefiles and CSV tables"}
+    norm.parent.mkdir(parents=True, exist_ok=True)
+    norm.write_text(json.dumps({"type": "FeatureCollection", "features": feats, "meta": meta}))
+    return feats, meta
+
+
 def normalize_all(catalog: list[dict], cache: Path = CACHE, log: Callable[..., None] = print,
                   fetch: Callable[[str, Path], Path] | None = None,
                   lex: Lexicon | None = None) -> tuple[list[dict], list[dict]]:
@@ -257,21 +304,18 @@ def normalize_all(catalog: list[dict], cache: Path = CACHE, log: Callable[..., N
             report.append({**_meta(rec), "status": "skipped", "reason": rec["skip"], "download": rec.get("download")})
             log(f"{sid}: skipped ({rec['skip']})")
             continue
-        norm = cache / "normalized" / f"{_safe(sid)}.v{NORMALIZE_VERSION}.geojson"
         try:
-            if norm.exists():
-                data = json.loads(norm.read_text())
-                feats, meta = data["features"], data.get("meta", {})
-            else:
-                if rec.get("kind") == "shapefile":
-                    feats, meta = normalize_shapefiles(rec, cache, fetch, lex)
-                else:
-                    path = fetch(rec["download"], cache / "sources" / f"{_safe(sid)}.zip")
-                    with zipfile.ZipFile(path) as zf:
-                        feats = normalize_zip(zf, rec)
-                    meta = {"format": "GeMS shapefiles and CSV tables"}
-                norm.parent.mkdir(parents=True, exist_ok=True)
-                norm.write_text(json.dumps({"type": "FeatureCollection", "features": feats, "meta": meta}))
+            try:
+                feats, meta = _normalized(rec, cache, fetch, lex)
+            except _ERRORS as err:
+                if not rec.get("fallback"):
+                    raise
+                # Same map, read from its SCGS shapefiles: provenance still names this source.
+                failed = {"download": rec["download"], "reason": f"{type(err).__name__}: {err}"}
+                log(f"{sid}: GeMS download failed ({err}); trying the SCGS shapefiles")
+                rec = {**rec["fallback"], "id": sid}
+                feats, meta = _normalized(rec, cache, fetch, lex, suffix=".shapefile")
+                meta = {**meta, "fallback_from": failed}
             layers = {}
             for f in feats:
                 layers[f["properties"]["layer"]] = layers.get(f["properties"]["layer"], 0) + 1
@@ -281,7 +325,7 @@ def normalize_all(catalog: list[dict], cache: Path = CACHE, log: Callable[..., N
                            "extent_check": scgs.extent_check(ext, rec.get("bbox"))})
             features += feats
             log(f"{sid}: {len(feats)} polygons {layers}")
-        except (OSError, ValueError, zipfile.BadZipFile, KeyError, IndexError, struct.error) as err:
+        except _ERRORS as err:
             report.append({**_meta(rec), "status": "skipped", "reason": f"{type(err).__name__}: {err}",
                            "download": rec.get("download")})
             log(f"{sid}: skipped ({err})")

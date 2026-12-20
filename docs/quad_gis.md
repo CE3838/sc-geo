@@ -17,7 +17,11 @@ the record itself does not say).
   package once into `.cache/sources`, normalizes it and overlays it, with the
   most detailed and most recent map winning. `quad_gis.json` is a checklist of
   what a full build should contain; a later step can compare it with
-  `merged-sources.json` (used or skipped, and why).
+  `merged-sources.json` (used or skipped, and why). A GeMS map that also has
+  SCGS FTP polygon shapefiles falls back to them when the GeMS download
+  fails; the report keeps the failed download and its reason under
+  `fallback_from`. Refused requests (HTTP 401/403, such as a
+  human-verification check) are not retried and are never worked around.
 - `gis_not_readable`: GIS exists but in a form the build cannot read without
   extra tools (for example a file geodatabase only). It needs a reader or an
   exported copy.

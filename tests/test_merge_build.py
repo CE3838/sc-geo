@@ -122,6 +122,10 @@ def test_source_list_adds_scgs_ftp_packages_and_explains_skips():
     srcs = {s["id"]: s for s in build.source_list(CATALOG + MORE)}
     assert srcs["ngmdb:3"]["kind"] == "shapefile" and srcs["ngmdb:3"]["downloads"] == [FTP + "rockv06glc_poly.zip"]
     assert srcs["ngmdb:4"]["kind"] == "gems"                       # GeMS wins over the SCGS shapefile
+    # ... and the shapefile is kept as the fallback if the GeMS download fails.
+    assert srcs["ngmdb:4"]["fallback"]["kind"] == "shapefile"
+    assert srcs["ngmdb:4"]["fallback"]["downloads"] == [FTP + "pritc07glc_poly.zip"]
+    assert "fallback" not in srcs["ngmdb:1"] and "fallback" not in srcs["ngmdb:3"]
     assert "8,000,000" in srcs["ngmdb:5"]["skip"]                  # continental map, coarser than SGMC
     draft = srcs["scgs-draft:BATES"]
     assert draft["kind"] == "shapefile" and draft["scale"] == 24000 and draft["scale_inferred"] is True
@@ -257,3 +261,82 @@ def test_run_links_extracted_unit_descriptions_to_merged_polygons(tmp_path, monk
     assert links == [{"id": "ngmdb:10009#units[0]", "by": "name", "value": "Wando", "inferred": True}]
     table = json.loads((tmp_path / "merged-extracted.json").read_text())
     assert table["ngmdb:10009#units[0]"]["fields"]["name"]["page"] == 1
+
+
+def _forbidden(url):
+    import urllib.error
+
+    return urllib.error.HTTPError(url, 403, "Forbidden", None, None)
+
+
+def test_refused_host_is_not_asked_again_for_every_source(tmp_path):
+    # NGMDB's GeMS downloads answer 403 behind a human-verification check: after two refusals
+    # the build stops asking that host for the rest of the run instead of trying every package.
+    calls = []
+
+    def fetch(url, dest):
+        calls.append(url)
+        raise _forbidden(url)
+
+    gems = [{**CATALOG[0], "id": f"ngmdb:{i}"} for i in (11, 12, 13, 14)]
+    _, report = build.normalize_all(gems, cache=tmp_path, log=lambda *_: None, fetch=fetch)
+    assert sum("gems_download" in u for u in calls) == 2
+    by_id = {r["id"]: r for r in report}
+    assert "403" in by_id["ngmdb:11"]["reason"]
+    assert "refused access earlier in this run" in by_id["ngmdb:14"]["reason"]
+    assert all(r["status"] == "skipped" for r in report)
+
+
+def test_gems_source_falls_back_to_scgs_shapefiles_when_its_download_fails(tmp_path):
+    calls = []
+
+    def fetch(url, dest):
+        calls.append(url)
+        if "gems_download" in url:
+            raise _forbidden(url)
+        if url.endswith("rockv06glc_poly.zip"):
+            return _scgs_package(dest)
+        raise OSError("offline")
+
+    rec = {**MORE[0], "id": "ngmdb:20",
+           "availability": {"gems_download": "https://ngmdb.usgs.gov/ngm-bin/gems_download.pl?id=20",
+                            "scgs_ftp": [FTP + "rockv06glc_poly.zip"]}}
+    feats, report = build.normalize_all([rec], cache=tmp_path, log=lambda *_: None, fetch=fetch)
+    r = report[0]
+    assert r["status"] == "used" and r["format"] == "shapefile" and r["polygons"] == 1
+    assert r["download"] == FTP + "rockv06glc_poly.zip"
+    assert r["fallback_from"]["download"].endswith("gems_download.pl?id=20")
+    assert "403" in r["fallback_from"]["reason"]
+    p = feats[0]["properties"]
+    assert p["source"] == "ngmdb:20" and p["source_id"] == "ngmdb:20" and p["map_unit"] == "Qal"
+    assert p["locator"].startswith("rockv06glc_poly.shp record 1")
+    # Next run: the GeMS package is asked for again (it may be open by then); the shapefiles are not
+    # downloaded again, since their normalized copy is cached apart from the GeMS one.
+    calls.clear()
+    feats2, report2 = build.normalize_all([rec], cache=tmp_path, log=lambda *_: None, fetch=fetch)
+    assert [u for u in calls if "rockv" in u] == [] and sum("gems_download" in u for u in calls) == 1
+    assert report2[0]["status"] == "used" and report2[0]["fallback_from"]["reason"] == r["fallback_from"]["reason"]
+    assert feats2 == json.loads(json.dumps(feats))
+
+
+def test_gems_source_without_fallback_is_skipped_with_its_own_reason(tmp_path):
+    def fetch(url, dest):
+        raise _forbidden(url)
+
+    _, report = build.normalize_all(CATALOG[:1], cache=tmp_path, log=lambda *_: None, fetch=fetch)
+    assert report[0]["status"] == "skipped" and "403" in report[0]["reason"] and "fallback_from" not in report[0]
+
+
+def test_download_does_not_retry_a_refused_request(tmp_path, monkeypatch):
+    calls = []
+
+    def urlopen(req, timeout=None):
+        calls.append(req.full_url)
+        raise _forbidden(req.full_url)
+
+    monkeypatch.setattr(build.urllib.request, "urlopen", urlopen)
+    monkeypatch.setattr(build, "contact_headers", lambda: {})
+    monkeypatch.setattr(build.time, "sleep", lambda s: None)
+    with pytest.raises(OSError):
+        build.download("https://ngmdb.usgs.gov/x.zip", tmp_path / "x.zip", log=lambda *_: None)
+    assert len(calls) == 1
