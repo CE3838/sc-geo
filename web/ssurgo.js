@@ -97,10 +97,30 @@ async function post(query, fetchFn, signal) {
   return parseTable(await r.json());
 }
 
-// Soil record at a point; rejects on network or service errors.
-export async function soilAt(lng, lat, { fetch: fetchFn = globalThis.fetch, signal } = {}) {
-  const units = await post(mapUnitQuery(lng, lat), fetchFn, signal);
-  if (!units.length) return null;
-  const horizons = await post(horizonQuery(units[0].mukey), fetchFn, signal);
-  return soilRecord(units, horizons);
+// How long to wait for the service before saying soil data is unavailable.
+export const SOIL_TIMEOUT_MS = 20000;
+
+// Soil record at a point; rejects on network or service errors, and when the
+// service does not answer within `timeoutMs` (both requests together).
+export async function soilAt(lng, lat, {
+  fetch: fetchFn = globalThis.fetch, signal, timeoutMs = SOIL_TIMEOUT_MS,
+} = {}) {
+  const timer = new AbortController();
+  const timeout = setTimeout(() => timer.abort(new Error(`Soil Data Access did not answer in ${timeoutMs / 1000} s`)),
+    timeoutMs);
+  // The caller's abort still stops the requests (AbortSignal.any where the browser has it).
+  let both = timer.signal;
+  if (signal && AbortSignal.any) both = AbortSignal.any([signal, timer.signal]);
+  else if (signal) {
+    if (signal.aborted) timer.abort(signal.reason);
+    else signal.addEventListener('abort', () => timer.abort(signal.reason), { once: true });
+  }
+  try {
+    const units = await post(mapUnitQuery(lng, lat), fetchFn, both);
+    if (!units.length) return null;
+    const horizons = await post(horizonQuery(units[0].mukey), fetchFn, both);
+    return soilRecord(units, horizons);
+  } finally {
+    clearTimeout(timeout);
+  }
 }
