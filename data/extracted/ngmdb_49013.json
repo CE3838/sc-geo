@@ -8,13 +8,13 @@
  "kind":"publication",
  "schema_version":1,
  "extracted_at":"2026-12-21T00:03:17+00:00",
- "updated_at":"2026-12-21T00:07:10+00:00",
+ "updated_at":"2026-12-21T00:09:16+00:00",
  "reader":"Claude, scheduled Claude Code session 2026-12-21",
- "packets":["packet-01"],
- "blocks_done":["1","3","4","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42","43"],
+ "packets":["packet-01","packet-02"],
+ "blocks_done":["1","3","4","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42","43","44","45","46","47","48","49","50","51","52","53","54","55","56","57","58"],
  "blocks_total":56,
- "complete":false,
- "notes":"Table 3 (p28) is a compact table from the text-layer rows; cells the text layer garbles or drops (\"<.l\", missing <1.0, split WQ-03 row, temperatures) and garbled headers are image values read from rotated tiles. Table 2 (p27, benzene) is read only from the image (text layer unusable); WQ-08 Aug. 1991 'Free-phase fuel' not stored. Table 4 (p29, organics and DRO) is unreadable in the text layer and is queued for an image re-read. Table 1: well depths stored; screen intervals and top-of-casing elevations (ft above sl) not stored. Table 6: November 1991 water levels stored; field-derived averages (Tables 6-7) and simulated levels not stored (statistics/model). Figs 1-3, 5, 6, 8-11 are map faces with no legible values in the text layer; Fig 2 saturated-thickness and Fig 3 water-level contours are hydrologic, not geologic surfaces. Section A-A' (Fig 7, p32) needs an image re-read. SUBSURFACE: bedrock altitude about 840 to 910 ft (p18, area-wide range, no single place).",
+ "complete":true,
+ "notes":"Table 3 (p28) is a compact table from the text-layer rows; cells the text layer garbles or drops (\"<.l\", missing <1.0, split WQ-03 row, temperatures) and garbled headers are image values read from rotated tiles. Table 2 (p27, benzene) is read only from the image (text layer unusable); WQ-08 Aug. 1991 'Free-phase fuel' not stored. Table 4 (p29, organics and DRO) is unreadable in the text layer and is queued for an image re-read. Table 1: well depths stored; screen intervals and top-of-casing elevations (ft above sl) not stored. Table 6: November 1991 water levels stored; field-derived averages (Tables 6-7) and simulated levels not stored (statistics/model). Figs 1-3, 5, 6, 8-11 are map faces with no legible values in the text layer; Fig 2 saturated-thickness and Fig 3 water-level contours are hydrologic, not geologic surfaces. Section A-A' (Fig 7, p32) needs an image re-read. SUBSURFACE: bedrock altitude about 840 to 910 ft (p18, area-wide range, no single place).\nPages 44-55 are model calibration, sensitivity (Tables 8, 10) and simulated benzene (Table 9, figs 12-14): simulated values not stored; Table 9 measured Aug. 1997 benzene repeats Table 2 (page 27). PCE values on page 55 repeat Table 4 (page 29, queued for re-read). Decane and naphthalene adsorption coefficients are lab sediment values (naphthalene from another site) and were not stored. References: South Carolina site and regional reports kept; general chemistry, modeling and out-of-state references skipped.",
  "files":[
   {
    "url":"https://pubs.usgs.gov/wri/1998/4165/report.pdf",
@@ -24,7 +24,7 @@
    "first_page":1
   }
  ],
- "summary":{"stored":855,"quote_match":{"exact":408,"image":447},"verification":{"unclear":17,"agree":818},"inferred":28},
+ "summary":{"stored":868,"quote_match":{"exact":421,"image":447},"verification":{"agree":820,"unclear":17},"inferred":30},
  "ingests":[
   {
    "at":"2026-12-21T00:03:17+00:00",
@@ -61,6 +61,42 @@
    "image":447,
    "image_not_verified":1,
    "review_items":24
+  },
+  {
+   "at":"2026-12-21T00:09:08+00:00",
+   "packets":["packet-02"],
+   "reader":"Claude, scheduled Claude Code session 2026-12-21",
+   "values":13,
+   "stored":13,
+   "exact":13,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":0,
+   "disagree":0,
+   "unclear":0,
+   "image":0,
+   "image_not_verified":0,
+   "review_items":0
+  },
+  {
+   "at":"2026-12-21T00:09:16+00:00",
+   "packets":["packet-02"],
+   "reader":"Claude, scheduled Claude Code session 2026-12-21",
+   "values":13,
+   "stored":13,
+   "exact":13,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":2,
+   "disagree":0,
+   "unclear":0,
+   "image":0,
+   "image_not_verified":0,
+   "review_items":0
   }
  ],
  "history":[
@@ -1283,6 +1319,92 @@
      }
     }
    ]
+  },
+  {
+   "at":"2026-12-21T00:09:16+00:00",
+   "reason":"re-ingest of packet-02",
+   "packets":["packet-02"],
+   "pages":[44,45,46,47,48,49,50,51,52,53,54,55,56,57,58],
+   "replaced":[
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Brown, J. F., 1996, Proposed SC interim drinking water advisory levels for polycyclic aromatic hydrocarbons: Internal Correspondence from South Carolina Department of Health and Environmental Control to Lori Murtaugh, South Carolina Bureau of Drinking Water Protection, 1 p.","source_id":"ngmdb:49013","page":56,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Brown, J. F., 1996, Proposed SC interim drinking water","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Campbell, B.G., Petkewich, M.D., Landmeyer, J.E., and Chapelle, F.H., 1996, Geology, hydrogeology, and potential of intrinsic bioremediation at the National Park Service Dockside II site and adjacent areas, Charleston, South Carolina, 1993-94: U.S. Geological Survey Water-Resources Investigations Report 96-4170, 69 p.","source_id":"ngmdb:49013","page":56,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Campbell, B.G., Petkewich, M.D., Landmeyer, J.E., and","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Davis and Floyd, Inc., 1994, Ground-water quality assessment report, Service Building area, General Electric Company Gas Turbine Manufacturing Facility, Greenville, South Carolina: Consultants report to the General Electric Company, 24 p.","source_id":"ngmdb:49013","page":56,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Davis and Floyd, Inc., 1994, Ground-water quality assess-","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Kessler, K.J., and Cross, Tom, 1986, Results of aquifer test, General Electric Company: Interoffice memorandum, Law Engineering Testing Company, May 28, 1986, 5 p.","source_id":"ngmdb:49013","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Kessler, K.J., and Cross, Tom, 1986, Results of aquifer test,","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Koch, N.C., 1968, Ground-water resources of Greenville County, South Carolina: South Carolina State Development Board, Bulletin No. 38, 47 p.","source_id":"ngmdb:49013","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Koch, N.C., 1968, Ground-water resources of Greenville","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Kubal-Furr and Associates, 1996, 1995 Annual ground-water monitoring report, Consultants report to General Electric Company, 35 p.","source_id":"ngmdb:49013","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Kubal-Furr and Associates, 1996,1995 Annual ground-","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Landmeyer, J.E., Chapelle, F.H., Petkewich, M.D., and Bradley, P.M., 1998, Assessment of natural attenuation of aromatic hydrocarbons in ground water near a former manufactured-gas plant, South Carolina, USA: Environmental Geology, v. 34, no. 4, p. 279-292.","source_id":"ngmdb:49013","page":57,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Landmeyer, I.E., Chapelle, F.H., Petkewich, M.D., and","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Text layer reads 'Landmeyer, I.E.' and 'ofaromatic'; read as J.E. and 'of aromatic'"}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Law Engineering Testing Company, 1984a, Report of an investigation of fuel spill, General Electric Gas Turbine String Plant, Greenville, South Carolina: Consultant's report to General Electric Company, June 18, 1984, 5 p.","source_id":"ngmdb:49013","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Law Engineering Testing Company, 1984a, Report of an","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"SEC Donohue, 1992a, Site-wide environmental investigation for the General Electric Company Gas Turbine Facility, Greenville, South Carolina: Consultants report to the General Electric Company, 128 p.","source_id":"ngmdb:49013","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"SEC Donohue, 1992a, Site-wide environmental investiga-","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Sirrine Environmental Consultants, 1991a, VLF-EM Surface geophysical survey of the General Electric Gas Turbine Manufacturing Facility, Greenville, South Carolina: Consultant's report to General Electric Company, 15 p.","source_id":"ngmdb:49013","page":57,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Sirrine Environmental Consultants, 199la, VLF-EM Sur-","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Text layer reads '199la'; read as 1991a"}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Rust Environment & Infrastructure, 1995b, Wastewater treatment plant area interim remedial action evaluation report, General Electric Company Gas Turbine Facility, Greenville, South Carolina: Consultants report to the General Electric Company, 11 p.","source_id":"ngmdb:49013","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"1995b, Wastewater treatment plant area interim reme-","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Vroblesky, D.A., Rhodes, L.C., Robertson, J.F., and Harrigan, J.A., 1996, Locating VOC contamination in a fractured-rock aquifer at the ground-water/surface-water interface using passive vapor collectors: Ground Water, v. 34, no. 2, p. 223-230.","source_id":"ngmdb:49013","page":58,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Vroblesky, D.A., Rhodes, L.C., Robertson, J.F., and Harri-","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Vroblesky, D.A., Bradley, P.M., Lane, J.W. Jr., and Robertson, J.F., 1997, Transport and transformations of chlorinated-solvent contamination in a saprolite and fractured rock aquifer near a former wastewater-treatment plant, Greenville, South Carolina: U.S. Geological Survey Water-Resources Investigations Report 97-4003, 76 p.","source_id":"ngmdb:49013","page":58,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Vroblesky, D.A., Bradley, P.M., Lane, J.W. Jr., and Robert-","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    }
+   ]
   }
  ],
  "units":[
@@ -1673,7 +1795,47 @@
    "hydraulic_conductivity":{"value":"0.01 to 5.0 ft/d with a geometric mean of 0.7 ft/d (horizontal, fracture zones)","source_id":"ngmdb:49013","page":21,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"0.01 to 5.0 ft/d with a geometric mean of 0.7 ft/d),","quote_match":"exact","text_method":"pdf_text","verification":null}
   }
  ],
- "references":[],
+ "references":[
+  {
+   "citation":{"value":"Brown, J. F., 1996, Proposed SC interim drinking water advisory levels for polycyclic aromatic hydrocarbons: Internal Correspondence from South Carolina Department of Health and Environmental Control to Lori Murtaugh, South Carolina Bureau of Drinking Water Protection, 1 p.","source_id":"ngmdb:49013","page":56,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Brown, J. F., 1996, Proposed SC interim drinking water","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Campbell, B.G., Petkewich, M.D., Landmeyer, J.E., and Chapelle, F.H., 1996, Geology, hydrogeology, and potential of intrinsic bioremediation at the National Park Service Dockside II site and adjacent areas, Charleston, South Carolina, 1993-94: U.S. Geological Survey Water-Resources Investigations Report 96-4170, 69 p.","source_id":"ngmdb:49013","page":56,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Campbell, B.G., Petkewich, M.D., Landmeyer, J.E., and","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Davis and Floyd, Inc., 1994, Ground-water quality assessment report, Service Building area, General Electric Company Gas Turbine Manufacturing Facility, Greenville, South Carolina: Consultants report to the General Electric Company, 24 p.","source_id":"ngmdb:49013","page":56,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Davis and Floyd, Inc., 1994, Ground-water quality assess-","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Kessler, K.J., and Cross, Tom, 1986, Results of aquifer test, General Electric Company: Interoffice memorandum, Law Engineering Testing Company, May 28, 1986, 5 p.","source_id":"ngmdb:49013","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Kessler, K.J., and Cross, Tom, 1986, Results of aquifer test,","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Koch, N.C., 1968, Ground-water resources of Greenville County, South Carolina: South Carolina State Development Board, Bulletin No. 38, 47 p.","source_id":"ngmdb:49013","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Koch, N.C., 1968, Ground-water resources of Greenville","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Kubal-Furr and Associates, 1996, 1995 Annual ground-water monitoring report, Consultants report to General Electric Company, 35 p.","source_id":"ngmdb:49013","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Kubal-Furr and Associates, 1996,1995 Annual ground-","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Landmeyer, J.E., Chapelle, F.H., Petkewich, M.D., and Bradley, P.M., 1998, Assessment of natural attenuation of aromatic hydrocarbons in ground water near a former manufactured-gas plant, South Carolina, USA: Environmental Geology, v. 34, no. 4, p. 279-292.","source_id":"ngmdb:49013","page":57,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Landmeyer, I.E., Chapelle, F.H., Petkewich, M.D., and","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Text layer reads 'Landmeyer, I.E.' and 'ofaromatic'; read as J.E. and 'of aromatic'"}
+  },
+  {
+   "citation":{"value":"Law Engineering Testing Company, 1984a, Report of an investigation of fuel spill, General Electric Gas Turbine String Plant, Greenville, South Carolina: Consultant's report to General Electric Company, June 18, 1984, 5 p.","source_id":"ngmdb:49013","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Law Engineering Testing Company, 1984a, Report of an","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"SEC Donohue, 1992a, Site-wide environmental investigation for the General Electric Company Gas Turbine Facility, Greenville, South Carolina: Consultants report to the General Electric Company, 128 p.","source_id":"ngmdb:49013","page":57,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"SEC Donohue, 1992a, Site-wide environmental investiga-","quote_match":"exact","text_method":"pdf_text","verification":"agree"}
+  },
+  {
+   "citation":{"value":"Sirrine Environmental Consultants, 1991a, VLF-EM Surface geophysical survey of the General Electric Gas Turbine Manufacturing Facility, Greenville, South Carolina: Consultant's report to General Electric Company, 15 p.","source_id":"ngmdb:49013","page":57,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Sirrine Environmental Consultants, 199la, VLF-EM Sur-","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Text layer reads '199la'; read as 1991a"}
+  },
+  {
+   "citation":{"value":"Rust Environment & Infrastructure, 1995b, Wastewater treatment plant area interim remedial action evaluation report, General Electric Company Gas Turbine Facility, Greenville, South Carolina: Consultants report to the General Electric Company, 11 p.","source_id":"ngmdb:49013","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"1995b, Wastewater treatment plant area interim reme-","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Vroblesky, D.A., Rhodes, L.C., Robertson, J.F., and Harrigan, J.A., 1996, Locating VOC contamination in a fractured-rock aquifer at the ground-water/surface-water interface using passive vapor collectors: Ground Water, v. 34, no. 2, p. 223-230.","source_id":"ngmdb:49013","page":58,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Vroblesky, D.A., Rhodes, L.C., Robertson, J.F., and Harri-","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Vroblesky, D.A., Bradley, P.M., Lane, J.W. Jr., and Robertson, J.F., 1997, Transport and transformations of chlorinated-solvent contamination in a saprolite and fractured rock aquifer near a former wastewater-treatment plant, Greenville, South Carolina: U.S. Geological Survey Water-Resources Investigations Report 97-4003, 76 p.","source_id":"ngmdb:49013","page":58,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Vroblesky, D.A., Bradley, P.M., Lane, J.W. Jr., and Robert-","quote_match":"exact","text_method":"pdf_text","verification":"agree"}
+  }
+ ],
  "surfaces":[],
  "contours":[],
  "sections":[
