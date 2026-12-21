@@ -4,7 +4,7 @@ import json
 
 import pytest
 
-from extract import images, ingest, schema
+from extract import compact, images, ingest, schema
 from model.units import Lexicon
 
 SID = "ngmdb:8"
@@ -351,3 +351,61 @@ def test_renormalize_backfills_derived_coordinates_for_stored_image_locations(en
     new, changes = renormalize.renormalize_doc(doc, Lexicon([]), catalog_rec=RECORD)
     assert (LOC, "derived_coordinates") in {(c["path"], c["key"]) for c in changes}
     assert new["observations"][0]["location"]["derived_coordinates"] == want
+
+
+# --- compact water-test tables whose column headers were read from a page image -------------------
+
+TABLE_TEXT = "Well   Chloride   Sodium\nW-1    8.1        3.2"
+
+
+def _image_header_table(env):
+    """A compact table whose column headers are image values; its rows are in the page's text layer."""
+    p = env.cache / "text" / "ngmdb_8.json"
+    doc = json.loads(p.read_text())
+    doc["pages"][0] |= {"text": PAGE1 + "\n" + TABLE_TEXT, "raw": PAGE1 + "\n" + TABLE_TEXT}
+    p.write_text(json.dumps(doc))
+    t = env.tile["tile"]
+    res = result()
+    res["water_test_tables"] = [{
+        "compact": True, "kind": "well",
+        "columns": [{"field": "observation", "header": v("Well", 1, "Well", image=img(t, [1, 1, 9, 9]))},
+                    {"field": "value", "parameter": v("Chloride", 1, "Chloride", image=img(t, [10, 1, 19, 9]))},
+                    {"field": "value", "parameter": v("Sodium", 1, "Sodium", image=img(t, [20, 1, 29, 9]))}],
+        "rows": [{"page": 1, "quote": "W-1    8.1        3.2", "cells": ["W-1", "8.1", "3.2"]}]}]
+    return res
+
+
+HEADERS = [f"water_test_tables[0].columns[{j}].{k}" for j, k in ((0, "header"), (1, "parameter"), (2, "parameter"))]
+
+
+def test_compact_table_with_image_headers_is_held_back_until_verified(env):
+    res = _image_header_table(env)
+    assert schema.validate(res) == []
+    assert set(HEADERS) <= set(ingest.verify_sample(res))       # the verify plan re-views every header tile
+    summary = env.run(res)                                      # first ingest: no crash, table held back
+    assert summary["image_not_verified"] == 3 and summary["compact_rows"] == 0
+    assert "water_test_tables" not in env.out()
+    probs = {(i["path"], i["problem"]) for i in env.review()}
+    assert ("water_test_tables[0]", "table_header_unverified") in probs
+    assert all((h, "image_not_verified") in probs for h in HEADERS)
+
+    agree = [{"path": h, "verdict": "agree"} for h in HEADERS]
+    summary = env.run(res, verify=agree)                        # the verify ingest stores it
+    assert summary["image"] == 3 and summary["compact_rows"] == 1
+    [t] = env.out()["water_test_tables"]
+    assert t["columns"][1]["parameter"]["extraction_method"] == "llm-image"
+    assert [x["parameter"]["value"] for x in compact.expand_doc(env.out())] == ["Chloride", "Sodium"]
+    assert not any(i["problem"] in ("table_header_unverified", "image_not_verified") for i in env.review())
+
+    env.run(res, verify=agree)                                  # re-ingest: idempotent
+    out = env.out()
+    assert len(out["water_test_tables"]) == 1 and len(compact.expand_doc(out)) == 2
+
+
+def test_compact_table_missing_one_header_is_held_back_with_that_column_named(env):
+    res = _image_header_table(env)
+    agree = [{"path": h, "verdict": "agree"} for h in HEADERS[:2]]  # Sodium not verified
+    env.run(res, verify=agree)
+    assert "water_test_tables" not in env.out()
+    item = next(i for i in env.review() if i["problem"] == "table_header_unverified")
+    assert item["columns"] == [2]
