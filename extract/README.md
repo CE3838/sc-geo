@@ -375,6 +375,10 @@ one `water_tests` entry per cell (`extract/schema.json`,
   `quote_match`, `text_method`, `confidence`, `cells`) and `rows` as arrays
   in that order. A re-ingest replaces a table whose rows are on pages it
   covers, or the same table (same caption and first row).
+- A table with a value column whose `parameter` header is not stored yet
+  (an image header before the verify pass, or a quote not found) is held
+  back whole and queued as `table_header_unverified`, naming the columns;
+  the `--verify` ingest stores it once those headers are verified.
 - `extract.compact.expand(table, i)` turns each non-empty value cell back
   into an ordinary stored water test: every field a StoredValue citing the
   row's page and quote, `inferred: false`, locator
