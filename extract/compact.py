@@ -60,6 +60,15 @@ def store_tables(tables: list[dict], values: dict[str, dict], check_row, contain
                         sv = sv | ({"normalized": norm} if norm else {})
                     col[k] = sv
             cols.append(col)
+        # A value column means nothing without its parameter. When that header was not stored (an image value
+        # before the verify pass agrees, or a quote not found), hold the whole table back: the verify ingest
+        # stores it once every parameter header is.
+        missing = [j for j, c in enumerate(cols) if c["field"] == "value" and "parameter" not in c]
+        if missing:
+            queue(base, {"value": None, "page": None, "quote": None}, "table_header_unverified", columns=missing,
+                  detail="a value column's parameter header was not stored (see its own review item); "
+                         "the table is stored once every parameter header is")
+            continue
         rows = []
         for r, row in enumerate(t["rows"]):
             path = f"{base}.rows[{r}]"
