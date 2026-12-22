@@ -132,13 +132,14 @@ def test_site_tests_export_includes_compact_tables(extracted):
     assert len(well["water_tests"]) == 3
 
 
-def test_cli_writes_three_files(extracted, tmp_path):
+def test_cli_writes_four_files(extracted, tmp_path):
     cat = tmp_path / "catalog.json"
     cat.write_text(json.dumps(list(CATALOG.values())))
     dest = tmp_path / "sites"
     assert wells.main(["--extracted", str(extracted), "--catalog", str(cat), "--out-dir", str(dest),
                        "--conflicts", str(tmp_path / "conflicts.json")]) == 0
-    assert {p.name for p in dest.iterdir()} == {"wells.geojson", "water-tests.json", "rock-tests.json"}
+    assert {p.name for p in dest.iterdir()} == {"wells.geojson", "water-tests.json", "rock-tests.json",
+                                                "well-logs.json"}
     assert json.loads((dest / "wells.geojson").read_text())["counts"]["kept"]["well"] == 1
 
 
@@ -146,3 +147,133 @@ def test_real_extracted_data_builds():
     out = wells.build()
     assert all(f["properties"]["r"] is None or f["properties"]["r"] <= wells.MAX_LOCATION_RADIUS_M
                for f in out["wells"]["features"])
+
+
+# --- logs for the section tool: intervals, unit tops, water levels (well-logs.json) ---------------------------
+
+def logs_doc():
+    d = doc()
+    b7 = d["observations"][1]
+    b7["depth_reference"] = sv("land surface", 3, "depths below land surface")
+    b7["elevation"] = sv("20 ft", 3, "altitude 20 ft", units="ft", normalized={"min_ft": 20.0, "max_ft": 20.0})
+    b7["datum"] = sv("NAVD 88", 3, "NAVD 88", normalized="NAVD88")
+    b7["intervals"] = [
+        {"top": sv("0 ft", 3, "0-12 sand", normalized={"min_ft": 0.0, "max_ft": 0.0}),
+         "bottom": sv("12 ft", 3, "0-12 sand", normalized={"min_ft": 12.0, "max_ft": 12.0}),
+         "unit": sv("Wando Formation", 3, "Wando Formation", inferred=True),
+         "description": sv("sand, fine", 3, "0-12 sand")},
+        {"top": sv("40 ft", 3, "screen 40-50", normalized={"min_ft": 40.0, "max_ft": 40.0}),
+         "bottom": sv("50 ft", 3, "screen 40-50", normalized={"min_ft": 50.0, "max_ft": 50.0}),
+         "description": sv("well screen", 3, "screen 40-50")},
+        {"description": sv("clay, gray", 3, "gray clay")},      # no depths: not drawable, left out
+    ]
+    b7["water_level"] = sv("12.5 ft below land surface", 3, "water level 12.5 ft",
+                           normalized={"min_ft": 12.5, "max_ft": 12.5})
+    b7["water_level_date"] = sv("May 3, 1990", 3, "May 3, 1990", normalized="1990-05-03")
+    well = d["observations"][0]
+    well["water_level"] = sv("35.2 ft above sea level", 1, "35.2", normalized={"min_ft": 35.2, "max_ft": 35.2})
+    d["observations"].append({"kind": "well", "label": sv("DOR-120", 2, "DOR-120 declined"),
+                              "water_level": sv("declined 5 ft", 2, "declined 5 ft",
+                                                normalized={"min_ft": 5.0, "max_ft": 5.0})})
+    d["surfaces"] = [
+        {"surface": sv("top of the Cooper Group", 3, "top of Cooper at 30 ft"),
+         "unit": sv("Cooper Group", 3, "Cooper Group"),
+         "boundary": sv("top", 3, "top of Cooper at 30 ft", inferred=True),
+         "depth": sv(30, 3, "top of Cooper at 30 ft", units="ft", normalized={"min_ft": 30.0, "max_ft": 30.0}),
+         "datum": sv("BLS", 3, "below land surface", normalized="land surface"),
+         "observation": sv("B 7", 3, "boring B-7")},
+        {"surface": sv("base of the Wando", 3, "Wando base -2 ft"),
+         "unit": sv("Wando Formation", 3, "Wando"),
+         "boundary": sv("base", 3, "Wando base"),
+         "elevation": sv("-2", 3, "Wando base -2 ft", units="ft", normalized={"min_ft": -2.0, "max_ft": -2.0},
+                         navd88={"value": {"min_ft": -2.0, "max_ft": -2.0}, "source_id": SID, "page": 3,
+                                 "extraction_method": "datum_conversion", "confidence": 0.64, "inferred": True,
+                                 "locator": None, "conversion": "none (already NAVD88)"}),
+         "datum": sv("NAVD 88", 3, "NAVD 88", normalized="NAVD88"),
+         "observation": sv("B-7", 3, "boring B-7")},
+        {"surface": sv("top of the Cooper Group", 3, "regional top"),
+         "unit": sv("Cooper Group", 3, "Cooper Group"),
+         "elevation": sv("-40", 3, "regional -40", units="ft", normalized={"min_ft": -40.0, "max_ft": -40.0})},
+    ]
+    return d
+
+
+@pytest.fixture
+def logs(tmp_path):
+    d = tmp_path / "extracted"
+    d.mkdir()
+    (d / "ngmdb_78.json").write_text(json.dumps(logs_doc()))
+    return wells.build(d, CATALOG)["logs"]
+
+
+def test_logs_are_keyed_by_placed_site_and_documented(logs):
+    assert logs["format"] == "sc-geo well logs" and "without warranty" in logs["notes"]
+    assert set(logs["sites"]) == {f"{SID}#B7", f"{SID}#DOR120"}
+    for site in logs["sites"].values():
+        assert set(site) <= {"l", "s", "iv", "tp", "wl"}
+        for k in ("iv", "tp", "wl"):
+            for item in site.get(k, []):
+                assert set(item) <= set(logs["keys"][k + "_fields"])
+    assert SID in logs["sources"]
+
+
+def test_intervals_keep_depths_reference_and_citation(logs):
+    iv = logs["sites"][f"{SID}#B7"]["iv"]
+    assert len(iv) == 2                                   # the interval without depths is left out
+    sand, screen = iv
+    assert sand == {"t": 0.0, "b": 12.0, "ref": "land surface", "u": "Wando Formation", "ds": "sand, fine",
+                    "p": 3, "q": "0-12 sand", "c": 0.8, "i": 1}
+    assert screen["ds"] == "well screen" and screen["t"] == 40.0 and screen["i"] == 0 and "u" not in screen
+
+
+def test_interval_without_a_depth_reference_is_read_as_depths_and_flagged(tmp_path):
+    d = logs_doc()
+    del d["observations"][1]["depth_reference"]
+    (tmp_path / "ngmdb_78.json").write_text(json.dumps(d))
+    iv = wells.build(tmp_path, CATALOG)["logs"]["sites"][f"{SID}#B7"]["iv"]
+    assert iv[0]["ref"] == "land surface" and iv[0]["ri"] == 1 and "not printed" in iv[0]["rb"]
+
+
+def test_unit_tops_of_the_site_only_with_their_navd88(logs):
+    tp = logs["sites"][f"{SID}#B7"]["tp"]
+    assert len(tp) == 2                                   # the regional surface names no site
+    top, base = tp
+    assert top["u"] == "Cooper Group" and top["bd"] == "top" and top["dp"] == 30.0 and top["ref"] == "land surface"
+    assert top["i"] == 1 and "el" not in top and top["p"] == 3 and top["q"] == "top of Cooper at 30 ft"
+    assert base["el"] == -2.0 and base["d"] == "NAVD88" and base["bd"] == "base"
+    assert base["n88"] == {"ft": -2.0, "c": 0.64, "i": 1, "cv": "none (already NAVD88)"}
+
+
+def test_water_levels_with_their_reference_inferred(logs):
+    b7 = logs["sites"][f"{SID}#B7"]["wl"]
+    assert b7 == [{"v": "12.5 ft below land surface", "ft": 12.5, "ref": "land surface",
+                   "rb": "printed with the value", "dt": "May 3, 1990", "p": 3, "q": "water level 12.5 ft",
+                   "c": 0.8, "i": 0, "ri": 1}]
+    dor = {w["v"]: w for w in logs["sites"][f"{SID}#DOR120"]["wl"]}
+    asl = dor["35.2 ft above sea level"]
+    assert asl["ref"] == "elevation" and asl["ft"] == 35.2 and asl["d"] == "NGVD29" and asl["ri"] == 1
+    # NGVD 29 like the land surface: the same NAVD 88 shift (42.0 -> 42.9), a derived, inferred value
+    assert asl["n88"]["ft"] == pytest.approx(36.1) and asl["n88"]["i"] == 1
+    assert "land-surface" in asl["n88"]["cv"]
+    change = dor["declined 5 ft"]
+    assert change["ref"] is None and "change" in change["rb"]   # a change in level, never drawn
+
+
+def test_signed_water_level_below_land_surface():
+    assert wells._water_level_ref("–1.2", None, None, "land surface")[:2] == ("land surface", -1.2)
+    assert wells._water_level_ref("3.0 ft", None, None, None)[0] is None
+    assert wells._water_level_ref("2.09 ft relative to NAVD 88", None, None, None)[0] == "elevation"
+    assert wells._water_level_ref("1.56", "feet rel. navd 88", None, None)[0] == "elevation"
+
+
+def test_unit_top_in_the_land_surface_datum_takes_its_navd88_shift(tmp_path):
+    d = logs_doc()
+    d["surfaces"].append({"surface": sv("top of the Santee", 1, "Santee -60"), "unit": sv("Santee Limestone", 1, "Santee"),
+                          "boundary": sv("top", 1, "top"),
+                          "elevation": sv("-60", 1, "Santee -60", units="ft", normalized={"min_ft": -60.0, "max_ft": -60.0}),
+                          "datum": sv("NGVD 29", 1, "NGVD 29", normalized="NGVD29"),
+                          "observation": sv("DOR-120", 1, "DOR-120")})
+    (tmp_path / "ngmdb_78.json").write_text(json.dumps(d))
+    tp = wells.build(tmp_path, CATALOG)["logs"]["sites"][f"{SID}#DOR120"]["tp"]
+    assert tp[0]["el"] == -60.0 and tp[0]["d"] == "NGVD29"
+    assert tp[0]["n88"]["ft"] == pytest.approx(-59.1) and tp[0]["n88"]["i"] == 1 and "land-surface" in tp[0]["n88"]["cv"]

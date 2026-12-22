@@ -92,13 +92,14 @@ def test_build_includes_the_wells_and_test_exports(tmp_path):
     root = _tree(tmp_path / "repo")
     sites = root / "web" / "data" / "sites"
     sites.mkdir(parents=True)
-    for name in ("wells.geojson", "water-tests.json", "rock-tests.json"):
+    for name in ("wells.geojson", "water-tests.json", "rock-tests.json", "well-logs.json"):
         (sites / name).write_text("{}")
     out = tmp_path / "p.zip"
     package.build(root, out, tag="data-20261003-0905", commit="")
     with zipfile.ZipFile(out) as zf:
         names = set(zf.namelist())
-    assert {"data/sites/wells.geojson", "data/sites/water-tests.json", "data/sites/rock-tests.json"} <= names
+    assert {"data/sites/wells.geojson", "data/sites/water-tests.json", "data/sites/rock-tests.json",
+            "data/sites/well-logs.json"} <= names
 
 
 def test_deploy_exports_the_wells_before_packing():

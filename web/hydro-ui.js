@@ -139,6 +139,9 @@ export function setupHydro(map, folder) {
     return waterLoad;
   }
 
+  let ready;
+  const loaded = new Promise((resolve) => { ready = resolve; });
+
   onStyleReady(map, () => {
     map.addSource(WELLS_SOURCE, { type: 'geojson', data: { type: 'FeatureCollection', features: [] },
       cluster: true, clusterRadius: 40, clusterMaxZoom: 12, attribution: 'Wells: cited public reports' });
@@ -153,11 +156,13 @@ export function setupHydro(map, folder) {
         map.getSource(WELLS_SOURCE)?.setData(d);
         const ws = waterSites(d);
         map.getSource(WATER_SOURCE)?.setData(ws);
+        ready(d);
         wellsRow.setNote(` ${(d.features?.length ?? 0).toLocaleString()}`);
         waterRow.setNote(` ${ws.features.length.toLocaleString()}`);
       })
       .catch((err) => {
         console.warn('Known wells not available:', err.message);
+        ready(null);
         wellsRow.disable(' not available');
         waterRow.disable(' not available');
       });
@@ -198,5 +203,6 @@ export function setupHydro(map, folder) {
     return node;
   }
 
-  return { popupItem, siteAt: hitAt };
+  // The known wells once loaded (null if not available), for the section tool: one fetch serves both.
+  return { popupItem, siteAt: hitAt, data: () => loaded };
 }

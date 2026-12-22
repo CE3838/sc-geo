@@ -383,9 +383,9 @@ one `water_tests` entry per cell (`extract/schema.json`,
 
 ## Known wells and tests for the map
 
-`python -m merge.wells` writes three files into `web/data/sites/` (not
+`python -m merge.wells` writes four files into `web/data/sites/` (not
 committed; deploy builds them, and `merge.package` ships them as
-`data/sites/`) for the viewer's Hydro folder:
+`data/sites/`) for the viewer's Hydro folder and section tool:
 
 - `wells.geojson`: a point per well, boring, core, auger hole, test pit,
   CPT or spring of `data/extracted` (public catalog records only), and per
@@ -406,10 +406,22 @@ committed; deploy builds them, and `merge.package` ships them as
   and value as printed, inferred normalized names, number/range/qualifier,
   units as printed, date, depths in feet, sample id, table, and the value's
   page, quote, confidence, inferred flag and locator).
+- `well-logs.json`: for the section tool (`web/section-wells.js`), per site
+  id the logged or screened intervals (`iv`: top and bottom in feet, what
+  they are measured from, unit and description as printed; a log that does
+  not say is read as depths below land surface and flagged `ri`), the unit
+  tops and bases of the same document that name the site (`tp`: elevation
+  and datum or depth, with a NAVD 88 value: the stored conversion, or the
+  shift of the site's land-surface conversion when in the same datum,
+  inferred) and water levels (`wl`: value as printed, signed feet, and a
+  reference inferred from the printed text or the record's depth reference,
+  flagged `ri`; a change in level or an unknown reference has none and is
+  not drawn). Every item keeps its page, quote, confidence and inferred
+  flag; the field keys are listed in the file's `keys`.
 - **Only placed sites.** A site is placed only by an inferred
   `derived_coordinates` of its own printed location or of an observation
   with the same label in that document; never from a place name. A site
-  with none is left out of all three files. A site whose inferred location
+  with none is left out of all four files. A site whose inferred location
   may be more than `MAX_LOCATION_RADIUS_M` = 1609 m (1 mile) from the place
   is left out too (rule set by the user, 2026-10-30). `r` comes from
   `model.coords.location_radius`: half the last printed place of each
