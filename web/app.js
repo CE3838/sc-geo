@@ -181,9 +181,12 @@ const parcels = setupParcels(map, sidebar);
 const hydro = sidebar.addFolder(HYDRO_FOLDER);
 const wells = setupHydro(map, hydro, { phone });
 const water = setupWater(map, hydro, { phone });
-// Section lines (drawn, named and saved in this browser; no requests), with the
-// known wells near the line and any sites add-ons supply (window.scGeo.sectionSites).
-const section = setupSection(map, panels, { wellsData: () => wells.data(), sites: () => window.scGeo?.sectionSites ?? [] });
+// Section lines (drawn, named and saved in this browser; no requests), with the surface
+// geology strips, the known wells near the line and any sites add-ons supply
+// (window.scGeo.sectionSites).
+const section = setupSection(map, panels, {
+  geology: () => geology, wellsData: () => wells.data(), sites: () => window.scGeo?.sectionSites ?? [],
+});
 
 // Catalog records with footprints (merge/references.py), loaded on first use.
 let references = null;
