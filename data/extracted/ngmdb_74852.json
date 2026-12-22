@@ -8,13 +8,13 @@
  "kind":"map",
  "schema_version":1,
  "extracted_at":"2026-12-22T12:01:24+00:00",
- "updated_at":"2026-12-22T12:02:46+00:00",
+ "updated_at":"2026-12-22T12:05:02+00:00",
  "reader":"Claude, scheduled Claude Code session 2026-12-22",
- "packets":["packet-01"],
- "blocks_done":["1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42","43","44","45","46","47","48","49","50","51","52","53","54","55","56","57","58","59","60","61","62","63","64"],
+ "packets":["packet-01","packet-02"],
+ "blocks_done":["1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42","43","44","45","46","47","48","49","50","51","52","53","54","55","56","57","58","59","60","61","62","63","64","65","66"],
  "blocks_total":66,
- "complete":false,
- "notes":"South Carolina content only: SC appendix wells (pp. 57-58), SC interpretations, figure 7 depth table, SC-relevant references (general and Georgia/North Carolina references skipped). Appendix metric values in parentheses not recorded separately. Rock types marked * are driller's identifications. Wells 19 and 20 (Dorchester) have printed latitudes north of that county; well 22 prints longitude above latitude. Plates on pages 63-64 are aeromagnetic contour maps (not geologic) and were not recorded. SUBSURFACE: figure 9 basalt sheet model (top 775 m, 255 m thick) is a model, not recorded as a surface; well 12 '(1593 feet)' under red fanglomerate likely a thickness, kept in the rock name; figure 1 basement structure contour labels not legible.",
+ "complete":true,
+ "notes":"South Carolina content only: SC appendix wells (pp. 57-58), SC interpretations, figure 7 depth table, SC-relevant references (general and Georgia/North Carolina references skipped). Appendix metric values in parentheses not recorded separately. Rock types marked * are driller's identifications. Wells 19 and 20 (Dorchester) have printed latitudes north of that county; well 22 prints longitude above latitude. Plates on pages 63-64 are aeromagnetic contour maps (not geologic) and were not recorded. SUBSURFACE: figure 9 basalt sheet model (top 775 m, 255 m thick) is a model, not recorded as a surface; well 12 '(1593 feet)' under red fanglomerate likely a thickness, kept in the rock name; figure 1 basement structure contour labels not legible.\nMap 3 (page 65, interpretive basement map of the South Carolina Coastal Plain) read from page image tiles; its OCR text is garbled. Recorded the labelled interpreted basement areas in South Carolina. Not recorded: well symbols and their rock labels (same wells as the appendix table, already stored from packet 1), the Dunbarton basin and Florence Triassic(?) basin labels (stored as structures from the text in packet 1), unlabelled linear magnetic features and dike anomalies, Piedmont belt names, Georgia and North Carolina areas, and legend-only symbols. Map 3 plots appendix wells 19 and 20 near the 33 deg N grid tick, which supports that their printed table latitudes (35-01-00, 34-53-12) are misprints. Map 4 (page 66) covers the North Carolina Coastal Plain only and was not recorded. SUBSURFACE: none on these pages.",
  "files":[
   {
    "url":"https://pubs.usgs.gov/of/1978/0261/report.pdf",
@@ -52,7 +52,7 @@
    "first_page":66
   }
  ],
- "summary":{"stored":381,"quote_match":{"image":4,"exact":377},"verification":{"agree":275,"unclear":24},"inferred":130},
+ "summary":{"stored":388,"quote_match":{"image":11,"exact":377},"verification":{"unclear":24,"agree":282},"inferred":131},
  "ingests":[
   {
    "at":"2026-12-22T12:01:24+00:00",
@@ -89,6 +89,42 @@
    "image":4,
    "image_not_verified":0,
    "review_items":25
+  },
+  {
+   "at":"2026-12-22T12:04:51+00:00",
+   "packets":["packet-02"],
+   "reader":"Claude, scheduled Claude Code session 2026-12-22",
+   "values":7,
+   "stored":0,
+   "exact":0,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":0,
+   "disagree":0,
+   "unclear":0,
+   "image":0,
+   "image_not_verified":7,
+   "review_items":7
+  },
+  {
+   "at":"2026-12-22T12:05:02+00:00",
+   "packets":["packet-02"],
+   "reader":"Claude, scheduled Claude Code session 2026-12-22",
+   "values":7,
+   "stored":7,
+   "exact":0,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":7,
+   "disagree":0,
+   "unclear":0,
+   "image":7,
+   "image_not_verified":0,
+   "review_items":0
   }
  ],
  "history":[
@@ -1067,6 +1103,27 @@
    "name":{"value":"diabase dikes","source_id":"ngmdb:74852","page":18,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"those produced by diabase dikes of Triassic-Jurassic(?) age","quote_match":"exact","text_method":"pdf_text","verification":null},
    "lithology":{"value":"diabase","source_id":"ngmdb:74852","page":18,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"those produced by diabase dikes","quote_match":"exact","text_method":"pdf_text","verification":null},
    "age":{"value":"Triassic-Jurassic(?)","source_id":"ngmdb:74852","page":18,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"diabase dikes of Triassic-Jurassic(?) age","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":145.0,"older_ma":251.902,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}}
+  },
+  {
+   "name":{"value":"Piedmont basement","source_id":"ngmdb:74852","page":65,"extraction_method":"llm-image","confidence":0.44,"inferred":false,"locator":"https://pubs.usgs.gov/of/1978/0261/plate-3.pdf#page=1&viewrect=1257.6,504,254.4,144","quote":"PIEDMONT BASEMENT","quote_match":"image","text_method":"image","verification":"agree","image":{"tile":"p65-150dpi-3x3-r1c2","box":[790,1050,1320,1350],"dpi":150,"page_px_box":[2620,1050,3150,1350],"pt_box":[1257.6,504.0,1512.0,648.0],"pdf_sha256":"3c288dd6016f15933add7a3291777e2953401e9115c205229b310daab03fe4a8"},"note":"map-face label of an interpreted basement area, Map 3"}
+  },
+  {
+   "name":{"value":"Triassic (?) basement","source_id":"ngmdb:74852","page":65,"extraction_method":"llm-image","confidence":0.44,"inferred":false,"locator":"https://pubs.usgs.gov/of/1978/0261/plate-3.pdf#page=1&viewrect=1855.68,823.68,201.6,139.2","quote":"TRIASSIC (?) BASEMENT","quote_match":"image","text_method":"image","verification":"agree","image":{"tile":"p65-150dpi-3x3-r2c3","box":[205,320,625,610],"dpi":150,"page_px_box":[3866,1716,4286,2006],"pt_box":[1855.68,823.68,2057.28,962.88],"pdf_sha256":"3c288dd6016f15933add7a3291777e2953401e9115c205229b310daab03fe4a8"},"note":"map-face label of an interpreted basement area, Map 3"}
+  },
+  {
+   "name":{"value":"Mafic intrusives beneath Triassic rocks","source_id":"ngmdb:74852","page":65,"extraction_method":"llm-image","confidence":0.44,"inferred":false,"locator":"https://pubs.usgs.gov/of/1978/0261/plate-3.pdf#page=1&viewrect=1468.8,833.28,168,67.2","quote":"MAFIC INTRUSIVES BENEATH TRIASSIC ROCKS","quote_match":"image","text_method":"image","verification":"agree","image":{"tile":"p65-150dpi-3x3-r2c2","box":[1230,340,1580,480],"dpi":150,"page_px_box":[3060,1736,3410,1876],"pt_box":[1468.8,833.28,1636.8,900.48],"pdf_sha256":"3c288dd6016f15933add7a3291777e2953401e9115c205229b310daab03fe4a8"},"note":"map-face label of an interpreted area, Map 3; a second area with the same label is in tile r2c3"}
+  },
+  {
+   "name":{"value":"Mafic intrusives beneath Triassic basalt + sediments","source_id":"ngmdb:74852","page":65,"extraction_method":"llm-image","confidence":0.44,"inferred":false,"locator":"https://pubs.usgs.gov/of/1978/0261/plate-3.pdf#page=1&viewrect=1315.2,1236.48,297.6,96","quote":"MAFIC INTRUSIUES BENEATH TRIASSIC BASALT + SEDIMENTS","quote_match":"image","text_method":"image","verification":"agree","image":{"tile":"p65-150dpi-3x3-r2c2","box":[910,1180,1530,1380],"dpi":150,"page_px_box":[2740,2576,3360,2776],"pt_box":[1315.2,1236.48,1612.8,1332.48],"pdf_sha256":"3c288dd6016f15933add7a3291777e2953401e9115c205229b310daab03fe4a8"},"note":"map-face label of the interpreted area around appendix wells 19 and 20, Map 3; hand lettering reads INTRUSIUES"}
+  },
+  {
+   "name":{"value":"Mafic intrusives beneath Triassic sediments","source_id":"ngmdb:74852","page":65,"extraction_method":"llm-image","confidence":0.352,"inferred":true,"locator":"https://pubs.usgs.gov/of/1978/0261/plate-3.pdf#page=1&viewrect=986.4,715.68,249.6,62.4","quote":"MAFIC BENEATH INTRUSIVES TRIASSIC SEDIMENTS","quote_match":"image","text_method":"image","verification":"agree","image":{"tile":"p65-150dpi-3x3-r2c2","box":[225,95,745,225],"dpi":150,"page_px_box":[2055,1491,2575,1621],"pt_box":[986.4,715.68,1236.0,778.08],"pdf_sha256":"3c288dd6016f15933add7a3291777e2953401e9115c205229b310daab03fe4a8"},"note":"label words are staggered on both sides of the Savannah River; word order read from the layout; area south of the Dunbarton basin"}
+  },
+  {
+   "name":{"value":"Mafic intrusive","source_id":"ngmdb:74852","page":65,"extraction_method":"llm-image","confidence":0.44,"inferred":false,"locator":"https://pubs.usgs.gov/of/1978/0261/plate-3.pdf#page=1&viewrect=1798.08,1087.68,69.6,62.4","quote":"MAFIC INTRUSIVE","quote_match":"image","text_method":"image","verification":"agree","image":{"tile":"p65-150dpi-3x3-r2c3","box":[85,870,230,1000],"dpi":150,"page_px_box":[3746,2266,3891,2396],"pt_box":[1798.08,1087.68,1867.68,1150.08],"pdf_sha256":"3c288dd6016f15933add7a3291777e2953401e9115c205229b310daab03fe4a8"},"note":"map-face label of a small interpreted area, Map 3"}
+  },
+  {
+   "name":{"value":"Granitic pluton (?)","source_id":"ngmdb:74852","page":65,"extraction_method":"llm-image","confidence":0.44,"inferred":false,"locator":"https://pubs.usgs.gov/of/1978/0261/plate-3.pdf#page=1&viewrect=1329.6,624,81.6,76.8","quote":"GRANITIC PLUTON (?)","quote_match":"image","text_method":"image","verification":"agree","image":{"tile":"p65-150dpi-3x3-r1c2","box":[940,1300,1110,1460],"dpi":150,"page_px_box":[2770,1300,2940,1460],"pt_box":[1329.6,624.0,1411.2,700.8],"pdf_sha256":"3c288dd6016f15933add7a3291777e2953401e9115c205229b310daab03fe4a8"},"text_match":true,"note":"map-face label of an interpreted area, Map 3","normalized":{"canonical":"granitic","in_geolex":false,"inferred":true}}
   }
  ],
  "observations":[
