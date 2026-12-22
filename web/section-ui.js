@@ -13,6 +13,7 @@ import {
 } from './section.js';
 import { DATUM, createElevationCache, fetchProfile, profileChart, samplePoints } from './profile.js';
 import { EPQS_SOURCE } from './elevation.js';
+import { setupSectionWells } from './section-wells-ui.js';
 
 const SRC = 'section-line';
 const HIT_PX = 8;
@@ -24,8 +25,10 @@ function storageOrNull() {
   try { return globalThis.localStorage ?? null; } catch { return null; }
 }
 
-// `root` is the sidebar element (#panels). Returns { isEditing, ... }.
-export function setupSection(map, root) {
+// `root` is the sidebar element (#panels). `wellsData`: () => Promise of the
+// known wells (hydro-ui.js); `sites`: () => add-on site providers
+// (window.scGeo.sectionSites). Returns { isEditing, ... }.
+export function setupSection(map, root, { wellsData, sites } = {}) {
   const store = createStore(storageOrNull());
   let line = null;      // the line on the map (saved or not)
   let editing = false;
@@ -56,8 +59,10 @@ export function setupSection(map, root) {
   const stopBtn = el('button', { type: 'button', class: 'btn', hidden: true, onclick: () => stopProfile() }, 'Stop');
   const profileStatus = el('p', { class: 'card-muted section-profile-status', role: 'status' });
   const profileChartBox = el('div', { class: 'section-profile' });
+  // Wells and borings near the line, from files served with the viewer (no requests elsewhere).
+  const wells = setupSectionWells({ wellsData, providers: sites });
   const profileBox = el('div', {},
-    el('div', { class: 'section-actions' }, profileBtn, stopBtn), profileStatus, profileChartBox);
+    el('div', { class: 'section-actions' }, profileBtn, stopBtn), profileStatus, profileChartBox, wells.node);
   const current = el('div', { class: 'section-current' },
     el('label', {}, 'Name ', nameInput),
     el('div', { class: 'section-actions' }, saveBtn, exportBtn, clearBtn),
@@ -91,8 +96,11 @@ export function setupSection(map, root) {
     // A profile belongs to the coordinates it was made for: drop it when the line changes.
     const key = line ? JSON.stringify(line.coords) : null;
     if (profileRun && profileRun.key !== key) stopProfile();
-    if (profileKey && profileKey !== key) { profileKey = null; profileChartBox.replaceChildren(); profileStatus.textContent = ''; }
+    if (profileKey && profileKey !== key) {
+      profileKey = null; profileChartBox.replaceChildren(); profileStatus.textContent = ''; wells.setGround(null);
+    }
     profileBtn.disabled = editing || !canFinish(line) || Boolean(profileRun);
+    wells.update(!editing && canFinish(line) ? { coords: line.coords, length: lengthFeet(line.coords) } : null);
   }
 
   function stopProfile() {
@@ -117,6 +125,7 @@ export function setupSection(map, root) {
         profileStatus.textContent = `${result.points.length} points${gaps ? `, ${gaps} without an elevation (gaps)` : ''}`
           + `${result.failed ? `; ${result.failed} failed and will be asked again next time` : ''}.`;
         profileChartBox.replaceChildren(chartNode(result));
+        wells.setGround(result.points);
       })
       .catch((err) => {
         if (profileKey !== key) return;

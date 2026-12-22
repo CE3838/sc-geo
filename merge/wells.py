@@ -8,11 +8,16 @@ Reads data/extracted (public catalog records only) and writes three files into w
   locator), total depth, land-surface elevation (and its NAVD 88 conversion when stored), how many water and
   rock tests it has, and how far the point may be from the place (`r`, metres);
 * water-tests.json and rock-tests.json: the tests of those sites, keyed by site id, columns once and one
-  array per test, each with its page and quote.
+  array per test, each with its page and quote;
+* well-logs.json: for the section tool, the logged or screened intervals, unit tops and bases (surfaces of
+  the same document that name the site) and water levels of those sites, keyed by site id, each with its
+  page and quote. A water level's reference (depth below land surface, or an elevation) is inferred from its
+  printed text or the record's depth reference and flagged; a change in level, or one whose reference is not
+  known, is kept with no reference and is not drawn.
 
 A site is placed only by an inferred `derived_coordinates` stored for its own printed location or for the
 observation with the same label in that document (merge.site_tests.site_key). Nothing is placed from a place
-name. A site with no such coordinate is left out of all three files, and so is one whose coordinate may be
+name. A site with no such coordinate is left out of all four files, and so is one whose coordinate may be
 more than MAX_LOCATION_RADIUS_M from the place, judged from the printed precision (model.coords.location_radius).
 
 A site with no such coordinate (or only one placed less precisely) may borrow one printed for the same well
@@ -32,11 +37,13 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
+from extract import patterns
 from merge import site_tests, well_ids
 from merge.site_tests import _test_entry, _v, _value, site_key, tests_of
 from model import coords
@@ -110,6 +117,200 @@ def _elevation(obs: dict | None) -> dict | None:
         val = n.get("value") or {}
         out["n88"] = {"ft": val.get("min_ft"), "c": n.get("confidence"), "i": int(bool(n.get("inferred", True))),
                       "m": n.get("extraction_method"), "cv": n.get("conversion"), "p": n.get("page")}
+    return out
+
+
+LOGS_KEYS = {
+    "l": "label as printed", "s": "source id (see sources)",
+    "iv": "intervals logged or screened, in the order printed (only those with a top or bottom depth)",
+    "iv_fields": {"t": "top, ft", "b": "bottom, ft", "ref": "what t and b are measured from: 'land surface' "
+                  "(depth below it), 'elevation' (signed), or null when not printed",
+                  "tn": "NAVD 88 conversion of an elevation top, ft (inferred)",
+                  "bn": "NAVD 88 conversion of an elevation bottom, ft (inferred)",
+                  "u": "unit as printed", "ds": "description as printed", "p": "page", "q": "verbatim quote",
+                  "c": "confidence (lowest of its parts)", "i": "1 when any part was inferred",
+                  "ri": "1: ref not printed, read as depths below land surface (inferred)", "rb": "why"},
+    "tp": "unit tops and bases at the site: surfaces of the same document that name the site",
+    "tp_fields": {"u": "unit as printed", "sf": "surface as printed", "bd": "boundary: top or base",
+                  "el": "elevation, ft as printed (signed)", "d": "vertical datum of el",
+                  "n88": "NAVD 88 value of el: the stored conversion, or the shift of the site's land-surface "
+                         "conversion when in the same datum (inferred); ft, c confidence, i inferred, cv how",
+                  "dp": "depth, ft", "ref": "what dp is measured from", "m": "method as printed",
+                  "p": "page", "q": "verbatim quote", "c": "confidence", "i": "1 when any part was inferred"},
+    "wl": "water levels",
+    "wl_fields": {"v": "as printed", "ft": "feet (signed)", "ref": "'land surface' (depth below it), "
+                  "'elevation', or null (a change in level, or reference not known: not drawn)",
+                  "rb": "how ref was decided", "d": "vertical datum of an elevation",
+                  "n88": "NAVD 88 value: ft, c, i (always 1), cv how it was found", "dt": "date as printed",
+                  "p": "page", "q": "verbatim quote", "c": "confidence", "i": "1 when the value was inferred",
+                  "ri": "1: the reference is inferred"},
+}
+LOGS_NOTES = ("Public data only, read from published documents, for the cross-section tool. Depths and elevations "
+              "are in feet as stored; nothing is interpolated between sites. Water-level references are inferred "
+              "from the printed text and flagged. Every value keeps its source, page and verbatim quote. Each "
+              "source keeps its own terms; cite it when reusing its data. Provided as is, without warranty of any "
+              "kind.")
+_CHANGE = re.compile(r"(?i)\b(recover|declin|rose\b|rise|risen|fell\b|fall|drop|lowered|chang|fluctuat|drawdown)"
+                     r"|not a level")
+_DEPTH = re.compile(r"(?i)below (?:the )?(?:land|ground)(?: surface)?|\bbls\b|\blsd\b|depth to water")
+_ELEV = re.compile(r"(?i)above (?:mean )?sea[- ]level|\bmsl\b|navd|ngvd|altitude|elevation|relative to|"
+                   r"(?:above|below) (?:the )?datum")
+_MEASURING_POINT = re.compile(r"(?i)top of (?:the )?casing|measuring point|\btoc\b")
+_MINUS = re.compile(r"^\s*[-\u2013\u2212]\s*\d")
+
+
+def _ft(x: dict | None, key: str = "min_ft"):
+    norm = (x or {}).get("normalized")
+    return norm.get(key, norm.get("min_ft")) if isinstance(norm, dict) else None
+
+
+def _parts(*xs) -> dict:
+    xs = [x for x in xs if x]
+    first = xs[0]
+    return {"p": first.get("page"), "q": first.get("quote"),
+            "c": min((x.get("confidence") for x in xs if x.get("confidence") is not None), default=None),
+            "i": int(any(x.get("inferred") for x in xs))}
+
+
+def _signed(x: dict, ref: str | None):
+    """Feet of a top or bottom: an elevation keeps its sign (patterns.elevation_ft)."""
+    if ref == "elevation":
+        e = patterns.elevation_ft(x.get("value"), x.get("units") or "ft")
+        return e.get("min_ft") if e else None
+    return _ft(x)
+
+
+def _intervals(obs: list[dict]) -> list[dict]:
+    out = []
+    for o in obs:
+        ref = _value(o, "depth_reference")
+        for iv in o.get("intervals") or []:
+            top, bottom = _v(iv, "top"), _v(iv, "bottom")
+            if not top and not bottom:
+                continue
+            t, b = (_signed(x, ref) if x else None for x in (top, bottom))
+            if t is None and b is None:
+                continue
+            unit, desc = _v(iv, "unit"), _v(iv, "description")
+            item = {"t": t, "b": b, "ref": ref}
+            if ref is None:      # interval tops and bottoms are depths unless the log says elevations
+                item |= {"ref": "land surface", "ri": 1,
+                         "rb": "not printed; interval tops and bottoms are depths unless the log gives elevations"}
+            for k, x in (("tn", top), ("bn", bottom)):
+                n = (x or {}).get("navd88") if ref == "elevation" else None
+                if n:
+                    item[k] = (n.get("value") or {}).get("min_ft")
+            if unit:
+                item["u"] = unit.get("value")
+            if desc:
+                item["ds"] = desc.get("value")
+            out.append(item | _parts(top, bottom, unit, desc))
+    return out
+
+
+def _tops(doc: dict, key: str | None, el_obs: dict | None = None) -> list[dict]:
+    if not key:
+        return []
+    out = []
+    for s in doc.get("surfaces") or []:
+        if site_key(_value(s, "observation")) != key:
+            continue
+        el, dp = _v(s, "elevation"), _v(s, "depth")
+        if not el and not dp:
+            continue
+        unit, surf, bd, datum, method = (_v(s, k) for k in ("unit", "surface", "boundary", "datum", "method"))
+        item = {}
+        if unit:
+            item["u"] = unit.get("value")
+        if surf:
+            item["sf"] = surf.get("value")
+        if bd:
+            item["bd"] = bd.get("value")
+        dn = (datum.get("normalized") if datum else None) or (patterns.vertical_datum(el.get("value")) if el else None)
+        if el:
+            item["el"] = _ft(el)
+            item["d"] = dn if dn != "land surface" else None
+            n = el.get("navd88")
+            if n:
+                item["n88"] = {"ft": (n.get("value") or {}).get("min_ft"), "c": n.get("confidence"),
+                               "i": int(bool(n.get("inferred", True))), "cv": n.get("conversion")}
+            elif (shifted := _shift_n88(item["el"], item["d"], el_obs, el.get("confidence"))):
+                item["n88"] = shifted
+        if dp:
+            item["dp"] = _ft(dp)
+            item["ref"] = "land surface" if (dn == "land surface" or not el) else dn
+        if method:
+            item["m"] = method.get("value")
+        cites = [x for x in (el, dp, surf, unit, bd) if x]
+        out.append(item | _parts(*cites))
+    return out
+
+
+def _shift_n88(ft: float | None, datum: str | None, el_obs: dict | None, conf) -> dict | None:
+    """NAVD 88 value of an elevation in the same datum as the site's land surface, by that conversion's shift."""
+    el = _v(el_obs or {}, "elevation")
+    n = (el or {}).get("navd88")
+    d = _v(el_obs or {}, "datum")
+    od = (d.get("normalized") if d else None) or (n or {}).get("from_datum")
+    if ft is None or not n or not datum or od != datum or _ft(el) is None \
+            or (n.get("value") or {}).get("min_ft") is None:
+        return None
+    shift = n["value"]["min_ft"] - _ft(el)
+    c = min(x for x in (conf, n.get("confidence"), 1.0) if x is not None)
+    return {"ft": round(ft + shift, 3), "c": c, "i": 1,
+            "cv": f"the same shift as the land-surface elevation's conversion ({shift:+.2f} ft)"}
+
+
+def _water_level_ref(value, units, note, depth_reference) -> tuple[str | None, float | None, str]:
+    """(reference, signed feet, basis) of a water level; reference None when it is a change or not known."""
+    text = " ".join(str(x) for x in (value, units) if x is not None)
+    if _CHANGE.search(f"{text} {note or ''}"):
+        return None, None, "a change in level, not a level"
+    if _MEASURING_POINT.search(text):
+        return None, None, "measured from a measuring point, not land surface"
+    if _DEPTH.search(text):
+        ref, basis = "land surface", "printed with the value"
+    elif _ELEV.search(text) or (_ELEV.search(note or "") and not _DEPTH.search(note or "")):
+        ref, basis = "elevation", "printed with the value" if _ELEV.search(text) else "the value's note"
+    elif depth_reference == "land surface":
+        ref, basis = "land surface", "the record's depth reference"
+    else:
+        return None, None, "reference not printed"
+    if ref == "elevation":
+        e = patterns.elevation_ft(value, units or "ft") or patterns.elevation_ft(text, "ft")
+        ft = e.get("min_ft") if e else None
+    else:
+        ln = patterns.length_ft(str(value), units or "ft")
+        ft = ln.get("min_ft") if ln else None
+        if ft is not None and _MINUS.search(str(value)):
+            ft = -abs(ft)
+    return (ref, ft, basis) if ft is not None else (None, None, "value not read as feet")
+
+
+def _water_levels(obs: list[dict]) -> list[dict]:
+    out = []
+    for o in obs:
+        wl = _v(o, "water_level")
+        if not wl:
+            continue
+        ref, ft, basis = _water_level_ref(wl.get("value"), wl.get("units"), wl.get("note"),
+                                          _value(o, "depth_reference"))
+        item = {"v": wl.get("value"), "ft": ft, "ref": ref, "rb": basis}
+        if ref == "elevation":
+            text = " ".join(str(x) for x in (wl.get("value"), wl.get("units")) if x is not None)
+            printed = patterns.vertical_datum(text)
+            datum = _v(o, "datum")
+            od = datum.get("normalized") if datum else None
+            dn = printed if printed in ("NAVD88", "NGVD29") else (od or printed)
+            item["d"] = dn
+            if dn == "NAVD88":
+                item["n88"] = {"ft": ft, "c": wl.get("confidence"), "i": 1, "cv": "none (already NAVD 88)"}
+            elif (shifted := _shift_n88(ft, dn, o, wl.get("confidence"))):
+                item["n88"] = shifted
+        dt = _v(o, "water_level_date")
+        if dt:
+            item["dt"] = dt.get("value")
+        out.append(item | _parts(wl) | {"ri": 1})
     return out
 
 
@@ -278,7 +479,7 @@ def _catalog(path: Path = CATALOG) -> dict[str, dict]:
 def build(extracted_dir: Path = EXTRACTED, catalog: dict | None = None) -> dict:
     catalog = catalog if catalog is not None else _catalog()
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    features, water, rock, sources, conflicts = [], {}, {}, {}, []
+    features, water, rock, logs, sources, conflicts = [], {}, {}, {}, {}, []
     kept, no_loc, too_far = Counter(), Counter(), Counter()
     n_match = n_conflict = 0
     docs = [d for d in (json.loads(p.read_text()) for p in sorted(Path(extracted_dir).glob("*.json")))
@@ -363,6 +564,10 @@ def build(extracted_dir: Path = EXTRACTED, catalog: dict | None = None) -> dict:
                 water[s["id"]] = {"label": label, "source_id": sid, "rows": w_rows}
             if r_rows:
                 rock[s["id"]] = {"label": label, "source_id": sid, "rows": r_rows}
+            log = {k: v for k, v in (("iv", _intervals(obs)), ("tp", _tops(doc, s["key"], with_el)),
+                                      ("wl", _water_levels(obs))) if v}
+            if log:
+                logs[s["id"]] = {"l": label, "s": sid, **log}
             sources[sid] = _source(rec, doc)
     counts = {"features": len(features), "kept": dict(kept), "no_location": dict(no_loc),
               "radius_over_limit": dict(too_far), "id_match": n_match, "id_conflict": n_conflict}
@@ -378,6 +583,10 @@ def build(extracted_dir: Path = EXTRACTED, catalog: dict | None = None) -> dict:
                   "counts": counts, "sources": sources, "features": features},
         "water": tests_doc("sc-geo water tests", WATER_COLUMNS, water),
         "rock": tests_doc("sc-geo rock tests", ROCK_COLUMNS, rock),
+        "logs": {"format": "sc-geo well logs", **head, "notes": LOGS_NOTES, "keys": LOGS_KEYS,
+                 "counts": {"sites": len(logs), **{k: sum(len(x.get(k, [])) for x in logs.values())
+                                                   for k in ("iv", "tp", "wl")}},
+                 "sources": {k: sources[k] for k in sorted({x["s"] for x in logs.values()})}, "sites": logs},
         "conflicts": {"format": "sc-geo well ID conflicts", "version": 1, "about": CONFLICTS_ABOUT,
                       "max_location_radius_m": MAX_LOCATION_RADIUS_M, "count": len(conflicts),
                       "items": sorted(conflicts, key=lambda c: c["site"])},
@@ -388,7 +597,8 @@ def write(out: dict, out_dir: Path = OUT_DIR, conflicts: Path | None = CONFLICTS
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     paths = []
-    for name, key in (("wells.geojson", "wells"), ("water-tests.json", "water"), ("rock-tests.json", "rock")):
+    for name, key in (("wells.geojson", "wells"), ("water-tests.json", "water"), ("rock-tests.json", "rock"),
+                      ("well-logs.json", "logs")):
         p = out_dir / name
         p.write_text(json.dumps(out[key], separators=(",", ":"), ensure_ascii=False) + "\n")
         paths.append(p)
@@ -414,7 +624,8 @@ def main(argv: list[str] | None = None) -> int:
           f"{sum(c['radius_over_limit'].values())} placed less precisely than {MAX_LOCATION_RADIUS_M} m, "
           f"{c['id_conflict']} with conflicting coordinates for their well ID; {c['id_match']} placed by well ID "
           "match; "
-          f"{out['water']['counts']['tests']} water tests, {out['rock']['counts']['tests']} rock tests "
+          f"{out['water']['counts']['tests']} water tests, {out['rock']['counts']['tests']} rock tests; "
+          f"logs for {out['logs']['counts']['sites']} sites "
           f"-> {args.out_dir}")
     return 0
 

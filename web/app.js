@@ -181,8 +181,9 @@ const parcels = setupParcels(map, sidebar);
 const hydro = sidebar.addFolder(HYDRO_FOLDER);
 const wells = setupHydro(map, hydro, { phone });
 const water = setupWater(map, hydro, { phone });
-// Section lines (drawn, named and saved in this browser; no requests).
-const section = setupSection(map, panels);
+// Section lines (drawn, named and saved in this browser; no requests), with the
+// known wells near the line and any sites add-ons supply (window.scGeo.sectionSites).
+const section = setupSection(map, panels, { wellsData: () => wells.data(), sites: () => window.scGeo?.sectionSites ?? [] });
 
 // Catalog records with footprints (merge/references.py), loaded on first use.
 let references = null;
@@ -197,7 +198,10 @@ function loadReferences() {
 // Handle for debugging, the viewer smoke test (scripts/viewer_smoke.mjs) and
 // add-ons. popupItems: functions (click event) => DOM node or null; the click
 // popup shows the first non-null item instead of the geology summary.
-window.scGeo = { map, geology, popupItems: [] };
+// sectionSites: functions ({ coords, bufferFt }) => sites (or a Promise of
+// them) in the form web/section-wells.js describes; the section tool shows
+// those within the distance next to the public wells.
+window.scGeo = { map, geology, popupItems: [], sectionSites: [] };
 // A known well under the click shows its record (add-ons' items come after it).
 window.scGeo.popupItems.push((e) => wells.popupItem(e));
 

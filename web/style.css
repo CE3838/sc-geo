@@ -327,3 +327,22 @@ body { display: flex; flex-direction: column; overflow: hidden; color: var(--tex
 .pf-dot { fill: #6b4f2a; }
 .pf-label { font-size: 9.5px; fill: var(--muted); }
 .section-profile-status:empty { display: none; }
+
+/* Wells and borings on the section (section-wells-ui.js) */
+.section-wells label { font-size: 12px; }
+.sw-buffer { width: 6.5em; }
+.sw-chart svg { display: block; max-width: 100%; height: auto; margin-top: 4px; }
+.sw-ground { fill: none; stroke: #6b4f2a; stroke-width: 1.2; opacity: .55; }
+.sw-col { fill: #fff; stroke: #3e2723; stroke-width: 1; }
+.sw-iv { fill: #d7ccc8; stroke: #5d4037; stroke-width: .6; }
+.sw-screen { fill: #4fc3f7; stroke: #01579b; stroke-width: .6; }
+.sw-top { stroke: #c62828; stroke-width: 1.6; }
+.sw-water { fill: #0288d1; stroke: #01579b; stroke-width: .6; }
+.sw-unplaced { stroke: #9e9e9e; stroke-width: 2; }
+.sw-inferred { stroke-dasharray: 2 1.5; }
+.sw-col:focus, .sw-iv:focus, .sw-screen:focus, .sw-top:focus, .sw-water:focus { outline: none; stroke-width: 2; }
+.sw-list { list-style: none; padding: 0; margin: 6px 0; font-size: 12px; }
+.sw-site { margin-bottom: 6px; }
+.sw-items { margin: 2px 0 0 12px; padding: 0; list-style: disc; }
+.sw-info:empty, .sw-status:empty { display: none; }
+.sw-site summary { cursor: pointer; }
