@@ -1,6 +1,6 @@
 {
  "about": "Extracted values that need a human look (see review/README.md).",
- "count": 946,
+ "count": 971,
  "items": [
   {
    "source_id": "ngmdb:27394",
@@ -11788,6 +11788,351 @@
     "note": "ff or ft; cannot settle from the 144 ppi scan"
    },
    "detail": "values read from an image are stored only after a verify pass re-views the tile and agrees"
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "observations[5].label",
+   "problem": "verify_unclear",
+   "value": "6",
+   "page": 57,
+   "quote": "« Aiken US Government 33-17-07",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "text layer prints '«'; page image shows 6; OCR correction"
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "observations[10].label",
+   "problem": "verify_unclear",
+   "value": "11",
+   "page": 57,
+   "quote": "U Berawell OS Covernmenti 33-16-36",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "text layer prints 'U'; page image shows 11; OCR correction"
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "observations[18].location",
+   "problem": "verify_unclear",
+   "value": "lat 35-01-00, long 80-10-42",
+   "page": 58,
+   "quote": "35-01-00 2470 -2379 Diabase fi red Unpublished well log Mabeleanor IK?) 80-10-42",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "35-01-00 is printed (text and image), but that latitude is well north of Dorchester County named in the same row; printed value may be a typo"
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "observations[19].location",
+   "problem": "verify_unclear",
+   "value": "lat 34-53-12, long 80-21-42",
+   "page": 58,
+   "quote": "34-53-12 2599 -2440 Amygdaloidal Gohn fi others Engineers 80-21-42",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "34-53-12 is printed (text and image), but that latitude is north of Dorchester County named in the same row; printed value may be a typo"
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "observations[22].label",
+   "problem": "verify_unclear",
+   "value": "23",
+   "page": 58,
+   "quote": "2» Suatter % Layne-Atlantic 33-56-50",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "text layer prints '2»'; page image shows 23; OCR correction"
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "observations[22].date",
+   "problem": "verify_unclear",
+   "value": "1952",
+   "page": 58,
+   "quote": "19S2 (approx.)",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "text layer prints '19S2'; read as 1952; OCR correction"
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "references[1].citation",
+   "problem": "verify_unclear",
+   "value": "Bonini, W. E., and Woollard, G. P., 1960, Subsurface geology of North Carolina-South Carolina Coastal Plain from seismic data: Amer. Assoc. Petroleum Geol. Bull., v. 44, no. 3, p. 298-315",
+   "page": 41,
+   "quote": "Bonini, W. E., and Jtfoollard, G. P., 1960, Subsurface geology of North",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "OCR 'Jtfoollard' corrected to 'Woollard'"
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "references[11].citation",
+   "problem": "verify_unclear",
+   "value": "Marine, I. W., and Siple, G. E., 1974, Buried Triassic basin in the central Savannah River area, South Carolina and Georgia: Geol. Soc. Amer. Bull., v. 85, no. 2, p. 311-320",
+   "page": 43,
+   "quote": "Marine, I. W., and Siple, G, E., 1974, Buried Triassic basin in the",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "OCR 'Siple, G, E.' corrected"
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "references[19].citation",
+   "problem": "verify_unclear",
+   "value": "U.S. Geological Survey, 1975, Aeromagnetic map of Charleston and vicinity, South Carolina: U.S. Geol. Survey open-file map 75-590, scale 1:250,000",
+   "page": 47,
+   "quote": "1975, Aeromagnetic map o.f Charleston and vicinity, South",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "OCR 'o.f' corrected to 'of'"
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "references[26].citation",
+   "problem": "verify_unclear",
+   "value": "Siple, G. E., 1958, Stratigraphic data from selected oil tests and water wells in the South Carolina Coastal Plain: South Carolina Div. Geol., Min. Indus. Lab. Monthly Bull., v. 2, no. 9, p. 62-68",
+   "page": 61,
+   "quote": "Siple, G. E., 1958, Stratigraphic data from selected oil tests and",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "OCR 'Geol, Min.' corrected"
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "surfaces[2].unit",
+   "problem": "verify_unclear",
+   "value": "Chlorite schist (Piedmont)",
+   "page": 57,
+   "quote": "-585 Chloiite schist",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "text layer 'Chloiite schist'; image reads Chlorite schist; OCR correction"
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "surfaces[3].unit",
+   "problem": "verify_unclear",
+   "value": "Quartz-feldspar gneiss (Piedmont)",
+   "page": 57,
+   "quote": "-615 Quartz- f e Idspar",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "text layer 'Quartz- f e Idspar'; image reads Quartz-feldspar gneiss; OCR correction"
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "surfaces[4].unit",
+   "problem": "verify_unclear",
+   "value": "Quartz-hornblende-chlorite schist & quartz-feldspar-chlorite-epidote gneiss (Piedmont)",
+   "page": 57,
+   "quote": "chlorite schist £",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "'&' is OCR '£'; OCR correction"
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "surfaces[5].observation",
+   "problem": "verify_unclear",
+   "value": "6",
+   "page": 57,
+   "quote": "« Aiken US Government 33-17-07",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "well number 6 read from OCR '«'"
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "surfaces[6].unit",
+   "problem": "verify_unclear",
+   "value": "Quartz-sericite & quartz-chlorite-biotite schists (Piedmont)",
+   "page": 57,
+   "quote": "-673 Quartz-sericite ft",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "'&' is OCR 'ft'; OCR correction"
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "surfaces[7].unit",
+   "problem": "verify_unclear",
+   "value": "Quartz-chlorite-epidote schist (Piedmont)",
+   "page": 57,
+   "quote": "-643 Quart z-chlor i te-",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "text layer 'Quart z-chlor i te-'; OCR correction"
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "surfaces[9].unit",
+   "problem": "verify_unclear",
+   "value": "Quartz-chlorite-hornblende schist (Piedmont)",
+   "page": 57,
+   "quote": "(-208) nornblenda schist",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "text layer 'nornblenda'; OCR correction"
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "surfaces[10].observation",
+   "problem": "verify_unclear",
+   "value": "11",
+   "page": 57,
+   "quote": "U Berawell OS Covernmenti 33-16-36",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "well number 11 read from OCR 'U'"
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "surfaces[12].unit",
+   "problem": "verify_unclear",
+   "value": "Augen gneiss (Piedmont)",
+   "page": 58,
+   "quote": "-2333 Augcn gnoiss",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "text layer 'Augcn gnoiss'; OCR correction"
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "surfaces[13].unit",
+   "problem": "verify_unclear",
+   "value": "Red mudstone, sandstone, conglomerate (Triassic)",
+   "page": 58,
+   "quote": "-919 Red mudstone,",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "'(Triassic)' is OCR '{TrlasBicT'; OCR correction"
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "surfaces[14].unit",
+   "problem": "verify_unclear",
+   "value": "Red mudstone & sandstone (Triassic)",
+   "page": 58,
+   "quote": "-820(?) Red mudstone fi",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "'&' is OCR 'fi'; OCR correction"
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "surfaces[15].unit",
+   "problem": "verify_unclear",
+   "value": "Red siltstone & sandstone (Triassic)",
+   "page": 58,
+   "quote": "-1044 Red siltstone fi",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "'&' is OCR 'fi'; OCR correction"
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "surfaces[19].unit",
+   "problem": "verify_unclear",
+   "value": "Diabase & red shale (Triassic)",
+   "page": 58,
+   "quote": "-2379 Diabase fi red",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "'&' is OCR 'fi'; OCR correction"
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "surfaces[23].elevation",
+   "problem": "image_unclear",
+   "value": "-620 to -628",
+   "page": 58,
+   "quote": "-620",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "image": {
+    "tile": "p58-400dpi-crop515_200_576_400-r1c1",
+    "box": [
+     0,
+     870,
+     50,
+     965
+    ],
+    "dpi": 400,
+    "page_px_box": [
+     2861,
+     1981,
+     2911,
+     2076
+    ],
+    "pt_box": [
+     514.98,
+     356.58,
+     523.98,
+     373.68
+    ],
+    "pdf_sha256": "dc2db454483f81f40fc6788dce9fae9abc40815b5a02c8b1aed7c3b6c03ec316",
+    "unclear": true
+   }
+  },
+  {
+   "source_id": "ngmdb:74852",
+   "path": "surfaces[23].observation",
+   "problem": "verify_unclear",
+   "value": "23",
+   "page": 58,
+   "quote": "2» Suatter % Layne-Atlantic 33-56-50",
+   "added_at": "2026-12-22T12:02:46+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "well number 23 read from OCR '2»'"
+   }
   }
  ]
 }
