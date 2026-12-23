@@ -1,5 +1,7 @@
 """extract/elevations.py: a derived NAVD88 value next to every elevation with a usable datum."""
 
+import copy
+
 import pytest
 
 from extract import elevations
@@ -144,3 +146,68 @@ def test_idempotent_and_stale_values_removed(grid):
     assert repr(sec) == first
     elevations.attach_navd88(sec, 1985, None, CFG)
     assert "navd88" not in sec["surfaces"][0]["elevation"]
+
+
+# --- a surface or head tied to a well by its `observation` label --------------------------------------------
+
+def linked():
+    return {
+        "observations": [
+            {"kind": "well", "label": s("W-7"), "location": loc(32.8, -79.9)},
+            {"kind": "well", "label": s("W-9"), "location": loc(32.7, -80.0)},
+            {"kind": "well", "label": s("w 9"), "location": loc(32.6, -80.1)},   # same label as W-9
+            {"kind": "well", "label": s("W-11")},                                # no location
+        ],
+        "surfaces": [
+            {"elevation": s(-120, units="ft"), "datum": s("sea level", normalized="MSL"), "observation": s("w7")},
+            {"elevation": s(-80, units="ft"), "datum": s("NGVD 29", normalized="NGVD29"), "observation": s("W-8")},
+            {"elevation": s(-90, units="ft"), "datum": s("NGVD 29", normalized="NGVD29"), "observation": s("W-9")},
+            {"elevation": s(-95, units="ft"), "datum": s("NGVD 29", normalized="NGVD29"), "observation": s("W-11")},
+            {"elevation": s(-60, units="ft"), "datum": s("NGVD 29", normalized="NGVD29"), "observation": s("W-7"),
+             "location": loc(32.5, -80.5)},                                       # its own location wins
+        ],
+        "groundwater": [
+            {"head": s("12 ft below sea level"), "observation": s("W-7")},
+        ],
+    }
+
+
+def test_linked_observation_gives_the_location_flagged_inferred(grid):
+    sec = linked()
+    stats = elevations.attach_navd88(sec, 1978, grid, CFG)
+    n = sec["surfaces"][0]["elevation"]["navd88"]
+    assert n["from_datum"] == "NGVD29" and n["value"]["min_ft"] == pytest.approx(-120 + SHIFT_M / FT)
+    assert n["inferred"] is True and n["approximate"] is True  # sea level read as NGVD29
+    assert n["location_from"] == "observation W-7 (linked by label)"
+    assert n["location_inferred"] is True
+    assert any("W-7" in a and "inferred" in a for a in n["assumptions"])
+    h = sec["groundwater"][0]["head"]["navd88"]
+    assert h["value"]["min_ft"] == pytest.approx(-12 + SHIFT_M / FT) and h["location_from"].startswith("observation W-7")
+    assert stats["location_from_observation"] == 2
+    assert "location" not in sec["surfaces"][0]  # nothing is written into the reading itself
+
+
+def test_own_location_wins_over_the_linked_observation(grid):
+    sec = linked()
+    elevations.attach_navd88(sec, 1978, grid, CFG)
+    n = sec["surfaces"][4]["elevation"]["navd88"]
+    assert n["location_from"] == "location" and "location_inferred" not in n
+
+
+def test_unmatched_ambiguous_or_unlocated_link_gives_no_location(grid):
+    sec = linked()
+    stats = elevations.attach_navd88(sec, 1978, grid, CFG)
+    for i in (1, 2, 3):  # no such label; two observations share the label; the observation has no location
+        assert "navd88" not in sec["surfaces"][i]["elevation"]
+    assert stats["skipped"]["NGVD29 value without a location; the shift varies by place"] == 3
+    assert stats["skipped_links"] == {"no observation with this label": 1,
+                                      "label shared by 2 observations; not guessed": 1,
+                                      "linked observation has no location": 1}
+
+
+def test_linked_location_is_idempotent(grid):
+    sec = linked()
+    elevations.attach_navd88(sec, 1978, grid, CFG)
+    once = copy.deepcopy(sec)
+    elevations.attach_navd88(sec, 1978, grid, CFG)
+    assert sec == once

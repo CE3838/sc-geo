@@ -7,7 +7,11 @@ groundwater `head` (unless given relative to land surface), and a section's
 record's `datum` value (a section's for its units), else from the elevation's
 own text ("42 ft above NAVD 88"), else it is not stated. The location for the
 NGVD29 grid is the record's `location` (or `coordinates`) as converted by
-model/coords.py; for a section, the midpoint of its two ends.
+model/coords.py; for a section, the midpoint of its two ends. A surface or groundwater head with no location
+of its own that names a well or boring by its `observation` label takes the location of the one observation of
+the same result with that label (compared without case, spaces or dashes, as merge.site_tests.site_key does);
+its conversion says so (`location_from` "observation <label> (linked by label)", `location_inferred`, and an
+assumption). A label that matches no observation, or more than one, gives no location: nothing is guessed.
 
 Each conversion is its own StoredValue under `navd88` (extraction_method
 "datum_conversion", inferred=True, the elevation's page, confidence times the
@@ -20,6 +24,7 @@ from __future__ import annotations
 from collections import Counter
 
 from extract import patterns
+from merge.site_tests import site_key
 from model import vdatum
 from model.provenance import ExtractionMethod, StoredValue
 
@@ -33,6 +38,34 @@ def _coords(node) -> tuple[float, float] | None:
         if d:
             return d["value"]["lat"], d["value"]["lon"]
     return None
+
+
+def _linked(sections: dict, stats: dict):
+    """A function rec -> (location, label) from the observation that rec's `observation` label names, or None."""
+    by_label: dict[str, list[dict]] = {}
+    for o in sections.get("observations", []):
+        key = site_key((o.get("label") or {}).get("value"))
+        if key:
+            by_label.setdefault(key, []).append(o)
+
+    def find(rec):
+        label = (rec.get("observation") or {}).get("value") if isinstance(rec.get("observation"), dict) else None
+        key = site_key(label)
+        if not key:
+            return None
+        matches = by_label.get(key, [])
+        why = None
+        if not matches:
+            why = "no observation with this label"
+        elif len(matches) > 1:
+            why = f"label shared by {len(matches)} observations; not guessed"
+        elif _coords(matches[0]) is None:
+            why = "linked observation has no location"
+        if why:
+            stats["skipped_links"][why] += 1
+            return None
+        return _coords(matches[0]), matches[0]["label"]["value"]
+    return find
 
 
 def _datum(record: dict, entry: dict, parent_datum: dict | None = None) -> tuple[str | None, str, int | None]:
@@ -59,9 +92,10 @@ def _clear(node) -> None:
 def attach_navd88(sections: dict, year: int | None, grid, cfg: dict, inferred_factor: float = 0.8) -> dict:
     """Add (or refresh) `navd88` on every elevation in the stored sections; returns counts."""
     _clear(sections)
-    stats = {"converted": 0, "skipped": Counter()}
+    stats = {"converted": 0, "skipped": Counter(), "location_from_observation": 0, "skipped_links": Counter()}
+    link = _linked(sections, stats)
 
-    def convert(entry, record, location, location_from, parent_datum=None):
+    def convert(entry, record, location, location_from, parent_datum=None, linked_label=None):
         if not isinstance(entry, dict) or "value" not in entry:
             return
         if isinstance(entry.get("normalized"), dict) and entry["normalized"].get("relative_to"):
@@ -77,6 +111,10 @@ def attach_navd88(sections: dict, year: int | None, grid, cfg: dict, inferred_fa
         if res is None:
             stats["skipped"][why] += 1
             return
+        used_location = bool(location) and res["from_datum"] == "NGVD29" and grid is not None
+        if used_location and linked_label is not None:
+            res["assumptions"].append(f"location of observation {linked_label} (linked by label) used; inferred")
+            stats["location_from_observation"] += 1
         base = (entry.get("agreement") or {}).get("confidence_before", entry["confidence"])  # not a boosted value
         conf = base * inferred_factor * (cfg.get("approximate_factor", 0.9) if res["approximate"] else 1)
         sv = StoredValue(value={"min_ft": res["min_ft"], "max_ft": res["max_ft"]}, source_id=entry["source_id"],
@@ -85,9 +123,21 @@ def attach_navd88(sections: dict, year: int | None, grid, cfg: dict, inferred_fa
         entry[KEY] = sv.to_dict() | {k: res[k] for k in ("from_datum", "shift_ft", "conversion", "approximate",
                                                           "assumptions")} | {
             "datum_from": datum_from, "datum_page": datum_page,
-            "location_from": location_from if location and res["from_datum"] == "NGVD29" and grid is not None
-            else None}
+            "location_from": location_from if used_location else None}
+        if used_location and linked_label is not None:
+            entry[KEY]["location_inferred"] = True
         stats["converted"] += 1
+
+    def convert_linked(entry, rec):
+        here = _coords(rec)
+        if here or not isinstance(entry, dict) or "value" not in entry:
+            convert(entry, rec, here, "location")
+            return
+        found = link(rec)
+        if found is None:
+            convert(entry, rec, None, "location")
+        else:
+            convert(entry, rec, found[0], f"observation {found[1]} (linked by label)", linked_label=found[1])
 
     for rec in sections.get("observations", []):
         here = _coords(rec)
@@ -98,9 +148,9 @@ def attach_navd88(sections: dict, year: int | None, grid, cfg: dict, inferred_fa
                 for key in ("top", "bottom"):
                     convert(iv.get(key), rec, here, "location")
     for rec in sections.get("surfaces", []):
-        convert(rec.get("elevation"), rec, _coords(rec), "location")
+        convert_linked(rec.get("elevation"), rec)
     for rec in sections.get("groundwater", []):
-        convert(rec.get("head"), rec, _coords(rec), "location")
+        convert_linked(rec.get("head"), rec)
     for rec in sections.get("sections", []):
         ends = [_coords(rec.get(k)) for k in ("start", "end")]
         mid = None
@@ -110,4 +160,5 @@ def attach_navd88(sections: dict, year: int | None, grid, cfg: dict, inferred_fa
             for key in ("top_elevation", "base_elevation"):
                 convert(u.get(key), {}, mid, "section ends (midpoint)", rec.get("datum"))
     stats["skipped"] = dict(stats["skipped"])
+    stats["skipped_links"] = dict(stats["skipped_links"])
     return stats

@@ -161,3 +161,21 @@ def test_feet_and_inches_are_recomputed_as_one_length():
     assert strip(new) == strip(doc)
     again, more = renormalize.renormalize_doc(new, Lexicon([]))
     assert more == [] and again == new
+
+
+def test_linked_well_location_gives_navd88_and_stays_idempotent(tmp_path):
+    from model import vdatum
+    from tests import geotiff_writer
+    g = tmp_path / "grid.tif"
+    geotiff_writer.write(g, [[-0.3] * 5 for _ in range(5)], -81.0, 34.0, 0.5, 0.5)
+    grid = vdatum.read_geotiff(g)
+    doc = copy.deepcopy(DOC)
+    doc["observations"][0]["label"] = stored("A-1")
+    doc["surfaces"] = [{"elevation": stored(-300, units="ft"), "datum": stored("sea level"),
+                        "observation": stored("A-1")}]
+    once, changes = renormalize.renormalize_doc(doc, Lexicon([]), grid=grid)
+    n = once["surfaces"][0]["elevation"]["navd88"]
+    assert n["from_datum"] == "NGVD29" and n["location_from"] == "observation A-1 (linked by label)"
+    assert ("surfaces[0].elevation", "navd88") in {(c["path"], c["key"]) for c in changes}
+    twice, again = renormalize.renormalize_doc(once, Lexicon([]), grid=grid)
+    assert again == [] and twice == once

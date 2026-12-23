@@ -305,6 +305,24 @@ def test_ingest_attaches_navd88_from_the_grid(env, tmp_path):
     assert out["summary"]["stored"] == summary["stored"]  # derived values are not counted as readings
 
 
+def test_ingest_gives_a_surface_the_location_of_its_linked_well(env, tmp_path):
+    import copy
+    from model import vdatum
+    from tests import geotiff_writer
+    g = tmp_path / "grid.tif"
+    geotiff_writer.write(g, [[-0.3] * 5 for _ in range(5)], -81.0, 34.0, 0.5, 0.5)
+    res = copy.deepcopy(RESULT)
+    res["observations"].append({"kind": "well", "label": v("CHN-14", 1, "CHN-14", table=True),
+                                "location": v("lat 324512, long 0795841", 1, "CHN-14   324512   0795841",
+                                              table=True)})
+    del res["surfaces"][0]["location"]
+    summary, out, _ = env(res, vgrid=vdatum.read_geotiff(g))
+    n = out["surfaces"][0]["elevation"]["navd88"]
+    assert n["value"]["min_ft"] == pytest.approx(-62 - 0.3 / 0.3048) and n["from_datum"] == "NGVD29"
+    assert n["location_from"] == "observation CHN-14 (linked by label)" and n["location_inferred"] is True
+    assert summary["navd88"]["location_from_observation"] == 1
+
+
 def test_ingest_without_grid_skips_ngvd29(env):
     summary, out, _ = env(vgrid=False)
     assert "navd88" not in out["surfaces"][0]["elevation"]
