@@ -8,13 +8,13 @@
  "kind":"map",
  "schema_version":1,
  "extracted_at":"2026-12-23T23:57:34+00:00",
- "updated_at":"2026-12-24T00:01:18+00:00",
- "reader":"Claude, Claude Code reading session 2026-12-23",
- "packets":["packet-01","packet-02"],
- "blocks_done":["1","2","3","4","5","6","7","8","9","10","11","12","13","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42","43","44","45","46","47","48","49","50"],
+ "updated_at":"2026-12-24T11:56:54+00:00",
+ "reader":"Claude, Claude Code reading session 2026-12-24",
+ "packets":["packet-01","packet-02","packet-03"],
+ "blocks_done":["1","2","3","4","5","6","7","8","9","10","11","12","13","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42","43","44","45","46","47","48","49","50","51","52","53","54","55","56","57","58","59","60","61","62","63","64","65","66","67","68","69","70"],
  "blocks_total":109,
  "complete":false,
- "notes":"South Carolina content only (task scope); FL/GA/AL content left out. Plate 20 (page 2, section D'-D\") OCR is unreadable; SC wells and their labelled tops were read from 150-dpi image tiles of the SC (northeast) end. Unit/aquifer assignment of each labelled number depends on the section layout and is flagged inferred; only numbers whose contact could be followed are recorded (595, 609, 645 at SC-CHN-2 and 51, 161, 195, 344, 357, 395 at SC-CHN-3 left out as ambiguous; 15, 110, 134 at SC-JAS-2 left out). The plate does not say whether the numbers are depths or altitudes; read as depths. Plate 2 correlation chart (page 9) SC column is too garbled in OCR to assign units; not recorded. Plates 3-14 maps (pages 3-8): contour labels not legible in OCR for SC; not recorded. SUBSURFACE: hydrologic column beside SC-CHN-3 (surficial aquifer, middle confining unit, Lower Floridan aquifer) not recorded.\nSouth Carolina content only (task scope); Florida, Georgia and Alabama units and wells left out. Packet is regional prose; no SC wells, tables or SC point elevations on these pages. Plate references (pl. 3-11) are recorded in other packets where the plates are. Two-column text: quotes taken from one column of one line.",
+ "notes":"South Carolina content only (task scope); FL/GA/AL content left out. Plate 20 (page 2, section D'-D\") OCR is unreadable; SC wells and their labelled tops were read from 150-dpi image tiles of the SC (northeast) end. Unit/aquifer assignment of each labelled number depends on the section layout and is flagged inferred; only numbers whose contact could be followed are recorded (595, 609, 645 at SC-CHN-2 and 51, 161, 195, 344, 357, 395 at SC-CHN-3 left out as ambiguous; 15, 110, 134 at SC-JAS-2 left out). The plate does not say whether the numbers are depths or altitudes; read as depths. Plate 2 correlation chart (page 9) SC column is too garbled in OCR to assign units; not recorded. Plates 3-14 maps (pages 3-8): contour labels not legible in OCR for SC; not recorded. SUBSURFACE: hydrologic column beside SC-CHN-3 (surficial aquifer, middle confining unit, Lower Floridan aquifer) not recorded.\nSouth Carolina content only (task scope); Florida, Georgia and Alabama units and wells left out. Packet is regional prose; no SC wells, tables or SC point elevations on these pages. Plate references (pl. 3-11) are recorded in other packets where the plates are. Two-column text: quotes taken from one column of one line.\nSouth Carolina content only (task scope); Florida, Georgia and Alabama units, wells and figures left out. Packet is regional prose (Oligocene to Holocene units, hydrogeology); no SC wells, tables, surfaces or contours on these pages. Figure 9 (p. 65) columns are all Florida and Georgia locations (checked on the page image); not recorded. Figure 10 is a potentiometric map (not geologic). Two-column text: quotes taken from one column of one line.",
  "files":[
   {
    "url":"https://pubs.usgs.gov/pp/1403b/plate-21.pdf",
@@ -101,7 +101,7 @@
    "first_page":112
   }
  ],
- "summary":{"stored":150,"quote_match":{"exact":83,"image":67},"verification":{"agree":82},"inferred":56},
+ "summary":{"stored":218,"quote_match":{"image":67,"exact":151},"verification":{"agree":89},"inferred":69},
  "ingests":[
   {
    "at":"2026-12-23T23:57:34+00:00",
@@ -169,6 +169,42 @@
    "quote_not_found":0,
    "wrong_page":0,
    "agree":6,
+   "disagree":0,
+   "unclear":0,
+   "image":0,
+   "image_not_verified":0,
+   "review_items":0
+  },
+  {
+   "at":"2026-12-24T11:56:39+00:00",
+   "packets":["packet-03"],
+   "reader":"Claude, Claude Code reading session 2026-12-24",
+   "values":68,
+   "stored":68,
+   "exact":68,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":0,
+   "disagree":0,
+   "unclear":0,
+   "image":0,
+   "image_not_verified":0,
+   "review_items":0
+  },
+  {
+   "at":"2026-12-24T11:56:54+00:00",
+   "packets":["packet-03"],
+   "reader":"Claude, Claude Code reading session 2026-12-24",
+   "values":68,
+   "stored":68,
+   "exact":68,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":7,
    "disagree":0,
    "unclear":0,
    "image":0,
@@ -414,6 +450,147 @@
      }
     }
    ]
+  },
+  {
+   "at":"2026-12-24T11:56:54+00:00",
+   "reason":"re-ingest of packet-03",
+   "packets":["packet-03"],
+   "pages":[51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70],
+   "replaced":[
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Cooper Formation","source_id":"ngmdb:4835","page":51,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Georgia and South Carolina into part of the Cooper","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Cooper","in_geolex":true,"inferred":true}},
+      "contacts":{"value":"the Suwannee Limestone grades northward in northeastern Georgia and South Carolina into part of the Cooper Formation by the addition of clay and sand and the loss of limestone","source_id":"ngmdb:4835","page":51,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Georgia and South Carolina into part of the Cooper","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Ashley Member","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Ashley Member by Ward and others (1979), is of","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Ashley","in_geolex":true,"inferred":true}},
+      "rank":{"value":"Member","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"the Ashley Member by Ward and others (1979), is of","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Rank taken from the unit name."},
+      "group":{"value":"Cooper Formation (uppermost part)","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The uppermost part of the Cooper Formation, called","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "age":{"value":"Oligocene","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Oligocene age, in contrast to the late Eocene age of the","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":23.03,"older_ma":33.9,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+      "lithology":{"value":"brown to tan, soft, calcareous, clayey sand that usually contains much phosphate and glauconite","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ber consists of brown to tan, soft, calcareous, clayey","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "thickness":{"value":"highly variable","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ness of the member is highly variable","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "contacts":{"value":"to the south and southeast grades into the Suwannee Limestone by the addition of impure limestone beds and the loss of clastic strata","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"and southeast, the Ashley Member grades into the","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "depositional_environment":{"value":"marginal marine","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"were laid down in a marginal marine environment","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "fossils":{"value":"carries a rich microfauna","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"glauconite and carries a rich microfauna","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Chandler Bridge Formation","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The Chandler Bridge Formation (Sanders and oth-","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Chandler Bridge","in_geolex":true,"inferred":true}},
+      "rank":{"value":"Formation","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"The Chandler Bridge Formation (Sanders and oth-","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Rank taken from the unit name."},
+      "lithology":{"value":"clayey phosphatic sand beds","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ers, 1982) is a thin sequence of clayey phosphatic sand","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"a thin sequence that occurs locally and appears to be preserved only in low areas on the Ashley surface","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"locally and appear to be preserved only in low areas on","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "contacts":{"value":"unconformably overlies the Ashley Member of the Cooper Formation","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"beds that unconformably overlies the Ashley Member","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "age":{"value":"Oligocene, on the basis of its stratigraphic position and the primitive aspect of its cetacean fauna","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"microfauna and is dated Oligocene on the basis of its","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":23.03,"older_ma":33.9,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+      "fossils":{"value":"no microfauna; cetacean fauna that somewhat resembles forms found in the upper Oligocene of Europe","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"cetacean fauna, which somewhat resembles forms","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "depositional_environment":{"value":"marginal marine","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"and the Chandler Bridge Formation that overlies it","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Edisto Formation","source_id":"ngmdb:4835","page":55,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"lower part of the Hawthorn Formation. The Edisto","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Edisto","in_geolex":true,"inferred":true}},
+      "rank":{"value":"Formation","source_id":"ngmdb:4835","page":55,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"lower part of the Hawthorn Formation. The Edisto","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Rank taken from the unit name."},
+      "lithology":{"value":"yellow-brown, sandy, fossiliferous limestone","source_id":"ngmdb:4835","page":55,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Formation of South Carolina, a yellow-brown, sandy,","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"occurs as erosional remnants on the top of the Cooper Formation; not connected to the Tampa Limestone","source_id":"ngmdb:4835","page":55,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"nants on the top of the Cooper Formation, is also of","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "age":{"value":"early Miocene","source_id":"ngmdb:4835","page":55,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"early Miocene age but, like the Catahoula, is not","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":15.98,"older_ma":23.03,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Raysor Formation","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The Raysor Formation of southwestern South","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Raysor","in_geolex":true,"inferred":true}},
+      "rank":{"value":"Formation","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"The Raysor Formation of southwestern South","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Rank taken from the unit name."},
+      "lithology":{"value":"bluish-gray, shelly, calcareous sand","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Carolina is a bluish-gray, shelly, calcareous sand unit","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "age":{"value":"Pliocene","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"of Pliocene age that extends into northeastern Geor-","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":2.58,"older_ma":5.333,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+      "description":{"value":"beds now called Raysor were formerly included in the Duplin Formation of northeastern South Carolina; Blackwelder and Ward (1979) showed that the Raysor is a separate unit","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Duplin Formation of northeastern South Carolina,","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "contacts":{"value":"relation to the Goose Creek Limestone not known (1984); the two units have not been found in contact","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"and the Raysor is not known at present (1984) since the","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "depositional_environment":{"value":"lagoonal to estuarine","source_id":"ngmdb:4835","page":58,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"deposited in lagoonal to estuarine conditions","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Duplin Formation","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Duplin Formation of northeastern South Carolina,","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Duplin","in_geolex":true,"inferred":true}},
+      "rank":{"value":"Formation","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"the Duplin Formation of northeastern South Carolina,","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Rank taken from the unit name."},
+      "description":{"value":"formation of northeastern South Carolina in which beds now called Raysor were formerly included","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Duplin Formation of northeastern South Carolina,","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Goose Creek Limestone","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Raysor is a separate unit. The Goose Creek Limestone","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Goose Creek","in_geolex":true,"inferred":true}},
+      "rank":{"value":"Formation","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Raysor is a separate unit. The Goose Creek Limestone","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Formation-rank name taken from 'Limestone' in the unit name."},
+      "lithology":{"value":"sandy, phosphatic, shelly limestone","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"(Weems and others, 1982) is a sandy, phosphatic,","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "age":{"value":"Pliocene","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"shelly limestone of Pliocene age that is found locally in","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":2.58,"older_ma":5.333,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+      "description":{"value":"found locally in South Carolina","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"shelly limestone of Pliocene age that is found locally in","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "depositional_environment":{"value":"shallow marine (inner shelf)","source_id":"ngmdb:4835","page":58,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"marine (inner shelf) environment","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Waccamaw Formation","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"equivalent to the Waccamaw Formation of northeast-","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Waccamaw","in_geolex":true,"inferred":true}},
+      "rank":{"value":"Formation","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"equivalent to the Waccamaw Formation of northeast-","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Rank taken from the unit name."},
+      "description":{"value":"in southwestern South Carolina and northeastern Georgia, the sandy terrace deposits are locally underlain by sands equivalent to the Waccamaw Formation of northeastern South Carolina","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"In southwestern South Carolina and northeastern","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "lithology":{"value":"red and yellow sands that contain thin beds of shell and stringers of phosphate (Waccamaw equivalents in southwestern South Carolina)","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"lain by red and yellow sands that contain thin beds of","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "age":{"value":"Pleistocene","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"PLEISTOCENE SERIES","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Described under the Pleistocene Series heading.","normalized":{"younger_ma":0.0117,"older_ma":2.58,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+      "depositional_environment":{"value":"marginal marine (Waccamaw Formation equivalents in South Carolina)","source_id":"ngmdb:4835","page":58,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"tocene sea. The Waccamaw Formation equivalents in","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"principal artesian aquifer","source_id":"ngmdb:4835","page":62,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"artesian aquifer\" in Georgia, Alabama, and South","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "role":{"value":"aquifer","source_id":"ngmdb:4835","page":62,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"artesian aquifer\" in Georgia, Alabama, and South","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"Georgia, Alabama, and South Carolina","source_id":"ngmdb:4835","page":62,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"artesian aquifer\" in Georgia, Alabama, and South","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"the Floridan aquifer system is generally referred to in the literature as the \"principal artesian aquifer\" in Georgia, Alabama, and South Carolina","source_id":"ngmdb:4835","page":62,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"as the \"Floridan aquifer\" in Florida and the \"principal","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"Upper Floridan aquifer","source_id":"ngmdb:4835","page":66,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Upper Floridan aquifer has passed by facies change","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "role":{"value":"aquifer","source_id":"ngmdb:4835","page":66,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Upper Floridan aquifer has passed by facies change","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"part of the mapped area in South Carolina","source_id":"ngmdb:4835","page":66,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"In part of the mapped area in South Carolina, the","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"has passed by facies change into low-permeability clastic rocks, and only the Lower Floridan aquifer is present (effectively a pinchout of the Upper Floridan); approximate area of facies change shown on plate 26 by a dashed northwest-trending line","source_id":"ngmdb:4835","page":66,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Upper Floridan aquifer has passed by facies change","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"middle confining unit","source_id":"ngmdb:4835","page":66,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"of a middle confining unit that is underlain by the","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "role":{"value":"confining unit","source_id":"ngmdb:4835","page":66,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"of a middle confining unit that is underlain by the","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"northeast of the line of facies change on plate 26 (South Carolina)","source_id":"ngmdb:4835","page":66,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Contours to the northeast of the line represent the top","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"contours northeast of the line represent the top of a middle confining unit underlain by the Lower Floridan aquifer at an altitude several hundred feet lower","source_id":"ngmdb:4835","page":66,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Lower Floridan aquifer at an altitude several hundred","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"Floridan aquifer system","source_id":"ngmdb:4835","page":68,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"only in South Carolina, where they are highly argilla-","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "role":{"value":"excluded from the aquifer system","source_id":"ngmdb:4835","page":68,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Upper Eocene rocks are excluded from the system","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "unit":{"value":"rocks of late Eocene age","source_id":"ngmdb:4835","page":68,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Upper Eocene rocks are excluded from the system","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"South Carolina","source_id":"ngmdb:4835","page":68,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"only in South Carolina, where they are highly argilla-","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"upper Eocene rocks are excluded from the system in South Carolina, where they are highly argillaceous and grade into part of the Cooper Formation","source_id":"ngmdb:4835","page":68,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ceous and grade into part of the Cooper Formation,","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"Floridan aquifer system","source_id":"ngmdb:4835","page":68,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Santee Limestone) comprises the entire permeable","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "role":{"value":"aquifer","source_id":"ngmdb:4835","page":68,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"the Santee Limestone) comprises the entire permeable","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "unit":{"value":"part of the Santee Limestone (thin limestone within the middle Eocene)","source_id":"ngmdb:4835","page":68,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Santee Limestone) comprises the entire permeable","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"much of South Carolina","source_id":"ngmdb:4835","page":68,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"sediments. In much of South Carolina, a thin unit of","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"a thin unit of limestone within the middle Eocene comprises the entire permeable part of the aquifer system; younger strata are clastics or low-permeability carbonates or both; the top of the middle confining unit is mapped as the top of the aquifer system","source_id":"ngmdb:4835","page":68,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The top of the middle confining unit is mapped here as","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    }
+   ]
   }
  ],
  "units":[
@@ -517,6 +694,68 @@
    "name":{"value":"rocks of Oligocene age","source_id":"ngmdb:4835","page":50,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"OLIGOCENE SERIES","quote_match":"exact","text_method":"pdf_text","verification":null},
    "thickness":{"value":"only locally exceeds 100 ft and is generally 50 ft or less (most of eastern Georgia and all of South Carolina)","source_id":"ngmdb:4835","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"100 ft and is generally 50 ft or less.","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"min_ft":50.0,"max_ft":100.0,"values_ft":[100.0,50.0],"unit":"ft","approximate":false}},
    "lithology":{"value":"clastic strata make up an important part (parts of southwestern South Carolina)","source_id":"ngmdb:4835","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"southwestern South Carolina, where clastic strata","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"Cooper Formation","source_id":"ngmdb:4835","page":51,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Georgia and South Carolina into part of the Cooper","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Cooper","in_geolex":true,"inferred":true}},
+   "contacts":{"value":"the Suwannee Limestone grades northward in northeastern Georgia and South Carolina into part of the Cooper Formation by the addition of clay and sand and the loss of limestone","source_id":"ngmdb:4835","page":51,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Georgia and South Carolina into part of the Cooper","quote_match":"exact","text_method":"pdf_text","verification":"agree"}
+  },
+  {
+   "name":{"value":"Ashley Member","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Ashley Member by Ward and others (1979), is of","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Ashley","in_geolex":true,"inferred":true}},
+   "rank":{"value":"Member","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"the Ashley Member by Ward and others (1979), is of","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Rank taken from the unit name."},
+   "group":{"value":"Cooper Formation (uppermost part)","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The uppermost part of the Cooper Formation, called","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "age":{"value":"Oligocene","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Oligocene age, in contrast to the late Eocene age of the","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":23.03,"older_ma":33.9,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"brown to tan, soft, calcareous, clayey sand that usually contains much phosphate and glauconite","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ber consists of brown to tan, soft, calcareous, clayey","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "thickness":{"value":"highly variable","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ness of the member is highly variable","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "contacts":{"value":"to the south and southeast grades into the Suwannee Limestone by the addition of impure limestone beds and the loss of clastic strata","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"and southeast, the Ashley Member grades into the","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "depositional_environment":{"value":"marginal marine","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"were laid down in a marginal marine environment","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "fossils":{"value":"carries a rich microfauna","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"glauconite and carries a rich microfauna","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"Chandler Bridge Formation","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The Chandler Bridge Formation (Sanders and oth-","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Chandler Bridge","in_geolex":true,"inferred":true}},
+   "rank":{"value":"Formation","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"The Chandler Bridge Formation (Sanders and oth-","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Rank taken from the unit name."},
+   "lithology":{"value":"clayey phosphatic sand beds","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ers, 1982) is a thin sequence of clayey phosphatic sand","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"a thin sequence that occurs locally and appears to be preserved only in low areas on the Ashley surface","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"locally and appear to be preserved only in low areas on","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "contacts":{"value":"unconformably overlies the Ashley Member of the Cooper Formation","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"beds that unconformably overlies the Ashley Member","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "age":{"value":"Oligocene, on the basis of its stratigraphic position and the primitive aspect of its cetacean fauna","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"microfauna and is dated Oligocene on the basis of its","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":23.03,"older_ma":33.9,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "fossils":{"value":"no microfauna; cetacean fauna that somewhat resembles forms found in the upper Oligocene of Europe","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"cetacean fauna, which somewhat resembles forms","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "depositional_environment":{"value":"marginal marine","source_id":"ngmdb:4835","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"and the Chandler Bridge Formation that overlies it","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"Edisto Formation","source_id":"ngmdb:4835","page":55,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"lower part of the Hawthorn Formation. The Edisto","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Edisto","in_geolex":true,"inferred":true}},
+   "rank":{"value":"Formation","source_id":"ngmdb:4835","page":55,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"lower part of the Hawthorn Formation. The Edisto","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Rank taken from the unit name."},
+   "lithology":{"value":"yellow-brown, sandy, fossiliferous limestone","source_id":"ngmdb:4835","page":55,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Formation of South Carolina, a yellow-brown, sandy,","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"occurs as erosional remnants on the top of the Cooper Formation; not connected to the Tampa Limestone","source_id":"ngmdb:4835","page":55,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"nants on the top of the Cooper Formation, is also of","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "age":{"value":"early Miocene","source_id":"ngmdb:4835","page":55,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"early Miocene age but, like the Catahoula, is not","quote_match":"exact","text_method":"pdf_text","verification":"agree","normalized":{"younger_ma":15.98,"older_ma":23.03,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}}
+  },
+  {
+   "name":{"value":"Raysor Formation","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The Raysor Formation of southwestern South","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Raysor","in_geolex":true,"inferred":true}},
+   "rank":{"value":"Formation","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"The Raysor Formation of southwestern South","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Rank taken from the unit name."},
+   "lithology":{"value":"bluish-gray, shelly, calcareous sand","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Carolina is a bluish-gray, shelly, calcareous sand unit","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "age":{"value":"Pliocene","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"of Pliocene age that extends into northeastern Geor-","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":2.58,"older_ma":5.333,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "description":{"value":"beds now called Raysor were formerly included in the Duplin Formation of northeastern South Carolina; Blackwelder and Ward (1979) showed that the Raysor is a separate unit","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"the Duplin Formation of northeastern South Carolina,","quote_match":"exact","text_method":"pdf_text","verification":"agree"},
+   "contacts":{"value":"relation to the Goose Creek Limestone not known (1984); the two units have not been found in contact","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"and the Raysor is not known at present (1984) since the","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "depositional_environment":{"value":"lagoonal to estuarine","source_id":"ngmdb:4835","page":58,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"deposited in lagoonal to estuarine conditions","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"Duplin Formation","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Duplin Formation of northeastern South Carolina,","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Duplin","in_geolex":true,"inferred":true}},
+   "rank":{"value":"Formation","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"the Duplin Formation of northeastern South Carolina,","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Rank taken from the unit name."},
+   "description":{"value":"formation of northeastern South Carolina in which beds now called Raysor were formerly included","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Duplin Formation of northeastern South Carolina,","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"Goose Creek Limestone","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Raysor is a separate unit. The Goose Creek Limestone","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Goose Creek","in_geolex":true,"inferred":true}},
+   "rank":{"value":"Formation","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Raysor is a separate unit. The Goose Creek Limestone","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Formation-rank name taken from 'Limestone' in the unit name."},
+   "lithology":{"value":"sandy, phosphatic, shelly limestone","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"(Weems and others, 1982) is a sandy, phosphatic,","quote_match":"exact","text_method":"pdf_text","verification":"agree"},
+   "age":{"value":"Pliocene","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"shelly limestone of Pliocene age that is found locally in","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":2.58,"older_ma":5.333,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "description":{"value":"found locally in South Carolina","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"shelly limestone of Pliocene age that is found locally in","quote_match":"exact","text_method":"pdf_text","verification":"agree"},
+   "depositional_environment":{"value":"shallow marine (inner shelf)","source_id":"ngmdb:4835","page":58,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"marine (inner shelf) environment","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"Waccamaw Formation","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"equivalent to the Waccamaw Formation of northeast-","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Waccamaw","in_geolex":true,"inferred":true}},
+   "rank":{"value":"Formation","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"equivalent to the Waccamaw Formation of northeast-","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Rank taken from the unit name."},
+   "description":{"value":"in southwestern South Carolina and northeastern Georgia, the sandy terrace deposits are locally underlain by sands equivalent to the Waccamaw Formation of northeastern South Carolina","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"In southwestern South Carolina and northeastern","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "lithology":{"value":"red and yellow sands that contain thin beds of shell and stringers of phosphate (Waccamaw equivalents in southwestern South Carolina)","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"lain by red and yellow sands that contain thin beds of","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "age":{"value":"Pleistocene","source_id":"ngmdb:4835","page":57,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"PLEISTOCENE SERIES","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Described under the Pleistocene Series heading.","normalized":{"younger_ma":0.0117,"older_ma":2.58,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "depositional_environment":{"value":"marginal marine (Waccamaw Formation equivalents in South Carolina)","source_id":"ngmdb:4835","page":58,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"tocene sea. The Waccamaw Formation equivalents in","quote_match":"exact","text_method":"pdf_text","verification":null}
   }
  ],
  "observations":[
@@ -567,6 +806,38 @@
    "role":{"value":"aquifer","source_id":"ngmdb:4835","page":20,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"limestones are included in the Floridan aquifer system","quote_match":"exact","text_method":"pdf_text","verification":null},
    "location":{"value":"parts of southwestern South Carolina","source_id":"ngmdb:4835","page":20,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ly in appreciable quantities, in parts of southwestern","quote_match":"exact","text_method":"pdf_text","verification":null},
    "description":{"value":"Tertiary limestones yield water, locally in appreciable quantities, in parts of southwestern South Carolina","source_id":"ngmdb:4835","page":20,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ly in appreciable quantities, in parts of southwestern","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "aquifer":{"value":"principal artesian aquifer","source_id":"ngmdb:4835","page":62,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"artesian aquifer\" in Georgia, Alabama, and South","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "role":{"value":"aquifer","source_id":"ngmdb:4835","page":62,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"artesian aquifer\" in Georgia, Alabama, and South","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "location":{"value":"Georgia, Alabama, and South Carolina","source_id":"ngmdb:4835","page":62,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"artesian aquifer\" in Georgia, Alabama, and South","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"the Floridan aquifer system is generally referred to in the literature as the \"principal artesian aquifer\" in Georgia, Alabama, and South Carolina","source_id":"ngmdb:4835","page":62,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"as the \"Floridan aquifer\" in Florida and the \"principal","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "aquifer":{"value":"Upper Floridan aquifer","source_id":"ngmdb:4835","page":66,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Upper Floridan aquifer has passed by facies change","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "role":{"value":"aquifer","source_id":"ngmdb:4835","page":66,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Upper Floridan aquifer has passed by facies change","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "location":{"value":"part of the mapped area in South Carolina","source_id":"ngmdb:4835","page":66,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"In part of the mapped area in South Carolina, the","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"has passed by facies change into low-permeability clastic rocks, and only the Lower Floridan aquifer is present (effectively a pinchout of the Upper Floridan); approximate area of facies change shown on plate 26 by a dashed northwest-trending line","source_id":"ngmdb:4835","page":66,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Upper Floridan aquifer has passed by facies change","quote_match":"exact","text_method":"pdf_text","verification":"agree"}
+  },
+  {
+   "aquifer":{"value":"middle confining unit","source_id":"ngmdb:4835","page":66,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"of a middle confining unit that is underlain by the","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "role":{"value":"confining unit","source_id":"ngmdb:4835","page":66,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"of a middle confining unit that is underlain by the","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "location":{"value":"northeast of the line of facies change on plate 26 (South Carolina)","source_id":"ngmdb:4835","page":66,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Contours to the northeast of the line represent the top","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"contours northeast of the line represent the top of a middle confining unit underlain by the Lower Floridan aquifer at an altitude several hundred feet lower","source_id":"ngmdb:4835","page":66,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Lower Floridan aquifer at an altitude several hundred","quote_match":"exact","text_method":"pdf_text","verification":"agree"}
+  },
+  {
+   "aquifer":{"value":"Floridan aquifer system","source_id":"ngmdb:4835","page":68,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"only in South Carolina, where they are highly argilla-","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "role":{"value":"excluded from the aquifer system","source_id":"ngmdb:4835","page":68,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Upper Eocene rocks are excluded from the system","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "unit":{"value":"rocks of late Eocene age","source_id":"ngmdb:4835","page":68,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Upper Eocene rocks are excluded from the system","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "location":{"value":"South Carolina","source_id":"ngmdb:4835","page":68,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"only in South Carolina, where they are highly argilla-","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"upper Eocene rocks are excluded from the system in South Carolina, where they are highly argillaceous and grade into part of the Cooper Formation","source_id":"ngmdb:4835","page":68,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ceous and grade into part of the Cooper Formation,","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "aquifer":{"value":"Floridan aquifer system","source_id":"ngmdb:4835","page":68,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Santee Limestone) comprises the entire permeable","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "role":{"value":"aquifer","source_id":"ngmdb:4835","page":68,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"the Santee Limestone) comprises the entire permeable","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "unit":{"value":"part of the Santee Limestone (thin limestone within the middle Eocene)","source_id":"ngmdb:4835","page":68,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Santee Limestone) comprises the entire permeable","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "location":{"value":"much of South Carolina","source_id":"ngmdb:4835","page":68,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"sediments. In much of South Carolina, a thin unit of","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"a thin unit of limestone within the middle Eocene comprises the entire permeable part of the aquifer system; younger strata are clastics or low-permeability carbonates or both; the top of the middle confining unit is mapped as the top of the aquifer system","source_id":"ngmdb:4835","page":68,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The top of the middle confining unit is mapped here as","quote_match":"exact","text_method":"pdf_text","verification":null}
   }
  ],
  "references":[],
