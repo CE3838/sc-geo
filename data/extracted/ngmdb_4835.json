@@ -8,13 +8,13 @@
  "kind":"map",
  "schema_version":1,
  "extracted_at":"2026-12-23T23:57:34+00:00",
- "updated_at":"2026-12-23T23:58:13+00:00",
+ "updated_at":"2026-12-24T00:01:18+00:00",
  "reader":"Claude, Claude Code reading session 2026-12-23",
- "packets":["packet-01"],
- "blocks_done":["1","2","3","4","5","6","7","8","9","10","11","12","13","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33"],
+ "packets":["packet-01","packet-02"],
+ "blocks_done":["1","2","3","4","5","6","7","8","9","10","11","12","13","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42","43","44","45","46","47","48","49","50"],
  "blocks_total":109,
  "complete":false,
- "notes":"South Carolina content only (task scope); FL/GA/AL content left out. Plate 20 (page 2, section D'-D\") OCR is unreadable; SC wells and their labelled tops were read from 150-dpi image tiles of the SC (northeast) end. Unit/aquifer assignment of each labelled number depends on the section layout and is flagged inferred; only numbers whose contact could be followed are recorded (595, 609, 645 at SC-CHN-2 and 51, 161, 195, 344, 357, 395 at SC-CHN-3 left out as ambiguous; 15, 110, 134 at SC-JAS-2 left out). The plate does not say whether the numbers are depths or altitudes; read as depths. Plate 2 correlation chart (page 9) SC column is too garbled in OCR to assign units; not recorded. Plates 3-14 maps (pages 3-8): contour labels not legible in OCR for SC; not recorded. SUBSURFACE: hydrologic column beside SC-CHN-3 (surficial aquifer, middle confining unit, Lower Floridan aquifer) not recorded.",
+ "notes":"South Carolina content only (task scope); FL/GA/AL content left out. Plate 20 (page 2, section D'-D\") OCR is unreadable; SC wells and their labelled tops were read from 150-dpi image tiles of the SC (northeast) end. Unit/aquifer assignment of each labelled number depends on the section layout and is flagged inferred; only numbers whose contact could be followed are recorded (595, 609, 645 at SC-CHN-2 and 51, 161, 195, 344, 357, 395 at SC-CHN-3 left out as ambiguous; 15, 110, 134 at SC-JAS-2 left out). The plate does not say whether the numbers are depths or altitudes; read as depths. Plate 2 correlation chart (page 9) SC column is too garbled in OCR to assign units; not recorded. Plates 3-14 maps (pages 3-8): contour labels not legible in OCR for SC; not recorded. SUBSURFACE: hydrologic column beside SC-CHN-3 (surficial aquifer, middle confining unit, Lower Floridan aquifer) not recorded.\nSouth Carolina content only (task scope); Florida, Georgia and Alabama units and wells left out. Packet is regional prose; no SC wells, tables or SC point elevations on these pages. Plate references (pl. 3-11) are recorded in other packets where the plates are. Two-column text: quotes taken from one column of one line.",
  "files":[
   {
    "url":"https://pubs.usgs.gov/pp/1403b/plate-21.pdf",
@@ -101,7 +101,7 @@
    "first_page":112
   }
  ],
- "summary":{"stored":91,"quote_match":{"exact":24,"image":67},"verification":{"agree":76},"inferred":52},
+ "summary":{"stored":150,"quote_match":{"exact":83,"image":67},"verification":{"agree":82},"inferred":56},
  "ingests":[
   {
    "at":"2026-12-23T23:57:34+00:00",
@@ -136,6 +136,42 @@
    "disagree":0,
    "unclear":0,
    "image":67,
+   "image_not_verified":0,
+   "review_items":0
+  },
+  {
+   "at":"2026-12-24T00:01:00+00:00",
+   "packets":["packet-02"],
+   "reader":"Claude, Claude Code reading session 2026-12-23",
+   "values":59,
+   "stored":59,
+   "exact":59,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":0,
+   "disagree":0,
+   "unclear":0,
+   "image":0,
+   "image_not_verified":0,
+   "review_items":0
+  },
+  {
+   "at":"2026-12-24T00:01:18+00:00",
+   "packets":["packet-02"],
+   "reader":"Claude, Claude Code reading session 2026-12-23",
+   "values":59,
+   "stored":59,
+   "exact":59,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":6,
+   "disagree":0,
+   "unclear":0,
+   "image":0,
    "image_not_verified":0,
    "review_items":0
   }
@@ -225,6 +261,159 @@
      }
     }
    ]
+  },
+  {
+   "at":"2026-12-24T00:01:18+00:00",
+   "reason":"re-ingest of packet-02",
+   "packets":["packet-02"],
+   "pages":[34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50],
+   "replaced":[
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Peedee Formation","source_id":"ngmdb:4835","page":34,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"upper part of the Peedee Formation in South Carolina","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Peedee","in_geolex":true,"inferred":true}},
+      "age":{"value":"Navarro age (upper part of the formation)","source_id":"ngmdb:4835","page":34,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"upper part of the Peedee Formation in South Carolina","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"rocks of Navarro age","source_id":"ngmdb:4835","page":34,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ROCKS OF NAVARRO AGE","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "lithology":{"value":"light- to dark-gray, glauconitic, locally shelly and calcareous sand, clayey sand, and clay (northeastern Georgia and South Carolina)","source_id":"ngmdb:4835","page":34,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"gray, glauconitic, locally shelly and calcareous sand,","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Black Mingo Formation","source_id":"ngmdb:4835","page":37,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Black Mingo Formation of South Carolina, which","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Black Mingo","in_geolex":true,"inferred":true}},
+      "lithology":{"value":"mostly dark-colored, carbonaceous clay and thin beds of fine- to medium-grained sand","source_id":"ngmdb:4835","page":37,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"consists mostly of dark-colored, carbonaceous clay and","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "contacts":{"value":"Clayton Formation of eastern Georgia grades laterally into the Black Mingo Formation near the Savannah River","source_id":"ngmdb:4835","page":37,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"clay in the Clayton increases and grades laterally into","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "depositional_environment":{"value":"shallow marine for the most part; reflects a slight regression followed by a transgression","source_id":"ngmdb:4835","page":39,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"shallow marine for the most part and reflects a slight","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Ellenton Formation","source_id":"ngmdb:4835","page":38,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"One of these is the Ellenton Formation in South Caroli-","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Ellenton","in_geolex":true,"inferred":true}},
+      "age":{"value":"Paleocene","source_id":"ngmdb:4835","page":38,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"LOCAL PALEOCENE UNITS","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Listed under local Paleocene units.","normalized":{"younger_ma":56.0,"older_ma":66.0,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+      "description":{"value":"a thin unit of clay and marl whose extent is poorly known and which is dated in only a few places","source_id":"ngmdb:4835","page":38,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"na (pi. 2), a thin unit of clay and marl (Siple, 1967)","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "depositional_environment":{"value":"basal shallow marine transgressive deposit, largely reworked sediments from the underlying Cretaceous","source_id":"ngmdb:4835","page":39,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"basal shallow marine transgressive deposit that con-","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Beaufort(?) Formation","source_id":"ngmdb:4835","page":38,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"that were called Beaufort(?) Formation by Gohn and","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Beaufort","in_geolex":true,"inferred":true}},
+      "age":{"value":"basal Paleocene (Charleston, S.C., area)","source_id":"ngmdb:4835","page":38,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"equivalent to basal Paleocene deposits in the Charles-","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":56.0,"older_ma":66.0,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+      "depositional_environment":{"value":"mostly marginal marine beds","source_id":"ngmdb:4835","page":39,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Gohn and others (1977) consists mostly of marginal","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Fishburne Formation","source_id":"ngmdb:4835","page":42,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"burne Formation (Gohn and others, 1983).","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Fishburne","in_geolex":true,"inferred":true}},
+      "age":{"value":"early Eocene","source_id":"ngmdb:4835","page":42,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Northeastward, in South Carolina, lower","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":47.8,"older_ma":56.0,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+      "lithology":{"value":"sandy, fossiliferous, glauconitic limestone","source_id":"ngmdb:4835","page":42,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Eocene strata consist of sandy, fossiliferous, glauconit-","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "depositional_environment":{"value":"shallow marine sandy limestone","source_id":"ngmdb:4835","page":42,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"northeast into shallow marine sandy limestone that","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"rocks of early Eocene age","source_id":"ngmdb:4835","page":40,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ROCKS OF EARLY EOCENE AGE","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "lithology":{"value":"impure limestone (in the subsurface, locally in South Carolina)","source_id":"ngmdb:4835","page":40,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Eocene in the subsurface is an impure limestone.","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Congaree Formation","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"and clay beds that are parts of the Congaree Forma-","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Congaree","in_geolex":true,"inferred":true}},
+      "description":{"value":"calcareous shelly sand and clay beds into which northeastern Georgia Tallahatta strata grade","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"and clay beds that are parts of the Congaree Forma-","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "depositional_environment":{"value":"basal clastic deposits of a single continuous transgression","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"garee represents basal clastic deposits. The Warley","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Warley Hill Marl","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"tion and the Warley Hill Marl of South Carolina.","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Warley Hill","in_geolex":true,"inferred":true}},
+      "depositional_environment":{"value":"very shallow marine waters","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Hill was laid down in very shallow marine waters, and","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Santee Limestone","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"into the Santee Limestone of South Carolina, a slightly","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Santee","in_geolex":true,"inferred":true}},
+      "lithology":{"value":"slightly coarser, soft, cream to yellow, fossiliferous limestone with minor beds of glauconitic sand and clay","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"coarser, soft, cream to yellow, fossiliferous limestone","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "depositional_environment":{"value":"shallow shelf, open marine","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Santee was deposited in a shallow shelf, open","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"McBean Formation","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"occurs locally. This sand, called the McBean Forma-","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"McBean","in_geolex":true,"inferred":true}},
+      "age":{"value":"middle Eocene","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ed, slightly fossiliferous sand of middle Eocene age","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":37.71,"older_ma":47.8,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+      "lithology":{"value":"fine-grained, loose to semiconsolidated, slightly fossiliferous sand","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ed, slightly fossiliferous sand of middle Eocene age","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "contacts":{"value":"grades downward and seaward into calcareous clay that grades into the upper part of the Santee Limestone","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"tion, grades downward and seaward into calcareous","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "depositional_environment":{"value":"regressive sand","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"likewise represents a regressive sand.","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Barnwell Formation","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"into the outcropping Barn well Formation of eastern","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Barnwell","in_geolex":true,"inferred":true}},
+      "age":{"value":"late Eocene","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"BARNWELL FORMATION The lower part of the Ocala","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Described under rocks of late Eocene age.","normalized":{"younger_ma":33.9,"older_ma":37.71,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+      "lithology":{"value":"fine- to coarse-grained, gray, yellow, pink, and red arkosic sand and thin beds of light-gray to green, glauconitic, fossiliferous clay","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Barn well consists of fine- to coarse-grained, gray, yel-","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "depositional_environment":{"value":"estuarine, sound, or lagoonal","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Sand were deposited in estuarine, sound, or lagoonal","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Cooper Formation","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the basal part of the Cooper Formation of South","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Cooper","in_geolex":true,"inferred":true}},
+      "description":{"value":"divided in South Carolina into three members; the lower two are of late Eocene age and the uppermost of Oligocene age","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Cooper is divided into three members (Ward and","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "depositional_environment":{"value":"shallow water, open marine","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"from these units represents shallow water, open ma-","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Harleyville Member","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The basal Harleyville Member of the Cooper is a","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Harleyville","in_geolex":true,"inferred":true}},
+      "rank":{"value":"Member","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The basal Harleyville Member of the Cooper is a","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "group":{"value":"Cooper Formation","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The basal Harleyville Member of the Cooper is a","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "age":{"value":"late Eocene","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"others, 1979), the lower two of which are of late Eocene","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":33.9,"older_ma":37.71,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+      "lithology":{"value":"soft, clayey, micritic limestone with small amounts of glauconite and pyrite","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"soft, clayey, micritic limestone that contains small","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "contacts":{"value":"phosphate-pebble conglomerate commonly at the base","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"conglomerate is commonly found at the base of the","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "depositional_environment":{"value":"basal phosphate conglomerate deposited during transgression of the late Eocene sea","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Harleyville Member of the Cooper was deposited","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"Parkers Ferry Member","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Parkers Ferry Member, a glauconitic clayey lime-","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Parkers Ferry","in_geolex":true,"inferred":true}},
+      "rank":{"value":"Member","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Parkers Ferry Member, a glauconitic clayey lime-","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "group":{"value":"Cooper Formation","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Harleyville Member. The middle unit of the Cooper is","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "age":{"value":"uppermost late Eocene in South Carolina","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Member represents the uppermost part of the late","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":33.9,"older_ma":37.71,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+      "lithology":{"value":"glauconitic clayey limestone, highly fossiliferous","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Parkers Ferry Member, a glauconitic clayey lime-","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"rocks of Oligocene age","source_id":"ngmdb:4835","page":50,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"OLIGOCENE SERIES","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "thickness":{"value":"only locally exceeds 100 ft and is generally 50 ft or less (most of eastern Georgia and all of South Carolina)","source_id":"ngmdb:4835","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"100 ft and is generally 50 ft or less.","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"min_ft":50.0,"max_ft":100.0,"values_ft":[100.0,50.0],"unit":"ft","approximate":false}},
+      "lithology":{"value":"clastic strata make up an important part (parts of southwestern South Carolina)","source_id":"ngmdb:4835","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"southwestern South Carolina, where clastic strata","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"structures",
+     "record":{
+      "kind":"other",
+      "name":{"value":"unnamed high area","source_id":"ngmdb:4835","page":42,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"and of the high area parallel to it in southeastern South","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Positive structural feature (warp)."},
+      "location":{"value":"southeastern South Carolina","source_id":"ngmdb:4835","page":42,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"and of the high area parallel to it in southeastern South","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"high area parallel to the unnamed negative area in east-central Georgia; similar configuration on the middle Eocene top as on older units; poorly defined in the late Eocene","source_id":"ngmdb:4835","page":42,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"and of the high area parallel to it in southeastern South","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    }
+   ]
   }
  ],
  "units":[
@@ -240,6 +429,94 @@
    "name":{"value":"rocks of Taylor age","source_id":"ngmdb:4835","page":32,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ROCKS OF TAYLOR AGE","quote_match":"exact","text_method":"pdf_text","verification":null},
    "lithology":{"value":"fine- to medium-grained glauconitic sand, with carbonaceous material and local shell beds (northeastern Georgia and South Carolina)","source_id":"ngmdb:4835","page":32,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"sand are present in northeastern Georgia and South","quote_match":"exact","text_method":"pdf_text","verification":null},
    "depositional_environment":{"value":"marginal marine and inner shelf (northeastern Georgia and South Carolina)","source_id":"ngmdb:4835","page":32,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"laid down in marginal marine and inner shelf environ-","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"Peedee Formation","source_id":"ngmdb:4835","page":34,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"upper part of the Peedee Formation in South Carolina","quote_match":"exact","text_method":"pdf_text","verification":"agree","normalized":{"canonical":"Peedee","in_geolex":true,"inferred":true}},
+   "age":{"value":"Navarro age (upper part of the formation)","source_id":"ngmdb:4835","page":34,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"upper part of the Peedee Formation in South Carolina","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"rocks of Navarro age","source_id":"ngmdb:4835","page":34,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ROCKS OF NAVARRO AGE","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "lithology":{"value":"light- to dark-gray, glauconitic, locally shelly and calcareous sand, clayey sand, and clay (northeastern Georgia and South Carolina)","source_id":"ngmdb:4835","page":34,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"gray, glauconitic, locally shelly and calcareous sand,","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"Black Mingo Formation","source_id":"ngmdb:4835","page":37,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Black Mingo Formation of South Carolina, which","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Black Mingo","in_geolex":true,"inferred":true}},
+   "lithology":{"value":"mostly dark-colored, carbonaceous clay and thin beds of fine- to medium-grained sand","source_id":"ngmdb:4835","page":37,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"consists mostly of dark-colored, carbonaceous clay and","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "contacts":{"value":"Clayton Formation of eastern Georgia grades laterally into the Black Mingo Formation near the Savannah River","source_id":"ngmdb:4835","page":37,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"clay in the Clayton increases and grades laterally into","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "depositional_environment":{"value":"shallow marine for the most part; reflects a slight regression followed by a transgression","source_id":"ngmdb:4835","page":39,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"shallow marine for the most part and reflects a slight","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"Ellenton Formation","source_id":"ngmdb:4835","page":38,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"One of these is the Ellenton Formation in South Caroli-","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Ellenton","in_geolex":true,"inferred":true}},
+   "age":{"value":"Paleocene","source_id":"ngmdb:4835","page":38,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"LOCAL PALEOCENE UNITS","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Listed under local Paleocene units.","normalized":{"younger_ma":56.0,"older_ma":66.0,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "description":{"value":"a thin unit of clay and marl whose extent is poorly known and which is dated in only a few places","source_id":"ngmdb:4835","page":38,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"na (pi. 2), a thin unit of clay and marl (Siple, 1967)","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "depositional_environment":{"value":"basal shallow marine transgressive deposit, largely reworked sediments from the underlying Cretaceous","source_id":"ngmdb:4835","page":39,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"basal shallow marine transgressive deposit that con-","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"Beaufort(?) Formation","source_id":"ngmdb:4835","page":38,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"that were called Beaufort(?) Formation by Gohn and","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Beaufort","in_geolex":true,"inferred":true}},
+   "age":{"value":"basal Paleocene (Charleston, S.C., area)","source_id":"ngmdb:4835","page":38,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"equivalent to basal Paleocene deposits in the Charles-","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":56.0,"older_ma":66.0,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "depositional_environment":{"value":"mostly marginal marine beds","source_id":"ngmdb:4835","page":39,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Gohn and others (1977) consists mostly of marginal","quote_match":"exact","text_method":"pdf_text","verification":"agree"}
+  },
+  {
+   "name":{"value":"Fishburne Formation","source_id":"ngmdb:4835","page":42,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"burne Formation (Gohn and others, 1983).","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Fishburne","in_geolex":true,"inferred":true}},
+   "age":{"value":"early Eocene","source_id":"ngmdb:4835","page":42,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Northeastward, in South Carolina, lower","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":47.8,"older_ma":56.0,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"sandy, fossiliferous, glauconitic limestone","source_id":"ngmdb:4835","page":42,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Eocene strata consist of sandy, fossiliferous, glauconit-","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "depositional_environment":{"value":"shallow marine sandy limestone","source_id":"ngmdb:4835","page":42,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"northeast into shallow marine sandy limestone that","quote_match":"exact","text_method":"pdf_text","verification":"agree"}
+  },
+  {
+   "name":{"value":"rocks of early Eocene age","source_id":"ngmdb:4835","page":40,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"ROCKS OF EARLY EOCENE AGE","quote_match":"exact","text_method":"pdf_text","verification":"agree"},
+   "lithology":{"value":"impure limestone (in the subsurface, locally in South Carolina)","source_id":"ngmdb:4835","page":40,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Eocene in the subsurface is an impure limestone.","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"Congaree Formation","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"and clay beds that are parts of the Congaree Forma-","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Congaree","in_geolex":true,"inferred":true}},
+   "description":{"value":"calcareous shelly sand and clay beds into which northeastern Georgia Tallahatta strata grade","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"and clay beds that are parts of the Congaree Forma-","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "depositional_environment":{"value":"basal clastic deposits of a single continuous transgression","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"garee represents basal clastic deposits. The Warley","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"Warley Hill Marl","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"tion and the Warley Hill Marl of South Carolina.","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Warley Hill","in_geolex":true,"inferred":true}},
+   "depositional_environment":{"value":"very shallow marine waters","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Hill was laid down in very shallow marine waters, and","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"Santee Limestone","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"into the Santee Limestone of South Carolina, a slightly","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Santee","in_geolex":true,"inferred":true}},
+   "lithology":{"value":"slightly coarser, soft, cream to yellow, fossiliferous limestone with minor beds of glauconitic sand and clay","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"coarser, soft, cream to yellow, fossiliferous limestone","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "depositional_environment":{"value":"shallow shelf, open marine","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Santee was deposited in a shallow shelf, open","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"McBean Formation","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"occurs locally. This sand, called the McBean Forma-","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"McBean","in_geolex":true,"inferred":true}},
+   "age":{"value":"middle Eocene","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ed, slightly fossiliferous sand of middle Eocene age","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":37.71,"older_ma":47.8,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"fine-grained, loose to semiconsolidated, slightly fossiliferous sand","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ed, slightly fossiliferous sand of middle Eocene age","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "contacts":{"value":"grades downward and seaward into calcareous clay that grades into the upper part of the Santee Limestone","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"tion, grades downward and seaward into calcareous","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "depositional_environment":{"value":"regressive sand","source_id":"ngmdb:4835","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"likewise represents a regressive sand.","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"Barnwell Formation","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"into the outcropping Barn well Formation of eastern","quote_match":"exact","text_method":"pdf_text","verification":"agree","normalized":{"canonical":"Barnwell","in_geolex":true,"inferred":true}},
+   "age":{"value":"late Eocene","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"BARNWELL FORMATION The lower part of the Ocala","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Described under rocks of late Eocene age.","normalized":{"younger_ma":33.9,"older_ma":37.71,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"fine- to coarse-grained, gray, yellow, pink, and red arkosic sand and thin beds of light-gray to green, glauconitic, fossiliferous clay","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Barn well consists of fine- to coarse-grained, gray, yel-","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "depositional_environment":{"value":"estuarine, sound, or lagoonal","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Sand were deposited in estuarine, sound, or lagoonal","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"Cooper Formation","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the basal part of the Cooper Formation of South","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Cooper","in_geolex":true,"inferred":true}},
+   "description":{"value":"divided in South Carolina into three members; the lower two are of late Eocene age and the uppermost of Oligocene age","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Cooper is divided into three members (Ward and","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "depositional_environment":{"value":"shallow water, open marine","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"from these units represents shallow water, open ma-","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"Harleyville Member","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The basal Harleyville Member of the Cooper is a","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Harleyville","in_geolex":true,"inferred":true}},
+   "rank":{"value":"Member","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The basal Harleyville Member of the Cooper is a","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "group":{"value":"Cooper Formation","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The basal Harleyville Member of the Cooper is a","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "age":{"value":"late Eocene","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"others, 1979), the lower two of which are of late Eocene","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":33.9,"older_ma":37.71,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"soft, clayey, micritic limestone with small amounts of glauconite and pyrite","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"soft, clayey, micritic limestone that contains small","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "contacts":{"value":"phosphate-pebble conglomerate commonly at the base","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"conglomerate is commonly found at the base of the","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "depositional_environment":{"value":"basal phosphate conglomerate deposited during transgression of the late Eocene sea","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Harleyville Member of the Cooper was deposited","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"Parkers Ferry Member","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Parkers Ferry Member, a glauconitic clayey lime-","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"canonical":"Parkers Ferry","in_geolex":true,"inferred":true}},
+   "rank":{"value":"Member","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"the Parkers Ferry Member, a glauconitic clayey lime-","quote_match":"exact","text_method":"pdf_text","verification":"agree"},
+   "group":{"value":"Cooper Formation","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Harleyville Member. The middle unit of the Cooper is","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "age":{"value":"uppermost late Eocene in South Carolina","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Member represents the uppermost part of the late","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":33.9,"older_ma":37.71,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"glauconitic clayey limestone, highly fossiliferous","source_id":"ngmdb:4835","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the Parkers Ferry Member, a glauconitic clayey lime-","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "name":{"value":"rocks of Oligocene age","source_id":"ngmdb:4835","page":50,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"OLIGOCENE SERIES","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "thickness":{"value":"only locally exceeds 100 ft and is generally 50 ft or less (most of eastern Georgia and all of South Carolina)","source_id":"ngmdb:4835","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"100 ft and is generally 50 ft or less.","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"min_ft":50.0,"max_ft":100.0,"values_ft":[100.0,50.0],"unit":"ft","approximate":false}},
+   "lithology":{"value":"clastic strata make up an important part (parts of southwestern South Carolina)","source_id":"ngmdb:4835","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"southwestern South Carolina, where clastic strata","quote_match":"exact","text_method":"pdf_text","verification":null}
   }
  ],
  "observations":[
@@ -276,7 +553,14 @@
    "total_depth":{"value":"TD 2063","source_id":"ngmdb:4835","page":2,"extraction_method":"llm-image","confidence":0.6,"inferred":false,"locator":"https://pubs.usgs.gov/pp/1403b/plate-20.pdf#page=1&viewrect=1959.36,620.64,35.52,9.6","quote":"TD 2063","quote_match":"image","text_method":"image","verification":"agree","image":{"tile":"p2-150dpi-crop1080_90_2239_900-r2c3","box":[302,322,376,342],"dpi":150,"page_px_box":[4082,1293,4156,1313],"pt_box":[1959.36,620.64,1994.88,630.24],"pdf_sha256":"a24145bad9b61577eccb9e09afe3cfd639730a1ea7cb420ab549a45c890d4a75"}}
   }
  ],
- "structures":[],
+ "structures":[
+  {
+   "kind":"other",
+   "name":{"value":"unnamed high area","source_id":"ngmdb:4835","page":42,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"and of the high area parallel to it in southeastern South","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Positive structural feature (warp)."},
+   "location":{"value":"southeastern South Carolina","source_id":"ngmdb:4835","page":42,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"and of the high area parallel to it in southeastern South","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"high area parallel to the unnamed negative area in east-central Georgia; similar configuration on the middle Eocene top as on older units; poorly defined in the late Eocene","source_id":"ngmdb:4835","page":42,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"and of the high area parallel to it in southeastern South","quote_match":"exact","text_method":"pdf_text","verification":null}
+  }
+ ],
  "groundwater":[
   {
    "aquifer":{"value":"Floridan aquifer system","source_id":"ngmdb:4835","page":20,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"limestones are included in the Floridan aquifer system","quote_match":"exact","text_method":"pdf_text","verification":null},
