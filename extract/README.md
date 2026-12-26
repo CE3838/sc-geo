@@ -583,7 +583,11 @@ model/vdatum.py): its own StoredValue, `extraction_method` "datum_conversion",
 assumed. NGVD29 is shifted with the NGS VERTCON grid that
 `python -m harvest.vertcon` downloads once into `.cache/grids/`; "sea level"
 counts as NGVD29 only in documents published before 1991; land surface stays
-relative; no stated datum is kept as printed and marked approximate.
+relative; no stated datum is kept as printed and marked approximate. A
+groundwater head is converted only when it is an elevation with a stated
+datum (in its text, units or the record's `datum`): a depth (below or above
+land surface, below a measuring point, depth to water) gets no `navd88`
+("depth, not an elevation"), nor does a head with no datum stated.
 
 `python -m extract.agreement` (dry run; `--write` to record) pairs surface
 points from different sources: same unit and boundary, within `distance_ft`,
