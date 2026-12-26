@@ -1,6 +1,6 @@
 {
  "about": "Extracted values that need a human look (see review/README.md).",
- "count": 1200,
+ "count": 1205,
  "items": [
   {
    "source_id": "ngmdb:27394",
@@ -20556,6 +20556,71 @@
    "page": 17,
    "quote": "02197300 Upper Three Runs near New Ellenton, S.C. 1.11 Sand.",
    "added_at": "2026-12-25T12:07:34+00:00"
+  },
+  {
+   "source_id": "ngmdb:25193",
+   "path": "observations[13].elevation",
+   "problem": "verify_unclear",
+   "value": "about 25 ft above msl",
+   "page": 211,
+   "quote": "Lsd abouf 25 ft above",
+   "added_at": "2026-12-26T00:06:07+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "text layer prints 'abouf 25 ft'; read as about (corrected OCR misread, not in plan)"
+   }
+  },
+  {
+   "source_id": "ngmdb:25193",
+   "path": "groundwater[10].date",
+   "problem": "verify_unclear",
+   "value": "May 27, 1960",
+   "page": 207,
+   "quote": "Highest water level 22.93 below Isd, May 27, I960",
+   "added_at": "2026-12-26T00:06:07+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "text layer prints 'I960'; read as 1960 (corrected OCR misread, not in plan)"
+   }
+  },
+  {
+   "source_id": "ngmdb:25193",
+   "path": "groundwater[47].date",
+   "problem": "verify_unclear",
+   "value": "Nov. 18, 1963",
+   "page": 212,
+   "quote": "below Isd. No,r. 18. 1963.",
+   "added_at": "2026-12-26T00:06:07+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "text layer prints 'No,r. 18. 1963'; read as Nov. 18, 1963 (corrected OCR misread, not in plan)"
+   }
+  },
+  {
+   "source_id": "ngmdb:25193",
+   "path": "groundwater[51].aquifer",
+   "problem": "verify_unclear",
+   "value": "sand of Pleistocene age",
+   "page": 214,
+   "quote": "Drilled observation water-table well in sand of Pleistocene a].ge",
+   "added_at": "2026-12-26T00:06:07+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "text layer prints 'a].ge'; read as age (corrected OCR misread, not in plan)"
+   }
+  },
+  {
+   "source_id": "ngmdb:25193",
+   "path": "groundwater[60].aquifer",
+   "problem": "verify_unclear",
+   "value": "sand of Late Cretaceous age",
+   "page": 214,
+   "quote": "well in sand of Late Creta :eous age, diam 18 in, depth 714 ft",
+   "added_at": "2026-12-26T00:06:07+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "text layer prints 'Creta :eous'; read as Cretaceous (corrected OCR misread, not in plan)"
+   }
   }
  ]
 }
