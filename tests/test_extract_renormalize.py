@@ -28,6 +28,7 @@ DOC = {
                                                          "approximate": False})},
         {"head": stored("about 2 feet below sea level",
                         normalized={"min_ft": 2.0, "max_ft": 2.0, "unit": "ft", "approximate": True})},
+        {"head": stored("5 ft above NAVD 88")},
     ],
     "observations": [{"kind": "well", "location": stored("lat 324512, long 0795841", normalized={
         "lat": 32.7533, "lon": -79.9781, "format": "dms", "hemisphere_inferred": True})}],
@@ -52,10 +53,8 @@ def test_recomputes_normalized_and_reports_changes():
     got = {(c["path"], c["key"]) for c in changes}
     assert ("groundwater[0].head", "normalized") in got and ("groundwater[1].head", "normalized") in got
     assert ("observations[0].location", "derived_coordinates") in got
-    # Heads get a derived NAVD88 value (no datum stated: kept as printed, approximate).
-    assert ("groundwater[0].head", "navd88") in got
-    h = new["groundwater"][0]["head"]["navd88"]
-    assert (h["value"]["min_ft"], h["value"]["max_ft"]) == (-97.0, None) and h["approximate"] is True
+    # A head with no datum stated gets no NAVD88 value.
+    assert "navd88" not in new["groundwater"][0]["head"]
     # "below sea level" (1985: NGVD29) needs a location and the grid: no NAVD88 value here.
     assert "navd88" not in new["groundwater"][1]["head"]
     assert ("groundwater[0].aquifer", "normalized") not in got
@@ -69,7 +68,7 @@ def test_recomputes_normalized_and_reports_changes():
 def test_never_changes_readings_quotes_pages_or_provenance():
     new, _ = renormalize.renormalize_doc(DOC, Lexicon([]))
     assert strip(new) == strip(DOC)
-    assert new["groundwater"][0]["head"]["navd88"]["extraction_method"] == "datum_conversion"
+    assert new["groundwater"][2]["head"]["navd88"]["extraction_method"] == "datum_conversion"
     d = new["observations"][0]["location"]["derived_coordinates"]
     assert d["inferred"] is True and d["extraction_method"] == "inference" and d["page"] == 3
 
@@ -178,4 +177,22 @@ def test_linked_well_location_gives_navd88_and_stays_idempotent(tmp_path):
     assert n["from_datum"] == "NGVD29" and n["location_from"] == "observation A-1 (linked by label)"
     assert ("surfaces[0].elevation", "navd88") in {(c["path"], c["key"]) for c in changes}
     twice, again = renormalize.renormalize_doc(once, Lexicon([]), grid=grid)
+    assert again == [] and twice == once
+
+
+def test_removes_navd88_from_depth_readings_and_stays_idempotent():
+    doc = copy.deepcopy(DOC)
+    wrong = {"value": {"min_ft": 8.0, "max_ft": 8.0}, "source_id": "ngmdb:9", "page": 3,
+             "extraction_method": "datum_conversion", "confidence": 0.6, "inferred": True, "locator": None,
+             "from_datum": None, "shift_ft": 0.0, "conversion": "none (datum not stated)", "approximate": True}
+    doc["groundwater"] += [{"head": stored("8.0", units="ft below land-surface datum", navd88=dict(wrong))},
+                           {"head": stored("3.1", units="ft below MP", navd88=dict(wrong))},
+                           {"head": stored("12", units="ft", navd88=dict(wrong))}]
+    once, changes = renormalize.renormalize_doc(doc, Lexicon([]))
+    for g in once["groundwater"][3:]:
+        assert "navd88" not in g["head"]
+    removed = {c["path"] for c in changes if c["key"] == "navd88" and c["new"] is None}
+    assert {"groundwater[3].head", "groundwater[4].head", "groundwater[5].head"} <= removed
+    assert once["groundwater"][2]["head"]["navd88"]["value"]["min_ft"] == 5.0
+    twice, again = renormalize.renormalize_doc(once, Lexicon([]))
     assert again == [] and twice == once

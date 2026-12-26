@@ -267,7 +267,9 @@
       <h3>Elevations, coordinates and agreement</h3>
       <p>Printed locations are converted to latitude and longitude as a separate inferred value. Every elevation
         gets a derived NAVD88 value (NGVD29 through the NGS VERTCON grid); when the datum is not stated the value
-        is kept as printed and marked approximate. Two surface elevations for the same unit and boundary from
+        is kept as printed and marked approximate. A water level is converted only when it is given as an
+        elevation with a stated datum; a depth below land surface or a measuring point is not an elevation and
+        gets none. Two surface elevations for the same unit and boundary from
         independent sources, at least one measured, within <span data-sync="agreement.distance">1,000 ft</span>
         and within <span data-sync="agreement.tolerance">5 ft</span> (plus <span data-sync="agreement.approx">1 ft</span>
         if either is approximate) agree. Each agreeing source raises confidence c to

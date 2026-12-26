@@ -53,7 +53,7 @@ def sections():
             {"depth": s("35 ft"), "datum": s("land surface", normalized="land surface")},
         ],
         "groundwater": [
-            {"head": s("minimum of –97 ft"), "location": loc(32.8, -79.9)},
+            {"head": s("minimum of –97 ft"), "datum": s("NGVD 29", normalized="NGVD29"), "location": loc(32.8, -79.9)},
             {"head": s("12 ft below land surface", normalized={"min_ft": 12.0, "max_ft": 12.0,
                                                                "relative_to": "land surface"})},
         ],
@@ -122,7 +122,7 @@ def test_heads_keep_bounds_and_sections_use_their_ends(grid):
     sec = sections()
     elevations.attach_navd88(sec, 1985, grid, CFG)
     h = sec["groundwater"][0]["head"]["navd88"]
-    assert h["value"]["max_ft"] is None and h["approximate"] is True  # datum not stated
+    assert h["value"]["min_ft"] == pytest.approx(-97 + SHIFT_M / FT) and h["value"]["max_ft"] is None
     u = sec["sections"][0]["units_along"][0]
     t = u["top_elevation"]["navd88"]
     assert t["value"]["min_ft"] == pytest.approx(-40 + SHIFT_M / FT)
@@ -208,6 +208,69 @@ def test_unmatched_ambiguous_or_unlocated_link_gives_no_location(grid):
 def test_linked_location_is_idempotent(grid):
     sec = linked()
     elevations.attach_navd88(sec, 1978, grid, CFG)
+    once = copy.deepcopy(sec)
+    elevations.attach_navd88(sec, 1978, grid, CFG)
+    assert sec == once
+
+
+# --- a groundwater head is converted only when it is an elevation with a stated datum -----------------------
+
+DEPTH = "depth, not an elevation"
+NO_DATUM = "head with no datum stated; not converted"
+
+
+def heads():
+    here = loc(32.8, -79.9)
+    return {"groundwater": [
+        {"head": s("4.5", units="ft below land-surface datum"), "location": here},
+        {"head": s("3.2", units="ft above land surface"), "location": here},
+        {"head": s("7.9", units="ft below MP"), "location": here},
+        {"head": s("6.1 ft below measuring point"), "location": here},
+        {"head": s("depth to water 9 ft"), "location": here},
+        {"head": s("11", units="ft below LSD"), "location": here},
+        {"head": s("30 ft above sea level (NGVD of 1929)"), "location": here},
+        {"head": s("25 ft above NAVD 88"), "location": here},
+        {"head": s("18", units="ft above msl"), "location": here},
+        {"head": s(-14, units="ft"), "datum": s("NGVD 29", normalized="NGVD29"), "location": here},
+        {"head": s("22", units="ft"), "location": here},                                   # no datum stated
+    ]}
+
+
+def test_depth_readings_get_no_navd88(grid):
+    sec = heads()
+    stats = elevations.attach_navd88(sec, 1978, grid, CFG)
+    for g in sec["groundwater"][:6]:
+        assert "navd88" not in g["head"], g["head"]
+    assert stats["skipped"][DEPTH] == 6
+
+
+def test_heads_relative_to_a_datum_still_convert(grid):
+    sec = heads()
+    elevations.attach_navd88(sec, 1978, grid, CFG)
+    g = sec["groundwater"]
+    assert g[6]["head"]["navd88"]["value"]["min_ft"] == pytest.approx(30 + SHIFT_M / FT)
+    assert g[7]["head"]["navd88"]["value"]["min_ft"] == 25.0
+    assert g[8]["head"]["navd88"]["value"]["min_ft"] == pytest.approx(18 + SHIFT_M / FT)
+    assert g[8]["head"]["navd88"]["datum_from"] == "units"
+    assert g[9]["head"]["navd88"]["value"]["min_ft"] == pytest.approx(-14 + SHIFT_M / FT)
+
+
+def test_head_with_no_datum_gets_no_zero_shift_value(grid):
+    sec = heads()
+    stats = elevations.attach_navd88(sec, 1978, grid, CFG)
+    assert "navd88" not in sec["groundwater"][10]["head"]
+    assert stats["skipped"][NO_DATUM] == 1
+    assert not any(e["head"].get("navd88", {}).get("conversion") == "none (datum not stated)"
+                   for e in sec["groundwater"])
+
+
+def test_wrong_head_values_from_earlier_runs_are_removed(grid):
+    sec = heads()
+    stale = {"value": {"min_ft": 4.5, "max_ft": 4.5}, "conversion": "none (datum not stated)", "shift_ft": 0.0}
+    for g in sec["groundwater"]:
+        g["head"]["navd88"] = dict(stale)
+    elevations.attach_navd88(sec, 1978, grid, CFG)
+    assert [("navd88" in g["head"]) for g in sec["groundwater"]] == [False] * 6 + [True] * 4 + [False]
     once = copy.deepcopy(sec)
     elevations.attach_navd88(sec, 1978, grid, CFG)
     assert sec == once
