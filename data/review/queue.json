@@ -1,6 +1,6 @@
 {
  "about": "Extracted values that need a human look (see review/README.md).",
- "count": 1205,
+ "count": 1209,
  "items": [
   {
    "source_id": "ngmdb:27394",
@@ -20572,19 +20572,6 @@
   },
   {
    "source_id": "ngmdb:25193",
-   "path": "groundwater[10].date",
-   "problem": "verify_unclear",
-   "value": "May 27, 1960",
-   "page": 207,
-   "quote": "Highest water level 22.93 below Isd, May 27, I960",
-   "added_at": "2026-12-26T00:06:07+00:00",
-   "verify": {
-    "verdict": "unclear",
-    "note": "text layer prints 'I960'; read as 1960 (corrected OCR misread, not in plan)"
-   }
-  },
-  {
-   "source_id": "ngmdb:25193",
    "path": "groundwater[47].date",
    "problem": "verify_unclear",
    "value": "Nov. 18, 1963",
@@ -20621,6 +20608,201 @@
     "verdict": "unclear",
     "note": "text layer prints 'Creta :eous'; read as Cretaceous (corrected OCR misread, not in plan)"
    }
+  },
+  {
+   "source_id": "ngmdb:25193",
+   "path": "groundwater[481].head",
+   "problem": "image_not_verified",
+   "value": "150.52",
+   "page": 207,
+   "quote": "150.52",
+   "added_at": "2026-12-26T12:11:31+00:00",
+   "image": {
+    "tile": "p207-250dpi-1x2-r1c1",
+    "box": [
+     1058,
+     1002,
+     1142,
+     1028
+    ],
+    "dpi": 250,
+    "page_px_box": [
+     1058,
+     1002,
+     1142,
+     1028
+    ],
+    "pt_box": [
+     304.7,
+     288.58,
+     328.9,
+     296.06
+    ],
+    "pdf_sha256": "1e5ba0553e4df32d66e997780bfd44d4ba8b4a8a7eb7d47e302f5c8b3190c838"
+   },
+   "verdict": "unclear",
+   "note": "third digit is a broken glyph in the tile (15?.52); probably 0 but not clear in the image",
+   "verify": {
+    "verdict": "unclear",
+    "note": "third digit is a broken glyph in the tile (15?.52); probably 0 but not clear in the image"
+   },
+   "detail": "values read from an image are stored only after a verify pass re-views the tile and agrees"
+  },
+  {
+   "source_id": "ngmdb:25193",
+   "path": "groundwater[491].head",
+   "problem": "image_not_verified",
+   "value": "150.67",
+   "page": 207,
+   "quote": "150.67",
+   "added_at": "2026-12-26T12:11:31+00:00",
+   "image": {
+    "tile": "p207-250dpi-1x2-r1c1",
+    "box": [
+     1058,
+     1025,
+     1142,
+     1051
+    ],
+    "dpi": 250,
+    "page_px_box": [
+     1058,
+     1025,
+     1142,
+     1051
+    ],
+    "pt_box": [
+     304.7,
+     295.2,
+     328.9,
+     302.69
+    ],
+    "pdf_sha256": "1e5ba0553e4df32d66e997780bfd44d4ba8b4a8a7eb7d47e302f5c8b3190c838"
+   },
+   "verdict": "unclear",
+   "note": "third digit is a broken glyph in the tile (15?.67); probably 0 but not clear in the image",
+   "verify": {
+    "verdict": "unclear",
+    "note": "third digit is a broken glyph in the tile (15?.67); probably 0 but not clear in the image"
+   },
+   "detail": "values read from an image are stored only after a verify pass re-views the tile and agrees"
+  },
+  {
+   "source_id": "ngmdb:25193",
+   "path": "groundwater[523].head",
+   "problem": "image_not_verified",
+   "value": "150.92",
+   "page": 207,
+   "quote": "150.92",
+   "added_at": "2026-12-26T12:11:31+00:00",
+   "image": {
+    "tile": "p207-250dpi-1x2-r1c1",
+    "box": [
+     1058,
+     1094,
+     1142,
+     1120
+    ],
+    "dpi": 250,
+    "page_px_box": [
+     1058,
+     1094,
+     1142,
+     1120
+    ],
+    "pt_box": [
+     304.7,
+     315.07,
+     328.9,
+     322.56
+    ],
+    "pdf_sha256": "1e5ba0553e4df32d66e997780bfd44d4ba8b4a8a7eb7d47e302f5c8b3190c838"
+   },
+   "verdict": "unclear",
+   "note": "third digit is a broken glyph in the tile (15?.92); probably 0 but not clear in the image",
+   "verify": {
+    "verdict": "unclear",
+    "note": "third digit is a broken glyph in the tile (15?.92); probably 0 but not clear in the image"
+   },
+   "detail": "values read from an image are stored only after a verify pass re-views the tile and agrees"
+  },
+  {
+   "source_id": "ngmdb:25193",
+   "path": "groundwater[533].head",
+   "problem": "image_not_verified",
+   "value": "150.71",
+   "page": 207,
+   "quote": "150.71",
+   "added_at": "2026-12-26T12:11:31+00:00",
+   "image": {
+    "tile": "p207-250dpi-1x2-r1c1",
+    "box": [
+     1058,
+     1118,
+     1142,
+     1144
+    ],
+    "dpi": 250,
+    "page_px_box": [
+     1058,
+     1118,
+     1142,
+     1144
+    ],
+    "pt_box": [
+     304.7,
+     321.98,
+     328.9,
+     329.47
+    ],
+    "pdf_sha256": "1e5ba0553e4df32d66e997780bfd44d4ba8b4a8a7eb7d47e302f5c8b3190c838"
+   },
+   "verdict": "unclear",
+   "note": "third digit is a broken glyph in the tile (15?.71); probably 0 but not clear in the image",
+   "verify": {
+    "verdict": "unclear",
+    "note": "third digit is a broken glyph in the tile (15?.71); probably 0 but not clear in the image"
+   },
+   "detail": "values read from an image are stored only after a verify pass re-views the tile and agrees"
+  },
+  {
+   "source_id": "ngmdb:25193",
+   "path": "groundwater[1101].head",
+   "problem": "image_not_verified",
+   "value": "10.35",
+   "page": 208,
+   "quote": "10.35",
+   "added_at": "2026-12-26T12:11:31+00:00",
+   "image": {
+    "tile": "p208-250dpi-1x2-r2c1",
+    "box": [
+     833,
+     828,
+     917,
+     854
+    ],
+    "dpi": 250,
+    "page_px_box": [
+     833,
+     1877,
+     917,
+     1903
+    ],
+    "pt_box": [
+     239.9,
+     540.58,
+     264.1,
+     548.06
+    ],
+    "pdf_sha256": "1e5ba0553e4df32d66e997780bfd44d4ba8b4a8a7eb7d47e302f5c8b3190c838"
+   },
+   "verdict": "unclear",
+   "note": "second digit is a broken glyph in the tile (1?.35); probably 0 but not clear in the image",
+   "verify": {
+    "verdict": "unclear",
+    "note": "second digit is a broken glyph in the tile (1?.35); probably 0 but not clear in the image"
+   },
+   "detail": "values read from an image are stored only after a verify pass re-views the tile and agrees"
   }
  ]
 }
