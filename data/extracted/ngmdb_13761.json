@@ -1,1985 +1,279 @@
 {
- "source_id": "ngmdb:13761",
- "title": "Simplified preliminary geologic map of the Charlotte 1 degree X 2 degree quadrangle, North Carolina and South Carolina",
- "citation": "Goldsmith, Richard, Milton, D.J., and Horton, J.W., 1982, Simplified preliminary geologic map of the Charlotte 1 degree X 2 degree quadrangle, North Carolina and South Carolina: U.S. Geological Survey Open-File Report OF-82-56, map scale 1:250,000.",
- "year": 1982,
- "scale": 250000,
- "publisher": "U.S. Geological Survey",
- "kind": "map",
- "schema_version": 1,
- "extracted_at": "2026-12-17T00:01:09+00:00",
- "updated_at": "2026-12-17T00:01:09+00:00",
- "reader": "Claude, scheduled Claude Code session 2026-12-16",
- "packets": [
-  "packet-01"
- ],
- "blocks_done": [
-  "1"
- ],
- "blocks_total": 1,
- "complete": true,
- "notes": "One OCRed map sheet (Charlotte 1x2 deg quadrangle, NC and SC). Recorded the Description of Map Units and the three references. The map does not say which units occur in South Carolina, so every unit name is flagged inferred (SC occurrence not printed). Most map symbols are separated from their descriptions or garbled by OCR (e.g. 'oea-/' for diabase, 'sb-Ly' for silicified breccia); only symbols printed beside a description were recorded, and 'PPg' and 'Pzhs' are flagged inferred. The map face, correlation chart and explanation are scattered OCR text; fault, thrust and fold lines appear only in the explanation and were not recorded. Figure 1 (lithotectonic belts) not legible. No borings, wells, water or rock tests. SUBSURFACE: none.",
- "files": [
+ "source_id":"ngmdb:13761",
+ "title":"Simplified preliminary geologic map of the Charlotte 1 degree X 2 degree quadrangle, North Carolina and South Carolina",
+ "citation":"Goldsmith, Richard, Milton, D.J., and Horton, J.W., 1982, Simplified preliminary geologic map of the Charlotte 1 degree X 2 degree quadrangle, North Carolina and South Carolina: U.S. Geological Survey Open-File Report OF-82-56, map scale 1:250,000.",
+ "year":1982,
+ "scale":250000,
+ "publisher":"U.S. Geological Survey",
+ "kind":"map",
+ "schema_version":1,
+ "extracted_at":"2026-12-17T00:01:09+00:00",
+ "updated_at":"2026-12-17T00:01:09+00:00",
+ "reader":"Claude, scheduled Claude Code session 2026-12-16",
+ "packets":["packet-01"],
+ "blocks_done":["1"],
+ "blocks_total":1,
+ "complete":true,
+ "notes":"One OCRed map sheet (Charlotte 1x2 deg quadrangle, NC and SC). Recorded the Description of Map Units and the three references. The map does not say which units occur in South Carolina, so every unit name is flagged inferred (SC occurrence not printed). Most map symbols are separated from their descriptions or garbled by OCR (e.g. 'oea-/' for diabase, 'sb-Ly' for silicified breccia); only symbols printed beside a description were recorded, and 'PPg' and 'Pzhs' are flagged inferred. The map face, correlation chart and explanation are scattered OCR text; fault, thrust and fold lines appear only in the explanation and were not recorded. Figure 1 (lithotectonic belts) not legible. No borings, wells, water or rock tests. SUBSURFACE: none.",
+ "files":[
   {
-   "url": "https://pubs.usgs.gov/of/1982/0056/plate-1.pdf",
-   "via": "pubs_usgs",
-   "sha256": "6e56fefa10cf48018bc9885ec0df45d3138ba80386757016c0c7e13dd9705d45",
-   "pages": 1,
-   "first_page": 1
+   "url":"https://pubs.usgs.gov/of/1982/0056/plate-1.pdf",
+   "via":"pubs_usgs",
+   "sha256":"6e56fefa10cf48018bc9885ec0df45d3138ba80386757016c0c7e13dd9705d45",
+   "pages":1,
+   "first_page":1
   }
  ],
- "summary": {
-  "stored": 115,
-  "quote_match": {
-   "exact": 115
-  },
-  "verification": {
-   "agree": 12
-  },
-  "inferred": 52
- },
- "ingests": [
+ "summary":{"stored":115,"quote_match":{"exact":115},"verification":{"agree":12},"inferred":52},
+ "ingests":[
   {
-   "at": "2026-12-17T00:01:09+00:00",
-   "packets": [
-    "packet-01"
-   ],
-   "reader": "Claude, scheduled Claude Code session 2026-12-16",
-   "values": 115,
-   "stored": 115,
-   "exact": 115,
-   "ocr": 0,
-   "fuzzy": 0,
-   "quote_not_found": 0,
-   "wrong_page": 0,
-   "agree": 12,
-   "disagree": 0,
-   "unclear": 0,
-   "image": 0,
-   "image_not_verified": 0,
-   "review_items": 0
+   "at":"2026-12-17T00:01:09+00:00",
+   "packets":["packet-01"],
+   "reader":"Claude, scheduled Claude Code session 2026-12-16",
+   "values":115,
+   "stored":115,
+   "exact":115,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":12,
+   "disagree":0,
+   "unclear":0,
+   "image":0,
+   "image_not_verified":0,
+   "review_items":0
   }
  ],
- "units": [
+ "units":[
   {
-   "name": {
-    "value": "Diabase",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "oea-/ Diabase",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed; symbol garbled by OCR ('oea-/')"
-   }
+   "name":{"value":"Diabase","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"oea-/ Diabase","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed; symbol garbled by OCR ('oea-/')"}
   },
   {
-   "name": {
-    "value": "Silicified breccia zones",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "sb-Ly Silicified breccia zones",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed; symbol garbled by OCR ('sb-Ly')"
-   }
+   "name":{"value":"Silicified breccia zones","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"sb-Ly Silicified breccia zones","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed; symbol garbled by OCR ('sb-Ly')"}
   },
   {
-   "map_symbol": {
-    "value": "PPg",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "PPg Granite (Permian to Pennsylvanian) - Predominantly",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "as OCRed; the Pennsylvanian symbol may be misread"
-   },
-   "name": {
-    "value": "Granite (Permian to Pennsylvanian)",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "PPg Granite (Permian to Pennsylvanian) - Predominantly",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed"
-   },
-   "age": {
-    "value": "Permian to Pennsylvanian",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "PPg Granite (Permian to Pennsylvanian) - Predominantly",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "normalized": {
-     "younger_ma": 251.902,
-     "older_ma": 323.2,
-     "inferred": true,
-     "source": "International Chronostratigraphic Chart v2023/09"
-    }
-   },
-   "description": {
-    "value": "predominantly porphyritic with microcline phenocrysts, locally non-porphyritic",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "porphyritic with microcline phenocrysts, locally non-",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "map_symbol":{"value":"PPg","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"PPg Granite (Permian to Pennsylvanian) - Predominantly","quote_match":"exact","text_method":"ocr","verification":null,"note":"as OCRed; the Pennsylvanian symbol may be misread"},
+   "name":{"value":"Granite (Permian to Pennsylvanian)","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"PPg Granite (Permian to Pennsylvanian) - Predominantly","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed"},
+   "age":{"value":"Permian to Pennsylvanian","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"PPg Granite (Permian to Pennsylvanian) - Predominantly","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":251.902,"older_ma":323.2,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "description":{"value":"predominantly porphyritic with microcline phenocrysts, locally non-porphyritic","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"porphyritic with microcline phenocrysts, locally non-","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "CHERRYVILLE GRANITE",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "CHERRYVILLE GRANITE (Mississippian) — Biotite-muscovite",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "Cherryville",
-     "in_geolex": true,
-     "inferred": true
-    }
-   },
-   "age": {
-    "value": "Mississippian",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "CHERRYVILLE GRANITE (Mississippian) — Biotite-muscovite",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "normalized": {
-     "younger_ma": 323.2,
-     "older_ma": 358.9,
-     "inferred": true,
-     "source": "International Chronostratigraphic Chart v2023/09"
-    }
-   },
-   "lithology": {
-    "value": "Biotite-muscovite granite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "CHERRYVILLE GRANITE (Mississippian) — Biotite-muscovite",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   },
-   "description": {
-    "value": "some associated pegmatites contain spodumene",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "granite; some associated pegmatites contain spodumene",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"CHERRYVILLE GRANITE","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"CHERRYVILLE GRANITE (Mississippian) — Biotite-muscovite","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed","normalized":{"canonical":"Cherryville","in_geolex":true,"inferred":true}},
+   "age":{"value":"Mississippian","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"CHERRYVILLE GRANITE (Mississippian) — Biotite-muscovite","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":323.2,"older_ma":358.9,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"Biotite-muscovite granite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"CHERRYVILLE GRANITE (Mississippian) — Biotite-muscovite","quote_match":"exact","text_method":"ocr","verification":null},
+   "description":{"value":"some associated pegmatites contain spodumene","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"granite; some associated pegmatites contain spodumene","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "Fine-grained alaskitic granite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.504,
-    "inferred": true,
-    "locator": null,
-    "quote": "Fine-grained alaskitic granite",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": "agree",
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "grained alaskitic",
-     "in_geolex": false,
-     "inferred": true
-    }
-   }
+   "name":{"value":"Fine-grained alaskitic granite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.504,"inferred":true,"locator":null,"quote":"Fine-grained alaskitic granite","quote_match":"exact","text_method":"ocr","verification":"agree","note":"SC occurrence not printed","normalized":{"canonical":"grained alaskitic","in_geolex":false,"inferred":true}}
   },
   {
-   "name": {
-    "value": "Leucocratic granite (Devonian to Silurian)",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.504,
-    "inferred": true,
-    "locator": null,
-    "quote": "Leucocratic granite (Devonian to Silurian) ~ Salisbury-type",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": "agree",
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "leucocratic",
-     "in_geolex": false,
-     "inferred": true
-    }
-   },
-   "age": {
-    "value": "Devonian to Silurian",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "Leucocratic granite (Devonian to Silurian) ~ Salisbury-type",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "normalized": {
-     "younger_ma": 358.9,
-     "older_ma": 443.8,
-     "inferred": true,
-     "source": "International Chronostratigraphic Chart v2023/09"
-    }
-   },
-   "description": {
-    "value": "Salisbury-type of Butler and Ragland (1969) and probable equivalents",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "of Butler and Ragland (1969) and probable equivalents",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"Leucocratic granite (Devonian to Silurian)","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.504,"inferred":true,"locator":null,"quote":"Leucocratic granite (Devonian to Silurian) ~ Salisbury-type","quote_match":"exact","text_method":"ocr","verification":"agree","note":"SC occurrence not printed","normalized":{"canonical":"leucocratic","in_geolex":false,"inferred":true}},
+   "age":{"value":"Devonian to Silurian","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Leucocratic granite (Devonian to Silurian) ~ Salisbury-type","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":358.9,"older_ma":443.8,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "description":{"value":"Salisbury-type of Butler and Ragland (1969) and probable equivalents","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"of Butler and Ragland (1969) and probable equivalents","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "SPRUCE PINE PLUTONIC GROUP",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "SPRUCE PINE PLUTONIC GROUP (Paleozoic) — Biotite-muscovite",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "spruce pine plutonic",
-     "in_geolex": false,
-     "inferred": true
-    }
-   },
-   "rank": {
-    "value": "Group",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "SPRUCE PINE PLUTONIC GROUP (Paleozoic) — Biotite-muscovite",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "rank taken from the name"
-   },
-   "age": {
-    "value": "Paleozoic",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "SPRUCE PINE PLUTONIC GROUP (Paleozoic) — Biotite-muscovite",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "normalized": {
-     "younger_ma": 251.902,
-     "older_ma": 538.8,
-     "inferred": true,
-     "source": "International Chronostratigraphic Chart v2023/09"
-    }
-   },
-   "lithology": {
-    "value": "Biotite-muscovite granite and granodiorite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "granite and granodiorite; associated pegmatites are a source",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "'Biotite-muscovite' is on the previous line"
-   },
-   "description": {
-    "value": "associated pegmatites are a source for feldspar and muscovite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "for feldspar and muscovite",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"SPRUCE PINE PLUTONIC GROUP","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"SPRUCE PINE PLUTONIC GROUP (Paleozoic) — Biotite-muscovite","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed","normalized":{"canonical":"spruce pine plutonic","in_geolex":false,"inferred":true}},
+   "rank":{"value":"Group","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"SPRUCE PINE PLUTONIC GROUP (Paleozoic) — Biotite-muscovite","quote_match":"exact","text_method":"ocr","verification":null,"note":"rank taken from the name"},
+   "age":{"value":"Paleozoic","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"SPRUCE PINE PLUTONIC GROUP (Paleozoic) — Biotite-muscovite","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":251.902,"older_ma":538.8,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"Biotite-muscovite granite and granodiorite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"granite and granodiorite; associated pegmatites are a source","quote_match":"exact","text_method":"ocr","verification":null,"note":"'Biotite-muscovite' is on the previous line"},
+   "description":{"value":"associated pegmatites are a source for feldspar and muscovite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"for feldspar and muscovite","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "map_symbol": {
-    "value": "Pzgd",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "Pzgd Granodiorite, non- to weakly-foliated",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   },
-   "name": {
-    "value": "Granodiorite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "Pzgd Granodiorite, non- to weakly-foliated",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed"
-   },
-   "description": {
-    "value": "non- to weakly-foliated",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "Pzgd Granodiorite, non- to weakly-foliated",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "map_symbol":{"value":"Pzgd","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Pzgd Granodiorite, non- to weakly-foliated","quote_match":"exact","text_method":"ocr","verification":null},
+   "name":{"value":"Granodiorite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Pzgd Granodiorite, non- to weakly-foliated","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed"},
+   "description":{"value":"non- to weakly-foliated","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Pzgd Granodiorite, non- to weakly-foliated","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "map_symbol": {
-    "value": "Pzgb",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "Pzgb Gabbro, norite, gabbro-norite, and hornblende gabbro",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   },
-   "name": {
-    "value": "Gabbro, norite, gabbro-norite, and hornblende gabbro",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "Pzgb Gabbro, norite, gabbro-norite, and hornblende gabbro",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed"
-   }
+   "map_symbol":{"value":"Pzgb","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Pzgb Gabbro, norite, gabbro-norite, and hornblende gabbro","quote_match":"exact","text_method":"ocr","verification":null},
+   "name":{"value":"Gabbro, norite, gabbro-norite, and hornblende gabbro","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Pzgb Gabbro, norite, gabbro-norite, and hornblende gabbro","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed"}
   },
   {
-   "map_symbol": {
-    "value": "Pzsy",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "Pzsy Syenite",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   },
-   "name": {
-    "value": "Syenite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.504,
-    "inferred": true,
-    "locator": null,
-    "quote": "Pzsy Syenite",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": "agree",
-    "note": "SC occurrence not printed"
-   }
+   "map_symbol":{"value":"Pzsy","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Pzsy Syenite","quote_match":"exact","text_method":"ocr","verification":null},
+   "name":{"value":"Syenite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.504,"inferred":true,"locator":null,"quote":"Pzsy Syenite","quote_match":"exact","text_method":"ocr","verification":"agree","note":"SC occurrence not printed"}
   },
   {
-   "map_symbol": {
-    "value": "Pzg",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "Pzg Biotite granite — Medium- to coarse-grained biotite granite,",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   },
-   "name": {
-    "value": "Biotite granite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "Pzg Biotite granite — Medium- to coarse-grained biotite granite,",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed"
-   },
-   "lithology": {
-    "value": "Medium- to coarse-grained biotite granite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "Pzg Biotite granite — Medium- to coarse-grained biotite granite,",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   },
-   "description": {
-    "value": "probably equivalent to the Pacolet Mills Granite of Wagener (1977)",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "probably equivalent to the Pacolet Mills Granite of Wagener",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "map_symbol":{"value":"Pzg","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Pzg Biotite granite — Medium- to coarse-grained biotite granite,","quote_match":"exact","text_method":"ocr","verification":null},
+   "name":{"value":"Biotite granite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Pzg Biotite granite — Medium- to coarse-grained biotite granite,","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed"},
+   "lithology":{"value":"Medium- to coarse-grained biotite granite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Pzg Biotite granite — Medium- to coarse-grained biotite granite,","quote_match":"exact","text_method":"ocr","verification":null},
+   "description":{"value":"probably equivalent to the Pacolet Mills Granite of Wagener (1977)","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"probably equivalent to the Pacolet Mills Granite of Wagener","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "map_symbol": {
-    "value": "Pzhs",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "Pzhs",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "symbol printed two lines above the description; pairing inferred from layout"
-   },
-   "name": {
-    "value": "\"High Shoals\" granitic gneiss",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.504,
-    "inferred": true,
-    "locator": null,
-    "quote": "granitic gneiss of Horton and Butler (1977)",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": "agree",
-    "note": "SC occurrence not printed; '\"High Shoals\"' is at the end of the previous line",
-    "normalized": {
-     "canonical": "high shoals granitic",
-     "in_geolex": false,
-     "inferred": true
-    }
-   },
-   "lithology": {
-    "value": "Porphyritic gneissic biotite granite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "Porphyritic gneissic biotite granite - \"High Shoals\"",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "map_symbol":{"value":"Pzhs","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Pzhs","quote_match":"exact","text_method":"ocr","verification":null,"note":"symbol printed two lines above the description; pairing inferred from layout"},
+   "name":{"value":"\"High Shoals\" granitic gneiss","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.504,"inferred":true,"locator":null,"quote":"granitic gneiss of Horton and Butler (1977)","quote_match":"exact","text_method":"ocr","verification":"agree","note":"SC occurrence not printed; '\"High Shoals\"' is at the end of the previous line","normalized":{"canonical":"high shoals granitic","in_geolex":false,"inferred":true}},
+   "lithology":{"value":"Porphyritic gneissic biotite granite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Porphyritic gneissic biotite granite - \"High Shoals\"","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "TOLUCA GRANITE",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "TOLUCA GRANITE (Cambrian(?)) -— Medium-grained",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "Toluca",
-     "in_geolex": true,
-     "inferred": true
-    }
-   },
-   "age": {
-    "value": "Cambrian(?)",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "TOLUCA GRANITE (Cambrian(?)) -— Medium-grained",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "normalized": {
-     "younger_ma": 485.4,
-     "older_ma": 538.8,
-     "inferred": true,
-     "source": "International Chronostratigraphic Chart v2023/09"
-    }
-   },
-   "lithology": {
-    "value": "Medium-grained gneissic to non-gneissic granite and granodiorite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "gneissic to non-gneissic granite and granodiorite; garnet",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "'Medium-grained' is on the previous line"
-   },
-   "description": {
-    "value": "garnet common, monazite typical accessory",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "common, monazite typical accessory",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"TOLUCA GRANITE","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"TOLUCA GRANITE (Cambrian(?)) -— Medium-grained","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed","normalized":{"canonical":"Toluca","in_geolex":true,"inferred":true}},
+   "age":{"value":"Cambrian(?)","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"TOLUCA GRANITE (Cambrian(?)) -— Medium-grained","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":485.4,"older_ma":538.8,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"Medium-grained gneissic to non-gneissic granite and granodiorite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"gneissic to non-gneissic granite and granodiorite; garnet","quote_match":"exact","text_method":"ocr","verification":null,"note":"'Medium-grained' is on the previous line"},
+   "description":{"value":"garnet common, monazite typical accessory","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"common, monazite typical accessory","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "Porphyritic gneissic granite at Sandy Mush",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "Porphyritic gneissic granite at Sandy Mush; possibly a phase",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed"
-   },
-   "description": {
-    "value": "possibly a phase of the Toluca Granite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "of the Toluca Granite",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"Porphyritic gneissic granite at Sandy Mush","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Porphyritic gneissic granite at Sandy Mush; possibly a phase","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed"},
+   "description":{"value":"possibly a phase of the Toluca Granite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"of the Toluca Granite","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "Migmatitic granite and quartz diorite gneiss",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "Migmatitic granite and quartz diorite gneiss containing",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "migmatitic granite and quartz",
-     "in_geolex": false,
-     "inferred": true
-    }
-   },
-   "description": {
-    "value": "containing inclusions and screens of biotite gneiss and amphibolite and masses of gneissic and non-gneissic granite to quartz diorite similar to the Toluca Granite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.63,
-    "inferred": false,
-    "locator": null,
-    "quote": "inclusions and screens of biotite gneiss and amphibolite and",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": "agree"
-   }
+   "name":{"value":"Migmatitic granite and quartz diorite gneiss","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Migmatitic granite and quartz diorite gneiss containing","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed","normalized":{"canonical":"migmatitic granite and quartz","in_geolex":false,"inferred":true}},
+   "description":{"value":"containing inclusions and screens of biotite gneiss and amphibolite and masses of gneissic and non-gneissic granite to quartz diorite similar to the Toluca Granite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.63,"inferred":false,"locator":null,"quote":"inclusions and screens of biotite gneiss and amphibolite and","quote_match":"exact","text_method":"ocr","verification":"agree"}
   },
   {
-   "name": {
-    "value": "Layered gneissic biotite granite to hornblende-biotite quartz diorite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.504,
-    "inferred": true,
-    "locator": null,
-    "quote": "Layered gneissic biotite granite to hornblende-biotite",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": "agree",
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "layered gneissic biotite granite to hornblende biotite quartz",
-     "in_geolex": false,
-     "inferred": true
-    }
-   }
+   "name":{"value":"Layered gneissic biotite granite to hornblende-biotite quartz diorite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.504,"inferred":true,"locator":null,"quote":"Layered gneissic biotite granite to hornblende-biotite","quote_match":"exact","text_method":"ocr","verification":"agree","note":"SC occurrence not printed","normalized":{"canonical":"layered gneissic biotite granite to hornblende biotite quartz","in_geolex":false,"inferred":true}}
   },
   {
-   "name": {
-    "value": "HENDERSON GNEISS",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "HENDERSON GNEISS (Cambrian(?)) - Granitic to granodioritic",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "Henderson",
-     "in_geolex": true,
-     "inferred": true
-    }
-   },
-   "age": {
-    "value": "Cambrian(?)",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "HENDERSON GNEISS (Cambrian(?)) - Granitic to granodioritic",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "normalized": {
-     "younger_ma": 485.4,
-     "older_ma": 538.8,
-     "inferred": true,
-     "source": "International Chronostratigraphic Chart v2023/09"
-    }
-   },
-   "lithology": {
-    "value": "Granitic to granodioritic biotite augen gneiss",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "HENDERSON GNEISS (Cambrian(?)) - Granitic to granodioritic",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "'biotite augen gneiss' on the next line"
-   },
-   "description": {
-    "value": "typically contains lensoid microcline megacrysts and microcline-plagioclase aggregates parallel to the foliation",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "megacrysts and microcline-plagioclase aggregates parallel to",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"HENDERSON GNEISS","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"HENDERSON GNEISS (Cambrian(?)) - Granitic to granodioritic","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed","normalized":{"canonical":"Henderson","in_geolex":true,"inferred":true}},
+   "age":{"value":"Cambrian(?)","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"HENDERSON GNEISS (Cambrian(?)) - Granitic to granodioritic","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":485.4,"older_ma":538.8,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"Granitic to granodioritic biotite augen gneiss","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"HENDERSON GNEISS (Cambrian(?)) - Granitic to granodioritic","quote_match":"exact","text_method":"ocr","verification":null,"note":"'biotite augen gneiss' on the next line"},
+   "description":{"value":"typically contains lensoid microcline megacrysts and microcline-plagioclase aggregates parallel to the foliation","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"megacrysts and microcline-plagioclase aggregates parallel to","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "Augen gneiss",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "Augen gneiss ~ Granitic to granodioritic biotite augen",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "augen",
-     "in_geolex": false,
-     "inferred": true
-    }
-   },
-   "description": {
-    "value": "granitic to granodioritic biotite augen gneiss containing tabular to lensoid feldspar megacrysts; garnet common",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "gneiss containing tabular to lensoid feldspar megacrysts;",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"Augen gneiss","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Augen gneiss ~ Granitic to granodioritic biotite augen","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed","normalized":{"canonical":"augen","in_geolex":false,"inferred":true}},
+   "description":{"value":"granitic to granodioritic biotite augen gneiss containing tabular to lensoid feldspar megacrysts; garnet common","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"gneiss containing tabular to lensoid feldspar megacrysts;","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "Metamorphosed trondhjemite and biotite tonalite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "Metamorphosed trondhjemite and biotite tonalite",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "trondhjemite and biotite",
-     "in_geolex": false,
-     "inferred": true
-    }
-   }
+   "name":{"value":"Metamorphosed trondhjemite and biotite tonalite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Metamorphosed trondhjemite and biotite tonalite","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed","normalized":{"canonical":"trondhjemite and biotite","in_geolex":false,"inferred":true}}
   },
   {
-   "name": {
-    "value": "Metamorphosed gabbro, diorite, and diabase",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.504,
-    "inferred": true,
-    "locator": null,
-    "quote": "Metamorphosed gabbro, diorite, and diabase",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": "agree",
-    "note": "SC occurrence not printed"
-   }
+   "name":{"value":"Metamorphosed gabbro, diorite, and diabase","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.504,"inferred":true,"locator":null,"quote":"Metamorphosed gabbro, diorite, and diabase","quote_match":"exact","text_method":"ocr","verification":"agree","note":"SC occurrence not printed"}
   },
   {
-   "name": {
-    "value": "Metamorphosed quartz diorite, diorite, and tonalite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "Metamorphosed quartz diorite, diorite, and tonalite; locally",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed"
-   },
-   "description": {
-    "value": "locally porphyritic",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "Metamorphosed quartz diorite, diorite, and tonalite; locally",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"Metamorphosed quartz diorite, diorite, and tonalite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Metamorphosed quartz diorite, diorite, and tonalite; locally","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed"},
+   "description":{"value":"locally porphyritic","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Metamorphosed quartz diorite, diorite, and tonalite; locally","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "Metamorphosed quartz and granite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "Metamorphosed quartz and granite; locally porphyritic",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed; text as OCRed (a word may be missing after 'quartz')"
-   },
-   "description": {
-    "value": "locally porphyritic",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "Metamorphosed quartz and granite; locally porphyritic",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"Metamorphosed quartz and granite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Metamorphosed quartz and granite; locally porphyritic","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed; text as OCRed (a word may be missing after 'quartz')"},
+   "description":{"value":"locally porphyritic","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Metamorphosed quartz and granite; locally porphyritic","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "Metamorphosed mafic complex",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "Metamorphosed mafic complex - Metamorphosed gabbroic and",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed"
-   },
-   "description": {
-    "value": "metamorphosed gabbroic and ultramafic intrusives, hypabyssal and probably extrusive basalts",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.63,
-    "inferred": false,
-    "locator": null,
-    "quote": "ultramafic intrusives, hypabyssal and probably extrusive",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": "agree"
-   }
+   "name":{"value":"Metamorphosed mafic complex","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Metamorphosed mafic complex - Metamorphosed gabbroic and","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed"},
+   "description":{"value":"metamorphosed gabbroic and ultramafic intrusives, hypabyssal and probably extrusive basalts","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.63,"inferred":false,"locator":null,"quote":"ultramafic intrusives, hypabyssal and probably extrusive","quote_match":"exact","text_method":"ocr","verification":"agree"}
   },
   {
-   "name": {
-    "value": "Ultramafic rocks",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "Ultramafic rocks, variably altered to soapstone,",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed"
-   },
-   "description": {
-    "value": "variably altered to soapstone, serpentinite, and similar rocks",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "serpentinite, and similar rocks",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"Ultramafic rocks","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Ultramafic rocks, variably altered to soapstone,","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed"},
+   "description":{"value":"variably altered to soapstone, serpentinite, and similar rocks","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"serpentinite, and similar rocks","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "BROWN MOUNTAIN GRANITE",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.504,
-    "inferred": true,
-    "locator": null,
-    "quote": "BROWN MOUNTAIN GRANITE (Proterozoic Z) - Medium- to coarse—",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": "agree",
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "brown mountain",
-     "in_geolex": false,
-     "inferred": true
-    }
-   },
-   "age": {
-    "value": "Proterozoic Z",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "BROWN MOUNTAIN GRANITE (Proterozoic Z) - Medium- to coarse—",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "normalized": {
-     "younger_ma": 538.8,
-     "older_ma": 2500.0,
-     "inferred": true,
-     "source": "International Chronostratigraphic Chart v2023/09"
-    }
-   },
-   "lithology": {
-    "value": "Medium- to coarse-grained leucocratic granite, locally blastomylonitic",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "grained leucocratic granite, locally blastomylonitic",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"BROWN MOUNTAIN GRANITE","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.504,"inferred":true,"locator":null,"quote":"BROWN MOUNTAIN GRANITE (Proterozoic Z) - Medium- to coarse—","quote_match":"exact","text_method":"ocr","verification":"agree","note":"SC occurrence not printed","normalized":{"canonical":"brown mountain","in_geolex":false,"inferred":true}},
+   "age":{"value":"Proterozoic Z","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"BROWN MOUNTAIN GRANITE (Proterozoic Z) - Medium- to coarse—","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":538.8,"older_ma":2500.0,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"Medium- to coarse-grained leucocratic granite, locally blastomylonitic","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"grained leucocratic granite, locally blastomylonitic","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "WILSON CREEK GNEISS AND BLOWING ROCK GNEISS",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "WILSON CREEK GNEISS AND BLOWING ROCK GNEISS (Proterozoic Y) -",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "wilson creek gneiss and blowing rock",
-     "in_geolex": false,
-     "inferred": true
-    }
-   },
-   "age": {
-    "value": "Proterozoic Y",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "WILSON CREEK GNEISS AND BLOWING ROCK GNEISS (Proterozoic Y) -",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "normalized": {
-     "younger_ma": 538.8,
-     "older_ma": 2500.0,
-     "inferred": true,
-     "source": "International Chronostratigraphic Chart v2023/09"
-    }
-   },
-   "lithology": {
-    "value": "Equigranular granite to diorite gneiss; coarse-grained granite augen gneiss",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "Equigranular granite to diorite gneiss; coarse-grained",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"WILSON CREEK GNEISS AND BLOWING ROCK GNEISS","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"WILSON CREEK GNEISS AND BLOWING ROCK GNEISS (Proterozoic Y) -","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed","normalized":{"canonical":"wilson creek gneiss and blowing rock","in_geolex":false,"inferred":true}},
+   "age":{"value":"Proterozoic Y","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"WILSON CREEK GNEISS AND BLOWING ROCK GNEISS (Proterozoic Y) -","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":538.8,"older_ma":2500.0,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"Equigranular granite to diorite gneiss; coarse-grained granite augen gneiss","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Equigranular granite to diorite gneiss; coarse-grained","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "CRANBERRY GNEISS",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "CRANBERRY GNEISS (Proterozoic Y) - Equigranular granite and",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "cranberry",
-     "in_geolex": false,
-     "inferred": true
-    }
-   },
-   "age": {
-    "value": "Proterozoic Y",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "CRANBERRY GNEISS (Proterozoic Y) - Equigranular granite and",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "normalized": {
-     "younger_ma": 538.8,
-     "older_ma": 2500.0,
-     "inferred": true,
-     "source": "International Chronostratigraphic Chart v2023/09"
-    }
-   },
-   "lithology": {
-    "value": "Equigranular granite and layered granite, granodiorite, and biotite gneiss",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "layered granite, granodiorite, and biotite gneiss",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"CRANBERRY GNEISS","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"CRANBERRY GNEISS (Proterozoic Y) - Equigranular granite and","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed","normalized":{"canonical":"cranberry","in_geolex":false,"inferred":true}},
+   "age":{"value":"Proterozoic Y","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"CRANBERRY GNEISS (Proterozoic Y) - Equigranular granite and","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":538.8,"older_ma":2500.0,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"Equigranular granite and layered granite, granodiorite, and biotite gneiss","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"layered granite, granodiorite, and biotite gneiss","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "Sandstone, siltstone, and conglomerate",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "Sandstone, siltstone, and conglomerate",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed"
-   }
+   "name":{"value":"Sandstone, siltstone, and conglomerate","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Sandstone, siltstone, and conglomerate","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed"}
   },
   {
-   "name": {
-    "value": "SHADY DOLOMITE",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "SHADY DOLOMITE (Lower Cambrian)",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed"
-   },
-   "age": {
-    "value": "Lower Cambrian",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "SHADY DOLOMITE (Lower Cambrian)",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "normalized": {
-     "younger_ma": 521.0,
-     "older_ma": 538.8,
-     "inferred": true,
-     "source": "International Chronostratigraphic Chart v2023/09"
-    }
-   }
+   "name":{"value":"SHADY DOLOMITE","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"SHADY DOLOMITE (Lower Cambrian)","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed"},
+   "age":{"value":"Lower Cambrian","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"SHADY DOLOMITE (Lower Cambrian)","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":521.0,"older_ma":538.8,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}}
   },
   {
-   "name": {
-    "value": "YADKIN GRAYWACKE",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "YADKIN GRAYWACKE (Cambrian)",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed"
-   },
-   "age": {
-    "value": "Cambrian",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "YADKIN GRAYWACKE (Cambrian)",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "normalized": {
-     "younger_ma": 485.4,
-     "older_ma": 538.8,
-     "inferred": true,
-     "source": "International Chronostratigraphic Chart v2023/09"
-    }
-   }
+   "name":{"value":"YADKIN GRAYWACKE","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"YADKIN GRAYWACKE (Cambrian)","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed"},
+   "age":{"value":"Cambrian","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"YADKIN GRAYWACKE (Cambrian)","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":485.4,"older_ma":538.8,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}}
   },
   {
-   "name": {
-    "value": "FLOYD CHURCH MUDSTONE",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "FLOYD CHURCH MUDSTONE (Cambrian)",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed"
-   },
-   "age": {
-    "value": "Cambrian",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "FLOYD CHURCH MUDSTONE (Cambrian)",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "normalized": {
-     "younger_ma": 485.4,
-     "older_ma": 538.8,
-     "inferred": true,
-     "source": "International Chronostratigraphic Chart v2023/09"
-    }
-   }
+   "name":{"value":"FLOYD CHURCH MUDSTONE","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"FLOYD CHURCH MUDSTONE (Cambrian)","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed"},
+   "age":{"value":"Cambrian","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"FLOYD CHURCH MUDSTONE (Cambrian)","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":485.4,"older_ma":538.8,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}}
   },
   {
-   "name": {
-    "value": "CID MUDSTONE",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "CID MUDSTONE (Cambrian)",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed"
-   },
-   "age": {
-    "value": "Cambrian",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "CID MUDSTONE (Cambrian)",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "normalized": {
-     "younger_ma": 485.4,
-     "older_ma": 538.8,
-     "inferred": true,
-     "source": "International Chronostratigraphic Chart v2023/09"
-    }
-   }
+   "name":{"value":"CID MUDSTONE","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"CID MUDSTONE (Cambrian)","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed"},
+   "age":{"value":"Cambrian","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"CID MUDSTONE (Cambrian)","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":485.4,"older_ma":538.8,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}}
   },
   {
-   "name": {
-    "value": "TILLERY FORMATION",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "TILLERY FORMATION (Cambrian) — Laminated argillite",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "tillery",
-     "in_geolex": false,
-     "inferred": true
-    }
-   },
-   "age": {
-    "value": "Cambrian",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "TILLERY FORMATION (Cambrian) — Laminated argillite",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "normalized": {
-     "younger_ma": 485.4,
-     "older_ma": 538.8,
-     "inferred": true,
-     "source": "International Chronostratigraphic Chart v2023/09"
-    }
-   },
-   "lithology": {
-    "value": "Laminated argillite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "TILLERY FORMATION (Cambrian) — Laminated argillite",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"TILLERY FORMATION","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"TILLERY FORMATION (Cambrian) — Laminated argillite","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed","normalized":{"canonical":"tillery","in_geolex":false,"inferred":true}},
+   "age":{"value":"Cambrian","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"TILLERY FORMATION (Cambrian) — Laminated argillite","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":485.4,"older_ma":538.8,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"Laminated argillite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"TILLERY FORMATION (Cambrian) — Laminated argillite","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "UWHARRIE FORMATION",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "UWHARRIE FORMATION (Cambrian and Proterozoic Z) - Felsic",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "uwharrie",
-     "in_geolex": false,
-     "inferred": true
-    }
-   },
-   "age": {
-    "value": "Cambrian and Proterozoic Z",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "UWHARRIE FORMATION (Cambrian and Proterozoic Z) - Felsic",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "normalized": {
-     "younger_ma": 485.4,
-     "older_ma": 2500.0,
-     "inferred": true,
-     "source": "International Chronostratigraphic Chart v2023/09"
-    }
-   },
-   "lithology": {
-    "value": "Felsic volcanic rocks",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "UWHARRIE FORMATION (Cambrian and Proterozoic Z) - Felsic",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "'volcanic rocks' on the next line"
-   }
+   "name":{"value":"UWHARRIE FORMATION","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"UWHARRIE FORMATION (Cambrian and Proterozoic Z) - Felsic","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed","normalized":{"canonical":"uwharrie","in_geolex":false,"inferred":true}},
+   "age":{"value":"Cambrian and Proterozoic Z","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"UWHARRIE FORMATION (Cambrian and Proterozoic Z) - Felsic","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":485.4,"older_ma":2500.0,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"Felsic volcanic rocks","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"UWHARRIE FORMATION (Cambrian and Proterozoic Z) - Felsic","quote_match":"exact","text_method":"ocr","verification":null,"note":"'volcanic rocks' on the next line"}
   },
   {
-   "name": {
-    "value": "CHILHOWEE GROUP",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "CHILHOWEE GROUP (Lower Cambrian to Proterozoic Z) -",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "chilhowee",
-     "in_geolex": false,
-     "inferred": true
-    }
-   },
-   "age": {
-    "value": "Lower Cambrian to Proterozoic Z",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "CHILHOWEE GROUP (Lower Cambrian to Proterozoic Z) -",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "normalized": {
-     "younger_ma": 521.0,
-     "older_ma": 2500.0,
-     "inferred": true,
-     "source": "International Chronostratigraphic Chart v2023/09"
-    }
-   },
-   "lithology": {
-    "value": "Quartzite, arkosic quartzite, and phyllite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "Quartzite, arkosic quartzite, and phyllite",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"CHILHOWEE GROUP","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"CHILHOWEE GROUP (Lower Cambrian to Proterozoic Z) -","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed","normalized":{"canonical":"chilhowee","in_geolex":false,"inferred":true}},
+   "age":{"value":"Lower Cambrian to Proterozoic Z","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"CHILHOWEE GROUP (Lower Cambrian to Proterozoic Z) -","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":521.0,"older_ma":2500.0,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"Quartzite, arkosic quartzite, and phyllite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"Quartzite, arkosic quartzite, and phyllite","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "ALLIGATOR BACK FORMATION",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "ALLIGATOR BACK FORMATION (Proterozoic Z and (or) lower.",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "alligator back",
-     "in_geolex": false,
-     "inferred": true
-    }
-   },
-   "age": {
-    "value": "Proterozoic Z and (or) lower Paleozoic",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "ALLIGATOR BACK FORMATION (Proterozoic Z and (or) lower.",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "'Paleozoic' on the next line",
-    "normalized": {
-     "younger_ma": 443.1673333333333,
-     "older_ma": 2500.0,
-     "inferred": true,
-     "source": "International Chronostratigraphic Chart v2023/09"
-    }
-   },
-   "lithology": {
-    "value": "laminated quartzo-feldspathic gneiss, mica schist, and amphibolite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.63,
-    "inferred": false,
-    "locator": null,
-    "quote": "Paleozoic) - laminated quartzo-feldspathic gneiss, mica",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": "agree"
-   }
+   "name":{"value":"ALLIGATOR BACK FORMATION","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"ALLIGATOR BACK FORMATION (Proterozoic Z and (or) lower.","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed","normalized":{"canonical":"alligator back","in_geolex":false,"inferred":true}},
+   "age":{"value":"Proterozoic Z and (or) lower Paleozoic","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"ALLIGATOR BACK FORMATION (Proterozoic Z and (or) lower.","quote_match":"exact","text_method":"ocr","verification":null,"note":"'Paleozoic' on the next line","normalized":{"younger_ma":443.1673333333333,"older_ma":2500.0,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"laminated quartzo-feldspathic gneiss, mica schist, and amphibolite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.63,"inferred":false,"locator":null,"quote":"Paleozoic) - laminated quartzo-feldspathic gneiss, mica","quote_match":"exact","text_method":"ocr","verification":"agree"}
   },
   {
-   "name": {
-    "value": "GRANDFATHER MOUNTAIN FORMATION",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "GRANDFATHER MOUNTAIN FORMATION (Proterozoic Z) — Arkose,",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "grandfather mountain",
-     "in_geolex": false,
-     "inferred": true
-    }
-   },
-   "age": {
-    "value": "Proterozoic Z",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "GRANDFATHER MOUNTAIN FORMATION (Proterozoic Z) — Arkose,",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "normalized": {
-     "younger_ma": 538.8,
-     "older_ma": 2500.0,
-     "inferred": true,
-     "source": "International Chronostratigraphic Chart v2023/09"
-    }
-   },
-   "lithology": {
-    "value": "Arkose, siltstone, phyllite, conglomerate and felsic volcanic rocks",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "siltstone, phyllite, conglomerate and felsic volcanic rocks",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"GRANDFATHER MOUNTAIN FORMATION","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"GRANDFATHER MOUNTAIN FORMATION (Proterozoic Z) — Arkose,","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed","normalized":{"canonical":"grandfather mountain","in_geolex":false,"inferred":true}},
+   "age":{"value":"Proterozoic Z","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"GRANDFATHER MOUNTAIN FORMATION (Proterozoic Z) — Arkose,","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":538.8,"older_ma":2500.0,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"Arkose, siltstone, phyllite, conglomerate and felsic volcanic rocks","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"siltstone, phyllite, conglomerate and felsic volcanic rocks","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "ASHE FORMATION",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "ASHE FORMATION (Proterozoic Z) — Muscovite-biotite gneiss,",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "ashe",
-     "in_geolex": false,
-     "inferred": true
-    }
-   },
-   "age": {
-    "value": "Proterozoic Z",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "ASHE FORMATION (Proterozoic Z) — Muscovite-biotite gneiss,",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "normalized": {
-     "younger_ma": 538.8,
-     "older_ma": 2500.0,
-     "inferred": true,
-     "source": "International Chronostratigraphic Chart v2023/09"
-    }
-   },
-   "lithology": {
-    "value": "Muscovite-biotite gneiss, commonly sulfidic; mica schist, and amphibolite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "commonly sulfidic; mica schist, and amphibolite",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"ASHE FORMATION","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"ASHE FORMATION (Proterozoic Z) — Muscovite-biotite gneiss,","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed","normalized":{"canonical":"ashe","in_geolex":false,"inferred":true}},
+   "age":{"value":"Proterozoic Z","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"ASHE FORMATION (Proterozoic Z) — Muscovite-biotite gneiss,","quote_match":"exact","text_method":"ocr","verification":null,"normalized":{"younger_ma":538.8,"older_ma":2500.0,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}},
+   "lithology":{"value":"Muscovite-biotite gneiss, commonly sulfidic; mica schist, and amphibolite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"commonly sulfidic; mica schist, and amphibolite","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "Rocks of the Brevard zone",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "Rocks of the Brevard zone - Variably sheared biotite gneiss,",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed"
-   },
-   "lithology": {
-    "value": "Variably sheared biotite gneiss, mica schist, quartzite, metavolcanic rocks, phyllite, and marble",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "mica schist, quartzite, metavolcanic rocks, phyllite, and",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"Rocks of the Brevard zone","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Rocks of the Brevard zone - Variably sheared biotite gneiss,","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed"},
+   "lithology":{"value":"Variably sheared biotite gneiss, mica schist, quartzite, metavolcanic rocks, phyllite, and marble","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"mica schist, quartzite, metavolcanic rocks, phyllite, and","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "Muscovite schist, layered biotite gneiss, and subordinate quartzite and amphibolite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "Muscovite schist, layered biotite gneiss, and subordinate",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "subordinate quartzite and",
-     "in_geolex": false,
-     "inferred": true
-    }
-   },
-   "description": {
-    "value": "contains narrow zones of Henderson Gneiss",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "quartzite and amphibolite; contains narrow zones of",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"Muscovite schist, layered biotite gneiss, and subordinate quartzite and amphibolite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Muscovite schist, layered biotite gneiss, and subordinate","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed","normalized":{"canonical":"subordinate quartzite and","in_geolex":false,"inferred":true}},
+   "description":{"value":"contains narrow zones of Henderson Gneiss","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"quartzite and amphibolite; contains narrow zones of","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "Biotite gneiss, biotite muscovite schist, sillimanite mica schist",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "Blotite gneiss, biotite muscovite schist, sillimanite mica",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed; OCR 'Blotite' read as Biotite",
-    "normalized": {
-     "canonical": "sillimanite mica",
-     "in_geolex": false,
-     "inferred": true
-    }
-   },
-   "description": {
-    "value": "subordinate layers of calc-silicate rock, quartzite, metaconglomerate, and many small masses of granite and pegmatite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "quartzite, metaconglomerate, and many small masses of granite",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"Biotite gneiss, biotite muscovite schist, sillimanite mica schist","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Blotite gneiss, biotite muscovite schist, sillimanite mica","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed; OCR 'Blotite' read as Biotite","normalized":{"canonical":"sillimanite mica","in_geolex":false,"inferred":true}},
+   "description":{"value":"subordinate layers of calc-silicate rock, quartzite, metaconglomerate, and many small masses of granite and pegmatite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"quartzite, metaconglomerate, and many small masses of granite","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "Fine-grained biotite gneiss",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.504,
-    "inferred": true,
-    "locator": null,
-    "quote": "Fine-grained biotite gneiss ~ Strongly foliated but commonly",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": "agree",
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "grained biotite",
-     "in_geolex": false,
-     "inferred": true
-    }
-   },
-   "description": {
-    "value": "strongly foliated but commonly massive rock of granitic to tonalitic composition; minor amphibolite and muscovite schist; probably metamorphosed intermediate volcanic rock",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "massive rock of granitic to tonalitic composition. Minor",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"Fine-grained biotite gneiss","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.504,"inferred":true,"locator":null,"quote":"Fine-grained biotite gneiss ~ Strongly foliated but commonly","quote_match":"exact","text_method":"ocr","verification":"agree","note":"SC occurrence not printed","normalized":{"canonical":"grained biotite","in_geolex":false,"inferred":true}},
+   "description":{"value":"strongly foliated but commonly massive rock of granitic to tonalitic composition; minor amphibolite and muscovite schist; probably metamorphosed intermediate volcanic rock","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"massive rock of granitic to tonalitic composition. Minor","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "Biotite gneiss, amphibolite and hornblende gneiss",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "Biotite gneiss, amphibolite and hornblende gneiss; minor",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "amphibolite and hornblende",
-     "in_geolex": false,
-     "inferred": true
-    }
-   },
-   "description": {
-    "value": "minor sillimanite and mica schist, and many small masses of granite and granite gneiss locally forming migmatite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "and granite gneiss locally forming migmatite",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"Biotite gneiss, amphibolite and hornblende gneiss","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Biotite gneiss, amphibolite and hornblende gneiss; minor","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed","normalized":{"canonical":"amphibolite and hornblende","in_geolex":false,"inferred":true}},
+   "description":{"value":"minor sillimanite and mica schist, and many small masses of granite and granite gneiss locally forming migmatite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"and granite gneiss locally forming migmatite","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "Amphibolite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "Amphibolite",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed"
-   }
+   "name":{"value":"Amphibolite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Amphibolite","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed"}
   },
   {
-   "name": {
-    "value": "Phyllite and mica schist; minor quartzite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "Phyllite and mica schist; minor quartzite",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "phyllite and mica schist minor",
-     "in_geolex": false,
-     "inferred": true
-    }
-   }
+   "name":{"value":"Phyllite and mica schist; minor quartzite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Phyllite and mica schist; minor quartzite","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed","normalized":{"canonical":"phyllite and mica schist minor","in_geolex":false,"inferred":true}}
   },
   {
-   "name": {
-    "value": "Quartzite; subordinate mica schist and phyllite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "Quartzite; subordinate mica schist and phyllite. Probably",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "quartzite subordinate mica schist and",
-     "in_geolex": false,
-     "inferred": true
-    }
-   },
-   "description": {
-    "value": "probably includes both metamorphosed sandstones and metamorphosed hydrothermally leached and silicified rock",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "includes both metamorphosed sandstones and metamorphosed",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"Quartzite; subordinate mica schist and phyllite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Quartzite; subordinate mica schist and phyllite. Probably","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed","normalized":{"canonical":"quartzite subordinate mica schist and","in_geolex":false,"inferred":true}},
+   "description":{"value":"probably includes both metamorphosed sandstones and metamorphosed hydrothermally leached and silicified rock","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"includes both metamorphosed sandstones and metamorphosed","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "name": {
-    "value": "Sericite phyllite or schist and subordinate beds of marble, micaceous quartzite, and amphibolite",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "Sericite phyllite or schist and subordinate beds of marble,",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "sericite phyllite or schist and subordinate",
-     "in_geolex": false,
-     "inferred": true
-    }
-   }
+   "name":{"value":"Sericite phyllite or schist and subordinate beds of marble, micaceous quartzite, and amphibolite","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Sericite phyllite or schist and subordinate beds of marble,","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed","normalized":{"canonical":"sericite phyllite or schist and subordinate","in_geolex":false,"inferred":true}}
   },
   {
-   "name": {
-    "value": "Quartz sericite schist and phyllite, and subordinate beds of quartz pebble conglomerate, quartzite, kyanite or sillimanite quartzite, and manganiferous schist",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "Quartz sericite schist and phyllite, and subordinate beds of",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed",
-    "normalized": {
-     "canonical": "sericite schist and",
-     "in_geolex": false,
-     "inferred": true
-    }
-   }
+   "name":{"value":"Quartz sericite schist and phyllite, and subordinate beds of quartz pebble conglomerate, quartzite, kyanite or sillimanite quartzite, and manganiferous schist","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Quartz sericite schist and phyllite, and subordinate beds of","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed","normalized":{"canonical":"sericite schist and","in_geolex":false,"inferred":true}}
   },
   {
-   "name": {
-    "value": "Metavolcanic rocks, undivided",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.428,
-    "inferred": true,
-    "locator": null,
-    "quote": "Metavolcanic rocks, undivided - Includes mafic, intermediate,",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null,
-    "note": "SC occurrence not printed"
-   },
-   "description": {
-    "value": "includes mafic, intermediate, and felsic volcanic rocks and Flat Swamp Member of the Cid Mudstone",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.535,
-    "inferred": false,
-    "locator": null,
-    "quote": "and felsic volcanic rocks and Flat Swamp Member of the Cid",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "name":{"value":"Metavolcanic rocks, undivided","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Metavolcanic rocks, undivided - Includes mafic, intermediate,","quote_match":"exact","text_method":"ocr","verification":null,"note":"SC occurrence not printed"},
+   "description":{"value":"includes mafic, intermediate, and felsic volcanic rocks and Flat Swamp Member of the Cid Mudstone","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.535,"inferred":false,"locator":null,"quote":"and felsic volcanic rocks and Flat Swamp Member of the Cid","quote_match":"exact","text_method":"ocr","verification":null}
   }
  ],
- "observations": [],
- "structures": [],
- "groundwater": [],
- "references": [
+ "observations":[],
+ "structures":[],
+ "groundwater":[],
+ "references":[
   {
-   "citation": {
-    "value": "Butler, J. R., and Ragland, P. C., 1969, A petrochemical survey of plutonic intrusions in the Piedmont, southeastern Appalachians, U.S.A.: Contributions to Mineralogy and Petrology, v. 24, no. 2, p. 164-190.",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.765,
-    "inferred": false,
-    "locator": null,
-    "quote": "Butler, J. R., and Ragland, P. C., 1969, A petrochemical survey of",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": "agree"
-   }
+   "citation":{"value":"Butler, J. R., and Ragland, P. C., 1969, A petrochemical survey of plutonic intrusions in the Piedmont, southeastern Appalachians, U.S.A.: Contributions to Mineralogy and Petrology, v. 24, no. 2, p. 164-190.","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.765,"inferred":false,"locator":null,"quote":"Butler, J. R., and Ragland, P. C., 1969, A petrochemical survey of","quote_match":"exact","text_method":"ocr","verification":"agree"}
   },
   {
-   "citation": {
-    "value": "Horton, J. W., Jr., and Butler, J. R., 1977, Guide to the geology of the Kings Mountain belt in the Kings Mountain area, North Carolina and South Carolina, in Burt, E. R., ed., Field Guides for Geological Society of America, Southeastern Section meeting, Winston-Salem, North Carolina: North Carolina Department of Natural and Economic Resources, p. 76-143.",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.65,
-    "inferred": false,
-    "locator": null,
-    "quote": "Horton, J. W., Jr., and Butler, J. R., 1977, Guide to the geology of the",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "citation":{"value":"Horton, J. W., Jr., and Butler, J. R., 1977, Guide to the geology of the Kings Mountain belt in the Kings Mountain area, North Carolina and South Carolina, in Burt, E. R., ed., Field Guides for Geological Society of America, Southeastern Section meeting, Winston-Salem, North Carolina: North Carolina Department of Natural and Economic Resources, p. 76-143.","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"Horton, J. W., Jr., and Butler, J. R., 1977, Guide to the geology of the","quote_match":"exact","text_method":"ocr","verification":null}
   },
   {
-   "citation": {
-    "value": "Wagener, H. D., 1977, Granitic stone resources of South Carolina: South Carolina State Development Board, Geological Survey, Mineral Resources Series 5, 65 p.",
-    "source_id": "ngmdb:13761",
-    "page": 1,
-    "extraction_method": "llm",
-    "confidence": 0.65,
-    "inferred": false,
-    "locator": null,
-    "quote": "Wagener, H. D., 1977, Granitic stone resources of South Carolina:",
-    "quote_match": "exact",
-    "text_method": "ocr",
-    "verification": null
-   }
+   "citation":{"value":"Wagener, H. D., 1977, Granitic stone resources of South Carolina: South Carolina State Development Board, Geological Survey, Mineral Resources Series 5, 65 p.","source_id":"ngmdb:13761","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"Wagener, H. D., 1977, Granitic stone resources of South Carolina:","quote_match":"exact","text_method":"ocr","verification":null}
   }
  ],
- "surfaces": [],
- "contours": [],
- "sections": [],
- "water_tests": [],
- "rock_tests": []
+ "surfaces":[],
+ "contours":[],
+ "sections":[],
+ "water_tests":[],
+ "rock_tests":[]
 }

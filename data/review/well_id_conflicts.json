@@ -3,6 +3,56 @@
  "version": 1,
  "about": "Sites of the documents whose well ID (merge.well_ids) matches records elsewhere whose printed coordinates lie more than 1609 m apart. They are not placed on the map until a reviewer decides which location is right. Written by python -m merge.wells.",
  "max_location_radius_m": 1609,
- "count": 0,
- "items": []
+ "count": 1,
+ "items": [
+  {
+   "well_id": "county:HAM-30",
+   "site": "ngmdb:24801#HAM30",
+   "label": "HAM-30",
+   "test": {
+    "source_id": "ngmdb:24801",
+    "page": 26,
+    "quote": "The well was filled to 650 feet in 1953, and it yielded 780"
+   },
+   "coordinates": [
+    {
+     "source_id": "ngmdb:96679",
+     "label": "HAM-30",
+     "page": 25,
+     "quote": "Buckfield Plantation   32.72313   –81.07037   81",
+     "locator": null,
+     "location": "32.72313 –81.07037",
+     "lat": 32.72313,
+     "lon": -81.07037,
+     "radius_m": 26,
+     "matched_on": "county:HAM-30"
+    },
+    {
+     "source_id": "ngmdb:96679",
+     "label": "HAM-30",
+     "page": 108,
+     "quote": "SC   Hampton   HAM-30   324323081041301   32.7231   –81.0704   81   Buckfield Plantation",
+     "locator": null,
+     "location": "32.7231 –81.0704",
+     "lat": 32.7231,
+     "lon": -81.0704,
+     "radius_m": 32,
+     "matched_on": "county:HAM-30"
+    },
+    {
+     "source_id": "ngmdb:36413",
+     "label": "HAM-30",
+     "page": 2,
+     "quote": "3600-4 INDEX MAP OF SECTIONS G-G AND H-H. HAM-30 Buckfield Plantation 32°39'04\" —- 80°53'18\". Hampton 40 1,387 “On + 3600",
+     "locator": null,
+     "location": "Buckfield Plantation, Hampton County; lat 32°39'04\", long 80°53'18\"",
+     "lat": 32.651111,
+     "lon": -80.888333,
+     "radius_m": 45,
+     "matched_on": "county:HAM-30"
+    }
+   ],
+   "max_separation_m": 18840
+  }
+ ]
 }
