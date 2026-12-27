@@ -1,6 +1,6 @@
 {
  "about": "Extracted values that need a human look (see review/README.md).",
- "count": 1209,
+ "count": 1210,
  "items": [
   {
    "source_id": "ngmdb:27394",
@@ -20803,6 +20803,19 @@
     "note": "second digit is a broken glyph in the tile (1?.35); probably 0 but not clear in the image"
    },
    "detail": "values read from an image are stored only after a verify pass re-views the tile and agrees"
+  },
+  {
+   "source_id": "ngmdb:14394",
+   "path": "structures[0].location",
+   "problem": "verify_unclear",
+   "value": "between the volcanic ridge and Cape Romain",
+   "page": 2,
+   "quote": "lies between the volcanic ridge and Cape Remain",
+   "added_at": "2026-12-27T11:55:59+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "OCR correction: page 2 prints 'Cape Remain', read as Cape Romain; flagged inferred, needs review"
+   }
   }
  ]
 }

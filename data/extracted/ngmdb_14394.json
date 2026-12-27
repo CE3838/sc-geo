@@ -1,0 +1,128 @@
+{
+ "source_id":"ngmdb:14394",
+ "title":"Simple bouguer anomaly representation over a part of the Atlantic continental shelf and adjacent land areas of Georgia, the Carolinas, and northern Florida",
+ "citation":"Krivoy, H.L., and Eppert, H.C., 1977, Simple bouguer anomaly representation over a part of the Atlantic continental shelf and adjacent land areas of Georgia, the Carolinas, and northern Florida: U.S. Geological Survey Open-File Report OF-77-316, map scale 1:1,000,000.",
+ "year":1977,
+ "scale":1000000,
+ "publisher":"U.S. Geological Survey",
+ "kind":"publication",
+ "schema_version":1,
+ "extracted_at":"2026-12-27T11:55:50+00:00",
+ "updated_at":"2026-12-27T11:55:59+00:00",
+ "reader":"Claude, scheduled Claude Code session 2026-12-27",
+ "packets":["packet-01"],
+ "blocks_done":["1","2","3","4"],
+ "blocks_total":4,
+ "complete":true,
+ "notes":"Simple Bouguer gravity map (report pp. 1-3, plate p. 4). Isogal contours are not geologic surfaces and are not recorded; the plate OCR (p. 4) is garbled and gives no legible SC labels. Only SC-tied feature: the broad 30-mgl low between the offshore volcanic ridge and Cape Romain (p. 2; OCR prints 'Cape Remain', read as Cape Romain, flagged inferred). Offshore features not tied to SC places (80 mgl high along about 76.7 W north of 32 N, the 31 N 78 W minimum, the Frying Pan Shoals low) are not recorded. Survey metadata (p. 1-2): offshore work by the USNS Keathley in the early 1970s with Bell Aerospace and LaCoste & Romberg gravimeters; base map AAPG U.S. bathymetric series sheet 2 (1970); land gravity from Woollard and Joesting (1963); solid isogals where the offshore grid spacing was less than 10 km, dashed where greater; station locations not shown. No drill holes or stations with printed locations. No reference list; the two works cited in the text are recorded.",
+ "files":[
+  {
+   "url":"https://pubs.usgs.gov/of/1977/0316/report.pdf",
+   "via":"pubs_usgs",
+   "sha256":"bf5b5389784f0bc1cf9f58475e68bd9c8391667b200540e3852d773708ee7d4c",
+   "pages":3,
+   "first_page":1
+  },
+  {
+   "url":"https://pubs.usgs.gov/of/1977/0316/plate-1.pdf",
+   "via":"pubs_usgs",
+   "sha256":"8259a84b5c3e81b26955fe5c4321150463266baf49362729b2ebc3604f400884",
+   "pages":1,
+   "first_page":4
+  }
+ ],
+ "summary":{"stored":5,"quote_match":{"exact":5},"verification":{"unclear":1,"agree":1},"inferred":1},
+ "ingests":[
+  {
+   "at":"2026-12-27T11:55:50+00:00",
+   "packets":["packet-01"],
+   "reader":"Claude, scheduled Claude Code session 2026-12-27",
+   "values":5,
+   "stored":5,
+   "exact":5,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":0,
+   "disagree":0,
+   "unclear":0,
+   "image":0,
+   "image_not_verified":0,
+   "review_items":0
+  },
+  {
+   "at":"2026-12-27T11:55:59+00:00",
+   "packets":["packet-01"],
+   "reader":"Claude, scheduled Claude Code session 2026-12-27",
+   "values":5,
+   "stored":5,
+   "exact":5,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":1,
+   "disagree":0,
+   "unclear":1,
+   "image":0,
+   "image_not_verified":0,
+   "review_items":1
+  }
+ ],
+ "history":[
+  {
+   "at":"2026-12-27T11:55:59+00:00",
+   "reason":"re-ingest of packet-01",
+   "packets":["packet-01"],
+   "pages":[1,2,3,4],
+   "replaced":[
+    {
+     "section":"structures",
+     "record":{
+      "kind":"other",
+      "name":{"value":"broad 30-mgl low","source_id":"ngmdb:14394","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"a broad 30-mgl low which lies between the volcanic ridge and Cape","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"between the volcanic ridge and Cape Romain","source_id":"ngmdb:14394","page":2,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"lies between the volcanic ridge and Cape Remain","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"OCR text reads 'Cape Remain'; read as Cape Romain"},
+      "description":{"value":"gravity minimum; as yet we lack other geological or geophysical clues to the nature of subsurface configurations at the seat of these gravity minima","source_id":"ngmdb:14394","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"As yet we lack other geological or geophysical clues to the nature","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Woollard and Joesting (1963)","source_id":"ngmdb:14394","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"has been taken\nfrom Woollard and Joesting (1963)","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"cited in text; no reference list"}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"American Association of Petroleum Geologists, U.S. bathymetric series, sheet 2 (1970)","source_id":"ngmdb:14394","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"It is the northern half of sheet 2 of their U.S.","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"base map; cited in text"}
+     }
+    }
+   ]
+  }
+ ],
+ "units":[],
+ "observations":[],
+ "structures":[
+  {
+   "kind":"other",
+   "name":{"value":"broad 30-mgl low","source_id":"ngmdb:14394","page":2,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"a broad 30-mgl low which lies between the volcanic ridge and Cape","quote_match":"exact","text_method":"pdf_text","verification":"agree"},
+   "location":{"value":"between the volcanic ridge and Cape Romain","source_id":"ngmdb:14394","page":2,"extraction_method":"llm","confidence":0.476,"inferred":true,"locator":null,"quote":"lies between the volcanic ridge and Cape Remain","quote_match":"exact","text_method":"pdf_text","verification":"unclear","note":"OCR text reads 'Cape Remain'; read as Cape Romain"},
+   "description":{"value":"gravity minimum; as yet we lack other geological or geophysical clues to the nature of subsurface configurations at the seat of these gravity minima","source_id":"ngmdb:14394","page":2,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"As yet we lack other geological or geophysical clues to the nature","quote_match":"exact","text_method":"pdf_text","verification":null}
+  }
+ ],
+ "groundwater":[],
+ "references":[
+  {
+   "citation":{"value":"Woollard and Joesting (1963)","source_id":"ngmdb:14394","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"has been taken\nfrom Woollard and Joesting (1963)","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"cited in text; no reference list"}
+  },
+  {
+   "citation":{"value":"American Association of Petroleum Geologists, U.S. bathymetric series, sheet 2 (1970)","source_id":"ngmdb:14394","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"It is the northern half of sheet 2 of their U.S.","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"base map; cited in text"}
+  }
+ ],
+ "surfaces":[],
+ "contours":[],
+ "sections":[],
+ "water_tests":[],
+ "rock_tests":[]
+}
