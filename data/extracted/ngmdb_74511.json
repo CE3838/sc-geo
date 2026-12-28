@@ -8,13 +8,13 @@
  "kind":"publication",
  "schema_version":1,
  "extracted_at":"2026-12-27T23:59:02+00:00",
- "updated_at":"2026-12-27T23:59:12+00:00",
+ "updated_at":"2026-12-28T00:01:16+00:00",
  "reader":"Claude, scheduled Claude Code session 2026-12-27",
- "packets":["packet-01"],
- "blocks_done":["1","3","4","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34"],
+ "packets":["packet-01","packet-02"],
+ "blocks_done":["1","3","4","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42","43","44","45","46","47","48","49","50","51","52","53","54","55"],
  "blocks_total":52,
- "complete":false,
- "notes":"South Carolina content only. Physiographic divisions and boundaries tied to SC places are recorded as structures of kind other. Not held by the schema: Table 1 (p. 19) basin length, area, width and width-length ratio for Catawba (N.C.-S.C.), Broad, Saluda, Edisto and Salkahatchie basins; Figure 8 (p. 21) profiles of SC river systems with no legible numbers; p. 18 suggestion that superposition of outer Piedmont drainage from a Coastal Plain cover extends through South Carolina. Kings Mountain belt and Carolina volcanic slate belt (pp. 16-17) are described without naming SC, so not recorded. Belair fault (p. 20) is located at Augusta, Ga., not recorded. Figures 1-7 and 19-20 are maps and profiles outside SC or without legible SC values; page 15 OCR is garbled (rotated figure 6, Virginia-North Carolina). No SC references on these pages; the reference list is in packet 2.",
+ "complete":true,
+ "notes":"South Carolina content only. Physiographic divisions and boundaries tied to SC places are recorded as structures of kind other. Not held by the schema: Table 1 (p. 19) basin length, area, width and width-length ratio for Catawba (N.C.-S.C.), Broad, Saluda, Edisto and Salkahatchie basins; Figure 8 (p. 21) profiles of SC river systems with no legible numbers; p. 18 suggestion that superposition of outer Piedmont drainage from a Coastal Plain cover extends through South Carolina. Kings Mountain belt and Carolina volcanic slate belt (pp. 16-17) are described without naming SC, so not recorded. Belair fault (p. 20) is located at Augusta, Ga., not recorded. Figures 1-7 and 19-20 are maps and profiles outside SC or without legible SC values; page 15 OCR is garbled (rotated figure 6, Virginia-North Carolina). No SC references on these pages; the reference list is in packet 2.\nSouth Carolina content only; North Carolina, Virginia, Tennessee and Georgia features skipped. Physiographic features are recorded as structures of kind other. The Blue Ridge escarpment base altitude (about 450 m above sea level, p. 42) is for the escarpment as a whole, not a SC point, so it is kept in the description and not stored as a surface. The breccia zone at locality 2 (p. 38) is tied to SC only through the title of the cited Snipes (1979) abstract on the Cross Plains fault in northwestern South Carolina; the text itself does not name SC. Brevard zone, Henderson Gneiss and Inner Piedmont rocks (pp. 36-46) are described without naming SC and are not recorded. Figures 21-29 are NC profiles and maps; no SC elevations or profiles. References: only those naming South Carolina are recorded; the rest of the list is skipped.",
  "files":[
   {
    "url":"https://pubs.usgs.gov/pp/1265/report.pdf",
@@ -24,7 +24,7 @@
    "first_page":1
   }
  ],
- "summary":{"stored":10,"quote_match":{"exact":10},"verification":{"agree":1},"inferred":0},
+ "summary":{"stored":29,"quote_match":{"exact":29},"verification":{"agree":3},"inferred":0},
  "ingests":[
   {
    "at":"2026-12-27T23:59:02+00:00",
@@ -56,6 +56,42 @@
    "quote_not_found":0,
    "wrong_page":0,
    "agree":1,
+   "disagree":0,
+   "unclear":0,
+   "image":0,
+   "image_not_verified":0,
+   "review_items":0
+  },
+  {
+   "at":"2026-12-28T00:01:05+00:00",
+   "packets":["packet-02"],
+   "reader":"Claude, scheduled Claude Code session 2026-12-27",
+   "values":19,
+   "stored":19,
+   "exact":19,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":0,
+   "disagree":0,
+   "unclear":0,
+   "image":0,
+   "image_not_verified":0,
+   "review_items":0
+  },
+  {
+   "at":"2026-12-28T00:01:16+00:00",
+   "packets":["packet-02"],
+   "reader":"Claude, scheduled Claude Code session 2026-12-27",
+   "values":19,
+   "stored":19,
+   "exact":19,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":2,
    "disagree":0,
    "unclear":0,
    "image":0,
@@ -98,6 +134,92 @@
      }
     }
    ]
+  },
+  {
+   "at":"2026-12-28T00:01:16+00:00",
+   "reason":"re-ingest of packet-02",
+   "packets":["packet-02"],
+   "pages":[35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55],
+   "replaced":[
+    {
+     "section":"structures",
+     "record":{
+      "kind":"joint",
+      "name":{"value":"rectilinear systems of valleys controlled by joint systems","source_id":"ngmdb:74511","page":36,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Acker and Hatcher (1970) have identified rectilinear","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"drainage areas of the Chauga, Tugaloo, and Chattooga Rivers in northeast Georgia and northwest South Carolina","source_id":"ngmdb:74511","page":36,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Georgia and northwest South Carolina. The spacing of","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"valleys as deep as 100 m controlled by joint systems at right angles to the structural grain; spacing controlled by the drainage pattern, flow directions and linearity commonly controlled by joint directions","source_id":"ngmdb:74511","page":36,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"deep as 100 m are found in the drainage areas of the","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"structures",
+     "record":{
+      "kind":"other",
+      "name":{"value":"Blue Ridge escarpment","source_id":"ngmdb:74511","page":41,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The Blue Ridge escarpment, as defined here, is the","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"extends southward from the Roanoke River and ends near Rossman, N.C., on the headwaters of the Keowee River, a major tributary of the Savannah River","source_id":"ngmdb:74511","page":41,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"on the headwaters of the Keowee River, a major","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"southwest of the Keowee River the southeast slope of the Blue Ridge physiographic province is a little broader, drains mostly toward the Gulf of Mexico, and is too complex to be called an escarpment","source_id":"ngmdb:74511","page":41,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Southwest of the Keowee River, the southeast","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"structures",
+     "record":{
+      "kind":"other",
+      "name":{"value":"base of the Blue Ridge escarpment","source_id":"ngmdb:74511","page":42,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The base is approximately 450 m above sea level and","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"average altitude of the escarpment base does not change over its entire length of 350 km; approximately 450 m above sea level, generally varying less than 60 m above or below","source_id":"ngmdb:74511","page":42,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The base is approximately 450 m above sea level and","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"structures",
+     "record":{
+      "kind":"other",
+      "name":{"value":"silicified breccia zone at locality 2 (fig. 22)","source_id":"ngmdb:74511","page":38,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"reported that the breccia zone at locality 2 offsets a ver-","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"southeastern part of the area shown in figure 22","source_id":"ngmdb:74511","page":38,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The silicified breccia zones in the southeastern part of","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"Snipes (1979) reported that the breccia zone at locality 2 offsets a vertical Mesozoic dike at least 175 m; amount of vertical offset cannot be determined","source_id":"ngmdb:74511","page":38,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"tical Mesozoic dike at least 175 m. The amount of ver-","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "age":{"value":"post-Paleozoic","source_id":"ngmdb:74511","page":38,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"volved offsets in post-Paleozoic time. Silicification of the","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"younger_ma":251.902,"older_ma":538.8,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Acker, L. L., and Hatcher, R. D., Jr., 1970, Relationships between structure and topography in northwest South Carolina: South Carolina Division of Geology Geologic Notes, v. 14, no. 2, p. 35-48","source_id":"ngmdb:74511","page":52,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Acker, L. L., and Hatcher, R. D., Jr., 1970, Relationships between","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Goldsmith, Richard, Milton, D. J., and Wilson, F. A., 1978, Preliminary geologic map, geologic map index, and annotated bibliography, Charlotte 2° sheet, North Carolina and South Carolina: U.S. Geological Survey Open-File Report 78-590, 19 p., map, scale 1:250,000","source_id":"ngmdb:74511","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Goldsmith, Richard, Milton, D. J., and Wilson, F. A., 1978, Pre-","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Hadley, J. B., and Nelson, A. E., 1971, Geologic map of the Knoxville quadrangle, North Carolina, Tennessee, and South Carolina: U.S. Geological Survey Miscellaneous Geologic Investigations Map I-654, scale 1:250,000","source_id":"ngmdb:74511","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Hadley, J. B., and Nelson, A. E., 1971, Geologic map of the Knoxville","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Kesel, R. H., 1974, Inselbergs on the Piedmont of Virginia, North Carolina, and South Carolina-Types and characteristics: Southeastern Geology, v. 16, no. 1, p. 1-30","source_id":"ngmdb:74511","page":54,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Kesel, R. H., 1974, Inselbergs on the Piedmont of Virginia, North","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"King, P. B., 1955, A geologic section across the Southern Appalachians-An outline of the geology in the segment in Tennessee, North Carolina, and South Carolina, in Russell, R. J., ed., Guides to southeastern geology: New York, Geological Society of America, p. 332-373","source_id":"ngmdb:74511","page":54,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"King, P. B., 1955, A geologic section across the Southern","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Nelson, A. E., and Clarke, J. W., 1978, Preliminary geologic map of the Greenville quadrangle, South Carolina, Georgia, and North Carolina: U.S. Geological Survey Open-File Report 78-503, 38 p., map, scale 1:250,000","source_id":"ngmdb:74511","page":54,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Nelson, A. E., and Clarke, J. W., 1978, Preliminary geologic map of","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Snipes, D. S., 1979, Cross Plains fault in the Piedmont of northwestern South Carolina [abs.]: Geological Society of America, Abstracts with Programs, v. 11, no. 4, p. 213","source_id":"ngmdb:74511","page":54,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Snipes, D. S., 1979, Cross Plains fault in the Piedmont of northwestern","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    }
+   ]
   }
  ],
  "units":[
@@ -121,10 +243,56 @@
    "name":{"value":"southeast border escarpment of the Southern Blue Ridge province","source_id":"ngmdb:74511","page":34,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"border is an erosional escarpment related only locally to","quote_match":"exact","text_method":"pdf_text","verification":null},
    "location":{"value":"from the Georgia-South Carolina border northward","source_id":"ngmdb:74511","page":34,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"the underlying rocks. From the Georgia-South Carolina","quote_match":"exact","text_method":"pdf_text","verification":"agree"},
    "description":{"value":"erosional escarpment related only locally to the underlying rocks; from the Georgia-South Carolina border northward its crest forms the drainage divide between streams draining to the Atlantic Ocean and those draining to the Gulf of Mexico","source_id":"ngmdb:74511","page":34,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"border northward, the crest of the escarpment forms","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "kind":"joint",
+   "name":{"value":"rectilinear systems of valleys controlled by joint systems","source_id":"ngmdb:74511","page":36,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Acker and Hatcher (1970) have identified rectilinear","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "location":{"value":"drainage areas of the Chauga, Tugaloo, and Chattooga Rivers in northeast Georgia and northwest South Carolina","source_id":"ngmdb:74511","page":36,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Georgia and northwest South Carolina. The spacing of","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"valleys as deep as 100 m controlled by joint systems at right angles to the structural grain; spacing controlled by the drainage pattern, flow directions and linearity commonly controlled by joint directions","source_id":"ngmdb:74511","page":36,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"deep as 100 m are found in the drainage areas of the","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "kind":"other",
+   "name":{"value":"Blue Ridge escarpment","source_id":"ngmdb:74511","page":41,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The Blue Ridge escarpment, as defined here, is the","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "location":{"value":"extends southward from the Roanoke River and ends near Rossman, N.C., on the headwaters of the Keowee River, a major tributary of the Savannah River","source_id":"ngmdb:74511","page":41,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"on the headwaters of the Keowee River, a major","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"southwest of the Keowee River the southeast slope of the Blue Ridge physiographic province is a little broader, drains mostly toward the Gulf of Mexico, and is too complex to be called an escarpment","source_id":"ngmdb:74511","page":41,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Southwest of the Keowee River, the southeast","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "kind":"other",
+   "name":{"value":"base of the Blue Ridge escarpment","source_id":"ngmdb:74511","page":42,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The base is approximately 450 m above sea level and","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"average altitude of the escarpment base does not change over its entire length of 350 km; approximately 450 m above sea level, generally varying less than 60 m above or below","source_id":"ngmdb:74511","page":42,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The base is approximately 450 m above sea level and","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "kind":"other",
+   "name":{"value":"silicified breccia zone at locality 2 (fig. 22)","source_id":"ngmdb:74511","page":38,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"reported that the breccia zone at locality 2 offsets a ver-","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "location":{"value":"southeastern part of the area shown in figure 22","source_id":"ngmdb:74511","page":38,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"The silicified breccia zones in the southeastern part of","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"Snipes (1979) reported that the breccia zone at locality 2 offsets a vertical Mesozoic dike at least 175 m; amount of vertical offset cannot be determined","source_id":"ngmdb:74511","page":38,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"tical Mesozoic dike at least 175 m. The amount of ver-","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "age":{"value":"post-Paleozoic","source_id":"ngmdb:74511","page":38,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"volved offsets in post-Paleozoic time. Silicification of the","quote_match":"exact","text_method":"pdf_text","verification":"agree","normalized":{"younger_ma":251.902,"older_ma":538.8,"inferred":true,"source":"International Chronostratigraphic Chart v2023/09"}}
   }
  ],
  "groundwater":[],
- "references":[],
+ "references":[
+  {
+   "citation":{"value":"Acker, L. L., and Hatcher, R. D., Jr., 1970, Relationships between structure and topography in northwest South Carolina: South Carolina Division of Geology Geologic Notes, v. 14, no. 2, p. 35-48","source_id":"ngmdb:74511","page":52,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Acker, L. L., and Hatcher, R. D., Jr., 1970, Relationships between","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Goldsmith, Richard, Milton, D. J., and Wilson, F. A., 1978, Preliminary geologic map, geologic map index, and annotated bibliography, Charlotte 2° sheet, North Carolina and South Carolina: U.S. Geological Survey Open-File Report 78-590, 19 p., map, scale 1:250,000","source_id":"ngmdb:74511","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Goldsmith, Richard, Milton, D. J., and Wilson, F. A., 1978, Pre-","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Hadley, J. B., and Nelson, A. E., 1971, Geologic map of the Knoxville quadrangle, North Carolina, Tennessee, and South Carolina: U.S. Geological Survey Miscellaneous Geologic Investigations Map I-654, scale 1:250,000","source_id":"ngmdb:74511","page":53,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Hadley, J. B., and Nelson, A. E., 1971, Geologic map of the Knoxville","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Kesel, R. H., 1974, Inselbergs on the Piedmont of Virginia, North Carolina, and South Carolina-Types and characteristics: Southeastern Geology, v. 16, no. 1, p. 1-30","source_id":"ngmdb:74511","page":54,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Kesel, R. H., 1974, Inselbergs on the Piedmont of Virginia, North","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"King, P. B., 1955, A geologic section across the Southern Appalachians-An outline of the geology in the segment in Tennessee, North Carolina, and South Carolina, in Russell, R. J., ed., Guides to southeastern geology: New York, Geological Society of America, p. 332-373","source_id":"ngmdb:74511","page":54,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"King, P. B., 1955, A geologic section across the Southern","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Nelson, A. E., and Clarke, J. W., 1978, Preliminary geologic map of the Greenville quadrangle, South Carolina, Georgia, and North Carolina: U.S. Geological Survey Open-File Report 78-503, 38 p., map, scale 1:250,000","source_id":"ngmdb:74511","page":54,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Nelson, A. E., and Clarke, J. W., 1978, Preliminary geologic map of","quote_match":"exact","text_method":"pdf_text","verification":"agree"}
+  },
+  {
+   "citation":{"value":"Snipes, D. S., 1979, Cross Plains fault in the Piedmont of northwestern South Carolina [abs.]: Geological Society of America, Abstracts with Programs, v. 11, no. 4, p. 213","source_id":"ngmdb:74511","page":54,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Snipes, D. S., 1979, Cross Plains fault in the Piedmont of northwestern","quote_match":"exact","text_method":"pdf_text","verification":null}
+  }
+ ],
  "surfaces":[],
  "contours":[],
  "sections":[],
