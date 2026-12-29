@@ -1,6 +1,6 @@
 {
  "about": "Extracted values that need a human look (see review/README.md).",
- "count": 1216,
+ "count": 1227,
  "items": [
   {
    "source_id": "ngmdb:27394",
@@ -21023,6 +21023,149 @@
     "note": "digits 8 0 clear; the sign is hidden under a vector arrow"
    },
    "detail": "values read from an image are stored only after a verify pass re-views the tile and agrees"
+  },
+  {
+   "source_id": "ngmdb:48523",
+   "path": "groundwater[14].description",
+   "problem": "verify_unclear",
+   "value": "Table 10: intermediate drainage area 27 mi2; total mean-annual gain 21 ft3/s; estimated gain from local flow system 21 ft3/s; unit-area discharge from local flow system .78 (ft3/s)/mi2 (no intermediate-system gain printed)",
+   "page": 34,
+   "quote": "intermediate area between Upper Three Runs above Road   27   21   21   .78",
+   "added_at": "2026-12-29T12:01:03+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "row prints 27 21 21 .78; which column is blank (intermediate gain) is inferred from layout"
+   }
+  },
+  {
+   "source_id": "ngmdb:48523",
+   "path": "water_tests[9].value",
+   "problem": "verify_unclear",
+   "value": "158/137",
+   "page": 22,
+   "quote": "02197310 Upper Three Runs above Road C at the Savannah River Site, S.C.   1 76   1 58/1 37",
+   "added_at": "2026-12-29T12:01:03+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "text layer prints '1 58/1 37'; read as 158/137 without stray spaces (Appendix p. 41 also prints 1 58 and 137)"
+   }
+  },
+  {
+   "source_id": "ngmdb:48523",
+   "path": "water_tests[18].value",
+   "problem": "verify_unclear",
+   "value": "115/104",
+   "page": 22,
+   "quote": "02197315 Upper Three Runs at Road A at the Savannah River Site, S.C.   203   115/1 04",
+   "added_at": "2026-12-29T12:01:03+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "text layer prints '115/1 04'; read as 115/104 (Appendix p. 41 prints 1 15 and 104)"
+   }
+  },
+  {
+   "source_id": "ngmdb:48523",
+   "path": "water_tests[69].units",
+   "problem": "verify_unclear",
+   "value": "percent",
+   "page": 26,
+   "quote": "(perCCnt)",
+   "added_at": "2026-12-29T12:01:03+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "header OCR prints '(perCCnt)'; read as percent"
+   }
+  },
+  {
+   "source_id": "ngmdb:48523",
+   "path": "water_tests[71].units",
+   "problem": "verify_unclear",
+   "value": "percent",
+   "page": 26,
+   "quote": "(perCCnt)",
+   "added_at": "2026-12-29T12:01:03+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "header OCR prints '(perCCnt)'; read as percent"
+   }
+  },
+  {
+   "source_id": "ngmdb:48523",
+   "path": "water_tests[73].units",
+   "problem": "verify_unclear",
+   "value": "percent",
+   "page": 26,
+   "quote": "(perCCnt)",
+   "added_at": "2026-12-29T12:01:03+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "header OCR prints '(perCCnt)'; read as percent"
+   }
+  },
+  {
+   "source_id": "ngmdb:48523",
+   "path": "water_tests[75].method",
+   "problem": "verify_unclear",
+   "value": "Daily mean discharge",
+   "page": 28,
+   "quote": "Daily mean discharge.",
+   "added_at": "2026-12-29T12:01:03+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "footnote marker printed '1;'; read as 1/ (Daily mean discharge)"
+   }
+  },
+  {
+   "source_id": "ngmdb:48523",
+   "path": "water_tests[85].method",
+   "problem": "verify_unclear",
+   "value": "Daily mean discharge",
+   "page": 30,
+   "quote": "Daily mean discharge.",
+   "added_at": "2026-12-29T12:01:03+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "footnote marker printed '!/'; read as 1/ (Daily mean discharge)"
+   }
+  },
+  {
+   "source_id": "ngmdb:48523",
+   "path": "water_tests[89].method",
+   "problem": "verify_unclear",
+   "value": "Daily mean discharge",
+   "page": 30,
+   "quote": "Daily mean discharge.",
+   "added_at": "2026-12-29T12:01:03+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "footnote marker printed '!/'; read as 1/ (Daily mean discharge)"
+   }
+  },
+  {
+   "source_id": "ngmdb:48523",
+   "path": "water_tests[93].value",
+   "problem": "verify_unclear",
+   "value": 88,
+   "page": 30,
+   "quote": "02197315   Upper Three Runs at Road A at the Savannah   203   07/20/86   1788   .43",
+   "added_at": "2026-12-29T12:01:03+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "OCR prints '1788'; read as footnote 1/ and 88 (88/203 matches .43)"
+   }
+  },
+  {
+   "source_id": "ngmdb:48523",
+   "path": "water_tests[93].method",
+   "problem": "verify_unclear",
+   "value": "Daily mean discharge",
+   "page": 30,
+   "quote": "Daily mean discharge.",
+   "added_at": "2026-12-29T12:01:03+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "footnote marker part of '1788'"
+   }
   }
  ]
 }
