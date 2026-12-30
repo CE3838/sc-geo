@@ -1,6 +1,6 @@
 {
  "about": "Extracted values that need a human look (see review/README.md).",
- "count": 1227,
+ "count": 1228,
  "items": [
   {
    "source_id": "ngmdb:27394",
@@ -21165,6 +21165,19 @@
    "verify": {
     "verdict": "unclear",
     "note": "footnote marker part of '1788'"
+   }
+  },
+  {
+   "source_id": "ngmdb:48944",
+   "path": "water_tests[0].value",
+   "problem": "verify_unclear",
+   "value": 201.0,
+   "page": 140,
+   "quote": "M58-59-2 2 58 59 2 14.7 01.0 192.5 -8.5",
+   "added_at": "2026-12-30T00:05:49+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "text layer prints '59 2 14.7 01.0'; 201.0 is read from the displaced 2 and fits simulated 192.5 with difference -8.5, but the digit is not shown in place"
    }
   }
  ]
