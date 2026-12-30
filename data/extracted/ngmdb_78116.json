@@ -8,13 +8,13 @@
  "kind":"publication",
  "schema_version":1,
  "extracted_at":"2026-12-30T11:57:27+00:00",
- "updated_at":"2026-12-30T11:57:59+00:00",
+ "updated_at":"2026-12-30T12:01:16+00:00",
  "reader":"Claude, scheduled Claude Code session 2026-12-30",
- "packets":["packet-01"],
- "blocks_done":["1","2","3","4","6","8","10","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33"],
+ "packets":["packet-01","packet-02"],
+ "blocks_done":["1","2","3","4","6","8","10","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42","43","44","45","46","47","48","49","50","51","52","53","54","55","56","57","58","59","60","61","62","63","64","65","66"],
  "blocks_total":151,
  "complete":false,
- "notes":"South Carolina content only. Georgia sites skipped (Brighams Landing wells 32Y030, 32Y031, 32Y033 in Burke County, Ga.; Belair Fault; Georgia water-level declines). Simulated and model values (budgets, specified-head changes, particle tracking, travel times) not recorded. Table 1 county ground-water use and Table 2 stream discharge are not schema fields; only the Upper Three Runs Creek ground-water gain statement (p. 25) is recorded. Table 3 (p. 29) is modified from Clarke and West (1998) (ngmdb:48944): its transmissivity and leakance values are the same as the stored 1998 table and are not recorded again; the 'Reported hydraulic conductivity (ft/d)' column is new here and is recorded per aquifer (header split over several lines of the text layer: 'Reported', 'hydraulic', 'conductivity', '(ft/d)'). Streambed conductance columns are model calibration estimates and not recorded. Observed water levels on the faces of Figures 6, 9 and 10 are not tied to well labels and are not recorded. SUBSURFACE: none on these pages.",
+ "notes":"South Carolina content only. Georgia sites skipped (Brighams Landing wells 32Y030, 32Y031, 32Y033 in Burke County, Ga.; Belair Fault; Georgia water-level declines). Simulated and model values (budgets, specified-head changes, particle tracking, travel times) not recorded. Table 1 county ground-water use and Table 2 stream discharge are not schema fields; only the Upper Three Runs Creek ground-water gain statement (p. 25) is recorded. Table 3 (p. 29) is modified from Clarke and West (1998) (ngmdb:48944): its transmissivity and leakance values are the same as the stored 1998 table and are not recorded again; the 'Reported hydraulic conductivity (ft/d)' column is new here and is recorded per aquifer (header split over several lines of the text layer: 'Reported', 'hydraulic', 'conductivity', '(ft/d)'). Streambed conductance columns are model calibration estimates and not recorded. Observed water levels on the faces of Figures 6, 9 and 10 are not tied to well labels and are not recorded. SUBSURFACE: none on these pages.\nPages 34-66 are mostly simulation results: simulated potentiometric surfaces and water-level changes (Figures 11-16, 21-26), budgets (Table 4, Figures 17-18, Table 11), calibration statistics (Table 5), particle tracking and travel times (Figures 27-33, Tables 6-7) and scenarios (Table 8); none recorded. Observed water-level numbers on the faces of Figures 11-16 are not tied to well labels here (the text points to Appendix E for well numbers) and are not recorded. Georgia sites (Flowery Gap Landing, Plant Vogtle, Brighams Landing, Georgia counties) skipped. Tables 9 and 10 (county water use, population, irrigation) are not schema fields and are not recorded. Recorded: reported SRS withdrawals (A/M Area and zone 2) for 2002, aquifer and confining-unit statements tied to SRS places, the 1997-98 baseflow finding, and the Savannah River alluvial deposits. Gordon confining unit thicknesses (p. 43, p. 54) are stated in the particle-tracking discussion without saying whether they come from field data or the model framework. SUBSURFACE: none on these pages.",
  "files":[
   {
    "url":"https://pubs.usgs.gov/sir/2006/5195/pdf/SIR2006-5195.pdf",
@@ -59,7 +59,7 @@
    "first_page":149
   }
  ],
- "summary":{"stored":67,"quote_match":{"exact":67},"verification":{"agree":20},"inferred":1},
+ "summary":{"stored":99,"quote_match":{"exact":99},"verification":{"agree":24},"inferred":1},
  "ingests":[
   {
    "at":"2026-12-30T11:57:27+00:00",
@@ -91,6 +91,42 @@
    "quote_not_found":0,
    "wrong_page":0,
    "agree":20,
+   "disagree":0,
+   "unclear":0,
+   "image":0,
+   "image_not_verified":0,
+   "review_items":0
+  },
+  {
+   "at":"2026-12-30T12:01:04+00:00",
+   "packets":["packet-02"],
+   "reader":"Claude, scheduled Claude Code session 2026-12-30",
+   "values":32,
+   "stored":32,
+   "exact":32,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":0,
+   "disagree":0,
+   "unclear":0,
+   "image":0,
+   "image_not_verified":0,
+   "review_items":0
+  },
+  {
+   "at":"2026-12-30T12:01:16+00:00",
+   "packets":["packet-02"],
+   "reader":"Claude, scheduled Claude Code session 2026-12-30",
+   "values":32,
+   "stored":32,
+   "exact":32,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":4,
    "disagree":0,
    "unclear":0,
    "image":0,
@@ -279,9 +315,100 @@
      }
     }
    ]
+  },
+  {
+   "at":"2026-12-30T12:01:16+00:00",
+   "reason":"re-ingest of packet-02",
+   "packets":["packet-02"],
+   "pages":[34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66],
+   "replaced":[
+    {
+     "section":"units",
+     "record":{
+      "name":{"value":"alluvial deposits","source_id":"ngmdb:78116","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"(fig. 1B). The alluvial deposits are generally from 30 to 50 ft","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"deposits of the Savannah River alluvial valley"},
+      "thickness":{"value":"generally from 30 to 50 ft thick, thinning to the southeast along the course of the river","source_id":"ngmdb:78116","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"(fig. 1B). The alluvial deposits are generally from 30 to 50 ft","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"min_ft":30.0,"max_ft":50.0,"unit":"ft","approximate":false}},
+      "description":{"value":"Savannah River alluvial valley is nearly 7 mi wide near Hollow Creek and about 4 mi wide farther south near the mouth of Upper Three Runs Creek (Leeth and Nagle, 1996)","source_id":"ngmdb:78116","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"that is nearly 7 mi wide near Hollow Creek and about 4 mi","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"Gordon confining unit (C1)","source_id":"ngmdb:78116","page":43,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"confining unit (C1) is generally from 20 to 30 ft thick between","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "role":{"value":"confining unit","source_id":"ngmdb:78116","page":43,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"confining unit (C1) is generally from 20 to 30 ft thick between","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"between D Area and K Area, SRS","source_id":"ngmdb:78116","page":43,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"D Area and K Area and time-of-travel from the base of the","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"generally from 20 to 30 ft thick between D Area and K Area","source_id":"ngmdb:78116","page":43,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"confining unit (C1) is generally from 20 to 30 ft thick between","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"Gordon confining unit (C1)","source_id":"ngmdb:78116","page":54,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ing unit (C1), which has a thickness of about 25 ft in zone 4.","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "role":{"value":"confining unit","source_id":"ngmdb:78116","page":54,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ing unit (C1), which has a thickness of about 25 ft in zone 4.","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"zone 4, located south of P Area, SRS","source_id":"ngmdb:78116","page":54,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"In zone 4, located south of P Area, simulated flowpaths","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"thickness of about 25 ft in zone 4","source_id":"ngmdb:78116","page":54,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ing unit (C1), which has a thickness of about 25 ft in zone 4.","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"Millers Pond aquifer (layer A3)","source_id":"ngmdb:78116","page":54,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Upper Three Runs Creek. In zone 3, layer A3 (Millers Pond","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"zone 3, within the Tinker Creek drainage basin, SRS","source_id":"ngmdb:78116","page":54,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"In zone 3, located within the Tinker Creek drainage basin,","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"either thin or absent and increases in thickness south of the Pen Branch Fault","source_id":"ngmdb:78116","page":54,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"aquifer) is either thin or absent and increases in thickness","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"Millers Pond aquifer (layer A3)","source_id":"ngmdb:78116","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"(Millers Pond aquifer) is either thin or absent, so downward","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"zone 1, northwestern part of the SRS","source_id":"ngmdb:78116","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"In zone 1, located in the northwestern part of the SRS,","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"either thin or absent in zone 1","source_id":"ngmdb:78116","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"(Millers Pond aquifer) is either thin or absent, so downward","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"Dublin and Midville aquifer systems","source_id":"ngmdb:78116","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"and Midville aquifer systems. The A/M Area is the site of a","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"A/M Area of the SRS (western part of zone 1)","source_id":"ngmdb:78116","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"(fig. 27). The A/M Area of the SRS occupies the western part","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"production wells screened in the Dublin and Midville aquifer systems; the A/M Area is the site of a large chlorinated solvent plume","source_id":"ngmdb:78116","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"of zone 1 and has production wells screened in the Dublin","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"Dublin and Midville aquifer systems (model layers A4-A7)","source_id":"ngmdb:78116","page":64,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"production is from the Dublin and Midville aquifer systems","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"A/M Area of SRS","source_id":"ngmdb:78116","page":64,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"tions (table 6). Pumpage in the A/M Area of SRS has the","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "date":{"value":"2002","source_id":"ngmdb:78116","page":64,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"this area were 3.3 Mgal/d during 2002 (R.A. Hiergesell, West-","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"ground-water withdrawals of 3.3 Mgal/d during 2002 (R.A. Hiergesell, written commun., 2002), mostly from the Dublin and Midville aquifer systems","source_id":"ngmdb:78116","page":64,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"this area were 3.3 Mgal/d during 2002 (R.A. Hiergesell, West-","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"Midville aquifer system (layers A6-A7)","source_id":"ngmdb:78116","page":65,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"and D with most of the production from the Midville aquifer","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"zone 2, between the Separations and Waste Management Area and K Area, SRS","source_id":"ngmdb:78116","page":52,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"In zone 2, located between the Separations and Waste","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "date":{"value":"2002","source_id":"ngmdb:78116","page":65,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"1.3 Mgal/d withdrawn during 2002 (R.A. Hiergesell, West-","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"1.3 Mgal/d withdrawn during 2002 in zone 2, with most of the production from the Midville aquifer system","source_id":"ngmdb:78116","page":65,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"1.3 Mgal/d withdrawn during 2002 (R.A. Hiergesell, West-","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"Upper Three Runs aquifer","source_id":"ngmdb:78116","page":52,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"from the Upper Three Runs aquifer (Flach and others, 1999b).","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"stream reaches of Fourmile Branch and Pen Branch, SRS","source_id":"ngmdb:78116","page":52,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"reaches of Fourmile Branch and Pen Branch. Baseflow studies","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "date":{"value":"1997 to 1998","source_id":"ngmdb:78116","page":52,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"conducted along these stream segments from 1997 to 1998","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"baseflow studies indicate gaining streams as a result of ground-water discharge from the Upper Three Runs aquifer (Flach and others, 1999b)","source_id":"ngmdb:78116","page":52,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"indicate gaining streams as a result of ground-water discharge","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    }
+   ]
   }
  ],
- "units":[],
+ "units":[
+  {
+   "name":{"value":"alluvial deposits","source_id":"ngmdb:78116","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"(fig. 1B). The alluvial deposits are generally from 30 to 50 ft","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"deposits of the Savannah River alluvial valley"},
+   "thickness":{"value":"generally from 30 to 50 ft thick, thinning to the southeast along the course of the river","source_id":"ngmdb:78116","page":50,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"(fig. 1B). The alluvial deposits are generally from 30 to 50 ft","quote_match":"exact","text_method":"pdf_text","verification":"agree","normalized":{"min_ft":30.0,"max_ft":50.0,"unit":"ft","approximate":false}},
+   "description":{"value":"Savannah River alluvial valley is nearly 7 mi wide near Hollow Creek and about 4 mi wide farther south near the mouth of Upper Three Runs Creek (Leeth and Nagle, 1996)","source_id":"ngmdb:78116","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"that is nearly 7 mi wide near Hollow Creek and about 4 mi","quote_match":"exact","text_method":"pdf_text","verification":null}
+  }
+ ],
  "observations":[],
  "structures":[
   {
@@ -395,6 +522,51 @@
    "aquifer":{"value":"Lower Midville aquifer","source_id":"ngmdb:78116","page":29,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Lower Midville aquifer   A7   37   800 25,500   8,900   65–140","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true},
    "location":{"value":"Savannah River Site area (ground-water flow model area)","source_id":"ngmdb:78116","page":29,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"hydrogeologic unit for ground-water flow model near the Savannah River Site, South Carolina","quote_match":"exact","text_method":"pdf_text","verification":null},
    "hydraulic_conductivity":{"value":"65–140","source_id":"ngmdb:78116","page":29,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Lower Midville aquifer   A7   37   800 25,500   8,900   65–140","quote_match":"exact","text_method":"pdf_text","verification":"agree","units":"ft/d","table":true,"note":"Table 3 column 'Reported hydraulic conductivity (ft/d)'"}
+  },
+  {
+   "aquifer":{"value":"Gordon confining unit (C1)","source_id":"ngmdb:78116","page":43,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"confining unit (C1) is generally from 20 to 30 ft thick between","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "role":{"value":"confining unit","source_id":"ngmdb:78116","page":43,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"confining unit (C1) is generally from 20 to 30 ft thick between","quote_match":"exact","text_method":"pdf_text","verification":"agree"},
+   "location":{"value":"between D Area and K Area, SRS","source_id":"ngmdb:78116","page":43,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"D Area and K Area and time-of-travel from the base of the","quote_match":"exact","text_method":"pdf_text","verification":"agree"},
+   "description":{"value":"generally from 20 to 30 ft thick between D Area and K Area","source_id":"ngmdb:78116","page":43,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"confining unit (C1) is generally from 20 to 30 ft thick between","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "aquifer":{"value":"Gordon confining unit (C1)","source_id":"ngmdb:78116","page":54,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ing unit (C1), which has a thickness of about 25 ft in zone 4.","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "role":{"value":"confining unit","source_id":"ngmdb:78116","page":54,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ing unit (C1), which has a thickness of about 25 ft in zone 4.","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "location":{"value":"zone 4, located south of P Area, SRS","source_id":"ngmdb:78116","page":54,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"In zone 4, located south of P Area, simulated flowpaths","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"thickness of about 25 ft in zone 4","source_id":"ngmdb:78116","page":54,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"ing unit (C1), which has a thickness of about 25 ft in zone 4.","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "aquifer":{"value":"Millers Pond aquifer (layer A3)","source_id":"ngmdb:78116","page":54,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Upper Three Runs Creek. In zone 3, layer A3 (Millers Pond","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "location":{"value":"zone 3, within the Tinker Creek drainage basin, SRS","source_id":"ngmdb:78116","page":54,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"In zone 3, located within the Tinker Creek drainage basin,","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"either thin or absent and increases in thickness south of the Pen Branch Fault","source_id":"ngmdb:78116","page":54,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"aquifer) is either thin or absent and increases in thickness","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "aquifer":{"value":"Millers Pond aquifer (layer A3)","source_id":"ngmdb:78116","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"(Millers Pond aquifer) is either thin or absent, so downward","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "location":{"value":"zone 1, northwestern part of the SRS","source_id":"ngmdb:78116","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"In zone 1, located in the northwestern part of the SRS,","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"either thin or absent in zone 1","source_id":"ngmdb:78116","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"(Millers Pond aquifer) is either thin or absent, so downward","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "aquifer":{"value":"Dublin and Midville aquifer systems","source_id":"ngmdb:78116","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"and Midville aquifer systems. The A/M Area is the site of a","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "location":{"value":"A/M Area of the SRS (western part of zone 1)","source_id":"ngmdb:78116","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"(fig. 27). The A/M Area of the SRS occupies the western part","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"production wells screened in the Dublin and Midville aquifer systems; the A/M Area is the site of a large chlorinated solvent plume","source_id":"ngmdb:78116","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"of zone 1 and has production wells screened in the Dublin","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "aquifer":{"value":"Dublin and Midville aquifer systems (model layers A4-A7)","source_id":"ngmdb:78116","page":64,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"production is from the Dublin and Midville aquifer systems","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "location":{"value":"A/M Area of SRS","source_id":"ngmdb:78116","page":64,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"tions (table 6). Pumpage in the A/M Area of SRS has the","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "date":{"value":"2002","source_id":"ngmdb:78116","page":64,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"this area were 3.3 Mgal/d during 2002 (R.A. Hiergesell, West-","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"ground-water withdrawals of 3.3 Mgal/d during 2002 (R.A. Hiergesell, written commun., 2002), mostly from the Dublin and Midville aquifer systems","source_id":"ngmdb:78116","page":64,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"this area were 3.3 Mgal/d during 2002 (R.A. Hiergesell, West-","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "aquifer":{"value":"Midville aquifer system (layers A6-A7)","source_id":"ngmdb:78116","page":65,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"and D with most of the production from the Midville aquifer","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "location":{"value":"zone 2, between the Separations and Waste Management Area and K Area, SRS","source_id":"ngmdb:78116","page":52,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"In zone 2, located between the Separations and Waste","quote_match":"exact","text_method":"pdf_text","verification":"agree"},
+   "date":{"value":"2002","source_id":"ngmdb:78116","page":65,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"1.3 Mgal/d withdrawn during 2002 (R.A. Hiergesell, West-","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"1.3 Mgal/d withdrawn during 2002 in zone 2, with most of the production from the Midville aquifer system","source_id":"ngmdb:78116","page":65,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"1.3 Mgal/d withdrawn during 2002 (R.A. Hiergesell, West-","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "aquifer":{"value":"Upper Three Runs aquifer","source_id":"ngmdb:78116","page":52,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"from the Upper Three Runs aquifer (Flach and others, 1999b).","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "location":{"value":"stream reaches of Fourmile Branch and Pen Branch, SRS","source_id":"ngmdb:78116","page":52,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"reaches of Fourmile Branch and Pen Branch. Baseflow studies","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "date":{"value":"1997 to 1998","source_id":"ngmdb:78116","page":52,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"conducted along these stream segments from 1997 to 1998","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"baseflow studies indicate gaining streams as a result of ground-water discharge from the Upper Three Runs aquifer (Flach and others, 1999b)","source_id":"ngmdb:78116","page":52,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"indicate gaining streams as a result of ground-water discharge","quote_match":"exact","text_method":"pdf_text","verification":null}
   }
  ],
  "references":[],
