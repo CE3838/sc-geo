@@ -1,6 +1,6 @@
 {
  "about": "Extracted values that need a human look (see review/README.md).",
- "count": 1248,
+ "count": 1249,
  "items": [
   {
    "source_id": "ngmdb:27394",
@@ -21519,6 +21519,19 @@
     "note": "480 vs 520 attribution uncertain"
    },
    "detail": "values read from an image are stored only after a verify pass re-views the tile and agrees"
+  },
+  {
+   "source_id": "ngmdb:36275",
+   "path": "references[1].citation",
+   "problem": "verify_unclear",
+   "value": "Brown, P. M., Brown, D. L., Reid, M. S., Lloyd, O. B., Jr., 1979, Evaluation of the geologic and hydrologic factors related to the waste-storage potential of Mesozoic aquifers in the southern part of the Atlantic Coastal Plain, South Carolina and Georgia: U.S. Geological Survey Professional Paper 1088",
+   "page": 1,
+   "quote": "Atlantic Coastal Plain, South Carolina and Georgia: U.S.",
+   "added_at": "2026-12-31T12:37:17+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "text layer prints 'Peid, M. S.'; corrected to Reid (OCR misread), sent to review"
+   }
   }
  ]
 }
