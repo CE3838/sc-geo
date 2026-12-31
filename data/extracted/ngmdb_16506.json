@@ -8,13 +8,13 @@
  "kind":"map",
  "schema_version":1,
  "extracted_at":"2026-12-31T00:12:31+00:00",
- "updated_at":"2026-12-31T00:13:01+00:00",
+ "updated_at":"2026-12-31T00:15:10+00:00",
  "reader":"Claude, scheduled Claude Code session 2026-12-31",
- "packets":["packet-01"],
- "blocks_done":["1","2","3","4","5","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40"],
+ "packets":["packet-01","packet-02"],
+ "blocks_done":["1","2","3","4","5","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42","43","44","45","46","47","48","49","50","51","52"],
  "blocks_total":51,
- "complete":false,
- "notes":"South Carolina content only; Georgia, North Carolina and Virginia-to-New York wells, plutons and terranes are skipped. Table 5 (pages 34-40) column headers in the text layer: 'Map Loc. No.', 'Sample/ Well No.', 'Location', 'Depth (ft)', 'Description/Petrography', 'Comments'; its SOUTH CAROLINA section lists SAL-1 and MRN-78. The text layer prints degree signs as '0' or 'C' (e.g. '33 C 26.2'N', '34 0 51'27\"N'); locations with a degree sign restored are flagged inferred. MRN-78 latitude is printed 34°51'27\"N, which looks north of Marion County; kept as printed. Depth to basement for each well is TD minus the printed penetration into basement (flagged inferred). Gravity and magnetic contours (plates 1 and 3) are geophysical and not recorded. Interpreted plutons from Tables 2 and 3 (gravity lows and magnetic highs) are recorded as units named by their printed place name (flagged inferred). Plates 1-4 are OCR-garbled map faces; plate 2's selected structure contours on basement and the SC basement belts were not read from images (re-read queued). No references in this packet (reference list is in packet 2).\nSUBSURFACE: plate 2 structure contours on basement (datum sea level, feet) recorded without labels; labels not legible in the OCR.",
+ "complete":true,
+ "notes":"South Carolina content only; Georgia, North Carolina and Virginia-to-New York wells, plutons and terranes are skipped. Table 5 (pages 34-40) column headers in the text layer: 'Map Loc. No.', 'Sample/ Well No.', 'Location', 'Depth (ft)', 'Description/Petrography', 'Comments'; its SOUTH CAROLINA section lists SAL-1 and MRN-78. The text layer prints degree signs as '0' or 'C' (e.g. '33 C 26.2'N', '34 0 51'27\"N'); locations with a degree sign restored are flagged inferred. MRN-78 latitude is printed 34°51'27\"N, which looks north of Marion County; kept as printed. Depth to basement for each well is TD minus the printed penetration into basement (flagged inferred). Gravity and magnetic contours (plates 1 and 3) are geophysical and not recorded. Interpreted plutons from Tables 2 and 3 (gravity lows and magnetic highs) are recorded as units named by their printed place name (flagged inferred). Plates 1-4 are OCR-garbled map faces; plate 2's selected structure contours on basement and the SC basement belts were not read from images (re-read queued). No references in this packet (reference list is in packet 2).\nSUBSURFACE: plate 2 structure contours on basement (datum sea level, feet) recorded without labels; labels not legible in the OCR.\nPages 41-42 continue Table 5 (Maryland, New Jersey, New York wells): no South Carolina content, not recorded. Page 43 is acknowledgements. References (pages 44-52): only those on South Carolina geology or geophysics are recorded; references on Georgia, North Carolina, Virginia, Maryland, Delaware, New Jersey, New York, New England and general topics are skipped.",
  "files":[
   {
    "url":"https://pubs.usgs.gov/of/1985/0655/plate-1.pdf",
@@ -52,7 +52,7 @@
    "first_page":5
   }
  ],
- "summary":{"stored":89,"quote_match":{"exact":89},"verification":{"agree":62,"unclear":2},"inferred":21},
+ "summary":{"stored":106,"quote_match":{"exact":106},"verification":{"agree":64,"unclear":3},"inferred":22},
  "ingests":[
   {
    "at":"2026-12-31T00:12:31+00:00",
@@ -89,6 +89,42 @@
    "image":0,
    "image_not_verified":0,
    "review_items":2
+  },
+  {
+   "at":"2026-12-31T00:14:58+00:00",
+   "packets":["packet-02"],
+   "reader":"Claude, scheduled Claude Code session 2026-12-31",
+   "values":17,
+   "stored":17,
+   "exact":17,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":0,
+   "disagree":0,
+   "unclear":0,
+   "image":0,
+   "image_not_verified":0,
+   "review_items":0
+  },
+  {
+   "at":"2026-12-31T00:15:10+00:00",
+   "packets":["packet-02"],
+   "reader":"Claude, scheduled Claude Code session 2026-12-31",
+   "values":17,
+   "stored":17,
+   "exact":17,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":2,
+   "disagree":0,
+   "unclear":1,
+   "image":0,
+   "image_not_verified":0,
+   "review_items":1
   }
  ],
  "history":[
@@ -343,6 +379,116 @@
      }
     }
    ]
+  },
+  {
+   "at":"2026-12-31T00:15:10+00:00",
+   "reason":"re-ingest of packet-02",
+   "packets":["packet-02"],
+   "pages":[41,42,43,44,45,46,47,48,49,50,51,52],
+   "replaced":[
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Bell, H., III, and Popenoe, P., 1976, Gravity studies in the Carolina Slate belt near the Haile and Brewer mines, north-central South Carolina: U.S. Geological Survey Journal of Research, v. 4, no. 6, p. 667-682.","source_id":"ngmdb:16506","page":44,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Bell, H., III, and Popenoe, P., 1976, Gravity studies in the","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Chowns, T.M., and Williams, C.T., 1983, Pre-Cretaceous rocks beneath the Georgia Coastal Plain- regional implications, in Gohn, G.S., ed., Studies related to the Charleston, South Carolina earthquake of 1886- Tectonics and Seismicity: U.S. Geological Survey Professional Paper 1313 p. L1-L42.","source_id":"ngmdb:16506","page":44,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Chowns, T.M., and Williams, C.T., 1983, Pre-Cretaceous rocks beneath","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Daniels, D.L., 1974, Geologic interpretation of geophysical maps central Savannah River area, South Carolina and Georgia: U.S. Geological Survey Geophysical Investigations Map GP-893, 3 sheets with text, scale 1:250,000.","source_id":"ngmdb:16506","page":45,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Daniels, D.L., 1974, Geologic interpretation of geophysical maps","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Daniels, D.L., and Zietz, I., 1978, Geologic interpretaion of aeromagnetic maps of the Coastal Plain region of South Carolina and parts of North Carolina and Georgia: U.S. Geological Survey Open File Report 78-261, 62 p., appendix.","source_id":"ngmdb:16506","page":45,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Daniels, D.L., and Zietz, I., 1978, Geologic interpretaion of","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Daniels, D.L., Zietz, I., and Popenoe, P., 1983, Distribution of subsurface lower Mesozoic rocks in the Southeastern United States as interpreted from regional aeromagnetic and gravity maps, in Gohn, G.S., ed, Studies related to the Charleston, South Carolina earthquake of 1886- Tectonics and seismicity: U.S. Geological Survey Professional Paper 1313, p. K1-K24.","source_id":"ngmdb:16506","page":45,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Daniels, D.L., Zietz, I., and Popenoe, P., 1983, Distribution","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"text layer prints 'seismic!ty'; read as seismicity"}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Faye, R.E. and Prowell, D.C., 1982, Effects of late Cretaceous and Cenozoic faulting on the geology and hydrology of the Coastal Plain near the Savannah River, Georgia and South Carolina: U.S. Geological Survey Open File Report 82-156.","source_id":"ngmdb:16506","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Faye, R.E. and Prowell, D .C., 1982, Effects of late Cretaceous and","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Goldsmith, R., Milton, D.J., and Horton, J.W. Jr., in press, Geologic map of the Charlotte 1x2 degree quadrangle, North Carolina and South Carolina: U.S. Geological Survey Miscellaneous Investigations Map I-1251-E, Scale 1:250,000.","source_id":"ngmdb:16506","page":47,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Goldsmith, R., Milton, D.J., and Horton, J.W. Jr., in press, Geologic map","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Hamilton, R.M., Behrendt, J.C., and Ackermann, H.D., 1983, Land multichannel seismic-reflection evidence for tectonic features near Charleston, South Carolina, in Gohn, G.S., ed., Studies related to the Charleston, South Carolina earthquake of 1886- Tectonics and Seismicity: U.S. Geological Survey Professional Paper 1313, p. 11-118.","source_id":"ngmdb:16506","page":47,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Hamilton, R.M., Behrendt, J.C., and Ackermann, H.D., 1983, Land","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"page range printed as p. 11-118"}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Krivoy, H.L., and Eppert, H.C., Jr., 1977, Simple Bouguer anomaly representation over a part of the Atlantic continental shelf and adjacent land areas of Georgia, the Carolinas, and northern Florida: U.S. Geological Survey Open File Map 77-316.","source_id":"ngmdb:16506","page":48,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Krivoy, H.L., and Eppert, H.C., Jr., 1977, Simple Bouguer anomaly","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Long, J.T., Talwani, P., and Bridges, S.R., 1976, Simple Bouguer gravity map of South Carolina: South Carolina Development Board, Division of Geology, scale 1:500,000.","source_id":"ngmdb:16506","page":48,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Long, J.T., Talwani, P., and Bridges, S.R. , 1976, Simple Bouguer gravity","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Prowell, D.C., 1978, Distribution of crystalline rocks around Augusta, Georgia, and their relationship to the Belair fault zone, in Snoke, A.W., ed, Geological investigations of the eastern Piedmont southern Appalachians: Carolina Geological Society Guidebook for 1978, South Carolina Geological Survey, p. 55-60.","source_id":"ngmdb:16506","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Prowell, D.C., 1978, Distribution of crystalline rocks around Augusta,","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Prowell, D.C., Christopher, R.A., Edwards, L.E., Bybell, L.M., and Gill, H.E., in press, Geologic section of the updip Coastal Plain from central Georgia to western South Carolina: U.S. Geological Survey MF map series.","source_id":"ngmdb:16506","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Prowell, D.C., Christopher, R.A., Edwards, L.E., Bybell, L.M., and","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Schilt, F.S., Brown, L.D., Oliver, J.E., Kaufman, S., 1983, Subsurface structure near Charleston, South Carolina- results of COCORP reflection profiling in the Atlantic Coastal Plain, in Gohn, G.S., ed., Studies related to the Charleston, South Carolina earthquake of 1886- Tectonics and seismicity: U.S. Geological Survey Professional Paper 1313, p. H1-H19.","source_id":"ngmdb:16506","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Schilt, F.S., Brown, L.D., Oliver, J.E. , Kaufman, S., 1983, Subsurface","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Siple, G.E., 1958, Stratigraphic data from selected oil tests and water wells in the South Carolina Coastal Plain: South Carolina Div. Geol. Min. Indus. Lab. Monthly Bulletin, vol. 2, no. 9, p. 62-68.","source_id":"ngmdb:16506","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Siple, G.E., 1958, Stratigraphic data from selected oil tests and water","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Snoke, A.W., Secor, D.T. Jr, Bramlett, K.W., and Prowell, D.C., 1980, Geology of the eastern Piedmont fault system in South Carolina and eastern Georgia, in Frey, R.W., ed, Excursions in southeastern geology, Geological Society of America Guidebook for the 1980 Annual meeting: Washington, D.C. American Geological Institute, v. 1, p. 59-100.","source_id":"ngmdb:16506","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Snoke, A.W., Secor, D.T. Jr, Bramlett, K.W., and Prowell, D.C., 1980,","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Speer, J.A., 1982, Descriptions of the granitoid rocks associated with two gravity minima in Aiken and Barnwell Counties, South Carolina: South Carolina Geology, v. 26, p.15-24.","source_id":"ngmdb:16506","page":51,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Speer, J.A., 1982, Descriptions of the granitoid rocks associated","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Zietz, I., Riggle, F.E., and Daniels, D.L., 1982, Aeromagnetic map of South Carolina: in color, U.S. Geological Survey Geophysical Investigations Map GP-951, scale 1:1,000,000.","source_id":"ngmdb:16506","page":52,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Zietz, I., Riggle, F.E., and Daniels, D.L., 1982, Aeromagnetic","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    }
+   ]
   }
  ],
  "units":[
@@ -495,7 +641,59 @@
   }
  ],
  "groundwater":[],
- "references":[],
+ "references":[
+  {
+   "citation":{"value":"Bell, H., III, and Popenoe, P., 1976, Gravity studies in the Carolina Slate belt near the Haile and Brewer mines, north-central South Carolina: U.S. Geological Survey Journal of Research, v. 4, no. 6, p. 667-682.","source_id":"ngmdb:16506","page":44,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Bell, H., III, and Popenoe, P., 1976, Gravity studies in the","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Chowns, T.M., and Williams, C.T., 1983, Pre-Cretaceous rocks beneath the Georgia Coastal Plain- regional implications, in Gohn, G.S., ed., Studies related to the Charleston, South Carolina earthquake of 1886- Tectonics and Seismicity: U.S. Geological Survey Professional Paper 1313 p. L1-L42.","source_id":"ngmdb:16506","page":44,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Chowns, T.M., and Williams, C.T., 1983, Pre-Cretaceous rocks beneath","quote_match":"exact","text_method":"pdf_text","verification":"agree"}
+  },
+  {
+   "citation":{"value":"Daniels, D.L., 1974, Geologic interpretation of geophysical maps central Savannah River area, South Carolina and Georgia: U.S. Geological Survey Geophysical Investigations Map GP-893, 3 sheets with text, scale 1:250,000.","source_id":"ngmdb:16506","page":45,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Daniels, D.L., 1974, Geologic interpretation of geophysical maps","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Daniels, D.L., and Zietz, I., 1978, Geologic interpretaion of aeromagnetic maps of the Coastal Plain region of South Carolina and parts of North Carolina and Georgia: U.S. Geological Survey Open File Report 78-261, 62 p., appendix.","source_id":"ngmdb:16506","page":45,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Daniels, D.L., and Zietz, I., 1978, Geologic interpretaion of","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Daniels, D.L., Zietz, I., and Popenoe, P., 1983, Distribution of subsurface lower Mesozoic rocks in the Southeastern United States as interpreted from regional aeromagnetic and gravity maps, in Gohn, G.S., ed, Studies related to the Charleston, South Carolina earthquake of 1886- Tectonics and seismicity: U.S. Geological Survey Professional Paper 1313, p. K1-K24.","source_id":"ngmdb:16506","page":45,"extraction_method":"llm","confidence":0.476,"inferred":true,"locator":null,"quote":"Daniels, D.L., Zietz, I., and Popenoe, P., 1983, Distribution","quote_match":"exact","text_method":"pdf_text","verification":"unclear","note":"text layer prints 'seismic!ty'; read as seismicity"}
+  },
+  {
+   "citation":{"value":"Faye, R.E. and Prowell, D.C., 1982, Effects of late Cretaceous and Cenozoic faulting on the geology and hydrology of the Coastal Plain near the Savannah River, Georgia and South Carolina: U.S. Geological Survey Open File Report 82-156.","source_id":"ngmdb:16506","page":46,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Faye, R.E. and Prowell, D .C., 1982, Effects of late Cretaceous and","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Goldsmith, R., Milton, D.J., and Horton, J.W. Jr., in press, Geologic map of the Charlotte 1x2 degree quadrangle, North Carolina and South Carolina: U.S. Geological Survey Miscellaneous Investigations Map I-1251-E, Scale 1:250,000.","source_id":"ngmdb:16506","page":47,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Goldsmith, R., Milton, D.J., and Horton, J.W. Jr., in press, Geologic map","quote_match":"exact","text_method":"pdf_text","verification":"agree"}
+  },
+  {
+   "citation":{"value":"Hamilton, R.M., Behrendt, J.C., and Ackermann, H.D., 1983, Land multichannel seismic-reflection evidence for tectonic features near Charleston, South Carolina, in Gohn, G.S., ed., Studies related to the Charleston, South Carolina earthquake of 1886- Tectonics and Seismicity: U.S. Geological Survey Professional Paper 1313, p. 11-118.","source_id":"ngmdb:16506","page":47,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Hamilton, R.M., Behrendt, J.C., and Ackermann, H.D., 1983, Land","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"page range printed as p. 11-118"}
+  },
+  {
+   "citation":{"value":"Krivoy, H.L., and Eppert, H.C., Jr., 1977, Simple Bouguer anomaly representation over a part of the Atlantic continental shelf and adjacent land areas of Georgia, the Carolinas, and northern Florida: U.S. Geological Survey Open File Map 77-316.","source_id":"ngmdb:16506","page":48,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Krivoy, H.L., and Eppert, H.C., Jr., 1977, Simple Bouguer anomaly","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Long, J.T., Talwani, P., and Bridges, S.R., 1976, Simple Bouguer gravity map of South Carolina: South Carolina Development Board, Division of Geology, scale 1:500,000.","source_id":"ngmdb:16506","page":48,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Long, J.T., Talwani, P., and Bridges, S.R. , 1976, Simple Bouguer gravity","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Prowell, D.C., 1978, Distribution of crystalline rocks around Augusta, Georgia, and their relationship to the Belair fault zone, in Snoke, A.W., ed, Geological investigations of the eastern Piedmont southern Appalachians: Carolina Geological Society Guidebook for 1978, South Carolina Geological Survey, p. 55-60.","source_id":"ngmdb:16506","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Prowell, D.C., 1978, Distribution of crystalline rocks around Augusta,","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Prowell, D.C., Christopher, R.A., Edwards, L.E., Bybell, L.M., and Gill, H.E., in press, Geologic section of the updip Coastal Plain from central Georgia to western South Carolina: U.S. Geological Survey MF map series.","source_id":"ngmdb:16506","page":49,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Prowell, D.C., Christopher, R.A., Edwards, L.E., Bybell, L.M., and","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Schilt, F.S., Brown, L.D., Oliver, J.E., Kaufman, S., 1983, Subsurface structure near Charleston, South Carolina- results of COCORP reflection profiling in the Atlantic Coastal Plain, in Gohn, G.S., ed., Studies related to the Charleston, South Carolina earthquake of 1886- Tectonics and seismicity: U.S. Geological Survey Professional Paper 1313, p. H1-H19.","source_id":"ngmdb:16506","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Schilt, F.S., Brown, L.D., Oliver, J.E. , Kaufman, S., 1983, Subsurface","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Siple, G.E., 1958, Stratigraphic data from selected oil tests and water wells in the South Carolina Coastal Plain: South Carolina Div. Geol. Min. Indus. Lab. Monthly Bulletin, vol. 2, no. 9, p. 62-68.","source_id":"ngmdb:16506","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Siple, G.E., 1958, Stratigraphic data from selected oil tests and water","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Snoke, A.W., Secor, D.T. Jr, Bramlett, K.W., and Prowell, D.C., 1980, Geology of the eastern Piedmont fault system in South Carolina and eastern Georgia, in Frey, R.W., ed, Excursions in southeastern geology, Geological Society of America Guidebook for the 1980 Annual meeting: Washington, D.C. American Geological Institute, v. 1, p. 59-100.","source_id":"ngmdb:16506","page":50,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Snoke, A.W., Secor, D.T. Jr, Bramlett, K.W., and Prowell, D.C., 1980,","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Speer, J.A., 1982, Descriptions of the granitoid rocks associated with two gravity minima in Aiken and Barnwell Counties, South Carolina: South Carolina Geology, v. 26, p.15-24.","source_id":"ngmdb:16506","page":51,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Speer, J.A., 1982, Descriptions of the granitoid rocks associated","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Zietz, I., Riggle, F.E., and Daniels, D.L., 1982, Aeromagnetic map of South Carolina: in color, U.S. Geological Survey Geophysical Investigations Map GP-951, scale 1:1,000,000.","source_id":"ngmdb:16506","page":52,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Zietz, I., Riggle, F.E., and Daniels, D.L., 1982, Aeromagnetic","quote_match":"exact","text_method":"pdf_text","verification":null}
+  }
+ ],
  "surfaces":[
   {
    "surface":{"value":"top of crystalline basement","source_id":"ngmdb:16506","page":34,"extraction_method":"llm","confidence":0.68,"inferred":true,"locator":null,"quote":"81 0 14.2'W   87 into","quote_match":"exact","text_method":"pdf_text","verification":"agree","table":true},
