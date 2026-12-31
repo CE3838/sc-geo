@@ -1,6 +1,6 @@
 {
  "about": "Extracted values that need a human look (see review/README.md).",
- "count": 1239,
+ "count": 1248,
  "items": [
   {
    "source_id": "ngmdb:27394",
@@ -21322,6 +21322,203 @@
     "verdict": "unclear",
     "note": "OCR 'seismic!ty' corrected to seismicity"
    }
+  },
+  {
+   "source_id": "ngmdb:36092",
+   "path": "observations[2].total_depth",
+   "problem": "image_not_verified",
+   "value": "2546 ft below NGVD",
+   "page": 3,
+   "quote": "T.D. 2546 FT",
+   "added_at": "2026-12-31T12:34:03+00:00",
+   "image": {
+    "tile": "p3-250dpi-5x4-r3c2",
+    "box": [
+     920,
+     535,
+     1090,
+     557
+    ],
+    "dpi": 250,
+    "page_px_box": [
+     2025,
+     2936,
+     2195,
+     2958
+    ],
+    "pt_box": [
+     583.2,
+     845.57,
+     632.16,
+     851.9
+    ],
+    "pdf_sha256": "57f38d26476ee158c2176a5c0163f0936f5bb14d367a3b75d948ba6acd7f2255"
+   },
+   "verdict": "unclear",
+   "note": "tile shows T.D. 2546 FT; text layer reads 2646; correction of the text layer sent to review",
+   "verify": {
+    "verdict": "unclear",
+    "note": "tile shows T.D. 2546 FT; text layer reads 2646; correction of the text layer sent to review"
+   },
+   "detail": "values read from an image are stored only after a verify pass re-views the tile and agrees"
+  },
+  {
+   "source_id": "ngmdb:36092",
+   "path": "surfaces[11].unit",
+   "problem": "verify_unclear",
+   "value": "C2",
+   "page": 3,
+   "quote": "C 1,C2,C3",
+   "added_at": "2026-12-31T12:34:03+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "527 and 540 printed together where the aquifer/confining line and a time line meet; which label is the C2 top is not certain"
+   }
+  },
+  {
+   "source_id": "ngmdb:36092",
+   "path": "surfaces[11].boundary",
+   "problem": "verify_unclear",
+   "value": "top",
+   "page": 3,
+   "quote": "C 1,C2,C3",
+   "added_at": "2026-12-31T12:34:03+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "see surfaces[11].unit"
+   }
+  },
+  {
+   "source_id": "ngmdb:36092",
+   "path": "surfaces[11].elevation",
+   "problem": "image_not_verified",
+   "value": "527 ft below NGVD",
+   "page": 3,
+   "quote": "527",
+   "added_at": "2026-12-31T12:34:03+00:00",
+   "image": {
+    "tile": "p3-250dpi-5x4-r2c2",
+    "box": [
+     1148,
+     183,
+     1202,
+     205
+    ],
+    "dpi": 250,
+    "page_px_box": [
+     2253,
+     1383,
+     2307,
+     1405
+    ],
+    "pt_box": [
+     648.86,
+     398.3,
+     664.42,
+     404.64
+    ],
+    "pdf_sha256": "57f38d26476ee158c2176a5c0163f0936f5bb14d367a3b75d948ba6acd7f2255",
+    "unclear": true
+   },
+   "verdict": "unclear",
+   "note": "527 vs 540 attribution uncertain",
+   "verify": {
+    "verdict": "unclear",
+    "note": "527 vs 540 attribution uncertain"
+   },
+   "detail": "values read from an image are stored only after a verify pass re-views the tile and agrees"
+  },
+  {
+   "source_id": "ngmdb:36092",
+   "path": "surfaces[34].unit",
+   "problem": "verify_unclear",
+   "value": "surficial aquifer",
+   "page": 22,
+   "quote": "surficial aquifer",
+   "added_at": "2026-12-31T12:34:03+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "+25 is the dashed heavy line under the surficial aquifer label; which unit it bounds at SC-COL-06 is not certain"
+   }
+  },
+  {
+   "source_id": "ngmdb:36092",
+   "path": "surfaces[35].unit",
+   "problem": "verify_unclear",
+   "value": "Floridan aquifer system",
+   "page": 22,
+   "quote": "Floridan aquifer system",
+   "added_at": "2026-12-31T12:34:03+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "30 is the line continuing from the Floridan top at SC-HAM-02 (+40), but the upper confining bed wedge makes it uncertain"
+   }
+  },
+  {
+   "source_id": "ngmdb:36092",
+   "path": "surfaces[37].unit",
+   "problem": "verify_unclear",
+   "value": "C2",
+   "page": 7,
+   "quote": "C1,C2,C3",
+   "added_at": "2026-12-31T12:34:03+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "435, 480 and 520 printed close together where lines converge; C2 top at 520 is not certain"
+   }
+  },
+  {
+   "source_id": "ngmdb:36092",
+   "path": "surfaces[37].boundary",
+   "problem": "verify_unclear",
+   "value": "top",
+   "page": 7,
+   "quote": "C1,C2,C3",
+   "added_at": "2026-12-31T12:34:03+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "see surfaces[37].unit"
+   }
+  },
+  {
+   "source_id": "ngmdb:36092",
+   "path": "surfaces[37].elevation",
+   "problem": "image_not_verified",
+   "value": "520 ft below NGVD",
+   "page": 7,
+   "quote": "520",
+   "added_at": "2026-12-31T12:34:03+00:00",
+   "image": {
+    "tile": "p7-170dpi-crop3250_280_4150_800-r1c2",
+    "box": [
+     161,
+     418,
+     205,
+     436
+    ],
+    "dpi": 170,
+    "page_px_box": [
+     8837,
+     1079,
+     8881,
+     1097
+    ],
+    "pt_box": [
+     3742.73,
+     456.99,
+     3761.36,
+     464.61
+    ],
+    "pdf_sha256": "9c4d13e1e02105a31db56d1d658a68271ac9da23fea5636876391b5d1576f036",
+    "unclear": true
+   },
+   "verdict": "unclear",
+   "note": "480 vs 520 attribution uncertain",
+   "verify": {
+    "verdict": "unclear",
+    "note": "480 vs 520 attribution uncertain"
+   },
+   "detail": "values read from an image are stored only after a verify pass re-views the tile and agrees"
   }
  ]
 }
