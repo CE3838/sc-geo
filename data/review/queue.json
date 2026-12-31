@@ -1,6 +1,6 @@
 {
  "about": "Extracted values that need a human look (see review/README.md).",
- "count": 1236,
+ "count": 1238,
  "items": [
   {
    "source_id": "ngmdb:27394",
@@ -21282,6 +21282,32 @@
    "verify": {
     "verdict": "unclear",
     "note": "OCR 'rnd' corrected to and"
+   }
+  },
+  {
+   "source_id": "ngmdb:16506",
+   "path": "observations[0].location",
+   "problem": "verify_unclear",
+   "value": "Barnwell Co.; 33°26.2'N, 81°14.2'W",
+   "page": 34,
+   "quote": "SAL-1   Barnwell Co.; 33 C 26.2'N,",
+   "added_at": "2026-12-31T00:13:01+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "degree signs printed as 'C' and '0' in the text layer; restored"
+   }
+  },
+  {
+   "source_id": "ngmdb:16506",
+   "path": "observations[1].location",
+   "problem": "verify_unclear",
+   "value": "Marion Co.; 34°51'27\"N, 79°19'30\"W",
+   "page": 34,
+   "quote": "MRN-78   Marion Co.; 34 0 51'27\"N,",
+   "added_at": "2026-12-31T00:13:01+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "latitude degree sign printed as '0'; 34°51' looks north of Marion County"
    }
   }
  ]
