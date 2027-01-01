@@ -1,6 +1,6 @@
 {
  "about": "Extracted values that need a human look (see review/README.md).",
- "count": 1260,
+ "count": 1262,
  "items": [
   {
    "source_id": "ngmdb:27394",
@@ -21971,6 +21971,32 @@
     "note": "first digit hidden by island shading"
    },
    "detail": "values read from an image are stored only after a verify pass re-views the tile and agrees"
+  },
+  {
+   "source_id": "ngmdb:36195",
+   "path": "references[3].citation",
+   "problem": "verify_unclear",
+   "value": "Renken, R.A., 1984, The hydrogeologic framework for the Southesstern Coastal Plain Aquifer System of the United States: U.S. Geological Survey Water-Resources Investigations 84-4243, 26 p.",
+   "page": 1,
+   "quote": "Renken, R.A., 1984, The hydrogeologic framework for the Southesstern",
+   "added_at": "2027-01-01T11:57:00+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "Second line garbled in the OCR; 'Coastal Plain Aquifer System of the United States' read from a tile."
+   }
+  },
+  {
+   "source_id": "ngmdb:36195",
+   "path": "references[4].citation",
+   "problem": "verify_unclear",
+   "value": "Zack, A.L., 1977, The occurrence, availability, and chemical quality of ground water, Grand Strand area and surrounding parts of Horry and Georgetown Counties, South Carolina: South Carolina Water Resources Commission Report No. 8, 100 p.",
+   "page": 1,
+   "quote": "Zack, A.L., 1977, The occurrence, availability, and chemical Quality of",
+   "added_at": "2027-01-01T11:57:00+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "OCR reads 'Quality', 'ares', 'perts'; corrected to 'quality', 'area', 'parts' from the tile."
+   }
   }
  ]
 }
