@@ -1,6 +1,6 @@
 {
  "about": "Extracted values that need a human look (see review/README.md).",
- "count": 1274,
+ "count": 1282,
  "items": [
   {
    "source_id": "ngmdb:27394",
@@ -22152,6 +22152,111 @@
    "verify": {
     "verdict": "unclear",
     "note": "'j[n' read as 'in'; added to plan"
+   }
+  },
+  {
+   "source_id": "ngmdb:92913",
+   "path": "units[0].description",
+   "problem": "verify_unclear",
+   "value": "named by Dall (1892) for exposures along Waccamaw River, Horry County, northern South Carolina",
+   "page": 7,
+   "quote": "County, northern South Carolina. It is as much as",
+   "added_at": "2027-01-02T12:06:08+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "'W accan1a w River' read as 'Waccamaw River'; added to plan"
+   }
+  },
+  {
+   "source_id": "ngmdb:92913",
+   "path": "units[3].age",
+   "problem": "verify_disagree",
+   "value": "Pliocene (lower), correlative with the Croatan sand of North Carolina and Charlton Formation of Georgia; above the Duplin Marl and Raysor Marl (of former usage) of the upper Miocene in South Carolina",
+   "page": 10,
+   "quote": "Pliocene   Croatan   Waccamaw   Charlton   Florida)",
+   "added_at": "2027-01-02T12:06:08+00:00",
+   "verify": {
+    "verdict": "disagree",
+    "value": "Pliocene (Table 2 does not place it in the Upper or Lower subdivision); correlative with the Croatan sand of North Carolina and Charlton Formation of Georgia; above the Duplin Marl and Raysor Marl (of former usage) of the upper Miocene in South Carolina",
+    "note": "in Table 2 the Waccamaw Formation entry sits between the Upper and Lower Pliocene rows, so '(lower)' is not supported"
+   }
+  },
+  {
+   "source_id": "ngmdb:92913",
+   "path": "units[4].age",
+   "problem": "verify_unclear",
+   "value": "upper Miocene",
+   "page": 10,
+   "quote": "l\\iiocene   Upper   Yorktown   Raysor Marl   Duplin Marl",
+   "added_at": "2027-01-02T12:06:08+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "series name printed 'l\\iiocene' in the text layer; read as Miocene (misread correction)"
+   }
+  },
+  {
+   "source_id": "ngmdb:92913",
+   "path": "observations[0].location",
+   "problem": "verify_unclear",
+   "value": "Parkers Landing, north bank of Waccamaw River, Nixonville, S.C., 15-minute quadrangle; due south of bench mark 38 on South Carolina Highway 905, 33°53'55\" N., 78°52'00\" W.",
+   "page": 8,
+   "quote": "of bench mark 38 on South Carolina Highway 905, 33°53'\n   55\" N., 78°52'00\" ,V.;",
+   "added_at": "2027-01-02T12:06:08+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "',V.' read as 'W.'; added to plan"
+   }
+  },
+  {
+   "source_id": "ngmdb:92913",
+   "path": "observations[1].location",
+   "problem": "verify_unclear",
+   "value": "Near Mount Calvary Church, S. 10° E. of bench mark 48 on South Carolina Highway 905, north bank of Waccamaw River, Nixonville, S.C., 15-minute quadrangle, 33°53'53\" N., 78°52'47\" W.",
+   "page": 8,
+   "quote": "River, Nixonville, S.C .. 15~minute quadrangle, 33°53'53·\" N.,",
+   "added_at": "2027-01-02T12:06:08+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "'S. 100 E.' read as 'S. 10° E.', '15~minute' as '15-minute'; added to plan"
+   }
+  },
+  {
+   "source_id": "ngmdb:92913",
+   "path": "observations[2].location",
+   "problem": "verify_unclear",
+   "value": "About 3.1 miles south of city limits of Windy Hill Beach, Nixonville, S.C., 15-minute quadrangle, N. 45° E. of bench mark 48 on U.S. Highway 17, on south bank of Intracoastal Waterway, 33°46'52\" N., 78°47'27\" W.",
+   "page": 8,
+   "quote": "'Vaterway. 33°46'52\" N., 78°47'27\" ·w.; about 3 feet of Wac-",
+   "added_at": "2027-01-02T12:06:08+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "'Xixonville', 'ID.', \"'Vaterway\", '·w.' corrected; added to plan"
+   }
+  },
+  {
+   "source_id": "ngmdb:92913",
+   "path": "observations[3].location",
+   "problem": "verify_unclear",
+   "value": "Approximately 0.2 mile downstream from Tilly Lake, Waccamaw River on Nixonville, S.C., 15-minute quadrangle, south bank of river, 33°49'34\" N., 78°54'52\" W.",
+   "page": 8,
+   "quote": "south bank of river, 33°49'34\" N .. 78°54'52\" W ..",
+   "added_at": "2027-01-02T12:06:08+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "'1~minute' read as '15-minute'; added to plan"
+   }
+  },
+  {
+   "source_id": "ngmdb:92913",
+   "path": "observations[3].intervals[2].munsell",
+   "problem": "verify_unclear",
+   "value": "5B 5/1",
+   "page": 8,
+   "quote": "gray (5B, 5/Y) ; contains lumps of Peedee (Cre-",
+   "added_at": "2027-01-02T12:06:08+00:00",
+   "verify": {
+    "verdict": "unclear",
+    "note": "text layer prints '5B, 5/Y'; 5B 5/1 is a misread correction"
    }
   }
  ]
