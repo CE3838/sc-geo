@@ -1,0 +1,200 @@
+{
+ "source_id":"ngmdb:36195",
+ "title":"Approximate potentiometric surface for the aquifer unit A4, southeastern Coastal Plain aquifer system of the United States, prior to development",
+ "citation":"Stricker, V.A., Aucott, W.R., Faye, R.E., Williams, J.S., and Mallory, M.J., 1985, Approximate potentiometric surface for the aquifer unit A4, southeastern Coastal Plain aquifer system of the United States, prior to development: U.S. Geological Survey Water-Resources Investigations Report 84-4364, map scale 1:2,000,000.",
+ "year":1985,
+ "scale":2000000,
+ "publisher":"U.S. Geological Survey",
+ "kind":"publication",
+ "schema_version":1,
+ "extracted_at":"2027-01-01T11:56:50+00:00",
+ "updated_at":"2027-01-01T11:57:00+00:00",
+ "reader":"Claude, scheduled Claude Code session 2027-01-01",
+ "packets":["packet-01"],
+ "blocks_done":["1"],
+ "blocks_total":1,
+ "complete":true,
+ "notes":"One OCR map sheet (1:2,000,000). South Carolina content only. The map prints only potentiometric contours (contour interval 25, 50 and 100 feet, NGVD of 1929) and the updip limit of A4; no wells, control points or point water levels are printed in SC (checked on 100 dpi and 200 dpi close-up tiles of the SC part), so no groundwater points and no contours were recorded. A closed depression with hachures near Marion is part of the contour drawing and is not recorded. SC data sources named in the text (Hayes 1979, Park 1984, Zack 1977, office files) are recorded as references. References: SC-relevant ones recorded (Hayes, Park, Zack, Miller, Renken); Alabama, Mississippi and Georgia-only references skipped. The OCR garbles the second line of the Renken (1984) entry; its title was read from a 150 dpi tile (flagged inferred). Zack (1977): OCR 'ares' and 'perts' read as 'area' and 'parts' (flagged inferred). 'Southesstern' in Renken is printed so on the sheet. Figure 1 (schematic units) is garbled in the OCR and not recorded.",
+ "files":[
+  {
+   "url":"https://pubs.usgs.gov/wri/1984/4364/plate-1.pdf",
+   "via":"pubs_usgs",
+   "sha256":"cb3fe8d060e339bf152a1218ae5752af725800065da061783be33ecf3edc09b7",
+   "pages":1,
+   "first_page":1
+  }
+ ],
+ "summary":{"stored":21,"quote_match":{"exact":21},"verification":{"agree":2,"unclear":2},"inferred":5},
+ "ingests":[
+  {
+   "at":"2027-01-01T11:56:50+00:00",
+   "packets":["packet-01"],
+   "reader":"Claude, scheduled Claude Code session 2027-01-01",
+   "values":21,
+   "stored":21,
+   "exact":21,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":0,
+   "disagree":0,
+   "unclear":0,
+   "image":0,
+   "image_not_verified":0,
+   "review_items":0
+  },
+  {
+   "at":"2027-01-01T11:57:00+00:00",
+   "packets":["packet-01"],
+   "reader":"Claude, scheduled Claude Code session 2027-01-01",
+   "values":21,
+   "stored":21,
+   "exact":21,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":2,
+   "disagree":0,
+   "unclear":2,
+   "image":0,
+   "image_not_verified":0,
+   "review_items":2
+  }
+ ],
+ "history":[
+  {
+   "at":"2027-01-01T11:57:00+00:00",
+   "reason":"re-ingest of packet-01",
+   "packets":["packet-01"],
+   "pages":[1],
+   "replaced":[
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"aquifer unit A4","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"figure 1 (Renken, 1984). Aquifer unit A4, consisting of","quote_match":"exact","text_method":"ocr","verification":null},
+      "role":{"value":"aquifer","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.52,"inferred":true,"locator":null,"quote":"in Georgia; and Cape Fear Formation in South Carolina","quote_match":"exact","text_method":"ocr","verification":null},
+      "unit":{"value":"Cape Fear Formation","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"in Georgia; and Cape Fear Formation in South Carolina","quote_match":"exact","text_method":"ocr","verification":null,"note":"Listed as a major stratigraphic unit within A4 in South Carolina (Renken, 1984).","normalized":{"canonical":"Cape Fear","in_geolex":true,"inferred":true}},
+      "location":{"value":"South Carolina","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"in Georgia; and Cape Fear Formation in South Carolina","quote_match":"exact","text_method":"ocr","verification":null}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"aquifer unit A4","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"Aquifer unit A4 does not crop out in","quote_match":"exact","text_method":"ocr","verification":null},
+      "location":{"value":"eastern Georgia or South Carolina","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"eastern Georgia or South Carolina; but its estimated up-","quote_match":"exact","text_method":"ocr","verification":null},
+      "description":{"value":"Aquifer unit A4 does not crop out in eastern Georgia or South Carolina; its estimated updip limit is shown on the map","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"eastern Georgia or South Carolina; but its estimated up-","quote_match":"exact","text_method":"ocr","verification":null}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"A4 aquifer","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"Carolina, where the A4 aquifer apparently discharges to","quote_match":"exact","text_method":"ocr","verification":null},
+      "location":{"value":"Marion County, South Carolina","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"stream-aquifereffect occurs in Marion County, South","quote_match":"exact","text_method":"ocr","verification":null},
+      "description":{"value":"the A4 aquifer apparently discharges to the Pee Dee River even though aquifer unit A4 does not crop out in South Carolina; an exception to the minimal stream-aquifer interaction downdip of the outcrop","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"Carolina, where the A4 aquifer apparently discharges to","quote_match":"exact","text_method":"ocr","verification":null}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"aquifer unit A4","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.52,"inferred":true,"locator":null,"quote":"Water enters aquifer unit A4 as percolation from the","quote_match":"exact","text_method":"ocr","verification":null,"note":"The paragraph on flow directions begins with this sentence."},
+      "location":{"value":"South Carolina","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"Carolina and the Atlantic Ocean. In South Carolina, water","quote_match":"exact","text_method":"ocr","verification":null},
+      "description":{"value":"water moves east-northwest parallel to the coast, toward North Carolina and the Pee Dee River","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"moves east-northwest parallel to the coast, toward North","quote_match":"exact","text_method":"ocr","verification":null,"note":"'east-northwest' as printed (checked on a tile)."}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"aquifer unit A4","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.52,"inferred":true,"locator":null,"quote":"water flows from the updip limit southeast toward South","quote_match":"exact","text_method":"ocr","verification":null},
+      "location":{"value":"East Georgia toward South Carolina","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"water flows from the updip limit southeast toward South","quote_match":"exact","text_method":"ocr","verification":null},
+      "description":{"value":"in East Georgia water flows from the updip limit southeast toward South Carolina and the Atlantic Ocean","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"water flows from the updip limit southeast toward South","quote_match":"exact","text_method":"ocr","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Hayes, L.R., 1979, The ground water resources of Beaufort, Colleton, Hampton and Jasper Counties, South Carolina: South Carolina Water Resources Commission Report No. 9, 91 p.","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"Hayes, L.R., 1979, The ground water resources of Beaufort, Colleton,","quote_match":"exact","text_method":"ocr","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Miller, J.A., 1984, Hydrogeologic framework of the Floridan aquifer system in Florida and in parts of Georgia, South Carolina, and Alabama: U.S. Geological Survey Professional Paper 1403-B, (in press).","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"Miller, J.A., 1984, Hydrogeologic framework of the Floridan aquifer","quote_match":"exact","text_method":"ocr","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Park, A.D., 1984, The ground water resources of Berkeley, Charleston and Dorchester Counties, South Carolina: South Carolina Water Resources Commission Report.","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"Park, A.D., 1984, The ground water resources of Berkeley, Charleston","quote_match":"exact","text_method":"ocr","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Renken, R.A., 1984, The hydrogeologic framework for the Southesstern Coastal Plain Aquifer System of the United States: U.S. Geological Survey Water-Resources Investigations 84-4243, 26 p.","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.52,"inferred":true,"locator":null,"quote":"Renken, R.A., 1984, The hydrogeologic framework for the Southesstern","quote_match":"exact","text_method":"ocr","verification":null,"note":"OCR garbles the second line ('Plain Aquifer S if thi ited States: U.S.'); 'Coastal Plain Aquifer System of the United States' read from a 150 dpi tile."}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Zack, A.L., 1977, The occurrence, availability, and chemical quality of ground water, Grand Strand area and surrounding parts of Horry and Georgetown Counties, South Carolina: South Carolina Water Resources Commission Report No. 8, 100 p.","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.52,"inferred":true,"locator":null,"quote":"Zack, A.L., 1977, The occurrence, availability, and chemical Quality of","quote_match":"exact","text_method":"ocr","verification":null,"note":"OCR text: 'chemical Quality', 'Grand Strand ares and surrounding perts of Horry'; read as 'quality', 'area', 'parts' (tile shows these)."}
+     }
+    }
+   ]
+  }
+ ],
+ "units":[],
+ "observations":[],
+ "structures":[],
+ "groundwater":[
+  {
+   "aquifer":{"value":"aquifer unit A4","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"figure 1 (Renken, 1984). Aquifer unit A4, consisting of","quote_match":"exact","text_method":"ocr","verification":null},
+   "role":{"value":"aquifer","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.52,"inferred":true,"locator":null,"quote":"in Georgia; and Cape Fear Formation in South Carolina","quote_match":"exact","text_method":"ocr","verification":null},
+   "unit":{"value":"Cape Fear Formation","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.765,"inferred":false,"locator":null,"quote":"in Georgia; and Cape Fear Formation in South Carolina","quote_match":"exact","text_method":"ocr","verification":"agree","note":"Listed as a major stratigraphic unit within A4 in South Carolina (Renken, 1984).","normalized":{"canonical":"Cape Fear","in_geolex":true,"inferred":true}},
+   "location":{"value":"South Carolina","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"in Georgia; and Cape Fear Formation in South Carolina","quote_match":"exact","text_method":"ocr","verification":null}
+  },
+  {
+   "aquifer":{"value":"aquifer unit A4","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"Aquifer unit A4 does not crop out in","quote_match":"exact","text_method":"ocr","verification":null},
+   "location":{"value":"eastern Georgia or South Carolina","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"eastern Georgia or South Carolina; but its estimated up-","quote_match":"exact","text_method":"ocr","verification":null},
+   "description":{"value":"Aquifer unit A4 does not crop out in eastern Georgia or South Carolina; its estimated updip limit is shown on the map","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"eastern Georgia or South Carolina; but its estimated up-","quote_match":"exact","text_method":"ocr","verification":null}
+  },
+  {
+   "aquifer":{"value":"A4 aquifer","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"Carolina, where the A4 aquifer apparently discharges to","quote_match":"exact","text_method":"ocr","verification":null},
+   "location":{"value":"Marion County, South Carolina","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"stream-aquifereffect occurs in Marion County, South","quote_match":"exact","text_method":"ocr","verification":null},
+   "description":{"value":"the A4 aquifer apparently discharges to the Pee Dee River even though aquifer unit A4 does not crop out in South Carolina; an exception to the minimal stream-aquifer interaction downdip of the outcrop","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"Carolina, where the A4 aquifer apparently discharges to","quote_match":"exact","text_method":"ocr","verification":null}
+  },
+  {
+   "aquifer":{"value":"aquifer unit A4","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.612,"inferred":true,"locator":null,"quote":"Water enters aquifer unit A4 as percolation from the","quote_match":"exact","text_method":"ocr","verification":"agree","note":"The paragraph on flow directions begins with this sentence."},
+   "location":{"value":"South Carolina","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"Carolina and the Atlantic Ocean. In South Carolina, water","quote_match":"exact","text_method":"ocr","verification":null},
+   "description":{"value":"water moves east-northwest parallel to the coast, toward North Carolina and the Pee Dee River","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"moves east-northwest parallel to the coast, toward North","quote_match":"exact","text_method":"ocr","verification":null,"note":"'east-northwest' as printed (checked on a tile)."}
+  },
+  {
+   "aquifer":{"value":"aquifer unit A4","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.52,"inferred":true,"locator":null,"quote":"water flows from the updip limit southeast toward South","quote_match":"exact","text_method":"ocr","verification":null},
+   "location":{"value":"East Georgia toward South Carolina","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"water flows from the updip limit southeast toward South","quote_match":"exact","text_method":"ocr","verification":null},
+   "description":{"value":"in East Georgia water flows from the updip limit southeast toward South Carolina and the Atlantic Ocean","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"water flows from the updip limit southeast toward South","quote_match":"exact","text_method":"ocr","verification":null}
+  }
+ ],
+ "references":[
+  {
+   "citation":{"value":"Hayes, L.R., 1979, The ground water resources of Beaufort, Colleton, Hampton and Jasper Counties, South Carolina: South Carolina Water Resources Commission Report No. 9, 91 p.","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"Hayes, L.R., 1979, The ground water resources of Beaufort, Colleton,","quote_match":"exact","text_method":"ocr","verification":null}
+  },
+  {
+   "citation":{"value":"Miller, J.A., 1984, Hydrogeologic framework of the Floridan aquifer system in Florida and in parts of Georgia, South Carolina, and Alabama: U.S. Geological Survey Professional Paper 1403-B, (in press).","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"Miller, J.A., 1984, Hydrogeologic framework of the Floridan aquifer","quote_match":"exact","text_method":"ocr","verification":null}
+  },
+  {
+   "citation":{"value":"Park, A.D., 1984, The ground water resources of Berkeley, Charleston and Dorchester Counties, South Carolina: South Carolina Water Resources Commission Report.","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.65,"inferred":false,"locator":null,"quote":"Park, A.D., 1984, The ground water resources of Berkeley, Charleston","quote_match":"exact","text_method":"ocr","verification":null}
+  },
+  {
+   "citation":{"value":"Renken, R.A., 1984, The hydrogeologic framework for the Southesstern Coastal Plain Aquifer System of the United States: U.S. Geological Survey Water-Resources Investigations 84-4243, 26 p.","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Renken, R.A., 1984, The hydrogeologic framework for the Southesstern","quote_match":"exact","text_method":"ocr","verification":"unclear","note":"OCR garbles the second line ('Plain Aquifer S if thi ited States: U.S.'); 'Coastal Plain Aquifer System of the United States' read from a 150 dpi tile."}
+  },
+  {
+   "citation":{"value":"Zack, A.L., 1977, The occurrence, availability, and chemical quality of ground water, Grand Strand area and surrounding parts of Horry and Georgetown Counties, South Carolina: South Carolina Water Resources Commission Report No. 8, 100 p.","source_id":"ngmdb:36195","page":1,"extraction_method":"llm","confidence":0.428,"inferred":true,"locator":null,"quote":"Zack, A.L., 1977, The occurrence, availability, and chemical Quality of","quote_match":"exact","text_method":"ocr","verification":"unclear","note":"OCR text: 'chemical Quality', 'Grand Strand ares and surrounding perts of Horry'; read as 'quality', 'area', 'parts' (tile shows these)."}
+  }
+ ],
+ "surfaces":[],
+ "contours":[],
+ "sections":[],
+ "water_tests":[],
+ "rock_tests":[]
+}

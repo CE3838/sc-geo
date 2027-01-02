@@ -1,0 +1,227 @@
+{
+ "source_id":"ngmdb:36275",
+ "title":"Distribution and altitude of the top of the saline ground water in the southeastern Coastal Plain",
+ "citation":"Lee, R.W., DeJanette, S.S., and Barker, R.A., 1986, Distribution and altitude of the top of the saline ground water in the southeastern Coastal Plain: U.S. Geological Survey Water-Resources Investigations Report 85-4109, map scale 1:2,000,000.",
+ "year":1986,
+ "scale":2000000,
+ "publisher":"U.S. Geological Survey",
+ "kind":"publication",
+ "schema_version":1,
+ "extracted_at":"2026-12-31T12:37:02+00:00",
+ "updated_at":"2026-12-31T12:37:18+00:00",
+ "reader":"Claude, scheduled Claude Code session 2026-12-31",
+ "packets":["packet-01"],
+ "blocks_done":["1"],
+ "blocks_total":1,
+ "complete":true,
+ "notes":"SC content only. The single sheet is a map with text columns side by side; quotes are single text-layer lines. The map face (viewed in page tiles) shows SC well control points in lower Tertiary rocks only around Beaufort County, with no altitude printed beside any point; only contour labels (e.g. 500, dashed) are printed there, and contours are not recorded per instructions. Offshore core hole 6004B (about 60 miles southeast of Charleston) is recorded with its stated top of Upper Cretaceous sediments and pore-water dissolved solids. Other-state statements and general references skipped.",
+ "files":[
+  {
+   "url":"https://pubs.usgs.gov/wri/1985/4109/report.pdf",
+   "via":"pubs_usgs",
+   "sha256":"c87da75a2e3ffe256fc3ad099013faf8c0ef5a3c0ff5c9c40a6117ac026eacd0",
+   "pages":1,
+   "first_page":1
+  }
+ ],
+ "summary":{"stored":31,"quote_match":{"exact":31},"verification":{"agree":14,"unclear":1},"inferred":2},
+ "ingests":[
+  {
+   "at":"2026-12-31T12:37:02+00:00",
+   "packets":["packet-01"],
+   "reader":"Claude, scheduled Claude Code session 2026-12-31",
+   "values":31,
+   "stored":31,
+   "exact":31,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":0,
+   "disagree":0,
+   "unclear":0,
+   "image":0,
+   "image_not_verified":0,
+   "review_items":0
+  },
+  {
+   "at":"2026-12-31T12:37:18+00:00",
+   "packets":["packet-01"],
+   "reader":"Claude, scheduled Claude Code session 2026-12-31",
+   "values":31,
+   "stored":31,
+   "exact":31,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":14,
+   "disagree":0,
+   "unclear":1,
+   "image":0,
+   "image_not_verified":0,
+   "review_items":1
+  }
+ ],
+ "history":[
+  {
+   "at":"2026-12-31T12:37:18+00:00",
+   "reason":"re-ingest of packet-01",
+   "packets":["packet-01"],
+   "pages":[1],
+   "replaced":[
+    {
+     "section":"observations",
+     "record":{
+      "kind":"core",
+      "label":{"value":"6004B","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"An offshore core hole (6004B, about 60 miles","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"about 60 miles southeast of Charleston (offshore)","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"southeast of Charleston) drilled by the Atlantic Margin","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"saline water in lower Tertiary sediments","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"in southern Georgia and coastal areas of South Carolina","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"sentence: chemical data from seven test wells in lower Tertiary sediments in southern Georgia and coastal SC"},
+      "location":{"value":"coastal areas of South Carolina","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"in southern Georgia and coastal areas of South Carolina","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"chemical data from seven test wells in lower Tertiary sediments in southern Georgia and coastal South Carolina indicate a relatively shallow saline zone that extends inland and overlies fresher water in deeper sediments","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"indicate that a relatively shallow zone of saline water ex-","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"upper saline zone (lower Tertiary)","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"for the upper saline zone in the Beaufort County area and","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"Beaufort County, S. C.","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Chatham Counties, Ga., and in Beaufort County, S. C.,","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"data from wells in Beaufort County, S.C. (and Thomas, Ware and Chatham Counties, Ga.) approximate the altitude of the top of this saline zone; contours for the upper saline zone are extended into South Carolina","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the contours for the upper saline zone are extended into","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"Cretaceous sedimentary aquifers","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Most of the Cretaceous sedimentary aquifers in","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "role":{"value":"aquifer","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Most of the Cretaceous sedimentary aquifers in","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"South Carolina","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"South Carolina contain freshwater. The freshwater-","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"most Cretaceous sedimentary aquifers in South Carolina contain freshwater; the freshwater-saltwater interface apparently lies eastward, offshore, but few data support this, so the top of saline water there is inferred and contours are dashed","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"saltwater interface apparently lies eastward, offshore, but","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"Upper Cretaceous sediments","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the top of Upper Cretaceous sediments is about 1,580","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"core hole 6004B, about 60 miles southeast of Charleston","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"southeast of Charleston) drilled by the Atlantic Margin","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"pore waters near seawater concentration; measurements indicate fresh ground water may not extend further east of this location","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"that fresh ground water may not extend further east of","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Brown, D. L., 1971, Techniques for quality of water interpretations from calibrated geophysical logs, Atlantic Coastal area: Ground Water, v. 9, no. 4","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Brown, D. L., 1971, Techniques for quality of water interpretations from","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Brown, P. M., Brown, D. L., Reid, M. S., Lloyd, O. B., Jr., 1979, Evaluation of the geologic and hydrologic factors related to the waste-storage potential of Mesozoic aquifers in the southern part of the Atlantic Coastal Plain, South Carolina and Georgia: U.S. Geological Survey Professional Paper 1088","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Atlantic Coastal Plain, South Carolina and Georgia: U.S.","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"OCR/text layer reads 'Peid, M. S.'; read as Reid"}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Hathaway, J. C., and others, 1976, Preliminary summary of the 1976 Atlantic Margin Coring Project of the U.S. Geological Survey: U.S. Geological Survey Open-File Report 76-844","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Preliminary summary of the 1976 Atlantic Margin Coring Project","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"surfaces",
+     "record":{
+      "surface":{"value":"top of Upper Cretaceous sediments","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the top of Upper Cretaceous sediments is about 1,580","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "unit":{"value":"Upper Cretaceous sediments","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the top of Upper Cretaceous sediments is about 1,580","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "boundary":{"value":"top","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the top of Upper Cretaceous sediments is about 1,580","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "elevation":{"value":"about 1,580 feet below sea level","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"feet below sea level and contains pore waters that have","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"sentence continues across lines: 'is about 1,580 / feet below sea level'","normalized":{"min_ft":-1580.0,"max_ft":-1580.0,"unit":"feet","approximate":true}},
+      "datum":{"value":"sea level","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"feet below sea level and contains pore waters that have","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":"MSL"},
+      "location":{"value":"about 60 miles southeast of Charleston (offshore)","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"southeast of Charleston) drilled by the Atlantic Margin","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "observation":{"value":"6004B","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"An offshore core hole (6004B, about 60 miles","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "method":{"value":"stated","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"shows that","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"stated in text from core hole 6004B (Hathaway and others, 1976)"}
+     }
+    },
+    {
+     "section":"water_tests",
+     "record":{
+      "kind":"core",
+      "observation":{"value":"6004B","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"An offshore core hole (6004B, about 60 miles","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "unit":{"value":"Upper Cretaceous sediments","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the top of Upper Cretaceous sediments is about 1,580","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "parameter":{"value":"dissolved solids","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"dissolved solids (35,000 to 40,000 mg/L) near seawater","quote_match":"exact","text_method":"pdf_text","verification":null,"normalized":{"name":"dissolved solids","category":"major_ion","inferred":true}},
+      "value":{"value":"35,000 to 40,000","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"dissolved solids (35,000 to 40,000 mg/L) near seawater","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"pore waters; range as printed","normalized":{"min":35000.0,"max":40000.0,"qualifier":null}},
+      "units":{"value":"mg/L","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"dissolved solids (35,000 to 40,000 mg/L) near seawater","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    }
+   ]
+  }
+ ],
+ "units":[],
+ "observations":[
+  {
+   "kind":"core",
+   "label":{"value":"6004B","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"An offshore core hole (6004B, about 60 miles","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "location":{"value":"about 60 miles southeast of Charleston (offshore)","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"southeast of Charleston) drilled by the Atlantic Margin","quote_match":"exact","text_method":"pdf_text","verification":null}
+  }
+ ],
+ "structures":[],
+ "groundwater":[
+  {
+   "aquifer":{"value":"saline water in lower Tertiary sediments","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"in southern Georgia and coastal areas of South Carolina","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"sentence: chemical data from seven test wells in lower Tertiary sediments in southern Georgia and coastal SC"},
+   "location":{"value":"coastal areas of South Carolina","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"in southern Georgia and coastal areas of South Carolina","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"chemical data from seven test wells in lower Tertiary sediments in southern Georgia and coastal South Carolina indicate a relatively shallow saline zone that extends inland and overlies fresher water in deeper sediments","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"indicate that a relatively shallow zone of saline water ex-","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "aquifer":{"value":"upper saline zone (lower Tertiary)","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"for the upper saline zone in the Beaufort County area and","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "location":{"value":"Beaufort County, S. C.","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Chatham Counties, Ga., and in Beaufort County, S. C.,","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"data from wells in Beaufort County, S.C. (and Thomas, Ware and Chatham Counties, Ga.) approximate the altitude of the top of this saline zone; contours for the upper saline zone are extended into South Carolina","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"the contours for the upper saline zone are extended into","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "aquifer":{"value":"Cretaceous sedimentary aquifers","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Most of the Cretaceous sedimentary aquifers in","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "role":{"value":"aquifer","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Most of the Cretaceous sedimentary aquifers in","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "location":{"value":"South Carolina","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"South Carolina contain freshwater. The freshwater-","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"most Cretaceous sedimentary aquifers in South Carolina contain freshwater; the freshwater-saltwater interface apparently lies eastward, offshore, but few data support this, so the top of saline water there is inferred and contours are dashed","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"saltwater interface apparently lies eastward, offshore, but","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "aquifer":{"value":"Upper Cretaceous sediments","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"the top of Upper Cretaceous sediments is about 1,580","quote_match":"exact","text_method":"pdf_text","verification":"agree"},
+   "location":{"value":"core hole 6004B, about 60 miles southeast of Charleston","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"southeast of Charleston) drilled by the Atlantic Margin","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"pore waters near seawater concentration; measurements indicate fresh ground water may not extend further east of this location","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"that fresh ground water may not extend further east of","quote_match":"exact","text_method":"pdf_text","verification":null}
+  }
+ ],
+ "references":[
+  {
+   "citation":{"value":"Brown, D. L., 1971, Techniques for quality of water interpretations from calibrated geophysical logs, Atlantic Coastal area: Ground Water, v. 9, no. 4","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Brown, D. L., 1971, Techniques for quality of water interpretations from","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Brown, P. M., Brown, D. L., Reid, M. S., Lloyd, O. B., Jr., 1979, Evaluation of the geologic and hydrologic factors related to the waste-storage potential of Mesozoic aquifers in the southern part of the Atlantic Coastal Plain, South Carolina and Georgia: U.S. Geological Survey Professional Paper 1088","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.476,"inferred":true,"locator":null,"quote":"Atlantic Coastal Plain, South Carolina and Georgia: U.S.","quote_match":"exact","text_method":"pdf_text","verification":"unclear","note":"OCR/text layer reads 'Peid, M. S.'; read as Reid"}
+  },
+  {
+   "citation":{"value":"Hathaway, J. C., and others, 1976, Preliminary summary of the 1976 Atlantic Margin Coring Project of the U.S. Geological Survey: U.S. Geological Survey Open-File Report 76-844","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Preliminary summary of the 1976 Atlantic Margin Coring Project","quote_match":"exact","text_method":"pdf_text","verification":null}
+  }
+ ],
+ "surfaces":[
+  {
+   "surface":{"value":"top of Upper Cretaceous sediments","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"the top of Upper Cretaceous sediments is about 1,580","quote_match":"exact","text_method":"pdf_text","verification":"agree"},
+   "unit":{"value":"Upper Cretaceous sediments","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"the top of Upper Cretaceous sediments is about 1,580","quote_match":"exact","text_method":"pdf_text","verification":"agree"},
+   "boundary":{"value":"top","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"the top of Upper Cretaceous sediments is about 1,580","quote_match":"exact","text_method":"pdf_text","verification":"agree"},
+   "elevation":{"value":"about 1,580 feet below sea level","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"feet below sea level and contains pore waters that have","quote_match":"exact","text_method":"pdf_text","verification":"agree","note":"sentence continues across lines: 'is about 1,580 / feet below sea level'","normalized":{"min_ft":-1580.0,"max_ft":-1580.0,"unit":"feet","approximate":true}},
+   "datum":{"value":"sea level","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"feet below sea level and contains pore waters that have","quote_match":"exact","text_method":"pdf_text","verification":"agree","normalized":"MSL"},
+   "location":{"value":"about 60 miles southeast of Charleston (offshore)","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"southeast of Charleston) drilled by the Atlantic Margin","quote_match":"exact","text_method":"pdf_text","verification":"agree"},
+   "observation":{"value":"6004B","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"An offshore core hole (6004B, about 60 miles","quote_match":"exact","text_method":"pdf_text","verification":"agree"},
+   "method":{"value":"stated","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"shows that","quote_match":"exact","text_method":"pdf_text","verification":"agree","note":"stated in text from core hole 6004B (Hathaway and others, 1976)"}
+  }
+ ],
+ "contours":[],
+ "sections":[],
+ "water_tests":[
+  {
+   "kind":"core",
+   "observation":{"value":"6004B","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"An offshore core hole (6004B, about 60 miles","quote_match":"exact","text_method":"pdf_text","verification":"agree"},
+   "unit":{"value":"Upper Cretaceous sediments","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"the top of Upper Cretaceous sediments is about 1,580","quote_match":"exact","text_method":"pdf_text","verification":"agree"},
+   "parameter":{"value":"dissolved solids","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"dissolved solids (35,000 to 40,000 mg/L) near seawater","quote_match":"exact","text_method":"pdf_text","verification":"agree","normalized":{"name":"dissolved solids","category":"major_ion","inferred":true}},
+   "value":{"value":"35,000 to 40,000","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"dissolved solids (35,000 to 40,000 mg/L) near seawater","quote_match":"exact","text_method":"pdf_text","verification":"agree","note":"pore waters; range as printed","normalized":{"min":35000.0,"max":40000.0,"qualifier":null}},
+   "units":{"value":"mg/L","source_id":"ngmdb:36275","page":1,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"dissolved solids (35,000 to 40,000 mg/L) near seawater","quote_match":"exact","text_method":"pdf_text","verification":"agree"}
+  }
+ ],
+ "rock_tests":[]
+}

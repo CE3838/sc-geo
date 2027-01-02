@@ -1,0 +1,237 @@
+{
+ "source_id":"ngmdb:36212",
+ "title":"Approximate potentiometric surface for the aquifer unit A2, southeastern Coastal Plain aquifer system of the United States, prior to development",
+ "citation":"Stricker, V.A., Aucott, W.R., Faye, R.E., Williams, J.S., and Mallory, M.J., 1985, Approximate potentiometric surface for the aquifer unit A2, southeastern Coastal Plain aquifer system of the United States, prior to development: U.S. Geological Survey Water-Resources Investigations Report 85-4019, map scale 1:2,000,000.",
+ "year":1985,
+ "scale":2000000,
+ "publisher":"U.S. Geological Survey",
+ "kind":"publication",
+ "schema_version":1,
+ "extracted_at":"2027-01-01T12:01:46+00:00",
+ "updated_at":"2027-01-01T12:02:04+00:00",
+ "reader":"Claude, scheduled Claude Code session 2027-01-01",
+ "packets":["packet-01"],
+ "blocks_done":["1"],
+ "blocks_total":1,
+ "complete":true,
+ "notes":"One map sheet (1:2,000,000); the text layer interleaves the columns, so quotes are single-line fragments. South Carolina content only. The map prints only potentiometric contours (interval 50 feet, NGVD of 1929) and the A2 outcrop shading; no wells, control points or point water levels are printed in SC (checked on 100 dpi and 200 dpi close-up tiles of the SC part), so no groundwater points and no contours were recorded. Figure 1 (schematic units) is garbled in the text layer; its South Carolina column was read on tiles: the A2 (green) pattern holds the Barnwell Formation (recorded from the image, inferred from the pattern). The green pattern also reaches the word 'Black' of the Black Mingo Formation, while 'Mingo Formation' lies in the band below, so Black Mingo is not recorded (ambiguous). SC data sources named in Source of Data (Siple 1951, 1957, Siple and Koch 1965, U.S. Geological Survey 1971, Cooke 1936, Hayes 1979, Park 1984) are recorded as references, with Faye and Prowell (1982), Miller (1984) and Renken (1984). Alabama, Mississippi and Georgia-only references and the Vogtle plant reports (Georgia) skipped. The dash entry Siple (1957) takes the author of the entry above (inferred); its text layer reads 'Alien-' where the sheet prints 'Allen-' (read as Allendale, inferred). The U.S. Geological Survey (1971) entry ends at 'U.S.' on the sheet. '844243' in Renken and 'Bamburg' are as printed.",
+ "files":[
+  {
+   "url":"https://pubs.usgs.gov/wri/1985/4019/report.pdf",
+   "via":"pubs_usgs",
+   "sha256":"a6c1b1617566383b9131a24a7b5457e3a6f7ffc84a183943e5c5d33ca5052b8f",
+   "pages":1,
+   "first_page":1
+  }
+ ],
+ "summary":{"stored":26,"quote_match":{"image":3,"exact":23},"verification":{"unclear":1,"agree":6},"inferred":7},
+ "ingests":[
+  {
+   "at":"2027-01-01T12:01:46+00:00",
+   "packets":["packet-01"],
+   "reader":"Claude, scheduled Claude Code session 2027-01-01",
+   "values":26,
+   "stored":23,
+   "exact":23,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":0,
+   "disagree":0,
+   "unclear":0,
+   "image":0,
+   "image_not_verified":3,
+   "review_items":3
+  },
+  {
+   "at":"2027-01-01T12:02:04+00:00",
+   "packets":["packet-01"],
+   "reader":"Claude, scheduled Claude Code session 2027-01-01",
+   "values":26,
+   "stored":26,
+   "exact":23,
+   "ocr":0,
+   "fuzzy":0,
+   "quote_not_found":0,
+   "wrong_page":0,
+   "agree":6,
+   "disagree":0,
+   "unclear":1,
+   "image":3,
+   "image_not_verified":0,
+   "review_items":1
+  }
+ ],
+ "history":[
+  {
+   "at":"2027-01-01T12:02:04+00:00",
+   "reason":"re-ingest of packet-01",
+   "packets":["packet-01"],
+   "pages":[1],
+   "replaced":[
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"aquifer unit A2","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"designated aquifer unit A2. Sands within aquifer unit A2","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "role":{"value":"aquifer","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"designated aquifer unit A2. Sands within aquifer unit A2","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "unit":{"value":"lower Tertiary, predominantly middle or lower Eocene and upper Paleocene, with some younger units in the upper Eocene included in Georgia and South Carolina","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"in the upper Eocene being included in Georgia and South","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Sentence runs over the lines 'are from rocks that have been identified at outcrop as', 'being lower Tertiary, predominantly middle or lower' and 'Eocene and upper Paleocene with some younger units'."},
+      "location":{"value":"Georgia and South Carolina","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"in the upper Eocene being included in Georgia and South","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"aquifer unit A2","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"predevelopment potentiometric surface of aquifer unit A2","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"The map and its flow-system section concern aquifer unit A2."},
+      "location":{"value":"Edisto River Valley in Barnwell, Orangeburg, and Bamburg Counties, S.C.","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"in Barnwell, Orangeburg, and Bamburg Counties, S.C.","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"a notable example of convex upstream curvature of contour lines across a river valley, which indicates aquifer discharge to the river, occurs across the Edisto River Valley","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"upstream curvature occurs across the Edisto River Valley","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Joins the sentence on the Edisto with the preceding one ('Contour lines that curve upstream as they cross a river valley indicate aquifer discharge to the river')."}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"aquifer unit A2","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Water enters aquifer unit A2 as percolation from","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"The flow-direction sentences follow this one."},
+      "location":{"value":"South Carolina","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Carolina, the direction of flow is southeast toward the","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Sentence begins 'In South' at the end of the line 'crop southeast toward the Atlantic Ocean. In South'."},
+      "description":{"value":"the direction of flow is southeast toward the Atlantic Ocean","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Carolina, the direction of flow is southeast toward the","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"groundwater",
+     "record":{
+      "aquifer":{"value":"aquifer unit A2","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"aquifer system aquifer unit A2. However, care should be","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "location":{"value":"South Carolina","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"1963), and from office files. Data for South Carolina came","quote_match":"exact","text_method":"pdf_text","verification":null},
+      "description":{"value":"Data for South Carolina came from Siple (1951), Siple (1957), Siple and Koch (1965), U.S. Geological Survey (1971), Cooke (1936), Hayes (1979), and Park (1984), and from office files","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"from Siple (1951), Siple(1957), Siple and Koch(1965),","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Cooke, C.W., 1936, Geology of the Coastal Plain of South Carolina: U.S. Geological Survey Bulletin 867, 196 p.","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Cooke, C.W., 1936, Geology of the Coastal Plain of South Carolina: U.S.","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Faye, R.E., and Prowell, D.C., 1982, Effects of late Cretaceous and Cenozoic faulting on the geology and hydrology of the Coastal Plain near the Savannah River, Georgia and South Carolina: U.S. Geological Survey Open-File Report 82-156, 73 p.","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Faye, R.E., and Prowell, D.C., 1982, Effects of late Cretaceous and","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Hayes, L.R., 1979, The ground water resources at Beaufort, Colleton, Hampton and Jasper Counties, South Carolina: South Carolina Water Resources Commission Report No. 9, 91 p.","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Hayes, L.R., 1979, The ground water resources at Beaufort, Colleton,","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Miller, J.A., 1984, Hydrogeologic framework of the Floridan aquifer system in Florida and parts of Georgia, South Carolina, and Alabama: U.S. Geological Survey Professional Paper 1403-B (in press).","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Miller, J.A., 1984, Hydrogeologic framework of the Floridan aquifer","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Park, A.D., 1984, The ground-water resources of Berkeley, Charleston and Dorchester Counties, South Carolina: South Carolina Water Resources Commission Report.","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Park, A.D., 1984, The ground-water resources of Berkeley, Charleston","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Renken, R.A., 1984, The hydrogeologic framework for the Southeastern Coastal Plain Aquifer System of the United States, U.S. Geological Survey Water-Resources Investigations 844243, 26 p.","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Renken, R.A., 1984, The hydrogeologic framework for the Southeastern","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"'844243' as printed."}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Siple, G.E., 1951, South Carolina, in Water levels and artesian pressures in observation wells in the United States, 1948, part 2, Southeastern States: U.S. Geological Survey Water-Supply Paper 1127, p 194-198.","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Siple, G.E., 1951 , South Carolina, in Water levels and artesian pressures","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Siple, G.E., 1957, Geology and ground water in parts of Aiken, Barnwell, and Allendale Counties, South Carolina: unpublished, 128 p.","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"1957. Geology and ground water in parts of Aiken, Barnwell, and Alien-","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Dash entry: author from the entry above. Text layer reads 'Alien-'; the sheet prints 'Allen-' (Allendale)."}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"Siple, G.E., and Koch, N.C., 1965, South Carolina, in Ground-water levels in the United States, 1959-63, Southeastern States: U.S. Geological Survey Water-Supply Paper 1803, p. 212-223.","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Siple, G.E., and Koch, N.C., 1965, South Carolina, in Ground-water","quote_match":"exact","text_method":"pdf_text","verification":null}
+     }
+    },
+    {
+     "section":"references",
+     "record":{
+      "citation":{"value":"U.S. Geological Survey, 1971, South Carolina, in Ground-water levels in the United States, 1964-68, Southeastern States: U.S.","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"U.S. Geological Survey, 1971, South Carolina, in Ground-water levels","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"The entry ends at 'U.S.' on the sheet."}
+     }
+    }
+   ]
+  }
+ ],
+ "units":[],
+ "observations":[],
+ "structures":[],
+ "groundwater":[
+  {
+   "aquifer":{"value":"aquifer unit A2","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"designated aquifer unit A2. Sands within aquifer unit A2","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "role":{"value":"aquifer","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"designated aquifer unit A2. Sands within aquifer unit A2","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "unit":{"value":"lower Tertiary, predominantly middle or lower Eocene and upper Paleocene, with some younger units in the upper Eocene included in Georgia and South Carolina","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"in the upper Eocene being included in Georgia and South","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"Sentence runs over the lines 'are from rocks that have been identified at outcrop as', 'being lower Tertiary, predominantly middle or lower' and 'Eocene and upper Paleocene with some younger units'."},
+   "location":{"value":"Georgia and South Carolina","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"in the upper Eocene being included in Georgia and South","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "aquifer":{"value":"A2","source_id":"ngmdb:36212","page":1,"extraction_method":"llm-image","confidence":0.48,"inferred":true,"locator":"https://pubs.usgs.gov/wri/1985/4019/report.pdf#page=1&viewrect=1658.4,974.88,50.4,12","quote":"A2","quote_match":"image","text_method":"image","verification":"agree","image":{"tile":"p1-150dpi-crop1560_920_1980_1000-r1c1","box":[205,115,310,140],"dpi":150,"page_px_box":[3455,2031,3560,2056],"pt_box":[1658.4,974.88,1708.8,986.88],"pdf_sha256":"a6c1b1617566383b9131a24a7b5457e3a6f7ffc84a183943e5c5d33ca5052b8f"},"text_match":true,"note":"Explanation of hydrogeologic units: A2 is the green stippled pattern; the Barnwell box is assigned to A2 by that pattern."},
+   "unit":{"value":"Barnwell Formation","source_id":"ngmdb:36212","page":1,"extraction_method":"llm-image","confidence":0.48,"inferred":true,"locator":"https://pubs.usgs.gov/wri/1985/4019/report.pdf#page=1&viewrect=1857.12,708,30.48,12.48","quote":"Barnwell Formation","quote_match":"image","text_method":"image","verification":"agree","image":{"tile":"p1-300dpi-crop1820_660_1975_790-r1c1","box":[155,200,282,252],"dpi":300,"page_px_box":[7738,2950,7865,3002],"pt_box":[1857.12,708.0,1887.6,720.48],"pdf_sha256":"a6c1b1617566383b9131a24a7b5457e3a6f7ffc84a183943e5c5d33ca5052b8f"},"note":"Figure 1, South Carolina column (south-west): the Barnwell Formation box carries the green A2 pattern.","normalized":{"canonical":"Barnwell","in_geolex":true,"inferred":true}},
+   "location":{"value":"South Carolina","source_id":"ngmdb:36212","page":1,"extraction_method":"llm-image","confidence":0.6,"inferred":false,"locator":"https://pubs.usgs.gov/wri/1985/4019/report.pdf#page=1&viewrect=1887.12,630.72,59.4,10.08","quote":"SOUTH CAROLINA","quote_match":"image","text_method":"image","verification":"agree","image":{"tile":"p1-200dpi-crop1700_610_1975_680-r1c1","box":[520,58,685,86],"dpi":200,"page_px_box":[5242,1752,5407,1780],"pt_box":[1887.12,630.72,1946.52,640.8],"pdf_sha256":"a6c1b1617566383b9131a24a7b5457e3a6f7ffc84a183943e5c5d33ca5052b8f"},"text_match":true,"note":"Figure 1 column heading."}
+  },
+  {
+   "aquifer":{"value":"aquifer unit A2","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"predevelopment potentiometric surface of aquifer unit A2","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"The map and its flow-system section concern aquifer unit A2."},
+   "location":{"value":"Edisto River Valley in Barnwell, Orangeburg, and Bamburg Counties, S.C.","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"in Barnwell, Orangeburg, and Bamburg Counties, S.C.","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"a notable example of convex upstream curvature of contour lines across a river valley, which indicates aquifer discharge to the river, occurs across the Edisto River Valley","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.68,"inferred":true,"locator":null,"quote":"upstream curvature occurs across the Edisto River Valley","quote_match":"exact","text_method":"pdf_text","verification":"agree","note":"Joins the sentence on the Edisto with the preceding one ('Contour lines that curve upstream as they cross a river valley indicate aquifer discharge to the river')."}
+  },
+  {
+   "aquifer":{"value":"aquifer unit A2","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.578,"inferred":true,"locator":null,"quote":"Water enters aquifer unit A2 as percolation from","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"The flow-direction sentences follow this one."},
+   "location":{"value":"South Carolina","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Carolina, the direction of flow is southeast toward the","quote_match":"exact","text_method":"pdf_text","verification":"agree","note":"Sentence begins 'In South' at the end of the line 'crop southeast toward the Atlantic Ocean. In South'."},
+   "description":{"value":"the direction of flow is southeast toward the Atlantic Ocean","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Carolina, the direction of flow is southeast toward the","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "aquifer":{"value":"aquifer unit A2","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"aquifer system aquifer unit A2. However, care should be","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "location":{"value":"South Carolina","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"1963), and from office files. Data for South Carolina came","quote_match":"exact","text_method":"pdf_text","verification":null},
+   "description":{"value":"Data for South Carolina came from Siple (1951), Siple (1957), Siple and Koch (1965), U.S. Geological Survey (1971), Cooke (1936), Hayes (1979), and Park (1984), and from office files","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"from Siple (1951), Siple(1957), Siple and Koch(1965),","quote_match":"exact","text_method":"pdf_text","verification":null}
+  }
+ ],
+ "references":[
+  {
+   "citation":{"value":"Cooke, C.W., 1936, Geology of the Coastal Plain of South Carolina: U.S. Geological Survey Bulletin 867, 196 p.","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Cooke, C.W., 1936, Geology of the Coastal Plain of South Carolina: U.S.","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Faye, R.E., and Prowell, D.C., 1982, Effects of late Cretaceous and Cenozoic faulting on the geology and hydrology of the Coastal Plain near the Savannah River, Georgia and South Carolina: U.S. Geological Survey Open-File Report 82-156, 73 p.","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.85,"inferred":false,"locator":null,"quote":"Faye, R.E., and Prowell, D.C., 1982, Effects of late Cretaceous and","quote_match":"exact","text_method":"pdf_text","verification":"agree"}
+  },
+  {
+   "citation":{"value":"Hayes, L.R., 1979, The ground water resources at Beaufort, Colleton, Hampton and Jasper Counties, South Carolina: South Carolina Water Resources Commission Report No. 9, 91 p.","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Hayes, L.R., 1979, The ground water resources at Beaufort, Colleton,","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Miller, J.A., 1984, Hydrogeologic framework of the Floridan aquifer system in Florida and parts of Georgia, South Carolina, and Alabama: U.S. Geological Survey Professional Paper 1403-B (in press).","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Miller, J.A., 1984, Hydrogeologic framework of the Floridan aquifer","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Park, A.D., 1984, The ground-water resources of Berkeley, Charleston and Dorchester Counties, South Carolina: South Carolina Water Resources Commission Report.","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Park, A.D., 1984, The ground-water resources of Berkeley, Charleston","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Renken, R.A., 1984, The hydrogeologic framework for the Southeastern Coastal Plain Aquifer System of the United States, U.S. Geological Survey Water-Resources Investigations 844243, 26 p.","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Renken, R.A., 1984, The hydrogeologic framework for the Southeastern","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"'844243' as printed."}
+  },
+  {
+   "citation":{"value":"Siple, G.E., 1951, South Carolina, in Water levels and artesian pressures in observation wells in the United States, 1948, part 2, Southeastern States: U.S. Geological Survey Water-Supply Paper 1127, p 194-198.","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Siple, G.E., 1951 , South Carolina, in Water levels and artesian pressures","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"Siple, G.E., 1957, Geology and ground water in parts of Aiken, Barnwell, and Allendale Counties, South Carolina: unpublished, 128 p.","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.476,"inferred":true,"locator":null,"quote":"1957. Geology and ground water in parts of Aiken, Barnwell, and Alien-","quote_match":"exact","text_method":"pdf_text","verification":"unclear","note":"Dash entry: author from the entry above. Text layer reads 'Alien-'; the sheet prints 'Allen-' (Allendale)."}
+  },
+  {
+   "citation":{"value":"Siple, G.E., and Koch, N.C., 1965, South Carolina, in Ground-water levels in the United States, 1959-63, Southeastern States: U.S. Geological Survey Water-Supply Paper 1803, p. 212-223.","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"Siple, G.E., and Koch, N.C., 1965, South Carolina, in Ground-water","quote_match":"exact","text_method":"pdf_text","verification":null}
+  },
+  {
+   "citation":{"value":"U.S. Geological Survey, 1971, South Carolina, in Ground-water levels in the United States, 1964-68, Southeastern States: U.S.","source_id":"ngmdb:36212","page":1,"extraction_method":"llm","confidence":0.722,"inferred":false,"locator":null,"quote":"U.S. Geological Survey, 1971, South Carolina, in Ground-water levels","quote_match":"exact","text_method":"pdf_text","verification":null,"note":"The entry ends at 'U.S.' on the sheet."}
+  }
+ ],
+ "surfaces":[],
+ "contours":[],
+ "sections":[],
+ "water_tests":[],
+ "rock_tests":[]
+}
